@@ -11,7 +11,7 @@ type Props = {
   total: number;
   firstReviewAt: string | undefined;
   lastBackupAt: string | undefined;
-  offlineCapable: boolean;
+  offlinePercent: number;
   onUpdate: (() => void) | undefined;
   onBegin: () => void;
   onData: () => void;
@@ -35,7 +35,7 @@ function describe({ plan, session, minutes }: Props) {
 }
 
 export function Home(props: Props) {
-  const { plan, session, learned, total, firstReviewAt, lastBackupAt, offlineCapable, onUpdate, onBegin, onData } = props;
+  const { plan, session, learned, total, firstReviewAt, lastBackupAt, offlinePercent, onUpdate, onBegin, onData } = props;
   const { title, detail, action } = describe(props);
   const since = lastBackupAt ?? firstReviewAt;
   const backupDue = since !== undefined && Date.now() - Date.parse(since) >= WEEK;
@@ -64,8 +64,8 @@ export function Home(props: Props) {
       <footer>
         <button className="quiet" onClick={onData}>Cài đặt và sao lưu</button>
         {'serviceWorker' in navigator && (
-          <p className="hint" role="status">
-            {offlineCapable ? 'Học được khi không có mạng' : 'Đang tải để học khi không có mạng…'}
+          <p className="hint">
+            {offlinePercent === 100 ? 'Học được khi không có mạng' : `Đang tải để học khi không có mạng: ${offlinePercent}%`}
           </p>
         )}
       </footer>

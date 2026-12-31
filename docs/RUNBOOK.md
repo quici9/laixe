@@ -12,7 +12,7 @@
 
 1. Mở https://quici9.github.io/laixe/ bằng Safari.
 2. Chia sẻ → **Thêm vào MH chính**. Cài trước khi học, vì tiến độ trong tab Safari có thể không đi theo.
-3. Mở LaiChac từ màn hình chính khi còn mạng, chờ dòng **Học được khi không có mạng** (tải khoảng 6 MB).
+3. Mở LaiChac từ màn hình chính khi còn mạng, chờ dòng **Học được khi không có mạng** (tải khoảng 6 MB, có hiện phần trăm; thoát giữa chừng thì lần mở sau tải tiếp).
 
 Có bản mới thì trang chính hiện nút cập nhật. Tiến độ không bị ảnh hưởng.
 

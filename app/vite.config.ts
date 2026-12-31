@@ -40,9 +40,16 @@ export default defineConfig({
           { src: 'icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
         ],
       },
-      // The whole question bank is precached: every question must work offline.
+      // Every question must work offline: the app and pack.json are precached here,
+      // the figures are downloaded by src/ui/offline.ts.
       workbox: {
         globPatterns: ['**/*.{js,css,html,svg,png,jpg,json}'],
+        globIgnores: ['packs/*/images/**'],
+        runtimeCaching: [{
+          urlPattern: ({ url, sameOrigin }) => sameOrigin && /\/packs\/[^/]+\/images\//.test(url.pathname),
+          handler: 'CacheFirst',
+          options: { cacheName: 'laixe-figures' },
+        }],
         cleanupOutdatedCaches: true,
         // Take over the very first page too, so it works offline without a restart.
         clientsClaim: true,

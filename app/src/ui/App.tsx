@@ -8,6 +8,7 @@ import type { Pack, Question, Review } from '../core/types';
 import { DataScreen } from './DataScreen';
 import { Home } from './Home';
 import { InstallGuide, SafetyNote } from './Notices';
+import { useOfflineProgress } from './offline';
 import { isIosBrowserTab, packUrl } from './platform';
 import { SessionScreen } from './SessionScreen';
 
@@ -60,7 +61,7 @@ export function App() {
   const [failed, setFailed] = useState(false);
   const [screen, setScreen] = useState<'home' | 'session' | 'data'>('home');
   const [showInstall, setShowInstall] = useState(isIosBrowserTab);
-  const [offlineCapable, setOfflineCapable] = useState(() => Boolean(navigator.serviceWorker?.controller));
+  const offlinePercent = useOfflineProgress(pack);
   const { needRefresh: [needRefresh], updateServiceWorker } = useRegisterSW();
 
   const reload = useCallback(async () => {
@@ -80,13 +81,6 @@ export function App() {
     void navigator.storage?.persist?.().catch(() => false);
     // Only on start; later reloads are explicit.
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []);
-
-  // Only a page controlled by the service worker gets its figures from the offline store.
-  useEffect(() => {
-    const update = () => setOfflineCapable(Boolean(navigator.serviceWorker?.controller));
-    navigator.serviceWorker?.addEventListener('controllerchange', update);
-    return () => navigator.serviceWorker?.removeEventListener('controllerchange', update);
   }, []);
 
   // A plan made yesterday is stale when the app returns from the background.
@@ -171,7 +165,7 @@ export function App() {
       total={state.pack.questions.length}
       firstReviewAt={state.reviews[0]?.at}
       lastBackupAt={state.lastBackupAt}
-      offlineCapable={offlineCapable}
+      offlinePercent={offlinePercent}
       onUpdate={needRefresh ? update : undefined}
       onBegin={() => void begin().catch(() => setFailed(true))}
       onData={() => setScreen('data')}

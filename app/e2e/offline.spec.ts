@@ -13,6 +13,7 @@ const types: Record<string, string> = {
 function serveDist() {
   return createServer(async (request, response) => {
     const path = new URL(request.url!, 'http://localhost').pathname.replace(/^\/laixe\//, '') || 'index.html';
+    await new Promise((resolve) => setTimeout(resolve, 100)); // a real host is not instant
     try {
       const body = await readFile(join(dist, normalize(path)));
       response.writeHead(200, { 'content-type': types[extname(path)] ?? 'application/octet-stream' }).end(body);
