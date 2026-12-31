@@ -16,6 +16,9 @@ import pymupdf
 QUESTION_RE = re.compile(r"^\s*Câu\s+(\d{1,3})\s*[.:]?\s*")
 OPTION_RE = re.compile(r"^\s*(\d)\s*[.)]\s*")
 COLUMN_RE = re.compile(r"\s{4,}(?=\d\s*[.)]\s)")  # options laid out side by side
+CAPTION_RE = re.compile(r"^\s*\d(\s+\d)*\s*$")  # bare sign numbers printed under figures
+STEM_END_RE = re.compile(r"[?:.]$")
+SUPERSCRIPTS = str.maketrans("0123456789", "⁰¹²³⁴⁵⁶⁷⁸⁹")
 CHAPTER_RE = re.compile(r"^\s*CHƯƠNG\s+[IVX]+\b")
 IMAGE_HINT_RE = re.compile(r"\b(biển|hình|sa hình)\b", re.IGNORECASE)
 HEADER_Y = 53.0  # printed page numbers sit above this line
@@ -88,8 +91,13 @@ def page_lines(page: pymupdf.Page) -> list[dict]:
     marks = underlines(page)
     for block in page.get_text("rawdict")["blocks"]:
         for line in block.get("lines", []):
+            size = max((s["size"] for s in line["spans"]), default=0)
             chars = [
-                (c["c"], c["bbox"], bool(s["flags"] & 16))
+                (
+                    c["c"].translate(SUPERSCRIPTS) if s["size"] < 0.75 * size else c["c"],
+                    c["bbox"],
+                    bool(s["flags"] & 16),
+                )
                 for s in line["spans"]
                 for c in s["chars"]
             ]
@@ -164,6 +172,8 @@ def parse(pdf: Path) -> list[Question]:
                     target.text = clean(f"{target.text} {text}")
                     target.chars += item["n"]
                     target.underlined += item["u"]
+                elif CAPTION_RE.match(text) and any(i["page"] == pno for i in current.images):
+                    merge_figure(current, pno, item)
                 else:
                     current.text = clean(f"{current.text} {text}")
             elif current is not None:
@@ -177,6 +187,19 @@ def parse(pdf: Path) -> list[Question]:
     return questions
 
 
+def merge_figure(q: Question, page: int, caption: dict) -> None:
+    """Join separate pictures and the numbers printed below them into one figure."""
+    parts = [i for i in q.images if i["page"] == page]
+    box = pymupdf.Rect(parts[0]["bbox"])
+    for part in parts[1:]:
+        box |= pymupdf.Rect(part["bbox"])
+    for char, bbox, _ in caption["chars"]:
+        if char.strip():
+            box |= pymupdf.Rect(bbox)
+    q.images = [i for i in q.images if i["page"] != page]
+    q.images.append({"page": page, "bbox": [round(v, 1) for v in box]})
+
+
 def resolve(q: Question) -> None:
     q.options.sort(key=lambda o: o.key)
     if [o.key for o in q.options] != list(range(1, len(q.options) + 1)):
@@ -187,6 +210,10 @@ def resolve(q: Question) -> None:
         q.issues.append("fewer than two options")
     if any(not o.text for o in q.options) or not q.text:
         q.issues.append("empty text")
+    if not STEM_END_RE.search(q.text):
+        q.issues.append(f"question text ends oddly: {q.text[-20:]}")
+    if len(q.images) > 1:
+        q.issues.append("more than one image")
     if len(full) == 1 and not partial:
         q.correct = full[0]
     else:

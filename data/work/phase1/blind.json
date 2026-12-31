@@ -1,0 +1,4802 @@
+[
+ {
+  "number": 1,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Phần đường xe chạy.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 2,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Là một phần của phần đường xe chạy được chia theo chiều dọc của đường, có đủ chiều rộng cho xe chạy an toàn.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 3,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Khổ giới hạn của đường bộ là khoảng trống có kích thước giới hạn về chiều rộng, chiều cao của đường bộ để các xe, bao gồm cả hàng hoá xếp trên xe đi qua được an toàn và được xác định theo quy chuẩn, tiêu chuẩn kỹ thuật của đường bộ.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 4,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Để phân chia phần đường xe chạy thành hai chiều riêng biệt hoặc để phân chia phần đường dành cho xe cơ giới và xe thô sơ hoặc của nhiều loại xe khác nhau trên cùng một chiều đường.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 5,
+  "option_count": 4,
+  "correct": 2,
+  "correct_text": "Là vạch chỉ sự phân chia làn đường, vị trí hoặc hướng đi, vị trí dừng lại.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 6,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Là người điều khiển xe cơ giới, người điều khiển xe thô sơ, người điều khiển xe máy chuyên dùng.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 7,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Là người điều khiển xe cơ giới.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 8,
+  "option_count": 2,
+  "correct": 2,
+  "correct_text": "Xe ô tô; rơ moóc được kéo bởi xe ô tô; sơ mi rơ moóc được kéo bởi ô tô đầu kéo; xe chở người bốn bánh có gắn động cơ; xe chở hàng bốn bánh có gắn động cơ; xe mô tô, xe gắn máy và các loại xe tương tự.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 9,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Xe đạp, xe đạp máy, xe đạp điện; xe xích lô; xe lăn dùng cho người khuyết tật; xe vật nuôi kéo và các loại xe tương tự.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 10,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Cả hai ý trên.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 11,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Cả hai ý trên.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 12,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Cả hai ý trên.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 13,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Là Cảnh sát giao thông và người được giao nhiệm vụ hướng dẫn giao thông trên đường bộ.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 14,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Là trạng thái đứng yên tạm thời của xe trong một khoảng thời gian cần thiết đủ để cho người lên xe, xuống xe, xếp dỡ hàng hóa, kiểm tra kỹ thuật xe hoặc hoạt động khác. Khi dừng xe không được tắt máy và không được rời khỏi vị trí lái, trừ trường hợp rời khỏi vị trí lái để đóng, mở cửa xe, xếp dỡ hàng hóa, kiểm tra kỹ thuật xe nhưng phải sử dụng phanh đỗ xe hoặc thực hiện biện pháp an toàn khác.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 15,
+  "option_count": 2,
+  "correct": 2,
+  "correct_text": "Là trạng thái đứng yên của xe không giới hạn thời gian. Khi đỗ xe, người điều khiển phương tiện tham gia giao thông đường bộ chỉ được rời khỏi xe khi đã sử dụng phanh đỗ xe hoặc thực hiện biện pháp an toàn khác. Xe đỗ trên đoạn đường dốc phải đánh lái về phía lề đường, chèn bánh.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 16,
+  "option_count": 2,
+  "correct": 1,
+  "correct_text": "Là một cấp kỹ thuật của đường bộ, chỉ dành cho một số loại xe cơ giới, xe máy chuyên dùng tham gia giao thông theo quy định của pháp luật. Có dải phân cách phân chia hai chiều xe chạy riêng biệt, không giao nhau cùng mức với một hoặc các đường khác, chỉ cho xe ra, vào ở những điểm nhất định. Có hàng rào bảo vệ, trang thiết bị phục vụ, bảo đảm giao thông liên tục, an toàn, rút ngắn thời gian hành trình.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 17,
+  "option_count": 2,
+  "correct": 1,
+  "correct_text": "Là thiết bị có đủ khả năng bảo đảm an toàn cho trẻ em ở tư thế ngồi hoặc nằm trên xe ô tô, được thiết kế để giảm nguy cơ chấn thương cho người dùng trong trường hợp xảy ra va chạm hoặc xe ô tô giảm tốc độ đột ngột, bằng cách hạn chế sự di chuyển của cơ thể trẻ em.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 18,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Đường chính, đường nhánh, đường gom, đường bên, đường dành cho giao thông công cộng, đường nội bộ, đường dành riêng cho người đi bộ, người đi xe đạp và các đường khác.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 19,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Rải vật sắc nhọn, đổ chất gây trơn trượt trên đường bộ.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 20,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Cả hai ý trên.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 21,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Được cơ quan có thẩm quyền cấp phép.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 22,
+  "option_count": 2,
+  "correct": 2,
+  "correct_text": "Tùy theo mức độ của hành vi vi phạm có thể bị xử lý hành chính hoặc xử lý hình sự.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 23,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Cả hai ý trên.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 24,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Bị nghiêm cấm.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 25,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Cả hai ý trên.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 26,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Người điều khiển xe ô tô, xe mô tô, xe đạp, xe gắn máy.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 27,
+  "option_count": 4,
+  "correct": 4,
+  "correct_text": "Cả ba ý trên.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 28,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Cả hai ý trên.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 29,
+  "option_count": 2,
+  "correct": 2,
+  "correct_text": "Cải tạo trái phép; cố ý can thiệp làm sai lệch chỉ số trên đồng hồ báo quãng đường đã chạy của xe ô tô; cắt, hàn, tẩy xóa, đục sửa, đóng lại trái phép số khung, số động cơ của xe cơ giới, xe máy chuyên dùng.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 30,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Cả hai ý trên.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 31,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Bị nghiêm cấm.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 32,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Lạng lách, đánh võng, rú ga liên tục.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 33,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Năm nhóm: Biển báo cấm, biển báo nguy hiểm, biển hiệu lệnh, biển chỉ dẫn, biển phụ.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 34,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Quan sát, giảm tốc độ hoặc dừng lại để bảo đảm an toàn cho người đi bộ, xe lăn của người khuyết tật qua đường.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 35,
+  "option_count": 4,
+  "correct": 4,
+  "correct_text": "Cả ba ý trên.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 36,
+  "option_count": 4,
+  "correct": 4,
+  "correct_text": "Người tham gia giao thông đường bộ ở phía trước và phía sau người điều khiển phải dừng lại; người tham gia giao thông đường bộ ở phía bên phải và phía bên trái người điều khiển được đi tất cả các hướng.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 37,
+  "option_count": 4,
+  "correct": 3,
+  "correct_text": "Người tham gia giao thông đường bộ ở tất cả các hướng phải dừng lại, trừ các xe đã ở trong khu vực giao nhau.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 38,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Theo hiệu lệnh của người điều khiển giao thông.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 39,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Biển báo hiệu tạm thời.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 40,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Dừng lại trước vạch dừng; trường hợp đang đi trên vạch dừng hoặc đã đi qua vạch dừng mà tín hiệu đèn màu vàng thì được đi tiếp; trường hợp tín hiệu đèn màu vàng nhấp nháy, người điều khiển phương tiện tham gia giao thông đường bộ được đi nhưng phải quan sát, giảm tốc độ hoặc dừng lại nhường đường cho người đi bộ, xe lăn của người khuyết tật qua đường hoặc các phương tiện khác.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 41,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Không vượt quá tốc độ tối đa cho phép.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 42,
+  "option_count": 2,
+  "correct": 1,
+  "correct_text": "Không được cho trẻ em ngồi cùng hàng ghế với người lái xe, trừ loại xe ô tô chỉ có một hàng ghế; người lái xe phải sử dụng, hướng dẫn sử dụng thiết bị an toàn phù hợp cho trẻ em.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 43,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Đi về bên phải theo chiều đi của mình.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 44,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Đi trên làn đường bên trái.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 45,
+  "option_count": 4,
+  "correct": 3,
+  "correct_text": "Khi xe sau xin vượt nếu đủ điều kiện an toàn.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 46,
+  "option_count": 2,
+  "correct": 1,
+  "correct_text": "Là tình huống giao thông trên đường mà mỗi chiều đường xe chạy chỉ có một làn đường dành cho xe cơ giới, xe đi phía sau di chuyển sang bên trái để di chuyển lên trước xe phía trước.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 47,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Không được phép vượt.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 48,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Báo hiệu nhấp nháy bằng đèn chiếu sáng phía trước hoặc còi.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 49,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Từ 05 giờ đến 22 giờ.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 50,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Để báo hiệu cho người tham gia giao thông đường bộ khi xuất hiện tình huống có thể mất an toàn giao thông hoặc báo hiệu chuẩn bị vượt xe.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 51,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Chỉ bật đèn chiếu gần (đèn cốt).",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 52,
+  "option_count": 2,
+  "correct": 1,
+  "correct_text": "Dùng tay cầm và sử dụng điện thoại hoặc thiết bị điện tử khác.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 53,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Trên cầu hẹp có một làn đường; nơi đường giao nhau, đường bộ giao nhau cùng mức với đường sắt; khi gặp xe ưu tiên.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 54,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Cả hai ý trên.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 55,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Ở phần đường dành cho người đi bộ qua đường, trên cầu, đầu cầu, trên đường cao tốc, tại nơi đường bộ giao nhau cùng mức với đường sắt, đường hẹp, đường dốc.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 56,
+  "option_count": 4,
+  "correct": 4,
+  "correct_text": "Cả ba ý trên.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 57,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Trước khi thay đổi làn đường.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 58,
+  "option_count": 4,
+  "correct": 4,
+  "correct_text": "Cả ba ý trên.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 59,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Cả hai ý trên.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 60,
+  "option_count": 4,
+  "correct": 1,
+  "correct_text": "0,25 mét.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 61,
+  "option_count": 4,
+  "correct": 3,
+  "correct_text": "20 mét.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 62,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Song song cùng chiều với một xe khác đang dừng, đỗ trên đường; trên đoạn đường cong hoặc gần đầu dốc mà tầm nhìn bị che khuất; bên trái đường một chiều.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 63,
+  "option_count": 4,
+  "correct": 4,
+  "correct_text": "Không được phép.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 64,
+  "option_count": 2,
+  "correct": 1,
+  "correct_text": "Buông cả hai tay; đứng, nằm trên xe điều khiển xe; sử dụng chân chống hoặc vật khác quệt xuống đường khi xe đang chạy.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 65,
+  "option_count": 4,
+  "correct": 1,
+  "correct_text": "Buông cả hai tay; sử dụng xe để kéo, đẩy xe khác, vật khác; sử dụng chân chống hoặc vật khác quệt xuống đường khi xe đang chạy.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 66,
+  "option_count": 4,
+  "correct": 4,
+  "correct_text": "Ý 1 và ý 2.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 67,
+  "option_count": 4,
+  "correct": 4,
+  "correct_text": "Không được phép.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 68,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Đội mũ bảo hiểm theo đúng quy chuẩn kỹ thuật quốc gia và cài quai đúng quy cách.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 69,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Chở người bệnh đi cấp cứu; áp giải người có hành vi vi phạm pháp luật; trẻ em dưới 12 tuổi; người già yếu hoặc người khuyết tật.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 70,
+  "option_count": 4,
+  "correct": 4,
+  "correct_text": "Cả ba ý trên.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 71,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Cả hai ý trên.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 72,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Đi xe dàn hàng ngang, đi xe vào phần đường dành cho người đi bộ.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 73,
+  "option_count": 4,
+  "correct": 3,
+  "correct_text": "Không được sử dụng.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 74,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Không được phép.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 75,
+  "option_count": 4,
+  "correct": 4,
+  "correct_text": "Xử phạt cả người điều khiển và người được chở trên xe mô tô, xe gắn máy.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 76,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Phải đội mũ bảo hiểm theo đúng quy chuẩn kỹ thuật quốc gia và cài quai đúng quy cách, không sử dụng ô, điện thoại di động, thiết bị âm thanh (trừ thiết bị trợ thính).",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 77,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Xe cơ giới, xe máy chuyên dùng xuống trước, xe thô sơ, người đi bộ xuống sau.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 78,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Phải cho xe đi trong một làn đường và chỉ được chuyển làn đường ở những nơi cho phép; mỗi lần chuyển làn đường chỉ được phép chuyển sang một làn đường liền kề; khi chuyển làn đường phải có tín hiệu báo trước; phải quan sát bảo đảm khoảng cách an toàn với xe phía trước, phía sau và hai bên mới được chuyển làn.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 79,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Xe thô sơ phải đi trên làn đường bên phải trong cùng, xe cơ giới, xe máy chuyên dùng đi trên làn đường bên trái.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 80,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Chỉ được báo hiệu bằng đèn.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 81,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Giảm tốc độ, có tín hiệu rẽ phải để báo hiệu cho người điều khiển phương tiện tham gia giao thông đường bộ phía sau biết được vượt và đi sát về bên phải của phần đường xe chạy cho đến khi xe sau đã vượt qua, không được cản trở đối với xe xin vượt.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 82,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Có tín hiệu rẽ trái để báo hiệu cho người điều khiển phương tiện tham gia giao thông đường bộ phía sau biết là chưa được vượt.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 83,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Phải nhường đường cho người đi bộ, xe thô sơ, xe đi ngược chiều và chỉ chuyển hướng khi không gây trở ngại hoặc nguy hiểm cho người, phương tiện khác.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 84,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Quan sát, bảo đảm khoảng cách an toàn với xe phía sau, giảm tốc độ và có tín hiệu báo hướng rẽ hoặc có tín hiệu bằng tay theo hướng rẽ đối với xe thô sơ không có đèn báo hướng rẽ, chuyển dần sang làn gần nhất với hướng rẽ. Tín hiệu báo hướng rẽ hoặc tín hiệu bằng tay phải sử dụng liên tục trong quá trình chuyển hướng. Khi bảo đảm an toàn, không gây trở ngại cho người và phương tiện khác mới được chuyển hướng.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 85,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Phải quan sát hai bên và phía sau xe, có tín hiệu lùi và chỉ lùi xe khi bảo đảm an toàn.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 86,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Không được lùi xe.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 87,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Giảm tốc độ và cho xe đi về bên phải theo chiều xe chạy của mình.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 88,
+  "option_count": 4,
+  "correct": 4,
+  "correct_text": "Cả ba ý trên.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 89,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Nhường đường cho xe lên dốc.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 90,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Quan sát, giảm tốc độ hoặc dừng lại để bảo đảm an toàn.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 91,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Nhường đường cho xe đi trên đường ưu tiên hoặc đường chính từ bất kỳ hướng nào tới.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 92,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Nhường đường cho xe đi đến từ bên trái.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 93,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Phải nhường đường cho xe đi đến từ bên phải.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 94,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Xe ưu tiên gồm xe chữa cháy của Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ và xe chữa cháy của các lực lượng khác được huy động đi làm nhiệm vụ chữa cháy; xe của lực lượng quân sự, công an và kiểm sát đi làm nhiệm vụ khẩn cấp; đoàn xe có xe Cảnh sát giao thông dẫn đường; xe cứu thương đi làm nhiệm vụ cấp cứu; xe hộ đê đi làm nhiệm vụ; xe đi làm nhiệm vụ cứu nạn, cứu hộ, khắc phục sự cố thiên tai, dịch bệnh hoặc xe đi làm nhiệm vụ trong tình trạng khẩn cấp theo quy định của pháp luật; đoàn xe tang.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 95,
+  "option_count": 4,
+  "correct": 4,
+  "correct_text": "Cả ba ý trên.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 96,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Giảm tốc độ, đi sát lề đường bên phải hoặc dừng lại để nhường đường.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 97,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Được vượt khi bảo đảm an toàn.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 98,
+  "option_count": 4,
+  "correct": 1,
+  "correct_text": "Không được vượt.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 99,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Dừng lại về bên phải đường của mình, trước vạch dừng xe và quan sát hai phía, khi không có phương tiện giao thông đường sắt tới mới được đi qua.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 100,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Dừng lại về bên phải đường của mình, trước vạch dừng xe.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 101,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Người lái xe và người có mặt phải ngay lập tức báo hiệu để dừng tàu, thực hiện các biện pháp bảo đảm an toàn.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 102,
+  "option_count": 4,
+  "correct": 4,
+  "correct_text": "Cả ba ý trên.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 103,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Xe cơ giới, xe máy chuyên dùng phải bật đèn chiếu gần; xe thô sơ phải bật đèn hoặc có vật phát sáng báo hiệu; không dừng xe, đỗ xe trong hầm đường bộ; trường hợp gặp sự cố kỹ thuật hoặc bất khả kháng khác buộc phải dừng xe, đỗ xe, người lái xe, người điều khiển xe máy chuyên dùng phải đưa xe vào vị trí dừng xe, đỗ xe khẩn cấp, nếu không di chuyển được, phải có báo hiệu bằng đèn khẩn cấp và đặt biển hoặc đèn cảnh báo về phía sau xe khoảng cách bảo đảm an toàn.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 104,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Nối bằng thanh nối cứng.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 105,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Chỉ được kéo rơ moóc, sơ mi rơ moóc phù hợp với thiết kế của xe; việc kết nối xe kéo với rơ moóc, xe ô tô đầu kéo với sơ mi rơ moóc phải bảo đảm chắc chắn, an toàn.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 106,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Xe được kéo phải có người điều khiển và hệ thống lái của xe đó phải còn hiệu lực; việc nối xe kéo với xe được kéo phải bảo đảm chắc chắn, an toàn; trường hợp hệ thống hãm của xe được kéo không còn hiệu lực thì xe kéo nhau phải nối bằng thanh nối cứng. Phía trước của xe kéo và phía sau của xe được kéo phải có biển báo hiệu, có đèn cảnh báo nhấp nháy màu vàng.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 107,
+  "option_count": 4,
+  "correct": 4,
+  "correct_text": "Cả ba ý trên.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 108,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Có chướng ngại vật phía trước, xe chạy phía trước có tín hiệu vượt xe khác.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 109,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Xe phía trước có tín hiệu rẽ trái hoặc đang rẽ trái hoặc khi xe chuyên dùng đang làm việc trên đường mà không thể vượt bên trái.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 110,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Giảm tốc độ, có tín hiệu rẽ phải để báo hiệu cho người điều khiển phương tiện tham gia giao thông đường bộ phía sau biết được vượt và đi sát về bên phải của phần đường xe chạy cho đến khi xe sau đã vượt qua, không được cản trở đối với xe xin vượt.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 111,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Xe máy chuyên dùng có tốc độ thiết kế nhỏ hơn tốc độ tối thiểu quy định đối với đường cao tốc, xe chở người bốn bánh có gắn động cơ, xe chở hàng bốn bánh có gắn động cơ, xe mô tô, xe gắn máy, các loại xe tương tự xe mô tô, xe gắn máy, xe thô sơ, người đi bộ.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 112,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Chỉ được đi ngược chiều trên làn dừng xe khẩn cấp.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 113,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Cả hai ý trên.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 114,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Dừng xe, đỗ xe ở làn dừng khẩn cấp cùng chiều xe chạy và phải có báo hiệu bằng đèn khẩn cấp; trường hợp xe không thể di chuyển được vào làn dừng khẩn cấp, phải có báo hiệu bằng đèn khẩn cấp và đặt biển hoặc đèn cảnh báo về phía sau xe khoảng cách tối thiểu 150 mét, nhanh chóng báo cho cơ quan Cảnh sát giao thông thực hiện nhiệm vụ bảo đảm trật tự, an toàn giao thông trên tuyến hoặc cơ quan quản lý đường cao tốc.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 115,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Tiếp tục lái xe và rẽ ở lối ra tiếp theo.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 116,
+  "option_count": 2,
+  "correct": 2,
+  "correct_text": "Không.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 117,
+  "option_count": 4,
+  "correct": 4,
+  "correct_text": "Cả ba ý trên.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 118,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "18 tuổi.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 119,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "18 tuổi.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 120,
+  "option_count": 4,
+  "correct": 3,
+  "correct_text": "27 tuổi.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 121,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Đủ 57 tuổi đối với nam và đủ 55 tuổi đối với nữ.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 122,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "24 tuổi.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 123,
+  "option_count": 4,
+  "correct": 2,
+  "correct_text": "Xe gắn máy.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 124,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Xe mô tô ba bánh.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 125,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Xe mô tô hai bánh có dung tích xi-lanh đến 125 cm³ hoặc có công suất động cơ điện đến 11 kW.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 126,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Cả hai ý trên.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 127,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Cả hai ý trên.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 128,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Xe ô tô tải và ô tô chuyên dùng có khối lượng toàn bộ theo thiết kế trên 3.500 kg đến 7.500 kg; các loại xe ô tô tải quy định cho giấy phép lái xe hạng C1 kéo rơ moóc có khối lượng toàn bộ theo thiết kế đến 750 kg.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 129,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Cả hai ý trên.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 130,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Xe ô tô chở người trên 08 chỗ (không kể chỗ của người lái xe) đến 16 chỗ (không kể chỗ của người lái xe); các loại xe ô tô chở người quy định cho giấy phép lái xe hạng D1 kéo rơ moóc có khối lượng toàn bộ theo thiết kế đến 750 kg.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 131,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Cả hai ý trên.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 132,
+  "option_count": 4,
+  "correct": 4,
+  "correct_text": "Ý 1 và ý 2.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 133,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Các loại xe ô tô quy định cho giấy phép lái xe hạng B kéo rơ moóc có khối lượng toàn bộ theo thiết kế trên 750 kg.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 134,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Các loại xe ô tô quy định cho giấy phép lái xe hạng C kéo rơ moóc có khối lượng toàn bộ theo thiết kế trên 750 kg; xe ô tô đầu kéo kéo sơ mi rơ moóc.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 135,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Các loại xe ô tô quy định cho giấy phép lái xe hạng D kéo rơ moóc có khối lượng toàn bộ theo thiết kế trên 750 kg; xe ô tô chở khách nối toa.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 136,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Phải thực hành trên xe tập lái, trên tuyến đường tập lái và có giáo viên dạy lái bảo trợ tay lái.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 137,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Phải đủ tuổi, sức khỏe theo quy định của pháp luật; có giấy phép lái xe đang còn điểm, còn hiệu lực phù hợp với loại xe đang điều khiển do cơ quan có thẩm quyền cấp (trừ người lái xe gắn máy).",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 138,
+  "option_count": 4,
+  "correct": 4,
+  "correct_text": "Cả ba ý trên.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 139,
+  "option_count": 4,
+  "correct": 4,
+  "correct_text": "Cả ba ý trên.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 140,
+  "option_count": 2,
+  "correct": 2,
+  "correct_text": "Được phục hồi đủ 12 điểm, nếu không bị trừ điểm trong thời hạn 12 tháng từ ngày bị trừ điểm gần nhất.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 141,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Sau thời hạn ít nhất là 06 tháng kể từ ngày bị trừ hết điểm, người có phép lái xe được tham gia kiểm tra nội dung kiến thức pháp luật về trật tự, an toàn giao thông đường bộ theo quy định, có kết quả đạt yêu cầu thì được phục hồi đủ 12 điểm.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 142,
+  "option_count": 2,
+  "correct": 1,
+  "correct_text": "Tiếp tục chịu trách nhiệm của chủ xe.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 143,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Cả hai ý trên.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 144,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "40 km/h.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 145,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "60 km/h.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 146,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "50 km/h.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 147,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Ô tô tải, ô tô chở người trên 28 chỗ không kể chỗ của người lái xe.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 148,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Ô tô tải, ô tô chở người trên 28 chỗ không kể chỗ của người lái xe.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 149,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Xe ô tô chở người đến 28 chỗ không kể chỗ của người lái xe (trừ xe buýt); ô tô tải có trọng tải không lớn hơn 3,5 tấn.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 150,
+  "option_count": 4,
+  "correct": 2,
+  "correct_text": "Xe ô tô chở người trên 28 chỗ không kể chỗ người lái xe (trừ xe buýt); ô tô tải có trọng tải trên 3,5 tấn (trừ ô tô xi téc).",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 151,
+  "option_count": 4,
+  "correct": 3,
+  "correct_text": "Xe buýt; ô tô đầu kéo kéo sơ mi rơ moóc (trừ ô tô đầu kéo kéo sơ mi rơ moóc xi téc); xe mô tô; ô tô chuyên dùng (trừ ô tô trộn vữa, ô tô trộn bê tông lưu động).",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 152,
+  "option_count": 4,
+  "correct": 4,
+  "correct_text": "Ô tô kéo rơ moóc; ô tô kéo xe khác; ô tô trộn vữa, ô tô trộn bê tông lưu động, ô tô xi téc, ô tô đầu kéo kéo sơ mi rơ moóc xi téc, ô tô kéo theo rơ moóc xi téc.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 153,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Xe ô tô chở người đến 28 chỗ không kể chỗ của người lái xe (trừ xe buýt); ô tô tải có trọng tải không lớn hơn 3,5 tấn.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 154,
+  "option_count": 4,
+  "correct": 2,
+  "correct_text": "Xe ô tô chở người trên 28 chỗ không kể chỗ người lái xe (trừ xe buýt); ô tô tải có trọng tải trên 3,5 tấn (trừ ô tô xi téc).",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 155,
+  "option_count": 4,
+  "correct": 3,
+  "correct_text": "Xe buýt; ô tô đầu kéo kéo sơ mi rơ moóc (trừ ô tô đầu kéo kéo sơ mi rơ moóc xi téc); xe mô tô; ô tô chuyên dùng (trừ ô tô trộn vữa, ô tô trộn bê tông lưu động).",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 156,
+  "option_count": 4,
+  "correct": 4,
+  "correct_text": "Ô tô kéo rơ moóc; ô tô kéo xe khác; ô tô trộn vữa, ô tô trộn bê tông lưu động, ô tô xi téc, ô tô đầu kéo kéo sơ mi rơ moóc xi téc, ô tô kéo theo rơ moóc xi téc.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 157,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Xe chở hàng bốn bánh có gắn động cơ khi tham gia giao thông trong phạm vi và thời gian cho phép hoạt động.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 158,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "70 m.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 159,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "100 m.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 160,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "55 m.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 161,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "35 m.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 162,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Cả hai ý trên.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 163,
+  "option_count": 4,
+  "correct": 1,
+  "correct_text": "Gặp biển báo nguy hiểm và cảnh báo trên đường.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 164,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Tổ chức phân luồng, điều tiết giao thông, bố trí nơi dừng xe, đỗ xe tại khu vực trường học và tại các điểm trên lộ trình đưa đón trẻ em mầm non, học sinh.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 165,
+  "option_count": 4,
+  "correct": 4,
+  "correct_text": "Cả ba ý trên.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 166,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Chấp hành quy định về tốc độ, khoảng cách an toàn tối thiểu với xe phía trước cùng làn đường hoặc phần đường.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 167,
+  "option_count": 2,
+  "correct": 2,
+  "correct_text": "Quan sát, giảm tốc độ đi qua xe buýt hoặc dừng lại để bảo đảm an toàn.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 168,
+  "option_count": 2,
+  "correct": 1,
+  "correct_text": "Đón, trả hành khách đúng nơi quy định; hướng dẫn sử dụng trang thiết bị an toàn trên xe; có biện pháp giữ gìn vệ sinh trong xe; vận chuyển hành khách đúng lịch trình, lộ trình đã đăng ký, trừ trường hợp bất khả kháng; không chở hành khách trên nóc xe, trong khoang chở hành lý hoặc để hành khách đu, bám bên ngoài xe.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 169,
+  "option_count": 4,
+  "correct": 4,
+  "correct_text": "Cả ba ý trên.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 170,
+  "option_count": 4,
+  "correct": 3,
+  "correct_text": "Đe dọa, xúc phạm, tranh giành, lôi kéo hành khách; đe doạ, cưỡng ép hành khách sử dụng dịch vụ ngoài ý muốn; chuyển tải, xuống khách hoặc các hành vi khác nhằm trốn tránh phát hiện xe chở quá tải, quá số người theo quy định của pháp luật.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 171,
+  "option_count": 4,
+  "correct": 1,
+  "correct_text": "Không quá 4 giờ.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 172,
+  "option_count": 4,
+  "correct": 3,
+  "correct_text": "Không quá 10 giờ trong một ngày.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 173,
+  "option_count": 4,
+  "correct": 4,
+  "correct_text": "Ý 1 và ý 2.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 174,
+  "option_count": 4,
+  "correct": 4,
+  "correct_text": "Cả ba ý trên.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 175,
+  "option_count": 4,
+  "correct": 4,
+  "correct_text": "Cả ba ý trên.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 176,
+  "option_count": 2,
+  "correct": 1,
+  "correct_text": "Phải có giấy phép vận chuyển; trong trường hợp cần thiết, đơn vị vận chuyển hàng hoá nguy hiểm phải bố trí người áp tải để bảo đảm trật tự, an toàn giao thông đường bộ.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 177,
+  "option_count": 4,
+  "correct": 4,
+  "correct_text": "Cả ba ý trên.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 178,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Cả hai ý trên.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 179,
+  "option_count": 2,
+  "correct": 1,
+  "correct_text": "Phải chạy với tốc độ quy định trong giấy phép và phải có báo hiệu kích thước của hàng; trường hợp cần thiết, phải có người, phương tiện hỗ trợ lái xe, cảnh báo cho người, phương tiện tham gia giao thông đường bộ khác và thực hiện các biện pháp bảo đảm an toàn giao thông khi vận chuyển hàng siêu trường, siêu trọng trên đường bộ.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 180,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Cả hai ý trên.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 181,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Được khách hàng, xã hội tôn trọng; được đồng nghiệp quý mến, giúp đỡ; được doanh nghiệp tin dùng và đóng góp nhiều cho xã hội; thu hút được khách hàng, góp phần quan trọng trong xây dựng thương hiệu, kinh doanh có hiệu quả cao.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 182,
+  "option_count": 4,
+  "correct": 1,
+  "correct_text": "Luôn tuân thủ pháp luật về trật tự, an toàn giao thông đường bộ, nhường nhịn và giúp đỡ người khác.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 183,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Cả hai ý trên.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 184,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Cả hai ý trên.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 185,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Cả hai ý trên.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 186,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Giảm tốc độ cho xe chạy chậm qua vũng nước.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 187,
+  "option_count": 2,
+  "correct": 1,
+  "correct_text": "Là thiếu văn hóa giao thông, vi phạm pháp luật về trật tự, an toàn giao thông đường bộ.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 188,
+  "option_count": 2,
+  "correct": 2,
+  "correct_text": "Thực hiện cầm máu không trực tiếp (chặn động mạch).",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 189,
+  "option_count": 2,
+  "correct": 1,
+  "correct_text": "Hiểu biết và chấp hành nghiêm chỉnh pháp luật về giao thông đường bộ; có ý thức trách nhiệm với cộng đồng khi tham gia giao thông; tôn trọng, nhường nhịn, giúp đỡ và ứng xử có văn hóa với những người cùng tham gia giao thông.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 190,
+  "option_count": 2,
+  "correct": 2,
+  "correct_text": "Chấp hành hiệu lệnh, chỉ dẫn của người điều khiển giao thông, quy định về tốc độ, tín hiệu đèn, biển báo hiệu, vạch kẻ đường khi lái xe; nhường đường cho người đi bộ, người già, trẻ em, người khuyết tật.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 191,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Điều khiển xe đi bên phải theo chiều đi của mình; đi đúng phần đường, làn đường quy định; đội mũ bảo hiểm đúng quy chuẩn kỹ thuật quốc gia, cài quai đúng quy cách.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 192,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Điều khiển xe đi bên phải theo chiều đi của mình; đi đúng phần đường, làn đường quy định; dừng, đỗ xe đúng nơi quy định; đã uống rượu, bia thì không lái xe.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 193,
+  "option_count": 4,
+  "correct": 1,
+  "correct_text": "Chỉ bấm còi khi thật sự cần thiết, không bấm còi liên tục hoặc kéo dài, sử dụng còi với mức âm lượng theo quy định.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 194,
+  "option_count": 4,
+  "correct": 4,
+  "correct_text": "Cả ba ý trên.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 195,
+  "option_count": 2,
+  "correct": 1,
+  "correct_text": "Giúp đỡ, cứu chữa kịp thời người bị nạn; báo tin ngay cho cơ quan Công an, cơ sở khám bệnh, chữa bệnh hoặc Ủy ban nhân dân nơi gần nhất; tham gia bảo vệ hiện trường; tham gia bảo vệ tài sản của người bị nạn; cung cấp thông tin liên quan về vụ tai nạn theo yêu cầu của cơ quan có thẩm quyền.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 196,
+  "option_count": 2,
+  "correct": 1,
+  "correct_text": "Đặt nạn nhân nằm ngửa, khai thông đường thở của nạn nhân; thực hiện các biện pháp hô hấp nhân tạo.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 197,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Bị nghiêm cấm.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 198,
+  "option_count": 4,
+  "correct": 1,
+  "correct_text": "Giảm tốc độ và nhường đường cho người đi bộ.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 199,
+  "option_count": 4,
+  "correct": 2,
+  "correct_text": "Dừng xe, hỗ trợ nạn nhân và báo cho cơ quan chức năng.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 200,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Kiên nhẫn tuân thủ hướng dẫn của người điều khiển giao thông hoặc tín hiệu đèn giao thông, di chuyển trên đúng phần đường bên phải theo chiều đi, nhường đường cho các phương tiện đi ngược chiều.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 201,
+  "option_count": 2,
+  "correct": 1,
+  "correct_text": "Bấm còi liên tục thúc giục các phương tiện phía trước nhường đường; đi trên vỉa hè, tận dụng mọi khoảng trống để nhanh chóng thoát khỏi nơi ùn tắc; lấn sang trái đường cố gắng vượt lên xe khác.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 202,
+  "option_count": 4,
+  "correct": 4,
+  "correct_text": "Cả ba ý trên.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 203,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Cả hai ý trên.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 204,
+  "option_count": 4,
+  "correct": 1,
+  "correct_text": "Bình tĩnh, đưa xe sát vào lề đường, tránh xa nơi có nhiều người, nhiều chất dễ cháy và tắt khóa điện, thực hiện các bước chữa cháy.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 205,
+  "option_count": 4,
+  "correct": 4,
+  "correct_text": "Cả ba ý trên.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 206,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Giữ tay ga ở mức độ phù hợp, sử dụng phanh trước và phanh sau để giảm tốc độ.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 207,
+  "option_count": 2,
+  "correct": 1,
+  "correct_text": "Đạp bàn đạp phanh chân hết hành trình, vào số và nhả phanh đỗ, kiểm tra lại xem có bị nhầm số không rồi mới cho xe lăn bánh.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 208,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Dùng lực tay phải bóp khóa hãm đẩy cần phanh tay về phía trước hết hành trình; nếu khóa hãm bị kẹt cứng phải kéo cần phanh tay về phía sau đồng thời bóp khóa hãm.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 209,
+  "option_count": 2,
+  "correct": 2,
+  "correct_text": "Kiểm tra an toàn xung quanh xe ô tô; đạp ly hợp (côn) hết hành trình; vào số 1; nhả hết phanh tay, báo hiệu bằng còi, đèn trước khi xuất phát; tăng ga đủ để xuất phát; nhả từ từ đến 1/2 hành trình bàn đạp côn và giữ trong khoảng 3 giây, sau đó vừa tăng ga vừa nhả hết côn để cho xe ô tô chuyển động.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 210,
+  "option_count": 2,
+  "correct": 1,
+  "correct_text": "Quan sát biển báo hiệu để biết nơi được phép quay đầu; quan sát kỹ địa hình nơi chọn để quay đầu; lựa chọn quỹ đạo quay đầu xe cho thích hợp; quay đầu xe với tốc độ thấp; thường xuyên báo tín hiệu để người, các phương tiện xung quanh được biết; nếu quay đầu xe ở nơi nguy hiểm thì đưa đầu xe về phía nguy hiểm, đưa đuôi xe về phía an toàn.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 211,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Điều chỉnh ghế sao cho chân có thể đạp phanh và ga dễ dàng, ngồi thẳng lưng, hai tay nắm vô lăng, tay trái nắm ở vị trí 9 đến 10 giờ và tay phải nắm ở vị trí từ 2 đến 4 giờ.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 212,
+  "option_count": 2,
+  "correct": 2,
+  "correct_text": "Về số thấp từ chân dốc, điều chỉnh ga cho xe từ từ lên dốc; đến gần đỉnh dốc phải đi chậm, đi sát về phía bên phải đường, có tín hiệu (còi, đèn) để báo cho người lái xe đi ngược chiều biết.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 213,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Về số thấp, nhả bàn đạp ga ở mức độ phù hợp, kết hợp với phanh chân để khống chế tốc độ.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 214,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Có tín hiệu rẽ phải, điều khiển xe sát vào lề đường bên phải; đạp phanh sớm và mạnh hơn lúc dừng xe trên đường bằng để xe đi với tốc độ chậm đến mức dễ dàng dừng lại được; về số 1, đạp 1/2 ly hợp (côn) cho xe đến chỗ dừng; khi xe đã dừng, về số không (N), đạp phanh chân, sử dụng phanh đỗ.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 215,
+  "option_count": 2,
+  "correct": 1,
+  "correct_text": "Quan sát cẩn thận các chướng ngại vật và báo hiệu bằng coi, đèn; giảm tốc độ tới mức cần thiết, về số thấp và thực hiện quay vòng với tốc độ phù hợp với bán kính cong của đường vòng.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 216,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Cách chỗ rẽ một khoảng cách an toàn có tín hiệu rẽ phải; giảm tốc độ, quan sát an toàn phía trước, sau, bên phải và điều khiển xe từ từ rẽ phải.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 217,
+  "option_count": 2,
+  "correct": 1,
+  "correct_text": "Cách chỗ rẽ một khoảng cách an toàn có tín hiệu rẽ trái; giảm tốc độ, quan sát an toàn xung quanh đặc biệt là bên trái; đổi sang làn đường bên trái và điều khiển xe từ từ rẽ trái.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 218,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Vào số một (1) và từ từ cho hai bánh xe trước xuống rãnh, tăng ga cho hai bánh xe trước vượt lên khỏi rãnh, tiếp tục để bánh xe sau từ từ xuống rãnh rồi tăng dần ga cho xe ô tô lên khỏi rãnh.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 219,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Cả hai ý trên.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 220,
+  "option_count": 4,
+  "correct": 4,
+  "correct_text": "Ý 1 và ý 3.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 221,
+  "option_count": 2,
+  "correct": 1,
+  "correct_text": "Không được nhìn xuống buồng lái, cần phải tăng thứ tự từ thấp đến cao, phối hợp các động tác phải nhịp nhàng, chính xác.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 222,
+  "option_count": 2,
+  "correct": 2,
+  "correct_text": "Không được nhìn xuống buồng lái, cần phải giảm thứ tự từ cao xuống thấp, phối hợp các động tác phải nhịp nhàng, chính xác, vù ga phải phù hợp với tốc độ.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 223,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Về số thấp phù hợp, nhả bàn đạp ga, kết hợp đạp phanh chân với mức độ phù hợp để giảm tốc độ.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 224,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Quan sát, ước lượng độ ngập nước mà xe ô tô có thể vượt qua an toàn, về số thấp, giữ đều ga và giữ vững tay lái để ô tô vượt qua đoạn đường ngập nước.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 225,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Chuyển từ đèn chiếu xa sang đèn chiếu gần; không nhìn thẳng vào đèn của xe chạy ngược chiều mà nhìn chếch sang phía phải theo chiều chuyển động của xe mình.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 226,
+  "option_count": 2,
+  "correct": 2,
+  "correct_text": "Giữ vững tay lái cho xe đi đúng vệt bánh xe đi trước, sử dụng số thấp đi chậm, gài cầu (nếu có), giữ đều ga, không lấy nhiều lái, không đánh lái ngoặt và phanh gấp.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 227,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Đang sử dụng phanh đỗ.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 228,
+  "option_count": 4,
+  "correct": 4,
+  "correct_text": "Áp suất dầu ở mức thấp.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 229,
+  "option_count": 4,
+  "correct": 1,
+  "correct_text": "Cửa xe đóng chưa chặt hoặc có cửa xe chưa đóng.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 230,
+  "option_count": 4,
+  "correct": 3,
+  "correct_text": "Lái xe và người ngồi ghế trước chưa cài dây đai an toàn.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 231,
+  "option_count": 4,
+  "correct": 4,
+  "correct_text": "Sắp hết nhiên liệu.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 232,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Xăng sinh học và khí sinh học.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 233,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Cả hai ý trên.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 234,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Quan sát tình hình giao thông phía trước, phía sau và phía bên mở cửa xe, mở hé cánh cửa, nếu đảm bảo an toàn thì mở cửa ở mức cần thiết để xuống xe ô tô.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 235,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Cả hai ý trên.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 236,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Đúng.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 237,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Về số thấp, kết hợp phanh chân để giảm tốc độ.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 238,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Vị trí N hoặc vị trí P hoặc số 0.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 239,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Không sử dụng chân trái; chân phải điều khiển bàn đạp phanh và bàn đạp ga.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 240,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Giảm tốc độ, chạy cách xa xe trước với khoảng cách an toàn, bật đèn sương mù và đèn chiếu gần.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 241,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Giảm tốc độ, giữ vững tay lái, nhìn chếch sang lề đường bên phải.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 242,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Giảm hết ga, sử dụng đồng thời cả phanh sau và phanh trước.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 243,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Giảm tốc độ, về số thấp và giữ đều ga.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 244,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Bật đèn chiếu gần và đèn vàng (nếu có), điều khiển gạt nước, điều khiển ô tô đi với tốc độ chậm để có thể quan sát được; tìm chỗ an toàn dừng xe, bật đèn dừng khẩn cấp báo hiệu cho các xe khác biết.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 245,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Giảm tốc độ, tăng cường quan sát, không nên phanh gấp, không nên tăng ga hay đánh vô lăng đột ngột, bật đèn chiếu gần, mở chế độ gạt nước ở chế độ phù hợp để đảm bảo quan sát.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 246,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Quan sát bên trái, bên phải, phía sau xe, có tín hiệu cần thiết và lùi xe với tốc độ phù hợp.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 247,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Cả hai ý trên.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 248,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Quan sát, phát tín hiệu, nhường đường cho các xe đang chạy trên đường cao tốc, khi đủ điều kiện an toàn thì tăng tốc độ cho xe nhập vào làn đường cao tốc, nếu có làn đường tăng tốc thì phải cho xe chạy trên làn đường đó trước khi cho xe nhập vào làn của đường cao tốc.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 249,
+  "option_count": 2,
+  "correct": 1,
+  "correct_text": "Quan sát phía trước để tìm biển báo chỉ dẫn \"lối ra đường cao tốc\", kiểm tra tình trạng giao thông phía sau và bên phải, nếu bảo đảm điều kiện an toàn thì phát tín hiệu và điều khiển xe chuyển dần sang làn bên phải, nếu có làn đường giảm tốc thì phải cho xe di chuyển trên làn đường đó trước khi ra khỏi đường cao tốc.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 250,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Xe gặp sự cố, tai nạn hoặc trường hợp khẩn cấp không thể di chuyển bình thường.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 251,
+  "option_count": 4,
+  "correct": 4,
+  "correct_text": "Cả ba ý trên.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 252,
+  "option_count": 2,
+  "correct": 1,
+  "correct_text": "Nhả bàn đạp ga, về số thấp, đạp phanh chân với mức độ phù hợp để giảm tốc độ.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 253,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Quan sát, giảm tốc độ, phát tín hiệu, nhường đường cho xe trên đường chính từ bất kỳ hướng nào tới.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 254,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Giảm tốc độ để dừng xe ở nơi cho phép sau đó sử dụng điện thoại để liên lạc.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 255,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Chỉ sử dụng phanh trước.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 256,
+  "option_count": 2,
+  "correct": 1,
+  "correct_text": "Quan sát phía trước, phía sau và bên phía mở cửa để phát hiện các phương tiện đang di chuyển tới gần, khi đủ điều kiện an toàn, mở hé cửa, sau đó mở ở mức cần thiết để xuống xe.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 257,
+  "option_count": 4,
+  "correct": 4,
+  "correct_text": "Cả ba ý trên.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 258,
+  "option_count": 4,
+  "correct": 4,
+  "correct_text": "Ý 1 và ý 2.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 259,
+  "option_count": 4,
+  "correct": 3,
+  "correct_text": "Để quan sát an toàn phía sau của bên trái và bên phải trước khi chuyển hướng.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 260,
+  "option_count": 4,
+  "correct": 3,
+  "correct_text": "Tăng ga từ từ, giảm ga thật nhanh.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 261,
+  "option_count": 4,
+  "correct": 4,
+  "correct_text": "Cả ba ý trên.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 262,
+  "option_count": 4,
+  "correct": 4,
+  "correct_text": "Cả ba ý trên.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 263,
+  "option_count": 4,
+  "correct": 4,
+  "correct_text": "Cả ba ý trên.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 264,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Rút que thăm dầu trên các-te, lau sạch que thăm sau đó cắm vào các-te và rút ra quan sát vệt dầu trên que thăm, mức dầu phải nằm trong khoảng vạch mức tối thiểu và tối đa được thể hiện trên que thăm.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 265,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Cả hai ý trên.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 266,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Bắt buộc.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 267,
+  "option_count": 4,
+  "correct": 4,
+  "correct_text": "Ý 1 và ý 2.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 268,
+  "option_count": 2,
+  "correct": 1,
+  "correct_text": "Là loại kính an toàn, kính nhiều lớp, đúng quy cách, không rạn nứt, bảo đảm hình ảnh quan sát rõ ràng, không bị méo mó.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 269,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Cả hai ý trên.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 270,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Cả hai ý trên.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 271,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Cả hai ý trên.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 272,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Hết nhiên liệu, lõi lọc nhiên liệu bị tắc, lọc khí bị tắc, nhiên liệu lẫn không khí, tạp chất.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 273,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Cả hai ý trên.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 274,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Đủ số lượng, lắp đặt chắc chắn không bị rách, đứt, khóa cài đóng, mở nhẹ nhàng, không tự mở, không bị kẹt; kéo ra thu vào dễ dàng, cơ cấu hãm giữ chặt dây khi giật dây đột ngột.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 275,
+  "option_count": 2,
+  "correct": 2,
+  "correct_text": "Là loại động cơ: để hoàn thành một chu trình công tác của động cơ, pít tông thực hiện 4 (bốn) hành trình, trong đó có một lần sinh công.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 276,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Cung cấp một lượng dầu bôi trơn đủ và sạch dưới áp suất nhất định đi bôi trơn cho các chi tiết của động cơ để giảm ma sát, giảm mài mòn, làm kín, làm sạch, làm mát và chống gỉ.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 277,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "25 năm.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 278,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "20 năm.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 279,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Khi làm việc, nhiệt năng được biến đổi thành cơ năng làm trục khủy động cơ quay, truyền lực đến các bánh xe chủ động tạo ra chuyển động tịnh tiến cho xe ô tô.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 280,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Dùng để truyền mô men quay từ động cơ tới các bánh xe chủ động của xe ô tô.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 281,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Dùng để truyền hoặc ngắt truyền động từ động cơ đến hộp số của xe ô tô.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 282,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Truyền và thay đổi mô men từ động cơ đến bánh xe chủ động, cắt truyền động từ động cơ đến bánh xe chủ động, bảo đảm cho xe ô tô chuyển động lùi.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 283,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Dùng để thay đổi hướng chuyển động hoặc giữ cho xe ô tô chuyển động ổn định theo hướng xác định.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 284,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Dùng để giảm tốc độ, dừng chuyển động của xe ô tô và giữ cho xe ô tô đứng yên trên dốc.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 285,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Cả hai ý trên.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 286,
+  "option_count": 4,
+  "correct": 1,
+  "correct_text": "Nhiệt độ nước làm mát động cơ quá ngưỡng cho phép.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 287,
+  "option_count": 4,
+  "correct": 4,
+  "correct_text": "Cần kiểm tra động cơ.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 288,
+  "option_count": 4,
+  "correct": 2,
+  "correct_text": "Áp suất lốp không đủ.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 289,
+  "option_count": 4,
+  "correct": 1,
+  "correct_text": "Báo hiệu hệ thống chống bó cứng phanh bị lỗi.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 290,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Phải đạp hết hành trình bàn đạp chân phanh.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 291,
+  "option_count": 4,
+  "correct": 4,
+  "correct_text": "Để tích trữ điện năng, cung cấp cho các phụ tải khi máy phát chưa làm việc.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 292,
+  "option_count": 4,
+  "correct": 1,
+  "correct_text": "Để phát điện năng cung cấp cho các phụ tải làm việc và nạp điện cho ắc quy.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 293,
+  "option_count": 2,
+  "correct": 2,
+  "correct_text": "Giữ chặt người lái và hành khách trên ghế ngồi khi xe ô tô đột ngột dừng lại.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 294,
+  "option_count": 4,
+  "correct": 4,
+  "correct_text": "Ý 2 và ý 3.",
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 295,
+  "option_count": 4,
+  "correct": 4,
+  "correct_text": "Hệ thống lái gặp sự cố.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 296,
+  "option_count": 4,
+  "correct": 1,
+  "correct_text": "Dùng để kích (hay nâng) xe ô tô.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 297,
+  "option_count": 4,
+  "correct": 3,
+  "correct_text": "Phá cửa kính xe ô tô trong các trường hợp khẩn cấp.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 298,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Chữa cháy trong các trường hợp hỏa hoạn.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 299,
+  "option_count": 4,
+  "correct": 3,
+  "correct_text": "Báo hiệu xe đang ở tình huống nguy hiểm.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 300,
+  "option_count": 4,
+  "correct": 3,
+  "correct_text": "Báo hiệu chế độ lái tiết kiệm nhiên liệu đã bật.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 301,
+  "option_count": 4,
+  "correct": 1,
+  "correct_text": "Biển 1.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 302,
+  "option_count": 4,
+  "correct": 4,
+  "correct_text": "Biển 1 và biển 2.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 303,
+  "option_count": 4,
+  "correct": 2,
+  "correct_text": "Biển 2 và biển 3.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 304,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Biển 1 và biển 2.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 305,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Cả hai biển.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 306,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Biển 1.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 307,
+  "option_count": 4,
+  "correct": 3,
+  "correct_text": "Biển 2 và biển 3.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 308,
+  "option_count": 4,
+  "correct": 3,
+  "correct_text": "Biển 1 và biển 3.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 309,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Biển 2.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 310,
+  "option_count": 4,
+  "correct": 4,
+  "correct_text": "Biển 2 và biển 3.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 311,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Cả hai biển.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 312,
+  "option_count": 2,
+  "correct": 2,
+  "correct_text": "Biển 2.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 313,
+  "option_count": 4,
+  "correct": 2,
+  "correct_text": "Biển 2.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 314,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Biển 1.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 315,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Biển 2.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 316,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Cả hai biển.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 317,
+  "option_count": 4,
+  "correct": 1,
+  "correct_text": "Biển 1 và biển 2.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 318,
+  "option_count": 4,
+  "correct": 1,
+  "correct_text": "Biển 1 và biển 2.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 319,
+  "option_count": 4,
+  "correct": 1,
+  "correct_text": "Biển 1.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 320,
+  "option_count": 4,
+  "correct": 2,
+  "correct_text": "Biển 2.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 321,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Biển 2.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 322,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Biển 2.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 323,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Cả hai biển.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 324,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Biển 1.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 325,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Biển 2.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 326,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Biển 1 và biển 2.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 327,
+  "option_count": 4,
+  "correct": 2,
+  "correct_text": "Biển 1 và biển 3.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 328,
+  "option_count": 4,
+  "correct": 1,
+  "correct_text": "Biển 1 và biển 2.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 329,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Biển 2.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 330,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Biển 1.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 331,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Biển 3.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 332,
+  "option_count": 4,
+  "correct": 4,
+  "correct_text": "Biển 1 và biển 2.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 333,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Biển 3.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 334,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Đường cấm súc vật vận tải hàng hóa hoặc hành khách dù kéo xe hay chở trên lưng đi qua.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 335,
+  "option_count": 2,
+  "correct": 1,
+  "correct_text": "Tốc độ tối đa cho phép về ban đêm cho các phương tiện là 70 km/h.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 336,
+  "option_count": 2,
+  "correct": 2,
+  "correct_text": "Không được phép.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 337,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Biển 1.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 338,
+  "option_count": 2,
+  "correct": 2,
+  "correct_text": "Cho phép xe ô tô có tải trọng trên trục xe từ 7 tấn trở xuống đi qua.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 339,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Cấm các loại xe có tải trọng toàn bộ trên 10 tấn đi qua.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 340,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Cả hai biển.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 341,
+  "option_count": 2,
+  "correct": 1,
+  "correct_text": "Được đi vào.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 342,
+  "option_count": 4,
+  "correct": 1,
+  "correct_text": "Biển 1 và biển 2.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 343,
+  "option_count": 4,
+  "correct": 3,
+  "correct_text": "Biển 2 và biển 3.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 344,
+  "option_count": 2,
+  "correct": 2,
+  "correct_text": "Không được phép.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 345,
+  "option_count": 2,
+  "correct": 1,
+  "correct_text": "Có.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 346,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Cấm các loại xe cơ giới và xe mô tô (trừ xe ưu tiên theo luật định) đi về bên trái và bên phải.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 347,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Chiều dài đoạn đường cấm bóp còi từ nơi đặt biển.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 348,
+  "option_count": 2,
+  "correct": 2,
+  "correct_text": "Không được phép.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 349,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Biển 1 và biển 3.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 350,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Biển 2.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 351,
+  "option_count": 2,
+  "correct": 1,
+  "correct_text": "Cấm các loại xe ở biển phụ đi vào.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 352,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Biển 1.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 353,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Biển 2.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 354,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Cấm dừng và đỗ xe theo hướng bên phải.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 355,
+  "option_count": 2,
+  "correct": 1,
+  "correct_text": "Không được phép.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 356,
+  "option_count": 2,
+  "correct": 1,
+  "correct_text": "Không được phép.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 357,
+  "option_count": 2,
+  "correct": 1,
+  "correct_text": "Không được phép.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 358,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Cấm xe ô tô khách.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 359,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Hạn chế chiều ngang của xe và hàng.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 360,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Biển 1.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 361,
+  "option_count": 2,
+  "correct": 1,
+  "correct_text": "Biển 1.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 362,
+  "option_count": 2,
+  "correct": 2,
+  "correct_text": "Biển 2.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 363,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Biển 2.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 364,
+  "option_count": 2,
+  "correct": 1,
+  "correct_text": "Tốc độ tối đa các xe cơ giới được phép chạy.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 365,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Biển 2.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 366,
+  "option_count": 2,
+  "correct": 2,
+  "correct_text": "Báo hiệu tốc độ tối thiểu cho phép các xe cơ giới chạy.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 367,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Biển 1.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 368,
+  "option_count": 4,
+  "correct": 3,
+  "correct_text": "Biển 3.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 369,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Biển 1.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 370,
+  "option_count": 4,
+  "correct": 4,
+  "correct_text": "Cả ba biển.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 371,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Biển 1.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 372,
+  "option_count": 4,
+  "correct": 3,
+  "correct_text": "Biển 3.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 373,
+  "option_count": 4,
+  "correct": 2,
+  "correct_text": "Biển 1 và biển 3.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 374,
+  "option_count": 4,
+  "correct": 3,
+  "correct_text": "Biển 2 và biển 3.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 375,
+  "option_count": 4,
+  "correct": 1,
+  "correct_text": "Biển 1.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 376,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Biển 2.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 377,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Để chỉ nơi đường sắt giao vuông góc với đường bộ không có rào chắn.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 378,
+  "option_count": 4,
+  "correct": 4,
+  "correct_text": "Biển 1 và biển 2.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 379,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Để báo trước sắp đến vị trí đường sắt giao không vuông góc với đường bộ, không có người gác và không có rào chắn.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 380,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Biển 3.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 381,
+  "option_count": 4,
+  "correct": 2,
+  "correct_text": "Biển 1 và biển 3.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 382,
+  "option_count": 4,
+  "correct": 1,
+  "correct_text": "Biển 1.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 383,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Biển 2.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 384,
+  "option_count": 4,
+  "correct": 1,
+  "correct_text": "Biển 1 và biển 2.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 385,
+  "option_count": 4,
+  "correct": 3,
+  "correct_text": "Biển 2 và biển 3.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 386,
+  "option_count": 4,
+  "correct": 3,
+  "correct_text": "Biển 3.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 387,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Biển 1.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 388,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Biển 2.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 389,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Biển 1.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 390,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Biển 2.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 391,
+  "option_count": 4,
+  "correct": 3,
+  "correct_text": "Biển 3.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 392,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Biển 2.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 393,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Biển 3.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 394,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Biển 3.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 395,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Biển 1.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 396,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Biển 2.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 397,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Biển 2.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 398,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Biển 2 và biển 3.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 399,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Biển 2.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 400,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Biển 2.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 401,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Biển 2.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 402,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Biển 3.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 403,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Biển 1.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 404,
+  "option_count": 4,
+  "correct": 3,
+  "correct_text": "Biển 3.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 405,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Biển 2.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 406,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Biển 2.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 407,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Biển 2.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 408,
+  "option_count": 4,
+  "correct": 1,
+  "correct_text": "Biển 1.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 409,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Biển 2.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 410,
+  "option_count": 4,
+  "correct": 2,
+  "correct_text": "Biển 2.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 411,
+  "option_count": 2,
+  "correct": 2,
+  "correct_text": "Biển 2.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 412,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Biển 2.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 413,
+  "option_count": 4,
+  "correct": 2,
+  "correct_text": "Biển 2.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 414,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Biển 1.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 415,
+  "option_count": 2,
+  "correct": 1,
+  "correct_text": "Biển 1.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 416,
+  "option_count": 2,
+  "correct": 2,
+  "correct_text": "Biển 2.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 417,
+  "option_count": 2,
+  "correct": 1,
+  "correct_text": "Chỗ ngoặt nguy hiểm có nguy cơ lật xe bên phải khi đường cong vòng sang trái.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 418,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Báo trước sắp đến bến phà.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 419,
+  "option_count": 2,
+  "correct": 1,
+  "correct_text": "Báo hiệu đường có ổ gà, lồi lõm.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 420,
+  "option_count": 2,
+  "correct": 2,
+  "correct_text": "Báo hiệu đường có gồ giảm tốc phía trước.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 421,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Để cảnh báo những đoạn nền đường yếu, đoạn đường đang theo dõi lún mà việc vận hành xe ở tốc độ cao có thể gây nguy hiểm.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 422,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Để báo trước gần tới đoạn đường có hiện tượng đất đá từ trên ta luy dương sụt lở bất ngờ gây nguy hiểm cho xe cộ và người đi đường.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 423,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Để báo trước nơi có kết cấu mặt đường rời rạc, khi phương tiện đi qua, làm cho các viên đá, sỏi văng lên gây nguy hiểm và mất an toàn cho người và phương tiện tham gia giao thông.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 424,
+  "option_count": 2,
+  "correct": 1,
+  "correct_text": "Đi chậm, quan sát và dừng lại nếu gặp gia súc trên đường.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 425,
+  "option_count": 2,
+  "correct": 2,
+  "correct_text": "Báo hiệu khu vực có đường dây điện cắt ngang phía trên tuyến đường.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 426,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Biển 2.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 427,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Cả hai biển.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 428,
+  "option_count": 2,
+  "correct": 1,
+  "correct_text": "Biển 1.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 429,
+  "option_count": 2,
+  "correct": 2,
+  "correct_text": "Biển 2.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 430,
+  "option_count": 2,
+  "correct": 1,
+  "correct_text": "Biển 1.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 431,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Biển báo hiệu cho người lái xe biết số lượng làn đường trên mặt đường và hướng đi trên mỗi làn đường phải theo.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 432,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Không biển nào.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 433,
+  "option_count": 2,
+  "correct": 1,
+  "correct_text": "Biển 1.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 434,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Biển 2.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 435,
+  "option_count": 4,
+  "correct": 1,
+  "correct_text": "Biển 1.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 436,
+  "option_count": 4,
+  "correct": 4,
+  "correct_text": "Biển 1 và biển 2.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 437,
+  "option_count": 4,
+  "correct": 3,
+  "correct_text": "Biển 3.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 438,
+  "option_count": 4,
+  "correct": 4,
+  "correct_text": "Biển 2 và biển 3.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 439,
+  "option_count": 4,
+  "correct": 2,
+  "correct_text": "Biển 2.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 440,
+  "option_count": 4,
+  "correct": 3,
+  "correct_text": "Biển 3.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 441,
+  "option_count": 4,
+  "correct": 1,
+  "correct_text": "Biển 1.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 442,
+  "option_count": 4,
+  "correct": 1,
+  "correct_text": "Biển 1 và biển 2.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 443,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Cả hai biển.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 444,
+  "option_count": 4,
+  "correct": 3,
+  "correct_text": "Biển 3.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 445,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Biển chỉ dẫn hết cấm đỗ xe theo giờ trong khu vực.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 446,
+  "option_count": 4,
+  "correct": 3,
+  "correct_text": "Biển hạn chế tốc độ tối đa trong khu vực.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 447,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Biển 2.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 448,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Biển 3.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 449,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Biển 1 và 2.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 450,
+  "option_count": 4,
+  "correct": 1,
+  "correct_text": "Biển 1.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 451,
+  "option_count": 4,
+  "correct": 2,
+  "correct_text": "Biển 2.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 452,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Biển 2.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 453,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Đỗ từ 1/2 thân xe trở lên trên hè phố.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 454,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Phải giảm tốc độ đến mức an toàn và không được vượt khi đi qua khu vực này.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 455,
+  "option_count": 2,
+  "correct": 1,
+  "correct_text": "Bắt buộc.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 456,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Biển 2.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 457,
+  "option_count": 4,
+  "correct": 3,
+  "correct_text": "Biển 1 và biển 3.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 458,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Báo hiệu cầu vượt liên thông.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 459,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Biển 1 và biển 2.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 460,
+  "option_count": 4,
+  "correct": 1,
+  "correct_text": "Chỉ dẫn khoảng cách đến làn đường cứu nạn (làn thoát xe khẩn cấp).",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 461,
+  "option_count": 2,
+  "correct": 1,
+  "correct_text": "Được phép chuyển sang làn khác.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 462,
+  "option_count": 2,
+  "correct": 1,
+  "correct_text": "Có.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 463,
+  "option_count": 2,
+  "correct": 2,
+  "correct_text": "Không.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 464,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Biển 2.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 465,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Chỉ dẫn vị trí nhập làn xe cách 250 m.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 466,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Cả hai biển.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 467,
+  "option_count": 4,
+  "correct": 4,
+  "correct_text": "Ý 1 và ý 3.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 468,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Xăng dầu, ăn uống, thông tin, sửa chữa xe.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 469,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Chỉ dẫn khoảng cách đến trạm kiểm tra tải trọng xe cách 750 m.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 470,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Biển 1.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 471,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Biển 3.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 472,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Biển 2.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 473,
+  "option_count": 4,
+  "correct": 2,
+  "correct_text": "Biển 1 và biển 3.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 474,
+  "option_count": 2,
+  "correct": 2,
+  "correct_text": "Biển 2.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 475,
+  "option_count": 2,
+  "correct": 2,
+  "correct_text": "Chỉ dẫn hướng rẽ để nhắc người điều khiển phương tiện chuẩn bị đổi hướng đi khi sắp vào đường cong nguy hiểm, có bán kính cong nhỏ.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 476,
+  "option_count": 4,
+  "correct": 3,
+  "correct_text": "Vạch 3.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 477,
+  "option_count": 4,
+  "correct": 4,
+  "correct_text": "Vạch 1 và vạch 2.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 478,
+  "option_count": 4,
+  "correct": 2,
+  "correct_text": "Vạch 2.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 479,
+  "option_count": 4,
+  "correct": 4,
+  "correct_text": "Vạch 1 và vạch 3.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 480,
+  "option_count": 2,
+  "correct": 1,
+  "correct_text": "Phân chia hai chiều xe chạy ngược chiều nhau.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 481,
+  "option_count": 2,
+  "correct": 2,
+  "correct_text": "Phân chia các làn xe chạy cùng chiều nhau.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 482,
+  "option_count": 4,
+  "correct": 4,
+  "correct_text": "Vạch 1 và vạch 3.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 483,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Dùng để xác định khoảng cách giữa các phương tiện trên đường.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 484,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Báo hiệu sắp đến chỗ có bố trí vạch đi bộ qua đường.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 485,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Vị trí dừng xe của các phương tiện vận tải hành khách công cộng.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 486,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Chỉ xe con.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 487,
+  "option_count": 4,
+  "correct": 2,
+  "correct_text": "Xe tải, xe mô tô, xe khách, xe con.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 488,
+  "option_count": 4,
+  "correct": 1,
+  "correct_text": "Xe công an đi làm nhiệm vụ khẩn cấp, xe con, xe tải, xe khách.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 489,
+  "option_count": 4,
+  "correct": 4,
+  "correct_text": "Xe công an đi làm nhiệm vụ khẩn cấp, xe tải, xe khách, xe con.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 490,
+  "option_count": 4,
+  "correct": 3,
+  "correct_text": "Xe mô tô, xe con, xe tải.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 491,
+  "option_count": 2,
+  "correct": 1,
+  "correct_text": "Xe con.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 492,
+  "option_count": 2,
+  "correct": 2,
+  "correct_text": "Xe con.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 493,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Xe con (A), xe cứu thương đi làm nhiệm vụ cấp cứu, xe con (B).",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 494,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Xe chữa cháy đi làm nhiệm vụ chữa cháy, xe cứu thương đi làm nhiệm vụ cấp cứu, xe con.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 495,
+  "option_count": 2,
+  "correct": 2,
+  "correct_text": "Xe cứu thương đi làm nhiệm vụ cấp cứu.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 496,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Xe khách.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 497,
+  "option_count": 2,
+  "correct": 1,
+  "correct_text": "Xe con.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 498,
+  "option_count": 2,
+  "correct": 2,
+  "correct_text": "Xe chữa cháy đi làm nhiệm vụ chữa cháy.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 499,
+  "option_count": 2,
+  "correct": 1,
+  "correct_text": "Xe con và xe khách.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 500,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Xe con, xe tải.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 501,
+  "option_count": 2,
+  "correct": 2,
+  "correct_text": "Xe quân sự đi làm nhiệm vụ khẩn cấp.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 502,
+  "option_count": 4,
+  "correct": 2,
+  "correct_text": "Chỉ hướng 1.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 503,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Xe khách, xe tải, xe mô tô.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 504,
+  "option_count": 4,
+  "correct": 3,
+  "correct_text": "Xe mô tô, xe tải, xe khách, xe con.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 505,
+  "option_count": 4,
+  "correct": 1,
+  "correct_text": "Xe tải.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 506,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Xe con (B).",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 507,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Cả ba hướng.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 508,
+  "option_count": 4,
+  "correct": 1,
+  "correct_text": "Cả hai xe.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 509,
+  "option_count": 4,
+  "correct": 3,
+  "correct_text": "Cả ba xe.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 510,
+  "option_count": 2,
+  "correct": 2,
+  "correct_text": "Không đúng.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 511,
+  "option_count": 2,
+  "correct": 2,
+  "correct_text": "Chỉ hướng 1.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 512,
+  "option_count": 4,
+  "correct": 2,
+  "correct_text": "Hướng 3.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 513,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Cả hai xe đều đúng.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 514,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Hướng 2 và 3.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 515,
+  "option_count": 2,
+  "correct": 2,
+  "correct_text": "Vi phạm.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 516,
+  "option_count": 2,
+  "correct": 1,
+  "correct_text": "Xe khách.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 517,
+  "option_count": 2,
+  "correct": 2,
+  "correct_text": "Xe mô tô.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 518,
+  "option_count": 2,
+  "correct": 1,
+  "correct_text": "Không đúng.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 519,
+  "option_count": 4,
+  "correct": 2,
+  "correct_text": "Hướng 1, 3 và 4.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 520,
+  "option_count": 4,
+  "correct": 4,
+  "correct_text": "Xe mô tô + xe đạp, xe con (A), xe con (B).",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 521,
+  "option_count": 4,
+  "correct": 1,
+  "correct_text": "Chỉ hướng 1.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 522,
+  "option_count": 2,
+  "correct": 2,
+  "correct_text": "Hướng 2 và 3.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 523,
+  "option_count": 4,
+  "correct": 3,
+  "correct_text": "Hướng 1 và 5.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 524,
+  "option_count": 4,
+  "correct": 2,
+  "correct_text": "Trừ hướng 2.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 525,
+  "option_count": 2,
+  "correct": 1,
+  "correct_text": "Xe mô tô.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 526,
+  "option_count": 2,
+  "correct": 2,
+  "correct_text": "Vi phạm.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 527,
+  "option_count": 4,
+  "correct": 3,
+  "correct_text": "Xe con.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 528,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Tất cả các xe phải dừng lại trước ngã tư, trừ những xe đã ở trong ngã tư được phép tiếp tục đi.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 529,
+  "option_count": 4,
+  "correct": 3,
+  "correct_text": "Xe mô tô, xe tải.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 530,
+  "option_count": 2,
+  "correct": 1,
+  "correct_text": "Đúng.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 531,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Xe con.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 532,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Xe tải.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 533,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Xe tải, xe khách, xe con.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 534,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Xe khách và xe tải, xe con.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 535,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Trừ hướng 4.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 536,
+  "option_count": 4,
+  "correct": 1,
+  "correct_text": "Xe công an đi làm nhiệm vụ khẩn cấp, xe con, xe tải, xe khách.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 537,
+  "option_count": 4,
+  "correct": 4,
+  "correct_text": "Hướng 1, 3 và 4.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 538,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Tất cả các loại xe trên.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 539,
+  "option_count": 4,
+  "correct": 3,
+  "correct_text": "Hướng 1 và 3.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 540,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Xe quân sự đi làm nhiệm vụ khẩn cấp, xe công an đi làm nhiệm vụ khẩn cấp, xe con + xe mô tô.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 541,
+  "option_count": 2,
+  "correct": 1,
+  "correct_text": "Xe A.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 542,
+  "option_count": 2,
+  "correct": 2,
+  "correct_text": "Vi phạm.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 543,
+  "option_count": 4,
+  "correct": 1,
+  "correct_text": "Xe con (E), xe mô tô (C).",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 544,
+  "option_count": 2,
+  "correct": 1,
+  "correct_text": "Nhường xe con rẽ trái trước.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 545,
+  "option_count": 4,
+  "correct": 2,
+  "correct_text": "Hướng 1 và 2.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 546,
+  "option_count": 2,
+  "correct": 2,
+  "correct_text": "Xe con (B).",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 547,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Nhường đường cho xe buýt và xe tải.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 548,
+  "option_count": 4,
+  "correct": 3,
+  "correct_text": "Xe con (E), xe mô tô (D).",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 549,
+  "option_count": 2,
+  "correct": 2,
+  "correct_text": "Xe tải.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 550,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Quay đầu theo hướng A.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 551,
+  "option_count": 4,
+  "correct": 3,
+  "correct_text": "Xe của bạn và xe con, xe tải.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 552,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Bật tín hiệu báo hiệu bằng đèn hoặc còi, khi đủ điều kiện an toàn, tăng tốc cho xe chạy vượt qua.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 553,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Xe con, xe tải.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 554,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Xe con (A), xe con (C), xe con (E), xe buýt (G).",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 555,
+  "option_count": 2,
+  "correct": 2,
+  "correct_text": "Cấm vượt.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 556,
+  "option_count": 2,
+  "correct": 2,
+  "correct_text": "Không được vượt.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 557,
+  "option_count": 4,
+  "correct": 3,
+  "correct_text": "Vị trí B và C.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 558,
+  "option_count": 4,
+  "correct": 4,
+  "correct_text": "Không được dừng.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 559,
+  "option_count": 4,
+  "correct": 4,
+  "correct_text": "Cả hai xe.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 560,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Xe tải.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 561,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Xe khách, xe tải.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 562,
+  "option_count": 4,
+  "correct": 2,
+  "correct_text": "Xe tải, xe khách, xe mô tô.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 563,
+  "option_count": 4,
+  "correct": 1,
+  "correct_text": "Xe khách, xe tải.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 564,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Quan sát phía trước, phía sau, khi đủ điều kiện an toàn, bật tín hiệu bằng đèn hoặc còi rồi cho xe chạy vượt qua.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 565,
+  "option_count": 4,
+  "correct": 2,
+  "correct_text": "Xe khách, xe mô tô.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 566,
+  "option_count": 4,
+  "correct": 3,
+  "correct_text": "Xe tải ( D), xe con (B).",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 567,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Xe mô tô, xe con, xe của bạn.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 568,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Xe con, xe của bạn, xe mô tô.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 569,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Xe con.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 570,
+  "option_count": 4,
+  "correct": 1,
+  "correct_text": "Đi thẳng, rẽ trái.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 571,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Dừng lại trước vạch dừng và đi thẳng hoặc rẽ trái khi đèn xanh.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 572,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Giảm tốc độ, rẽ phải sau xe tải và xe đạp.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 573,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Giảm tốc độ, để người đi bộ qua đường và rẽ phải sau xe con màu xanh.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 574,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Nhường đường cho xe đạp và xe khách.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 575,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Xe tải.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 576,
+  "option_count": 2,
+  "correct": 2,
+  "correct_text": "Xe của bạn.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 577,
+  "option_count": 2,
+  "correct": 2,
+  "correct_text": "Không được vượt những người đi xe đạp.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 578,
+  "option_count": 4,
+  "correct": 4,
+  "correct_text": "Ý 1 và ý 2.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 579,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Giảm tốc độ, dừng lại nhường đường.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 580,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Phanh xe giảm tốc độ và đi sát lề đường bên phải.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 581,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Phanh xe giảm tốc độ chờ xe tải phía trước chuyển làn đường.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 582,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Giảm tốc độ và đi thẳng qua ngã tư.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 583,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Xe đạp, xe mô tô, xe của bạn.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 584,
+  "option_count": 4,
+  "correct": 4,
+  "correct_text": "Xe của bạn, xe con, xe tải.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 585,
+  "option_count": 2,
+  "correct": 1,
+  "correct_text": "Xe của bạn.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 586,
+  "option_count": 2,
+  "correct": 2,
+  "correct_text": "Xe của bạn.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 587,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Giảm tốc độ, để người đi bộ sang đường trước, sau đó cho xe đi qua vạch người đi bộ sang đường.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 588,
+  "option_count": 2,
+  "correct": 2,
+  "correct_text": "Xe của bạn.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 589,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Xe tải, xe con, xe của bạn.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 590,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Giảm tốc độ cho xe đi sát phần đường bên phải.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 591,
+  "option_count": 2,
+  "correct": 1,
+  "correct_text": "Xe tải.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 592,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Xe con.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 593,
+  "option_count": 3,
+  "correct": 3,
+  "correct_text": "Xe của bạn, xe tải, xe đạp.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 594,
+  "option_count": 3,
+  "correct": 1,
+  "correct_text": "Hướng 1.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 595,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Giữ nguyên đèn chiếu gần, giảm tốc độ, đi sau xe phía trước.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 596,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Dừng lại trước rào chắn một khoảng cách an toàn.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 597,
+  "option_count": 2,
+  "correct": 2,
+  "correct_text": "Sai.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 598,
+  "option_count": 2,
+  "correct": 2,
+  "correct_text": "Không được vượt.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 599,
+  "option_count": 2,
+  "correct": 1,
+  "correct_text": "Đúng.",
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 600,
+  "option_count": 3,
+  "correct": 2,
+  "correct_text": "Giảm tốc độ chờ xe container rẽ xong rồi tiếp tục đi.",
+  "has_figure": true,
+  "note": ""
+ }
+]

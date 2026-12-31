@@ -33,6 +33,9 @@ LABELS = [
     ("mentions a sign or figure but has no image", "Có nhắc \"biển\" hoặc \"hình\" nhưng không có ảnh. Kiểm tra PDF có hình không."),
     ("image after options", "Hình nằm cạnh hoặc sau đáp án. Kiểm tra hình có đúng của câu này không."),
     ("ambiguous underline", "Gạch chân không rõ, chưa xác định được đáp án."),
+    ("question text ends oddly", "Cuối câu hỏi có ký tự lạ. Kiểm tra với PDF."),
+    ("more than one image", "Câu có nhiều hình rời. Kiểm tra thứ tự và nhãn hình."),
+    ("answer text differs, blind read:", "Đọc mù ra chữ khác:"),
     ("answer:", "Hai cách nhận dạng cho đáp án khác nhau."),
     ("blind reader note:", "Ghi chú khi đọc mù:"),
 ]
@@ -149,28 +152,35 @@ def card(q: dict) -> str:
 <label><input type="checkbox" data-n="{q['number']}"> Đã rà, khớp với PDF</label></div></section>"""
 
 
-def page(questions: list[dict], agree: int) -> str:
+def page(
+    questions: list[dict],
+    agree: int,
+    title: str = "Rà 40 câu mẫu",
+    total: int | None = None,
+    storage: str = "laixe-phase0-",
+) -> str:
+    total = total or len(questions)
     flagged = sum(bool(q["reasons"]) for q in questions)
     nav = " ".join(
         f'<a class="{"bad" if q["reasons"] else ""}" href="#q{q["number"]}">{q["number"]}</a>' for q in questions
     )
     return f"""<!doctype html><html lang="vi"><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1"><title>Rà 40 câu mẫu</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>{title}</title>
 <style>
 body{{font:17px/1.5 system-ui;margin:0;background:#f4f4f2;color:#1b1b1b}}
 header{{position:sticky;top:0;background:#fff;padding:10px 20px;border-bottom:1px solid #ccc;z-index:1}}
-h1{{font-size:20px;margin:0}}header p{{margin:4px 0}}nav a{{margin-right:6px}}nav .bad{{color:#a33a00;font-weight:700}}
+h1{{font-size:20px;margin:0}}header p{{margin:4px 0}}nav{{max-height:84px;overflow:auto}}nav a{{margin-right:6px}}nav .bad{{color:#a33a00;font-weight:700}}
 section{{display:grid;grid-template-columns:1fr 1fr;gap:24px;background:#fff;margin:20px;padding:20px;scroll-margin-top:130px}}
 @media(max-width:800px){{section{{grid-template-columns:1fr}}}}
 .src img{{width:100%;border:1px solid #ccc}}.fig img{{max-width:100%}}h2{{margin-top:0}}small{{font-weight:400;color:#555}}
 li{{margin:6px 0}}.ok{{background:#dff2e1}}.warn{{background:#fff0dc;padding:10px 14px;margin:12px 0}}
 </style>
-<header><h1>Rà 40 câu mẫu: PDF gốc (trái) và dữ liệu đã tách (phải)</h1>
-<p>Đáp án khớp giữa hai cách nhận dạng: {agree}/{len(questions)}. Câu có ghi chú cần rà: {flagged}. Đã rà: <b id="done">0</b>/{len(questions)}.</p>
+<header><h1>{title}</h1>
+<p>PDF gốc bên trái, dữ liệu đã tách bên phải. Đáp án khớp giữa hai cách nhận dạng: {agree}/{total}. Câu có ghi chú cần rà: {flagged}. Đã rà: <b id="done">0</b>/{len(questions)}.</p>
 <nav>{nav}</nav></header>
 {''.join(card(q) for q in questions)}
 <script>
-const boxes=[...document.querySelectorAll('input[data-n]')],key=b=>'laixe-phase0-'+b.dataset.n;
+const boxes=[...document.querySelectorAll('input[data-n]')],key=b=>'{storage}'+b.dataset.n;
 const count=()=>document.getElementById('done').textContent=boxes.filter(b=>b.checked).length;
 for(const b of boxes){{b.checked=localStorage.getItem(key(b))==='1';b.onchange=()=>{{localStorage.setItem(key(b),b.checked?'1':'0');count()}}}}
 count();

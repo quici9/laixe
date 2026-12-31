@@ -1,5 +1,25 @@
 [
  {
+  "number": 23,
+  "pages": [
+   9
+  ],
+  "correct": 3,
+  "reasons": [
+   "mentions a sign or figure but has no image"
+  ]
+ },
+ {
+  "number": 25,
+  "pages": [
+   9
+  ],
+  "correct": 3,
+  "reasons": [
+   "mentions a sign or figure but has no image"
+  ]
+ },
+ {
   "number": 31,
   "pages": [
    10
@@ -10,11 +30,91 @@
   ]
  },
  {
+  "number": 33,
+  "pages": [
+   10
+  ],
+  "correct": 3,
+  "reasons": [
+   "mentions a sign or figure but has no image"
+  ]
+ },
+ {
+  "number": 38,
+  "pages": [
+   12
+  ],
+  "correct": 1,
+  "reasons": [
+   "mentions a sign or figure but has no image"
+  ]
+ },
+ {
+  "number": 39,
+  "pages": [
+   12
+  ],
+  "correct": 2,
+  "reasons": [
+   "mentions a sign or figure but has no image"
+  ]
+ },
+ {
+  "number": 49,
+  "pages": [
+   14
+  ],
+  "correct": 2,
+  "reasons": [
+   "mentions a sign or figure but has no image"
+  ]
+ },
+ {
+  "number": 142,
+  "pages": [
+   33
+  ],
+  "correct": 1,
+  "reasons": [
+   "mentions a sign or figure but has no image"
+  ]
+ },
+ {
+  "number": 158,
+  "pages": [
+   37
+  ],
+  "correct": 3,
+  "reasons": [
+   "mentions a sign or figure but has no image"
+  ]
+ },
+ {
   "number": 159,
   "pages": [
    37
   ],
   "correct": 3,
+  "reasons": [
+   "mentions a sign or figure but has no image"
+  ]
+ },
+ {
+  "number": 160,
+  "pages": [
+   37
+  ],
+  "correct": 1,
+  "reasons": [
+   "mentions a sign or figure but has no image"
+  ]
+ },
+ {
+  "number": 161,
+  "pages": [
+   37
+  ],
+  "correct": 1,
   "reasons": [
    "mentions a sign or figure but has no image"
   ]
@@ -31,6 +131,16 @@
   ]
  },
  {
+  "number": 362,
+  "pages": [
+   90
+  ],
+  "correct": 2,
+  "reasons": [
+   "Hai biển và nhãn 1, 2 được ghép lại thành một hình. Kiểm tra đủ hai biển và nhãn."
+  ]
+ },
+ {
   "number": 369,
   "pages": [
    92
@@ -41,14 +151,33 @@
   ]
  },
  {
+  "number": 377,
+  "pages": [
+   95
+  ],
+  "correct": 1,
+  "reasons": [
+   "Biển 1 bị cụt nhẹ đầu mút trái ngay trong ảnh gốc của PDF."
+  ]
+ },
+ {
   "number": 475,
   "pages": [
    127
   ],
   "correct": 2,
   "reasons": [
-   "image after options on page 127",
-   "blind reader note: Chữ trước \"thông\" ở đáp án 1 in sát nhau, có thể là \"lưu\" hoặc \"lựu\"; chép là \"lưu\"."
+   "image after options on page 127"
+  ]
+ },
+ {
+  "number": 480,
+  "pages": [
+   129
+  ],
+  "correct": 1,
+  "reasons": [
+   "Vạch 3 in mờ và mảnh ngay trong ảnh gốc của PDF."
   ]
  }
 ]
