@@ -1,7 +1,7 @@
 """Phase 0 trial: extract 40 questions, compare with a blind read, build a review page.
 
     python pipeline/phase0.py extract           # questions.json, figures, page renders
-    python pipeline/phase0.py compare blind.json  # needs_review.json, review.html
+    python pipeline/phase0.py compare blind.json  # phase0/needs_review.json, review.html
 """
 
 from __future__ import annotations
@@ -123,7 +123,7 @@ def compare(blind_path: Path) -> None:
         q["reasons"] += [notes[str(q["number"])]] if str(q["number"]) in notes else []
         if q["reasons"]:
             review.append({k: q[k] for k in ("number", "pages", "correct", "reasons")})
-    target = ROOT / "data/work/needs_review.json"
+    target = OUT / "needs_review.json"
     target.write_text(json.dumps(review, ensure_ascii=False, indent=1) + "\n")
     agree = sum(q["correct"] is not None and q["correct"] == blind.get(q["number"], {}).get("correct") for q in questions)
     (OUT / "review.html").write_text(page(questions, agree))
@@ -172,7 +172,7 @@ header{{position:sticky;top:0;background:#fff;padding:10px 20px;border-bottom:1p
 h1{{font-size:20px;margin:0}}header p{{margin:4px 0}}nav{{max-height:84px;overflow:auto}}nav a{{margin-right:6px}}nav .bad{{color:#a33a00;font-weight:700}}
 section{{display:grid;grid-template-columns:1fr 1fr;gap:24px;background:#fff;margin:20px;padding:20px;scroll-margin-top:130px}}
 @media(max-width:800px){{section{{grid-template-columns:1fr}}}}
-.src img{{width:100%;border:1px solid #ccc}}.fig img{{max-width:100%}}h2{{margin-top:0}}small{{font-weight:400;color:#555}}
+.src img{{width:100%;aspect-ratio:595/842;border:1px solid #ccc}}.fig img{{max-width:100%}}h2{{margin-top:0}}small{{font-weight:400;color:#555}}
 li{{margin:6px 0}}.ok{{background:#dff2e1}}.warn{{background:#fff0dc;padding:10px 14px;margin:12px 0}}
 </style>
 <header><h1>{title}</h1>
