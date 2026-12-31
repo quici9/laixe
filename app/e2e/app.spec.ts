@@ -1,0 +1,235 @@
+import { readFileSync } from 'node:fs';
+import { expect, test, type Page } from '@playwright/test';
+
+const pack = JSON.parse(readFileSync(new URL('../../data/packs/csgt-2025/pack.json', import.meta.url), 'utf8'));
+type Q = { number: number; correct: number; options: { key: number; text: string }[]; images: string[] };
+
+/** Pretend the page was opened from the home screen, as the installed app is. */
+async function installed(page: Page) {
+  await page.addInitScript(() => Object.defineProperty(navigator, 'standalone', { value: true }));
+}
+
+async function open(page: Page) {
+  await installed(page);
+  await page.goto('./');
+  await page.getByRole('button', { name: 'Đã hiểu' }).click();
+}
+
+async function currentQuestion(page: Page): Promise<Q> {
+  const label = await page.locator('.question > .hint').textContent();
+  const number = Number(/Câu (\d+)/.exec(label!)![1]);
+  return pack.questions[number - 1];
+}
+
+const optionText = (q: Q, right: boolean) => q.options.find((o) => (o.key === q.correct) === right)!.text;
+
+async function answer(page: Page, right: boolean) {
+  const q = await currentQuestion(page);
+  await page.locator('.options button').filter({ hasText: optionText(q, right) }).first().click();
+  return q;
+}
+
+/** Press a result button and wait until the next question (or the summary) is on screen. */
+async function proceed(page: Page, name: 'Chắc' | 'Đoán' | 'Câu tiếp') {
+  await page.getByRole('button', { name, exact: true }).click();
+  await expect(page.getByRole('button', { name: 'Không biết' }).or(page.getByRole('heading', { name: 'Xong phiên' }))).toBeVisible();
+}
+
+/** Taps are ignored briefly after the buttons change; wait until they count again. */
+async function settled(page: Page, state: 'question' | 'result') {
+  await expect(page.locator('.verdict')).toHaveCount(state === 'result' ? 1 : 0);
+  await expect(page.locator('.actions button').first()).toBeVisible();
+  await expect(page.locator('.actions [aria-disabled]')).toHaveCount(0);
+}
+
+const count = (page: Page) => page.evaluate(() => new Promise<number>((resolve, reject) => {
+  const request = indexedDB.open('laixe');
+  request.onerror = () => reject(request.error);
+  request.onsuccess = () => {
+    const all = request.result.transaction('reviews').objectStore('reviews').count();
+    all.onsuccess = () => { request.result.close(); resolve(all.result); };
+  };
+}));
+
+test('whole session, with wrong answers asked again', async ({ page }) => {
+  test.setTimeout(60_000);
+  const errors: string[] = [];
+  page.on('console', (m) => m.type() === 'error' && errors.push(m.text()));
+  page.on('pageerror', (e) => errors.push(e.message));
+  await open(page);
+  await expect(page.getByText('10 câu mới.')).toBeVisible();
+  await page.getByRole('button', { name: 'Học hôm nay' }).click();
+
+  const missed = await answer(page, false);
+  await expect(page.locator('.verdict')).toContainText('Sai');
+  await proceed(page, 'Câu tiếp');
+  await page.getByRole('button', { name: 'Không biết' }).click();
+  await expect(page.locator('.options .right')).toBeVisible();
+  await proceed(page, 'Câu tiếp');
+  for (let i = 0; i < 8; i++) {
+    await answer(page, true);
+    await proceed(page, i % 2 ? 'Đoán' : 'Chắc');
+  }
+  await expect(page.getByText('Hỏi lại')).toBeVisible();
+  expect((await currentQuestion(page)).number).toBe(missed.number);
+  await answer(page, true);
+  await proceed(page, 'Chắc');
+  await answer(page, true);
+  await proceed(page, 'Chắc');
+
+  await expect(page.getByText('Đúng 10 trên 12 lượt trả lời.')).toBeVisible();
+  expect(await count(page)).toBe(12);
+  await page.getByRole('button', { name: 'Về trang chính' }).click();
+  await expect(page.locator('.overall')).toContainText('10 trên 600');
+  expect(errors).toEqual([]);
+});
+
+test('closing the app mid-session loses nothing', async ({ page }) => {
+  await open(page);
+  await page.getByRole('button', { name: 'Học hôm nay' }).click();
+  await answer(page, true);
+  await proceed(page, 'Chắc');
+  const second = await answer(page, true);
+  await expect(page.getByRole('button', { name: 'Đoán' })).toBeVisible();
+  await page.reload(); // killed before choosing a confidence
+
+  await expect(page.getByText('Đã trả lời 2 câu')).toBeVisible();
+  expect(await count(page)).toBe(2);
+  await page.getByRole('button', { name: 'Học tiếp' }).click();
+  expect((await currentQuestion(page)).number).not.toBe(second.number);
+});
+
+test('backup restores into an empty profile, and importing twice adds nothing', async ({ page, browser }, info) => {
+  await open(page);
+  // Behaves like Chrome on Mac: says it can share, then refuses.
+  await page.evaluate(() => {
+    Object.defineProperty(navigator, 'canShare', { value: () => true });
+    Object.defineProperty(navigator, 'share', { value: () => Promise.reject(new DOMException('no', 'NotAllowedError')) });
+  });
+  await page.getByRole('button', { name: 'Học hôm nay' }).click();
+  for (let i = 0; i < 3; i++) {
+    await answer(page, true);
+    await proceed(page, 'Chắc');
+  }
+  await page.getByRole('button', { name: 'Dừng', exact: true }).click();
+  await page.getByRole('button', { name: 'Cài đặt và sao lưu' }).click();
+  const [download] = await Promise.all([
+    page.waitForEvent('download'),
+    page.getByRole('button', { name: 'Sao lưu', exact: true }).click(),
+  ]);
+  const path = info.outputPath('backup.json');
+  await download.saveAs(path);
+
+  const other = await (await browser.newContext()).newPage();
+  await other.goto(info.project.use.baseURL!);
+  const skip = other.getByRole('button', { name: 'Vẫn học trong trình duyệt' });
+  if (info.project.name.includes('iphone')) await skip.click();
+  await other.getByRole('button', { name: 'Đã hiểu' }).click();
+  await other.getByRole('button', { name: 'Cài đặt và sao lưu' }).click();
+  await other.locator('input[type=file]').setInputFiles(path);
+  await expect(other.getByText('Đã thêm 3 lượt trả lời, 0 lượt đã có sẵn.')).toBeVisible();
+  await other.locator('input[type=file]').setInputFiles(path);
+  await expect(other.getByText('Đã thêm 0 lượt trả lời, 3 lượt đã có sẵn.')).toBeVisible();
+  await other.locator('input[type=file]').setInputFiles({ name: 'x.json', mimeType: 'application/json', buffer: Buffer.from('{}') });
+  await expect(other.getByText('không phải bản sao lưu')).toBeVisible();
+  await other.getByRole('button', { name: 'Trang chính' }).click();
+  await expect(other.locator('.overall')).toContainText('3 trên 600');
+});
+
+test('Safari tab on iPhone is told to install first', async ({ page }, info) => {
+  test.skip(!info.project.name.includes('iphone'));
+  await page.goto('./');
+  await expect(page.getByRole('heading', { name: /Thêm vào màn hình chính/ })).toBeVisible();
+});
+
+test('figure opens large, and a report is stored', async ({ page }) => {
+  await open(page);
+  await page.getByRole('button', { name: 'Học hôm nay' }).click();
+  while ((await currentQuestion(page)).images.length === 0) {
+    await answer(page, true);
+    await proceed(page, 'Chắc');
+  }
+  await page.getByRole('button', { name: 'Phóng to hình' }).click();
+  await expect(page.getByRole('dialog').getByRole('img')).toBeVisible();
+  await page.getByRole('dialog').getByRole('button', { name: 'Đóng' }).click();
+  await page.getByRole('button', { name: 'Báo lỗi câu này' }).click();
+  await page.getByLabel('Lỗi gì?').fill('hình mờ');
+  await page.getByRole('button', { name: 'Ghi lại' }).click();
+  await expect(page.getByText('Đã ghi lại trên máy')).toBeVisible();
+});
+
+test('keyboard: 0, digits and Enter', async ({ page }, info) => {
+  test.skip(info.project.name.includes('iphone'));
+  await open(page);
+  await page.getByRole('button', { name: 'Học hôm nay' }).click();
+  await expect(page.getByRole('button', { name: 'Không biết' })).toBeVisible();
+  await settled(page, 'question');
+  await page.keyboard.press('0');
+  await expect(page.locator('.verdict')).toContainText('Chưa biết');
+  await settled(page, 'result');
+  await page.keyboard.press('Enter');
+  await expect(page.getByRole('button', { name: 'Không biết' })).toBeVisible();
+  await settled(page, 'question');
+  await page.keyboard.press('1');
+  await expect(page.locator('.options .right')).toBeVisible();
+  await settled(page, 'result');
+  await page.keyboard.press('Enter');
+  await expect(page.getByRole('button', { name: 'Không biết' })).toBeVisible();
+  expect(await count(page)).toBe(2);
+});
+
+test('a double tap on "Chắc" does not answer the next question', async ({ page }) => {
+  await open(page);
+  await page.getByRole('button', { name: 'Học hôm nay' }).click();
+  await answer(page, true);
+  await settled(page, 'result');
+  const box = (await page.getByRole('button', { name: 'Chắc' }).boundingBox())!;
+  await page.mouse.click(box.x + box.width / 2, box.y + box.height / 2);
+  await page.waitForTimeout(200);
+  await page.mouse.click(box.x + box.width / 2, box.y + box.height / 2);
+  await page.waitForTimeout(600);
+  await expect(page.getByRole('button', { name: 'Không biết' })).toBeVisible();
+  expect(await count(page)).toBe(1);
+});
+
+test('Enter on a focused button does what the button says', async ({ page }, info) => {
+  test.skip(info.project.name.includes('iphone'));
+  await open(page);
+  await page.getByRole('button', { name: 'Học hôm nay' }).click();
+  await answer(page, true);
+  await settled(page, 'result');
+  await page.getByRole('button', { name: 'Đoán' }).focus();
+  await page.keyboard.press('Enter');
+  await expect(page.getByRole('button', { name: 'Không biết' })).toBeVisible();
+  const confidence = await page.evaluate(() => new Promise((resolve) => {
+    const request = indexedDB.open('laixe');
+    request.onsuccess = () => {
+      const all = request.result.transaction('reviews').objectStore('reviews').getAll();
+      all.onsuccess = () => { request.result.close(); resolve(all.result[0].confidence); };
+    };
+  }));
+  expect(confidence).toBe('guess');
+});
+
+test('the correct option stays visible after answering on a small phone', async ({ page }) => {
+  await page.setViewportSize({ width: 375, height: 647 });
+  await open(page);
+  for (const number of [14, 150, 154, 172]) {
+    await page.evaluate((id) => new Promise<void>((resolve) => {
+      const request = indexedDB.open('laixe');
+      request.onsuccess = () => {
+        const d = new Date();
+        const p = (n: number) => String(n).padStart(2, '0');
+        const day = `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}`;
+        const t = request.result.transaction('meta', 'readwrite');
+        t.objectStore('meta').put({ key: 'session', value: {
+          day, minutes: 12, elapsed: 0, queue: [], retry: [], retried: {}, answered: 0, correct: 0, current: id } });
+        t.oncomplete = () => { request.result.close(); resolve(); };
+      };
+    }), `csgt-2025:${number}`);
+    await page.reload();
+    await page.getByRole('button', { name: 'Học tiếp' }).click();
+    await page.getByRole('button', { name: 'Không biết' }).click();
+    await expect(page.locator('.options .right .key')).toBeInViewport();
+  }
+});

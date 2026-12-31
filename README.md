@@ -1,11 +1,29 @@
 # LaiChac
 
-Web app học lý thuyết lái xe hạng B. Thiết kế: `thiet-ke-app-hoc-lai-xe.md`.
-Trạng thái: Giai đoạn 1 xong (đủ 600 câu, đã rà). Biên bản: `data/work/phase1/REVIEW.md`.
+Web app học lý thuyết lái xe hạng B, chạy offline trên iPhone.
+
+- App: https://quici9.github.io/laixe/
+- Thiết kế: `thiet-ke-app-hoc-lai-xe.md`
+- Triển khai, cập nhật, sao lưu, xử lý sự cố: `docs/RUNBOOK.md`
+
+Trạng thái: Giai đoạn 2 (phiên học hằng ngày, lịch ôn, offline, sao lưu). Chưa có phần giải thích, thi thử và tiến độ chi tiết.
+
+## Dữ liệu
 
     uv sync
     uv run python pipeline/phase1.py extract
     uv run python pipeline/phase1.py compare data/work/phase1/blind.json
+    uv run python pipeline/build_pack.py
     uv run pytest
 
-Trang rà: `data/work/phase1/review.html`.
+Biên bản rà 600 câu: `data/work/phase1/REVIEW.md`.
+
+## App
+
+Cần Node 22.
+
+    cd app
+    npm ci
+    npm run dev
+    npm test
+    npm run build && npx playwright install webkit chromium && npm run e2e

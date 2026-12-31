@@ -6,3 +6,8 @@ node_modules/
 dist/
 data/work/phase0/pages/
 data/work/phase1/pages/
+app/node_modules/
+app/dist/
+app/public/packs/
+app/test-results/
+app/playwright-report/

@@ -58,8 +58,8 @@ Mở app là thấy một nút **Học hôm nay**. Thứ tự:
 Quy tắc:
 - Hết giờ thì dừng sau câu hiện tại và lưu ngay. Không bắt học bù.
 - Nếu câu ôn ước tính vượt 8 phút, giảm câu mới (có thể về 0).
-- Bỏ học vài ngày: chia đều câu tồn ra nhiều ngày, ưu tiên câu dễ quên nhất và nhóm mất an toàn.
-- 10 câu mới/ngày thì học hết lượt đầu trong khoảng 60 ngày, chưa tính ngày nghỉ.
+- Bỏ học vài ngày: mỗi ngày ôn đầy một phiên, phần còn lại để các ngày sau, ưu tiên câu dễ quên nhất và nhóm mất an toàn.
+- 10 câu mới/ngày là mức tối đa. Mô phỏng (học đều mỗi ngày, đúng 65% lần đầu, 92% khi ôn): phiên 15 phút hết lượt đầu sau khoảng 63–98 ngày nếu mỗi câu ôn mất 10–20 giây; phiên 12 phút sau khoảng 76–100 ngày nếu mất 10–15 giây, chậm hơn thì quá 120 ngày.
 
 ### 3.2 Thứ tự học
 
