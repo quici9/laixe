@@ -1,0 +1,12 @@
+[project]
+name = "laixe-pipeline"
+version = "0.0.0"
+description = "Data pipeline for the driving-theory question bank"
+requires-python = ">=3.12"
+dependencies = ["pymupdf"]
+
+[dependency-groups]
+dev = ["pytest"]
+
+[tool.uv]
+package = false

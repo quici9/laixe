@@ -1,0 +1,13 @@
+{
+ "checkedAt": "2026-12-31",
+ "targetExamDate": "2027-03-01",
+ "rule": "Never change the official answer. Flag it and show both.",
+ "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf",
+ "items": [
+  {"number": 172, "status": "conflict", "provision": "Luật 36/2024/QH15, Điều 64 khoản 1 (sửa đổi bởi Luật 118/2025/QH15, hiệu lực 01/7/2026)", "note": "Đáp án ghi 10 giờ/ngày; luật hiện dẫn chiếu Bộ luật Lao động, không còn mốc 10 giờ."},
+  {"number": 42, "status": "incomplete", "provision": "Luật 36/2024/QH15, Điều 10 khoản 3 (sửa đổi)", "note": "Đáp án vẫn đúng nhất; thiếu ngoại lệ xe ô tô kinh doanh vận tải hành khách."},
+  {"number": 143, "status": "incomplete", "provision": "Luật 36/2024/QH15, Điều 35 khoản 2 (sửa đổi)", "note": "Đáp án vẫn đúng nhất; thiếu xe vận tải nội bộ."},
+  {"number": 171, "status": "explanation_only", "provision": "Luật 36/2024/QH15, Điều 64 khoản 1 (sửa đổi)", "note": "Thêm ngoại lệ bất khả kháng hoặc trở ngại khách quan."},
+  {"number": 139, "status": "explanation_only", "provision": "Luật 36/2024/QH15, Điều 62 khoản 5 điểm b (sửa đổi)", "note": "Căn cứ thu hồi mở rộng thêm hành vi gian dối."}
+ ]
+}

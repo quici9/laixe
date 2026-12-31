@@ -1,0 +1,54 @@
+[
+ {
+  "number": 31,
+  "pages": [
+   10
+  ],
+  "correct": 2,
+  "reasons": [
+   "mentions a sign or figure but has no image"
+  ]
+ },
+ {
+  "number": 159,
+  "pages": [
+   37
+  ],
+  "correct": 3,
+  "reasons": [
+   "mentions a sign or figure but has no image"
+  ]
+ },
+ {
+  "number": 166,
+  "pages": [
+   38,
+   39
+  ],
+  "correct": 3,
+  "reasons": [
+   "mentions a sign or figure but has no image"
+  ]
+ },
+ {
+  "number": 369,
+  "pages": [
+   92
+  ],
+  "correct": 1,
+  "reasons": [
+   "Biển 1 bị cụt mép trái ngay trong ảnh gốc của PDF. Biểu tượng vẫn đọc được."
+  ]
+ },
+ {
+  "number": 475,
+  "pages": [
+   127
+  ],
+  "correct": 2,
+  "reasons": [
+   "image after options on page 127",
+   "blind reader note: Chữ trước \"thông\" ở đáp án 1 in sát nhau, có thể là \"lưu\" hoặc \"lựu\"; chép là \"lưu\"."
+  ]
+ }
+]

@@ -1,0 +1,866 @@
+[
+ {
+  "number": 6,
+  "text": "Người điều khiển phương tiện tham gia giao thông đường bộ được hiểu như thế nào là đúng?",
+  "options": [
+   {
+    "key": 1,
+    "text": "Là người điều khiển xe cơ giới, người điều khiển xe thô sơ, người điều khiển xe máy chuyên dùng."
+   },
+   {
+    "key": 2,
+    "text": "Là người được giao nhiệm vụ hướng dẫn giao thông trên đường bộ."
+   },
+   {
+    "key": 3,
+    "text": "Cả hai ý trên."
+   }
+  ],
+  "correct": 1,
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 31,
+  "text": "Việc sản xuất, sử dụng, mua, bán trái phép biển số xe có bị nghiêm cấm hay không?",
+  "options": [
+   {
+    "key": 1,
+    "text": "Không bị nghiêm cấm."
+   },
+   {
+    "key": 2,
+    "text": "Bị nghiêm cấm."
+   },
+   {
+    "key": 3,
+    "text": "Bị nghiêm cấm tuỳ trường hợp."
+   }
+  ],
+  "correct": 2,
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 70,
+  "text": "Người lái xe mô tô hai bánh, xe mô tô ba bánh, xe gắn máy không được thực hiện các hành vi nào dưới đây?",
+  "options": [
+   {
+    "key": 1,
+    "text": "Đi xe dàn hàng ngang; buông cả hai tay."
+   },
+   {
+    "key": 2,
+    "text": "Sử dụng xe để kéo, đẩy xe khác, vật khác, dẫn dắt vật nuôi, mang, vác và chở vật cồng kềnh; chở người đứng trên xe, giá đèo hàng hoặc ngồi trên tay lái; xếp hàng hóa trên xe quá giới hạn quy định."
+   },
+   {
+    "key": 3,
+    "text": "Ngồi về một bên điều khiển xe; đứng, nằm trên xe điều khiển xe; thay người lái xe khi xe đang chạy; quay người về phía sau để điều khiển xe hoặc bịt mắt điều khiển xe; sử dụng chân chống hoặc vật khác quệt xuống đường khi xe đang chạy."
+   },
+   {
+    "key": 4,
+    "text": "Cả ba ý trên."
+   }
+  ],
+  "correct": 4,
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 100,
+  "text": "Tại đường ngang, cầu chung đường sắt, khi có hiệu lệnh của nhân viên gác chắn, đèn đỏ sáng nhấp nháy, chuông kêu, chắn đường bộ đang dịch chuyển hoặc đã đóng, người tham gia giao thông đường bộ phải làm gì để bảo đảm an toàn?",
+  "options": [
+   {
+    "key": 1,
+    "text": "Dừng lại về bên trái đường của mình, trước vạch dừng xe."
+   },
+   {
+    "key": 2,
+    "text": "Dừng lại giữa đường của mình, trước vạch dừng xe."
+   },
+   {
+    "key": 3,
+    "text": "Dừng lại về bên phải đường của mình, trước vạch dừng xe."
+   }
+  ],
+  "correct": 3,
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 136,
+  "text": "Người tập lái xe ô tô khi tham gia giao thông đường bộ phải bảo đảm các điều kiện nào dưới đây?",
+  "options": [
+   {
+    "key": 1,
+    "text": "Phải thực hành trên xe tập lái, trên tuyến đường tập lái và có giáo viên dạy lái bảo trợ tay lái."
+   },
+   {
+    "key": 2,
+    "text": "Phải mang theo giấy phép xe tập lái."
+   },
+   {
+    "key": 3,
+    "text": "Cả hai ý trên."
+   }
+  ],
+  "correct": 1,
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 140,
+  "text": "Người có giấy phép lái xe chưa bị trừ hết 12 điểm, được phục hồi điểm giấy phép lái xe trong trường hợp nào sau đây?",
+  "options": [
+   {
+    "key": 1,
+    "text": "Không được phục hồi."
+   },
+   {
+    "key": 2,
+    "text": "Được phục hồi đủ 12 điểm, nếu không bị trừ điểm trong thời hạn 12 tháng từ ngày bị trừ điểm gần nhất."
+   }
+  ],
+  "correct": 2,
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 141,
+  "text": "Người có giấy phép lái xe đã bị trừ hết điểm phải làm gì để phục hồi điểm giấy phép lái xe?",
+  "options": [
+   {
+    "key": 1,
+    "text": "Không vi phạm pháp luật trật tự, an toàn giao thông đường bộ trong thời gian 12 tháng kể từ ngày bị trừ hết điểm."
+   },
+   {
+    "key": 2,
+    "text": "Sau thời hạn ít nhất là 06 tháng kể từ ngày bị trừ hết điểm, người có phép lái xe được tham gia kiểm tra nội dung kiến thức pháp luật về trật tự, an toàn giao thông đường bộ theo quy định, có kết quả đạt yêu cầu thì được phục hồi đủ 12 điểm."
+   },
+   {
+    "key": 3,
+    "text": "Cả hai ý trên."
+   }
+  ],
+  "correct": 2,
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 159,
+  "text": "Khi tham gia giao thông trên đoạn đường không có biển báo \"cự ly tối thiểu giữa hai xe\", trong điều kiện mặt đường khô ráo, không có sương mù, mặt đường không trơn trượt, địa hình bằng phẳng, đường thẳng, tầm nhìn bảo đảm, xe cơ giới đang chạy với tốc độ từ trên 100 km/h đến 120 km/h, người lái xe phải giữ khoảng cách an toàn với xe đang chạy liền trước tối thiểu là bao nhiêu?",
+  "options": [
+   {
+    "key": 1,
+    "text": "55 m."
+   },
+   {
+    "key": 2,
+    "text": "70 m."
+   },
+   {
+    "key": 3,
+    "text": "100 m."
+   }
+  ],
+  "correct": 3,
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 166,
+  "text": "Tại những đoạn đường không bố trí biển báo hạn chế tốc độ, không bố trí biển báo khoảng cách an toàn tối thiểu giữa hai xe, người lái xe phải thực hiện quy định nào dưới đây để bảo đảm an toàn?",
+  "options": [
+   {
+    "key": 1,
+    "text": "Được phép lái xe không hạn chế tốc độ và khoảng cách an toàn tối thiểu với xe phía trước cùng làn đường hoặc phần đường."
+   },
+   {
+    "key": 2,
+    "text": "Được phép lái xe không hạn chế tốc độ và khoảng cách an toàn tối thiểu với xe phía trước cùng làn đường hoặc phần đường khi tham gia giao thông trên đường nhánh."
+   },
+   {
+    "key": 3,
+    "text": "Chấp hành quy định về tốc độ, khoảng cách an toàn tối thiểu với xe phía trước cùng làn đường hoặc phần đường."
+   }
+  ],
+  "correct": 3,
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 238,
+  "text": "Khi động cơ ô tô đã khởi động, muốn điều chỉnh ghế của người lái, người lái xe phải để cần số ở vị trí nào?",
+  "options": [
+   {
+    "key": 1,
+    "text": "Vị trí N hoặc vị trí P hoặc số 0."
+   },
+   {
+    "key": 2,
+    "text": "Vị trí D hoặc số 1."
+   },
+   {
+    "key": 3,
+    "text": "Vị trí R."
+   }
+  ],
+  "correct": 1,
+  "has_figure": false,
+  "note": ""
+ },
+ {
+  "number": 302,
+  "text": "Biển nào cấm xe ô tô tải?",
+  "options": [
+   {
+    "key": 1,
+    "text": "Cả ba biển."
+   },
+   {
+    "key": 2,
+    "text": "Biển 2 và biển 3."
+   },
+   {
+    "key": 3,
+    "text": "Biển 1 và biển 3."
+   },
+   {
+    "key": 4,
+    "text": "Biển 1 và biển 2."
+   }
+  ],
+  "correct": 4,
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 305,
+  "text": "Biển nào dưới đây xe gắn máy được phép đi vào?",
+  "options": [
+   {
+    "key": 1,
+    "text": "Biển 1."
+   },
+   {
+    "key": 2,
+    "text": "Biển 2."
+   },
+   {
+    "key": 3,
+    "text": "Cả hai biển."
+   }
+  ],
+  "correct": 3,
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 332,
+  "text": "Gặp biển nào xe xích lô được phép đi vào?",
+  "options": [
+   {
+    "key": 1,
+    "text": "Biển 1."
+   },
+   {
+    "key": 2,
+    "text": "Biển 2."
+   },
+   {
+    "key": 3,
+    "text": "Biển 3."
+   },
+   {
+    "key": 4,
+    "text": "Biển 1 và biển 2."
+   }
+  ],
+  "correct": 4,
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 333,
+  "text": "Gặp biển nào xe lam, xe xích lô máy được phép đi vào?",
+  "options": [
+   {
+    "key": 1,
+    "text": "Biển 1."
+   },
+   {
+    "key": 2,
+    "text": "Biển 2."
+   },
+   {
+    "key": 3,
+    "text": "Biển 3."
+   }
+  ],
+  "correct": 3,
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 352,
+  "text": "Biển nào báo hiệu chiều dài đoạn đường phải giữ cự ly tối thiểu giữa hai xe?",
+  "options": [
+   {
+    "key": 1,
+    "text": "Biển 1."
+   },
+   {
+    "key": 2,
+    "text": "Biển 2."
+   },
+   {
+    "key": 3,
+    "text": "Cả hai biển."
+   }
+  ],
+  "correct": 1,
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 365,
+  "text": "Biển nào dưới đây chỉ dẫn bắt đầu đường cao tốc phân làn đường có tốc độ khác nhau?",
+  "options": [
+   {
+    "key": 1,
+    "text": "Biển 1."
+   },
+   {
+    "key": 2,
+    "text": "Biển 2."
+   },
+   {
+    "key": 3,
+    "text": "Cả hai biển."
+   }
+  ],
+  "correct": 2,
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 369,
+  "text": "Biển nào báo hiệu \"Đường dành cho xe thô sơ\"?",
+  "options": [
+   {
+    "key": 1,
+    "text": "Biển 1."
+   },
+   {
+    "key": 2,
+    "text": "Biển 2."
+   },
+   {
+    "key": 3,
+    "text": "Biển 3."
+   }
+  ],
+  "correct": 1,
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 384,
+  "text": "Biển nào báo hiệu \"Đường bị thu hẹp\"?",
+  "options": [
+   {
+    "key": 1,
+    "text": "Biển 1 và biển 2."
+   },
+   {
+    "key": 2,
+    "text": "Biển 1 và biển 3."
+   },
+   {
+    "key": 3,
+    "text": "Biển 2 và biển 3."
+   },
+   {
+    "key": 4,
+    "text": "Cả ba biển."
+   }
+  ],
+  "correct": 1,
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 395,
+  "text": "Biển nào báo hiệu \"Giao nhau với đường hai chiều\"?",
+  "options": [
+   {
+    "key": 1,
+    "text": "Biển 1."
+   },
+   {
+    "key": 2,
+    "text": "Biển 2."
+   },
+   {
+    "key": 3,
+    "text": "Biển 3."
+   }
+  ],
+  "correct": 1,
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 432,
+  "text": "Biển nào (đặt trước ngã ba, ngã tư) cho phép xe được rẽ sang hướng khác?",
+  "options": [
+   {
+    "key": 1,
+    "text": "Biển 1."
+   },
+   {
+    "key": 2,
+    "text": "Biển 2."
+   },
+   {
+    "key": 3,
+    "text": "Không biển nào."
+   }
+  ],
+  "correct": 3,
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 435,
+  "text": "Trong các biển dưới đây biển nào là biển \"Hết tốc độ tối đa cho phép\"?",
+  "options": [
+   {
+    "key": 1,
+    "text": "Biển 1."
+   },
+   {
+    "key": 2,
+    "text": "Biển 2."
+   },
+   {
+    "key": 3,
+    "text": "Biển 3."
+   },
+   {
+    "key": 4,
+    "text": "Cả ba biển."
+   }
+  ],
+  "correct": 1,
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 436,
+  "text": "Hiệu lực của biển \"Tốc độ tối đa cho phép\" hết tác dụng khi gặp biển nào dưới đây?",
+  "options": [
+   {
+    "key": 1,
+    "text": "Biển 1."
+   },
+   {
+    "key": 2,
+    "text": "Biển 2."
+   },
+   {
+    "key": 3,
+    "text": "Biển 3."
+   },
+   {
+    "key": 4,
+    "text": "Biển 1 và biển 2."
+   }
+  ],
+  "correct": 4,
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 438,
+  "text": "Biển nào dưới đây báo hiệu hết cấm vượt?",
+  "options": [
+   {
+    "key": 1,
+    "text": "Biển 1."
+   },
+   {
+    "key": 2,
+    "text": "Biển 2."
+   },
+   {
+    "key": 3,
+    "text": "Biển 3."
+   },
+   {
+    "key": 4,
+    "text": "Biển 2 và biển 3."
+   }
+  ],
+  "correct": 4,
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 452,
+  "text": "Biển nào báo hiệu \"Nơi đỗ xe dành cho người khuyết tật\"?",
+  "options": [
+   {
+    "key": 1,
+    "text": "Biển 1."
+   },
+   {
+    "key": 2,
+    "text": "Biển 2."
+   },
+   {
+    "key": 3,
+    "text": "Biển 3."
+   }
+  ],
+  "correct": 2,
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 475,
+  "text": "Biển này có ý nghĩa như thế nào?",
+  "options": [
+   {
+    "key": 1,
+    "text": "Chỉ dẫn chướng ngại vật phía trước để cảnh báo phía trước có sự cản trở lưu thông bình thường (nằm bên trong phần xe chạy hay ngay sát phần đường xe chạy) và chỉ dẫn hướng đi qua đó cần đặt biển."
+   },
+   {
+    "key": 2,
+    "text": "Chỉ dẫn hướng rẽ để nhắc người điều khiển phương tiện chuẩn bị đổi hướng đi khi sắp vào đường cong nguy hiểm, có bán kính cong nhỏ."
+   }
+  ],
+  "correct": 2,
+  "has_figure": true,
+  "note": "Chữ trước \"thông\" ở đáp án 1 in sát nhau, có thể là \"lưu\" hoặc \"lựu\"; chép là \"lưu\"."
+ },
+ {
+  "number": 487,
+  "text": "Theo hướng mũi tên, thứ tự các xe đi như thế nào là đúng quy tắc giao thông?",
+  "options": [
+   {
+    "key": 1,
+    "text": "Xe tải, xe khách, xe con, xe mô tô."
+   },
+   {
+    "key": 2,
+    "text": "Xe tải, xe mô tô, xe khách, xe con."
+   },
+   {
+    "key": 3,
+    "text": "Xe khách, xe tải, xe con, xe mô tô."
+   },
+   {
+    "key": 4,
+    "text": "Xe mô tô, xe khách, xe tải, xe con."
+   }
+  ],
+  "correct": 2,
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 493,
+  "text": "Thứ tự các xe đi như thế nào là đúng quy tắc giao thông?",
+  "options": [
+   {
+    "key": 1,
+    "text": "Xe con (A), xe cứu thương đi làm nhiệm vụ cấp cứu, xe con (B)."
+   },
+   {
+    "key": 2,
+    "text": "Xe cứu thương đi làm nhiệm vụ cấp cứu, xe con (B), xe con (A)."
+   },
+   {
+    "key": 3,
+    "text": "Xe con (B), xe con (A), xe cứu thương đi làm nhiệm vụ cấp cứu."
+   }
+  ],
+  "correct": 1,
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 502,
+  "text": "Theo tín hiệu đèn, xe tải đi theo hướng nào là đúng quy tắc giao thông?",
+  "options": [
+   {
+    "key": 1,
+    "text": "Hướng 2, 3, 4."
+   },
+   {
+    "key": 2,
+    "text": "Chỉ hướng 1."
+   },
+   {
+    "key": 3,
+    "text": "Hướng 1 và 2."
+   },
+   {
+    "key": 4,
+    "text": "Hướng 3 và 4."
+   }
+  ],
+  "correct": 2,
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 504,
+  "text": "Theo hướng mũi tên, thứ tự các xe đi như thế nào là đúng quy tắc giao thông?",
+  "options": [
+   {
+    "key": 1,
+    "text": "Xe khách, xe tải, xe mô tô, xe con."
+   },
+   {
+    "key": 2,
+    "text": "Xe con, xe khách, xe tải, xe mô tô."
+   },
+   {
+    "key": 3,
+    "text": "Xe mô tô, xe tải, xe khách, xe con."
+   },
+   {
+    "key": 4,
+    "text": "Xe mô tô, xe tải, xe con, xe khách."
+   }
+  ],
+  "correct": 3,
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 505,
+  "text": "Trong trường hợp này xe nào đỗ vi phạm quy tắc giao thông?",
+  "options": [
+   {
+    "key": 1,
+    "text": "Xe tải."
+   },
+   {
+    "key": 2,
+    "text": "Xe con và mô tô."
+   },
+   {
+    "key": 3,
+    "text": "Cả ba xe."
+   },
+   {
+    "key": 4,
+    "text": "Xe con và xe tải."
+   }
+  ],
+  "correct": 1,
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 509,
+  "text": "Xe nào đỗ vi phạm quy tắc giao thông?",
+  "options": [
+   {
+    "key": 1,
+    "text": "Chỉ xe mô tô."
+   },
+   {
+    "key": 2,
+    "text": "Chỉ xe tải."
+   },
+   {
+    "key": 3,
+    "text": "Cả ba xe."
+   },
+   {
+    "key": 4,
+    "text": "Chỉ xe mô tô và xe tải."
+   }
+  ],
+  "correct": 3,
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 538,
+  "text": "Trong hình dưới đây, xe nào chấp hành đúng quy tắc giao thông?",
+  "options": [
+   {
+    "key": 1,
+    "text": "Chỉ xe khách, xe mô tô."
+   },
+   {
+    "key": 2,
+    "text": "Tất cả các loại xe trên."
+   },
+   {
+    "key": 3,
+    "text": "Không xe nào chấp hành đúng quy tắc giao thông."
+   }
+  ],
+  "correct": 2,
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 549,
+  "text": "Xe nào đi trước là đúng quy tắc giao thông?",
+  "options": [
+   {
+    "key": 1,
+    "text": "Xe của bạn."
+   },
+   {
+    "key": 2,
+    "text": "Xe tải."
+   }
+  ],
+  "correct": 2,
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 554,
+  "text": "Trong hình dưới, những xe nào chấp hành quy tắc giao thông?",
+  "options": [
+   {
+    "key": 1,
+    "text": "Xe tải ( D), xe con (B)."
+   },
+   {
+    "key": 2,
+    "text": "Xe con (A), xe con (C), xe con (E), xe buýt (G)."
+   },
+   {
+    "key": 3,
+    "text": "Xe con (A), xe con (B), xe tải (D)."
+   }
+  ],
+  "correct": 2,
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 586,
+  "text": "Xe nào phải nhường đường trong trường hợp này?",
+  "options": [
+   {
+    "key": 1,
+    "text": "Xe con."
+   },
+   {
+    "key": 2,
+    "text": "Xe của bạn."
+   }
+  ],
+  "correct": 2,
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 587,
+  "text": "Bạn xử lý như thế nào trong trường hợp này?",
+  "options": [
+   {
+    "key": 1,
+    "text": "Tăng tốc độ, đi qua vạch người đi bộ sang đường, để người đi bộ sang đường sau."
+   },
+   {
+    "key": 2,
+    "text": "Giảm tốc độ, đi qua vạch người đi bộ sang đường, để người đi bộ sang đường sau."
+   },
+   {
+    "key": 3,
+    "text": "Giảm tốc độ, để người đi bộ sang đường trước, sau đó cho xe đi qua vạch người đi bộ sang đường."
+   }
+  ],
+  "correct": 3,
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 591,
+  "text": "Xe nào được đi trước trong trường hợp này?",
+  "options": [
+   {
+    "key": 1,
+    "text": "Xe tải."
+   },
+   {
+    "key": 2,
+    "text": "Xe của bạn."
+   }
+  ],
+  "correct": 1,
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 592,
+  "text": "Xe nào dừng đúng theo quy tắc giao thông?",
+  "options": [
+   {
+    "key": 1,
+    "text": "Xe con."
+   },
+   {
+    "key": 2,
+    "text": "Xe mô tô."
+   },
+   {
+    "key": 3,
+    "text": "Cả 2 xe đều đúng."
+   }
+  ],
+  "correct": 1,
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 593,
+  "text": "Các xe đi theo thứ tự nào là đúng quy tắc giao thông đường bộ?",
+  "options": [
+   {
+    "key": 1,
+    "text": "Xe tải, xe đạp, xe của bạn."
+   },
+   {
+    "key": 2,
+    "text": "Xe của bạn, xe đạp, xe tải."
+   },
+   {
+    "key": 3,
+    "text": "Xe của bạn, xe tải, xe đạp."
+   }
+  ],
+  "correct": 3,
+  "has_figure": true,
+  "note": ""
+ },
+ {
+  "number": 598,
+  "text": "Trong tình huống dưới đây, xe con màu đỏ có được phép vượt khi xe con màu xanh đang vượt xe tải hay không?",
+  "options": [
+   {
+    "key": 1,
+    "text": "Được vượt."
+   },
+   {
+    "key": 2,
+    "text": "Không được vượt."
+   }
+  ],
+  "correct": 2,
+  "has_figure": true,
+  "note": ""
+ }
+]
