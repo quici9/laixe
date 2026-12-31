@@ -60,8 +60,15 @@ class Question:
         return d
 
 
+# A stray space inside a word in the source PDF (question 3).
+BROKEN_WORDS = {"đường b ộ": "đường bộ"}
+
+
 def clean(text: str) -> str:
-    return re.sub(r"\s+", " ", unicodedata.normalize("NFC", text)).strip()
+    text = re.sub(r"\s+", " ", unicodedata.normalize("NFC", text)).strip()
+    for broken, whole in BROKEN_WORDS.items():
+        text = text.replace(broken, whole)
+    return text
 
 
 def underlines(page: pymupdf.Page) -> list[pymupdf.Rect]:

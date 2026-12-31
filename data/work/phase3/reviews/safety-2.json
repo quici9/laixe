@@ -1,0 +1,178 @@
+[
+ {
+  "number": 70,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu điểm a, d, đ, e khoản 3 Điều 33, cả ba nhóm đều bị cấm."
+ },
+ {
+  "number": 71,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu điểm a, b, c khoản 3 Điều 33 và ngoại lệ thiết bị trợ thính."
+ },
+ {
+  "number": 72,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu điểm a, b khoản 3 Điều 33."
+ },
+ {
+  "number": 73,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu điểm b khoản 4 (người được chở) và điểm c khoản 3 (người lái) Điều 33."
+ },
+ {
+  "number": 74,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu điểm c khoản 4 Điều 33; xe đạp cũng là phương tiện."
+ },
+ {
+  "number": 75,
+  "verdict": "unverified",
+  "reason": "Việc phạt cả hai người và các ngoại lệ nằm ở nghị định chưa có trong nguồn; bản nháp nêu rõ là theo đáp án chính thức.",
+  "replacement": {
+   "number": 75,
+   "why": "Theo đáp án chính thức, xử phạt cả người điều khiển và người được chở. Cách nhớ: người ngồi sau có nghĩa vụ đội mũ và cài quai, còn người lái chịu trách nhiệm vì chở người không đội mũ đúng cách.",
+   "trap": "Phạt một người không làm người kia được miễn, nên các câu chỉ phạt người lái hoặc chỉ phạt người ngồi sau đều sai.",
+   "basis": "unverified",
+   "issue": "Quy định xử phạt nằm trong nghị định xử phạt vi phạm hành chính về giao thông đường bộ, không có trong bốn nguồn. Điều 33 Luật TTATGT chỉ xác nhận nghĩa vụ đội mũ của cả hai người, không nêu ai bị phạt và không nêu các ngoại lệ trong đề (cấp cứu, trẻ dưới 06 tuổi, áp giải). Cần đối chiếu nghị định hiện hành."
+  }
+ },
+ {
+  "number": 76,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu khoản 2, điểm c khoản 3 Điều 33 và khoản 6 Điều 9; khác biệt về điện thoại đã nêu ở issue."
+ },
+ {
+  "number": 85,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu khoản 1 Điều 16; thao tác vào số R trên xe số tự động là đúng."
+ },
+ {
+  "number": 86,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu khoản 2 Điều 16."
+ },
+ {
+  "number": 87,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu khoản 1 Điều 17."
+ },
+ {
+  "number": 88,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu điểm a, b, c khoản 2 Điều 17, chiều nhường đúng ở cả ba trường hợp."
+ },
+ {
+  "number": 89,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu điểm b khoản 2 Điều 17; lý do và lời khuyên dùng số thấp là đúng."
+ },
+ {
+  "number": 90,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu điểm c khoản 3 Điều 12 và điểm c khoản 6 Điều 14."
+ },
+ {
+  "number": 91,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu khoản 1 Điều 22."
+ },
+ {
+  "number": 92,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu khoản 3 Điều 22; chiều chạy trong vòng xuyến nêu đúng."
+ },
+ {
+  "number": 93,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu khoản 2 Điều 22 và phạm vi áp dụng."
+ },
+ {
+  "number": 97,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu khoản 3 Điều 27 và khoản 3, điểm h khoản 6 Điều 14."
+ },
+ {
+  "number": 98,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu điểm g khoản 6 Điều 14 và khoản 5 Điều 27."
+ },
+ {
+  "number": 102,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu khoản 1 Điều 24, gồm cả chắn đang dịch chuyển."
+ },
+ {
+  "number": 107,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu điểm b, c, đ, g, i khoản 3 Điều 12."
+ },
+ {
+  "number": 117,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu điểm a khoản 1 Điều 25; cách nhập làn trong lời khuyên là đúng."
+ },
+ {
+  "number": 144,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu Điều 7 thông tư tốc độ: 40 km/h."
+ },
+ {
+  "number": 145,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu Bảng 1 Điều 6: 60 km/h; định nghĩa đường đôi ở Điều 3 khớp."
+ },
+ {
+  "number": 146,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu Bảng 1 Điều 6: 50 km/h."
+ },
+ {
+  "number": 147,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu Bảng 1 Điều 6 và Điều 7."
+ },
+ {
+  "number": 148,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu Bảng 1 Điều 6 và Điều 7."
+ },
+ {
+  "number": 149,
+  "verdict": "fix",
+  "reason": "Lời khuyên cũ nói xe con chạy tối đa 90 km/h cứ khi có dải phân cách giữa, thiếu điều kiện ngoài khu đông dân cư và biển báo, dễ hiểu nhầm vì trong khu đông dân cư chỉ là 60 km/h.",
+  "replacement": {
+   "number": 149,
+   "why": "Ngoài khu đông dân cư, nhóm xe nhẹ có mức cao nhất: ô tô chở người đến 28 chỗ (trừ xe buýt) và ô tô tải có trọng tải không quá 3,5 tấn. Trên đường đôi hoặc đường một chiều từ hai làn xe cơ giới trở lên, mức này là 90 km/h.",
+   "trap": "Đổi \"đến 28 chỗ\" thành \"trên 28 chỗ\", hoặc \"không lớn hơn 3,5 tấn\" thành \"trên 3,5 tấn\", là xuống nhóm 80 km/h. Xe buýt và xe mô tô thuộc nhóm 70 km/h.",
+   "realDriving": "Ngoài khu đông dân cư, nếu không có biển ghi mức khác: xe con tối đa 90 km/h trên đường có dải phân cách giữa; sang đường hai chiều thì giảm xuống không quá 80 km/h.",
+   "basis": "law",
+   "citations": [
+    {
+     "docId": "tocdo",
+     "article": "Điều 6",
+     "quote": "Bảng 2 Tốc độ khai thác tối đa (km/h) Loại xe cơ giới đường bộ Đường đôi; đường một chiều có từ hai làn xe cơ giới trở lên Đường hai chiều; đường một chiều có một làn xe cơ giới"
+    },
+    {
+     "docId": "tocdo",
+     "article": "Điều 6",
+     "quote": "Xe ô tô chở người đến 28 chỗ không kể chỗ của người lái xe (trừ xe buýt); ô tô tải có trọng tải không lớn hơn 3,5 tấn 90 80"
+    }
+   ]
+  }
+ },
+ {
+  "number": 150,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu dòng thứ hai Bảng 2 Điều 6: 80 và 70 km/h."
+ },
+ {
+  "number": 151,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu dòng thứ ba Bảng 2 Điều 6 và cách nhớ bốn mức 90, 80, 70, 60 km/h."
+ },
+ {
+  "number": 152,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu dòng cuối Bảng 2 Điều 6: 60 và 50 km/h."
+ }
+]

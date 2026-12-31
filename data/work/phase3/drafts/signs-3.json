@@ -1,0 +1,466 @@
+[
+ {
+  "number": 358,
+  "why": "Đây là biển P.107a \"Cấm xe ô tô khách\": hình tròn viền đỏ, gạch chéo đỏ, bên trong là hình xe khách nhìn từ bên hông. Hình trong biển chỉ loại xe bị cấm.",
+  "trap": "Hình vẽ dễ làm bạn nghĩ đến xe buýt, nhưng quy chuẩn nói rõ biển này không cấm xe buýt.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.7a",
+    "quote": "Để báo đường cấm ô tô chở khách đi qua trừ các xe ưu tiên theo quy định, đặt biển số P.107a \"Cấm xe ô tô khách\". Biển này không cấm xe buýt."
+   }
+  ]
+ },
+ {
+  "number": 359,
+  "why": "Đây là biển P.118 \"Hạn chế chiều ngang xe\". Hai tam giác đen nằm ở hai bên trái, phải, ép vào con số: giới hạn bề ngang. Xe tính cả hàng rộng quá 3,2 m không được đi qua.",
+  "trap": "Dễ nhầm với biển hạn chế chiều cao P.117: ở biển đó hai tam giác nằm phía trên và phía dưới con số.",
+  "realDriving": "Tới chỗ hẹp, giảm tốc, giữ xe giữa lối đi và liếc cả hai gương trước khi đi qua.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.18",
+    "quote": "Biển số P.118 có hiệu lực cấm các xe (cơ giới và thô sơ) kể cả các xe được ưu tiên theo quy định có chiều ngang (kể cả xe và hàng hóa) vượt quá trị số ghi trên biển đi qua."
+   }
+  ]
+ },
+ {
+  "number": 360,
+  "why": "Biển 1 là P.127a \"Tốc độ tối đa cho phép về ban đêm\": nền trong vòng đỏ màu đen, có chữ \"ĐÊM\" và khung giờ 22:00 - 5:00 bên dưới. Tốc độ ghi trên biển chỉ áp dụng trong khung giờ đó.",
+  "trap": "Biển 2 là P.127 \"Tốc độ tối đa cho phép\" thông thường: nền trắng, không ghi \"ĐÊM\" và không có khung giờ.",
+  "realDriving": "Nhìn đồng hồ trước khi chạy theo mức ban đêm; đường tối hoặc mưa thì vẫn đi chậm hơn.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.27a",
+    "quote": "Khi cần quy định tốc độ tối đa về ban đêm cho các phương tiện, đặt biển số P.127a \"Tốc độ tối đa cho phép về ban đêm\"."
+   }
+  ]
+ },
+ {
+  "number": 361,
+  "why": "Biển 1 là R.420 \"Bắt đầu khu đông dân cư\": nền xanh, hình các ngôi nhà màu trắng, không có gạch chéo. Từ biển này phải theo quy định đi trong khu đông dân cư.",
+  "trap": "Biển 2 có thêm gạch chéo đỏ nên nghĩa ngược lại: R.421 \"Hết khu đông dân cư\".",
+  "realDriving": "Thấy biển thì nhả ga sớm để xe giảm tốc dần, rồi để ý người đi bộ và xe máy từ ngõ ra.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "D.17",
+    "quote": "Biển có tác dụng báo cho người tham gia giao thông biết phạm vi phải tuân theo những quy định đi đường được áp dụng ở khu đông dân cư."
+   }
+  ]
+ },
+ {
+  "number": 362,
+  "why": "Biển 2 là P.127 \"Tốc độ tối đa cho phép\": hình tròn viền đỏ, nền trắng, số đen. Viền đỏ là biển cấm, tức cấm chạy nhanh hơn số ghi trên biển.",
+  "trap": "Biển 1 nền xanh, số trắng là R.306 \"Tốc độ tối thiểu cho phép\": yêu cầu không chạy chậm hơn số ghi trên biển.",
+  "realDriving": "Nhả ga sớm để xe về đúng tốc độ trước khi tới biển, tránh phanh gấp.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.27",
+    "quote": "Biển có hiệu lực cấm các loại xe cơ giới chạy với tốc độ tối đa vượt quá trị số ghi trên biển trừ các xe được ưu tiên theo quy định."
+   }
+  ]
+ },
+ {
+  "number": 363,
+  "why": "Biển 2 có hình đường cao tốc với cầu vượt màu trắng trên nền xanh lá cây, bị gạch chéo đỏ. Gạch chéo nghĩa là hết: đây là biển IE.453c \"Hết đường cao tốc\".",
+  "trap": "Biển 3 cũng có gạch chéo đỏ nhưng nền xanh lam, hình ô tô: hết đoạn đường dành cho xe ô tô. Biển 1 là hết đoạn đường ưu tiên.",
+  "realDriving": "Ra khỏi cao tốc, nhìn đồng hồ tốc độ để giảm thật sự, vì mắt đã quen chạy nhanh.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "Điều 47",
+    "quote": "Để chỉ dẫn hết đường cao tốc, đặt biển số IE.453c \"Hết đường cao tốc\""
+   }
+  ]
+ },
+ {
+  "number": 364,
+  "why": "Đây là biển P.127 \"Tốc độ tối đa cho phép\": viền đỏ, nền trắng, số đen. Số 50 là mức cao nhất xe cơ giới được chạy, tính bằng km/h.",
+  "trap": "Tốc độ tối thiểu là biển khác: hình tròn nền xanh, số trắng (R.306).",
+  "realDriving": "Coi 50 là mức trần, không phải mức phải đạt; đường đông hoặc mưa thì chạy chậm hơn.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.27",
+    "quote": "Để báo tốc độ tối đa cho phép các xe cơ giới chạy, đặt biển số P.127 \"Tốc độ tối đa cho phép\""
+   }
+  ]
+ },
+ {
+  "number": 365,
+  "why": "Biển 2 là biển IE.452 \"Bắt đầu đường cao tốc\" loại phân làn. Nhận ra nhờ nền xanh lá cây, có số tốc độ tối đa (viền đỏ), tốc độ tối thiểu (nền xanh) và các mũi tên chỉ xuống làn đường.",
+  "trap": "Biển 1 hình tam giác vàng là W.238 \"Đường cao tốc phía trước\": chỉ báo trước có cao tốc, không cho biết tốc độ từng làn.",
+  "realDriving": "Khi vào cao tốc, chọn làn hợp với tốc độ mình giữ được, rồi tăng tốc dần cho hòa vào dòng xe.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "Điều 47",
+    "quote": "Trong trường hợp phân làn đường có tốc độ khác nhau thì hàng dưới của biển có đặt các tốc độ tương ứng"
+   }
+  ],
+  "issue": "Điều 47 mô tả hàng dưới của biển có tốc độ theo từng làn, nhưng hình trong đề chỉ có hai số 120 và 60 ở hàng trên, hàng dưới chỉ có mũi tên. Đáp án không đổi."
+ },
+ {
+  "number": 366,
+  "why": "Đây là biển R.306 \"Tốc độ tối thiểu cho phép\": hình tròn nền xanh, số trắng. Khi giao thông thuận lợi và an toàn, xe cơ giới không được chạy chậm hơn số ghi trên biển.",
+  "trap": "Tốc độ tối đa cũng là biển tròn có số, nhưng viền đỏ, nền trắng, số đen (P.127).",
+  "realDriving": "Nếu xe có trục trặc không giữ được tốc độ này, hãy chọn đường khác trước khi đi vào.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "D.6",
+    "quote": "Để báo tốc độ tối thiểu cho phép các xe cơ giới chạy, đặt biển số R.306 \"Tốc độ tối thiểu cho phép\"."
+   }
+  ]
+ },
+ {
+  "number": 367,
+  "why": "Biển 1 là W.224 \"Đường người đi bộ cắt ngang\": tam giác vàng viền đỏ, hình người đi trên vạch sang đường. Gặp biển này xe phải giảm tốc độ và nhường người đi bộ.",
+  "trap": "Biển 3 nền xanh là đường dành cho người đi bộ, xe cơ giới không được đi vào, chứ không phải chỗ để đi chậm và nhường. Biển 2 cấm người đi bộ.",
+  "realDriving": "Nhả ga, đặt chân sẵn lên phanh và nhìn cả hai bên lề; có người bước xuống đường thì dừng hẳn.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "C.24",
+    "quote": "Gặp biển này các xe phải giảm tốc độ, nhường ưu tiên cho người đi bộ và chỉ được chạy xe khi không gây nguy hiểm cho người đi bộ."
+   }
+  ]
+ },
+ {
+  "number": 368,
+  "why": "Biển 3 là R.305 \"Đường dành cho người đi bộ\": hình tròn nền xanh, người đi bộ màu trắng. Nền xanh là biển hiệu lệnh, dành riêng đường này cho người đi bộ.",
+  "trap": "Biển 1 cũng có hình người đi bộ nhưng là biển tam giác báo trước chỗ người đi bộ cắt ngang: xe vẫn được đi, chỉ phải giảm tốc và nhường.",
+  "realDriving": "Thấy biển này ở đầu phố thì tìm lối khác và chỗ đỗ bên ngoài, đừng rẽ vào rồi mới lùi ra.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "D.5",
+    "quote": "Các loại xe cơ giới và thô sơ (trừ xe đạp và xe lăn dành cho người khuyết tật), kể cả các xe được ưu tiên theo quy định không được phép đi vào trên đường đã đặt biển này"
+   }
+  ],
+  "issue": "Câu hỏi nói \"các loại xe không được đi vào\", còn D.5 trừ xe đạp và xe lăn dành cho người khuyết tật, và cho phép đi cắt ngang. Đáp án không đổi."
+ },
+ {
+  "number": 369,
+  "why": "Biển 1 là R.304 \"Đường dành cho xe thô sơ\": hình tròn nền xanh, có xe đạp và xe súc vật kéo màu trắng. Nền xanh nghĩa là đường dành cho các xe đó.",
+  "trap": "Biển 2 viền đỏ, gạch chéo là cấm xe đạp. Biển 3 tam giác vàng chỉ báo trước chỗ người đi xe đạp cắt ngang.",
+  "realDriving": "Đừng lái ô tô vào đường có biển này, kể cả để tránh đoạn đang ùn tắc.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "D.4",
+    "quote": "Để báo đường dành cho xe thô sơ (kể cả xe của người khuyết tật) và người đi bộ, đặt biển số R.304 \"Đường dành cho xe thô sơ\"."
+   }
+  ]
+ },
+ {
+  "number": 370,
+  "why": "Cả ba đều báo trước một chỗ giao nhau: Biển 1 là W.210, giao với đường sắt có rào chắn; Biển 2 là W.208, giao với đường ưu tiên; Biển 3 là W.209, giao nhau có tín hiệu đèn. Cả ba thuộc nhóm biển nguy hiểm và cảnh báo.",
+  "trap": "Dễ bỏ sót Biển 2 vì nó quay đỉnh xuống và không có hình vẽ, nhưng đó vẫn là biển báo trước nơi giao nhau.",
+  "realDriving": "Gặp một trong ba biển này, nhả ga và để chân sẵn trên phanh trước khi tới chỗ giao.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "Điều 28",
+    "quote": "- Biển số W.208: Giao nhau với đường ưu tiên (đường chính);\n- Biển số W.209: Giao nhau có tín hiệu đèn;\n- Biển số W.210: Giao nhau với đường sắt có rào chắn;"
+   }
+  ]
+ },
+ {
+  "number": 371,
+  "why": "Biển 1 là W.210 \"Giao nhau với đường sắt có rào chắn\". Hình vẽ trong tam giác vàng giống một đoạn hàng rào: thấy hàng rào thì nhớ là có rào chắn.",
+  "trap": "Hình hàng rào dễ bị tưởng là đường ray nên không chắc có rào chắn. Biển đường sắt không có rào chắn (W.211) vẽ đầu tàu hỏa.",
+  "realDriving": "Chuông kêu hoặc rào bắt đầu hạ thì dừng lại; đừng cố lách qua khi rào còn đang chuyển động.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "C.10",
+    "quote": "Để báo trước sắp đến chỗ giao nhau giữa đường bộ và đường sắt có rào chắn (cần chắn hoặc giàn chắn), đặt biển số W.210"
+   }
+  ]
+ },
+ {
+  "number": 372,
+  "why": "Biển 3 là W.209 \"Giao nhau có tín hiệu đèn\": tam giác vàng viền đỏ, bên trong vẽ cột đèn ba màu đỏ, vàng, xanh.",
+  "realDriving": "Biển này thường đặt nơi khó thấy đèn từ xa: giảm tốc sớm để kịp dừng nếu đèn đang đỏ.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "C.9",
+    "quote": "Để báo trước nơi giao nhau có điều khiển giao thông bằng tín hiệu đèn trong trường hợp người tham gia giao thông khó quan sát thấy đèn để kịp thời xử lý, đặt biển số W.209 \"Giao nhau có tín hiệu đèn\"."
+   }
+  ]
+ },
+ {
+  "number": 373,
+  "why": "Biển 1 là W.210, giao nhau với đường sắt có rào chắn. Biển 3 hình chữ X viền đỏ là W.242a, đặt ngay gần đường ray để chỉ chỗ đường sắt giao vuông góc với đường bộ. Cả hai đều nói về đường sắt.",
+  "trap": "Biển 2 có hai mũi tên ngược chiều nằm ngang là W.234 \"Giao nhau với đường hai chiều\", không liên quan đến đường sắt.",
+  "realDriving": "Chỉ đi qua đường ray khi phía bên kia còn đủ chỗ cho cả xe, để không bị kẹt trên ray.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "C.10",
+    "quote": "Để báo trước sắp đến chỗ giao nhau giữa đường bộ và đường sắt có rào chắn (cần chắn hoặc giàn chắn), đặt biển số W.210"
+   },
+   {
+    "docId": "qcvn41",
+    "article": "C.42",
+    "quote": "Để bổ sung cho biển số W.211 \"Giao nhau với đường sắt không có rào chắn\", đặt biển số W.242(a,b) để chỉ chỗ đường sắt giao vuông góc đường bộ."
+   }
+  ]
+ },
+ {
+  "number": 374,
+  "why": "Biển 2 vẽ đầu tàu hỏa là W.211 \"Giao nhau với đường sắt không có rào chắn\". Biển 3 hình chữ X là W.242a, dùng để bổ sung cho W.211 tại chỗ đường sắt giao vuông góc. Vì vậy cả hai báo nơi không có rào chắn.",
+  "trap": "Biển 1 vẽ hình hàng rào là W.210: đường sắt có rào chắn, nên mọi lựa chọn có Biển 1 đều sai.",
+  "realDriving": "Dừng trước đường ray, hạ kính, tắt nhạc, nhìn và nghe cả hai phía rồi mới đi.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "C.11",
+    "quote": "Để báo trước sắp đến chỗ giao nhau giữa đường bộ và đường sắt không có rào chắn, không có người điều khiển giao thông, đặt biển số W.211"
+   },
+   {
+    "docId": "qcvn41",
+    "article": "C.42",
+    "quote": "Để bổ sung cho biển số W.211 \"Giao nhau với đường sắt không có rào chắn\", đặt biển số W.242(a,b) để chỉ chỗ đường sắt giao vuông góc đường bộ."
+   }
+  ]
+ },
+ {
+  "number": 375,
+  "why": "Biển 1 vẽ đầu tàu hỏa là W.211 \"Giao nhau với đường sắt không có rào chắn\", báo trước chỗ đường bộ giao với đường sắt.",
+  "trap": "Biển 3 vẽ xe điện lấy điện từ dây phía trên, không phải tàu hỏa. Biển 2 là giao nhau với đường ưu tiên.",
+  "realDriving": "Dừng trước đường ray, nhìn và nghe cả hai phía; chắc chắn không có tàu mới cho xe đi.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "C.11",
+    "quote": "Để báo trước sắp đến chỗ giao nhau giữa đường bộ và đường sắt không có rào chắn, không có người điều khiển giao thông, đặt biển số W.211"
+   }
+  ],
+  "issue": "Biển 3 (tam giác vẽ xe điện) không tìm thấy trong danh mục biển W của qcvn41 đang dùng. Phần giải thích Biển 3 chỉ dựa vào hình vẽ."
+ },
+ {
+  "number": 376,
+  "why": "Biển 2 là W.218 \"Cửa chui\": khối đen kín phần giữa tam giác, khoét một lối đi hình vòm như cổng thành. Biển báo trước có cổng hoặc cầu vòm chắn ngang phía trên đường.",
+  "trap": "Biển 3 cũng có hình vòm nhưng vẽ mặt đường chạy sâu vào trong: W.240 \"Đường hầm\". Biển 1 vẽ cầu cong lên: W.237 \"Cầu vồng\".",
+  "realDriving": "Nếu chở đồ trên nóc, nhớ tổng chiều cao của xe và tìm biển ghi chiều cao trước khi chui qua.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "C.18",
+    "quote": "Để báo trước sắp đến đường có cổng chắn ngang, kiểu cổng như cổng thành, cầu vượt đường bộ dạng cầu vòm, v.v... mà có ảnh hưởng đến giao thông, đặt biển số W.218 \"Cửa chui\"."
+   }
+  ]
+ },
+ {
+  "number": 377,
+  "why": "Đây là biển W.242 \"Nơi đường sắt giao vuông góc với đường bộ\", hình chữ X viền đỏ. Biển bổ sung cho W.211 nên dùng ở nơi không có rào chắn. Biển 1 cho nơi có một cặp ray; Biển 2 có thêm nét dưới, cho nơi có từ hai cặp ray trở lên.",
+  "trap": "Giao không vuông góc dùng biển khác (W.243): bảng chữ nhật trắng có vạch đỏ chéo. Câu chỉ nói \"đường sắt giao nhau với đường bộ\" thì đúng nhưng thiếu ý vuông góc và không rào chắn.",
+  "realDriving": "Nơi có nhiều cặp ray, một tàu vừa qua vẫn có thể có tàu thứ hai: nhìn lại cả hai phía rồi mới đi.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "C.42",
+    "quote": "Để bổ sung cho biển số W.211 \"Giao nhau với đường sắt không có rào chắn\", đặt biển số W.242(a,b) để chỉ chỗ đường sắt giao vuông góc đường bộ."
+   }
+  ]
+ },
+ {
+  "number": 378,
+  "why": "Biển 1 và Biển 2 đều hình chữ X viền đỏ, là W.242a và W.242b \"Nơi đường sắt giao vuông góc với đường bộ\". Hai biển chỉ khác số ray: Biển 1 cho một cặp, Biển 2 cho từ hai cặp trở lên.",
+  "trap": "Chọn riêng một biển chữ X là thiếu. Biển 3 bảng trắng có vạch đỏ chéo là W.243a, dùng cho chỗ giao không vuông góc.",
+  "realDriving": "Thấy biển chữ X là đường ray đã rất gần: dừng lại quan sát ngay, đừng chờ tới sát ray.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "C.42",
+    "quote": "đặt biển số W.242(a,b) để chỉ chỗ đường sắt giao vuông góc đường bộ."
+   }
+  ]
+ },
+ {
+  "number": 379,
+  "why": "Đây là ba biển W.243 \"Nơi đường sắt giao không vuông góc với đường bộ\": bảng trắng có vạch đỏ chéo. Số vạch cho biết còn cách ray bao xa: một vạch 50 m, hai vạch 100 m, ba vạch 150 m.",
+  "trap": "Nơi giao vuông góc dùng biển hình chữ X (W.242), không phải bảng có vạch chéo.",
+  "realDriving": "Giảm tốc dần theo số vạch ba, hai, một. Đường ray chéo nên phải ngoái nhìn kỹ cả phía sau vai.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "C.43",
+    "quote": "Để báo trước sắp đến vị trí giao cắt đường bộ với đường sắt cùng mức, không vuông góc và không có người gác, không có rào chắn, đặt biển số W.243"
+   }
+  ]
+ },
+ {
+  "number": 380,
+  "why": "Biển 3 là I.402 \"Hết đoạn đường ưu tiên\": hình thoi trắng, ô vàng ở giữa, bị một vạch đen gạch chéo. Vạch chéo nghĩa là quyền ưu tiên chấm dứt từ đây.",
+  "trap": "Biển 2 báo sắp giao với đường ưu tiên và mình phải nhường, không phải báo hết đoạn đường ưu tiên.",
+  "realDriving": "Qua biển này, đừng chờ xe khác nhường nữa: tới mỗi ngã tư hãy giảm tốc và quan sát lại.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "E.2",
+    "quote": "Đến hết đoạn đường quy định là ưu tiên, đặt biển số I.402 \"Hết đoạn đường ưu tiên\"."
+   }
+  ]
+ },
+ {
+  "number": 381,
+  "why": "Biển 1 (W.207) đặt trên đường ưu tiên, báo sắp giao với đường nhánh: nét đứng đậm là đường của mình, nét ngang mảnh là đường nhánh. Biển 3 (I.401) hình thoi vàng là \"Bắt đầu đường ưu tiên\". Cả hai cho xe trên đường này đi trước.",
+  "trap": "Biển 2 (W.208, tam giác quay đỉnh xuống) nghĩa ngược lại: đường kia được ưu tiên, mình phải nhường.",
+  "realDriving": "Dù được ưu tiên, vẫn nhả ga khi tới ngã tư, phòng xe từ đường nhánh lao ra.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "C.7",
+    "quote": "Các xe đi trên đường có đặt biển này được quyền ưu tiên qua nơi giao nhau, chỉ phải nhường đường cho các loại xe được quyền ưu tiên theo quy định."
+   },
+   {
+    "docId": "qcvn41",
+    "article": "E.1",
+    "quote": "Trên đoạn đường này, phương tiện được quyền ưu tiên đi qua nơi giao nhau không có điều khiển giao thông."
+   }
+  ]
+ },
+ {
+  "number": 382,
+  "why": "Biển 1 là W.207 \"Giao nhau với đường không ưu tiên\". Trong tam giác, nét đứng đậm có mũi nhọn là đường mình đang đi (ưu tiên), nét ngang mảnh là đường nhánh.",
+  "trap": "Biển 3 (I.401) cũng cho mình quyền ưu tiên, nhưng tên là \"Bắt đầu đường ưu tiên\", không báo chỗ giao với đường nhánh. Biển 2 là giao với đường ưu tiên.",
+  "realDriving": "Nhìn sớm hai đầu đường nhánh; thấy xe chưa chịu dừng thì giảm tốc, đừng cố giành quyền đi trước.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "C.7",
+    "quote": "Trên đường ưu tiên, để báo trước sắp đến nơi giao nhau với đường không ưu tiên, đặt biển số W.207"
+   }
+  ]
+ },
+ {
+  "number": 383,
+  "why": "Biển 2 là W.208 \"Giao nhau với đường ưu tiên\": tam giác quay đỉnh xuống, bên trong để trống. Mình đang ở đường không ưu tiên và phải nhường xe trên đường sắp cắt qua.",
+  "trap": "Biển 3 (I.401, hình thoi vàng) có chữ \"ưu tiên\" trong tên nhưng nói chính đường mình đang đi được ưu tiên.",
+  "realDriving": "Giảm tốc như thể sẽ phải dừng; chỉ đi tiếp khi đường ưu tiên trống ở cả hai phía.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "C.8",
+    "quote": "Trên đường không ưu tiên, để báo trước sắp đến nơi giao nhau với đường ưu tiên, đặt biển số W.208 \"Giao nhau với đường ưu tiên\"."
+   }
+  ]
+ },
+ {
+  "number": 384,
+  "why": "Biển 1 và Biển 2 đều là W.203 \"Đường bị thu hẹp\": hai vạch đen là hai mép đường. Biển 1 cả hai mép cùng thắt vào, Biển 2 chỉ mép trái thắt vào.",
+  "trap": "Biển 3 chỉ có một nét cong có mũi tên: đó là W.201b \"Chỗ ngoặt nguy hiểm\" vòng bên phải, đường không hẹp lại.",
+  "realDriving": "Giảm tốc trước chỗ thắt và nhập làn sớm, đừng cố vượt xe khác khi đường đang hẹp dần.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "C.3",
+    "quote": "Để báo trước sắp đến một đoạn đường bị thu hẹp đột ngột, đặt biển số W.203 (a,b,c)"
+   }
+  ]
+ },
+ {
+  "number": 385,
+  "why": "Biển 2 và Biển 3 là W.203 \"Đường bị thu hẹp\": một vạch thẳng, một vạch thắt vào là phía bị hẹp (Biển 2 bên trái, Biển 3 bên phải). Tại đó phải chú ý xe ngược chiều, và xe ở phía bị hẹp phải nhường.",
+  "trap": "Biển 1 có mũi tên hai bên một vật cản: W.246a \"Chú ý chướng ngại vật\", nhắc vòng tránh vật cản chứ không báo đường bị hẹp.",
+  "realDriving": "Nếu phía mình bị hẹp, dừng trước chỗ thắt cho xe ngược chiều qua hết rồi mới đi.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "C.3",
+    "quote": "Ở tất cả những vị trí đường bị hẹp, người tham gia giao thông phải chú ý quan sát giao thông ngược chiều. Xe đi ở chiều đường bị thu hẹp phải nhường đường cho xe đi ngược chiều."
+   }
+  ]
+ },
+ {
+  "number": 386,
+  "why": "Biển 3 là W.208 \"Giao nhau với đường ưu tiên\": tam giác quay đỉnh xuống, bên trong để trống. Người gặp biển phải nhường xe trên đường ưu tiên.",
+  "trap": "Biển 2 (W.207) có nét đứng đậm, nét ngang mảnh: mình đang ở đường ưu tiên và sắp gặp đường nhánh, nghĩa ngược lại.",
+  "realDriving": "Rà phanh sớm, dừng hẳn nếu tầm nhìn sang hai bên bị nhà hoặc cây che.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "C.8",
+    "quote": "Trên đường không ưu tiên, để báo trước sắp đến nơi giao nhau với đường ưu tiên, đặt biển số W.208 \"Giao nhau với đường ưu tiên\"."
+   }
+  ]
+ },
+ {
+  "number": 387,
+  "why": "Biển 1 là W.205 \"Đường giao nhau\": hai nét của dấu cộng đậm bằng nhau, nghĩa là hai đường cùng cấp, không đường nào ưu tiên.",
+  "trap": "Biển 2 trông gần giống nhưng nét đứng đậm hơn nét ngang: đó là đường ưu tiên giao với đường nhánh (W.207).",
+  "realDriving": "Giảm tốc, nhìn cả hai phía, nhất là bên phải, trước khi cho xe vào ngã tư.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "C.5",
+    "quote": "Để báo trước sắp đến nơi giao nhau cùng mức của các tuyến đường cùng cấp (không có đường nào ưu tiên) trên cùng một mặt bằng, đặt biển số W.205(a,b,c,d,e) \"Đường giao nhau\"."
+   }
+  ]
+ },
+ {
+  "number": 388,
+  "why": "Biển 2 là W.207 \"Giao nhau với đường không ưu tiên\": nét đứng đậm có mũi nhọn là đường ưu tiên mình đang đi, nét ngang mảnh là đường nhánh cắt qua.",
+  "trap": "Biển 1 có hai nét đậm bằng nhau nên là hai đường cùng cấp (W.205). Biển 3 báo giao với đường ưu tiên, mình phải nhường.",
+  "realDriving": "Giữ tốc độ vừa phải và để ý hai đầu đường nhánh, nhất là xe máy ra đường mà không nhìn.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "C.7",
+    "quote": "Trên đường ưu tiên, để báo trước sắp đến nơi giao nhau với đường không ưu tiên, đặt biển số W.207"
+   }
+  ]
+ },
+ {
+  "number": 389,
+  "why": "Biển 1 là W.204 \"Đường hai chiều\": tam giác vàng viền đỏ, hai mũi tên đen ngược chiều nhau. Biển báo trước sắp vào đoạn có xe đi và về chung một phần đường.",
+  "trap": "Biển 2 và Biển 3 cũng có hai mũi tên nhưng dùng cho đường hẹp: Biển 2 (P.132) là mình phải nhường, Biển 3 (I.406) là mình được đi trước.",
+  "realDriving": "Đi sát về bên phải và thôi vượt, vì từ đây có xe chạy ngược chiều ngay cạnh mình.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "C.4",
+    "quote": "Các đoạn đầu và cuối đường có dải phân cách giữa chuyển tiếp sang đường đi chung hai chiều hoặc khi hết đoạn đường một chiều, đặt biển số W.204."
+   }
+  ]
+ }
+]

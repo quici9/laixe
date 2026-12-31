@@ -1,0 +1,224 @@
+[
+ {
+  "number": 43,
+  "verdict": "ok",
+  "reason": "Khớp khoản 1 Điều 13; phần bẫy và lời khuyên đúng."
+ },
+ {
+  "number": 44,
+  "verdict": "ok",
+  "reason": "Khớp khoản 3 Điều 13: xe thô sơ ở làn phải trong cùng, xe cơ giới ở làn bên trái."
+ },
+ {
+  "number": 45,
+  "verdict": "ok",
+  "reason": "Khớp khoản 4 Điều 14 về nhường đường cho xe xin vượt."
+ },
+ {
+  "number": 46,
+  "verdict": "ok",
+  "reason": "Khớp định nghĩa ở khoản 1 Điều 14, kể cả phần đường nhiều làn áp dụng Điều 13."
+ },
+ {
+  "number": 49,
+  "verdict": "ok",
+  "reason": "Khớp khoản 2 Điều 21; giờ được dùng còi suy đúng từ giờ cấm."
+ },
+ {
+  "number": 50,
+  "verdict": "ok",
+  "reason": "Khớp điểm a, b khoản 1 và khoản 2 Điều 21."
+ },
+ {
+  "number": 51,
+  "verdict": "ok",
+  "reason": "Khớp điểm b khoản 2 Điều 20; đèn báo pha màu xanh dương là đúng."
+ },
+ {
+  "number": 54,
+  "verdict": "ok",
+  "reason": "Khớp khoản 4 Điều 15, kể cả ngoại lệ hiệu lệnh và biển tạm thời."
+ },
+ {
+  "number": 56,
+  "verdict": "ok",
+  "reason": "Đủ các bước ở khoản 2 Điều 15."
+ },
+ {
+  "number": 57,
+  "verdict": "ok",
+  "reason": "Khớp khoản 2 Điều 13: có tín hiệu báo trước khi chuyển làn."
+ },
+ {
+  "number": 59,
+  "verdict": "ok",
+  "reason": "Khớp điểm m và điểm o khoản 4 Điều 18."
+ },
+ {
+  "number": 60,
+  "verdict": "ok",
+  "reason": "Khớp khoản 6 Điều 18, mức 0,25 mét đúng."
+ },
+ {
+  "number": 61,
+  "verdict": "ok",
+  "reason": "Khớp điểm e khoản 4 Điều 18; phân biệt đúng 20 mét và 40 mét."
+ },
+ {
+  "number": 62,
+  "verdict": "ok",
+  "reason": "Khớp điểm a, b, đ khoản 4; nơi lề đường rộng được dừng, đỗ theo khoản 5 Điều 18."
+ },
+ {
+  "number": 78,
+  "verdict": "ok",
+  "reason": "Khớp khoản 2 Điều 13; phần bẫy đúng."
+ },
+ {
+  "number": 79,
+  "verdict": "ok",
+  "reason": "Khớp khoản 3 Điều 13; lời khuyên an toàn."
+ },
+ {
+  "number": 80,
+  "verdict": "ok",
+  "reason": "Khớp khoản 5 Điều 14: giờ này chỉ báo xin vượt bằng đèn."
+ },
+ {
+  "number": 81,
+  "verdict": "ok",
+  "reason": "Khớp khoản 4 Điều 14; lời khuyên an toàn."
+ },
+ {
+  "number": 82,
+  "verdict": "ok",
+  "reason": "Khớp đoạn hai khoản 4 Điều 14: tín hiệu rẽ trái là chưa được vượt."
+ },
+ {
+  "number": 83,
+  "verdict": "ok",
+  "reason": "Khớp khoản 3 Điều 15 về nhường đường khi chuyển hướng."
+ },
+ {
+  "number": 84,
+  "verdict": "ok",
+  "reason": "Khớp khoản 2 Điều 15, kể cả giữ tín hiệu liên tục."
+ },
+ {
+  "number": 99,
+  "verdict": "ok",
+  "reason": "Khớp khoản 2 Điều 24; mốc dừng là vạch dừng xe."
+ },
+ {
+  "number": 100,
+  "verdict": "ok",
+  "reason": "Khớp khoản 1 Điều 24; lời khuyên an toàn."
+ },
+ {
+  "number": 101,
+  "verdict": "ok",
+  "reason": "Khớp khoản 3 Điều 24; đưa người ra xa ray rồi báo hiệu về phía tàu tới là an toàn."
+ },
+ {
+  "number": 103,
+  "verdict": "ok",
+  "reason": "Khớp khoản 1, 2 Điều 26; cấm quay đầu, lùi trong hầm đúng theo Điều 15 và 16."
+ },
+ {
+  "number": 108,
+  "verdict": "ok",
+  "reason": "Khớp khoản 3 và điểm a khoản 6 Điều 14."
+ },
+ {
+  "number": 109,
+  "verdict": "ok",
+  "reason": "Khớp khoản 2 Điều 14 về các trường hợp được vượt bên phải."
+ },
+ {
+  "number": 110,
+  "verdict": "ok",
+  "reason": "Khớp khoản 4 Điều 14, áp dụng cho mọi người điều khiển phương tiện."
+ },
+ {
+  "number": 111,
+  "verdict": "ok",
+  "reason": "Khớp khoản 3 Điều 25 về đối tượng không được đi trên cao tốc."
+ },
+ {
+  "number": 113,
+  "verdict": "ok",
+  "reason": "Khớp khoản 2 Điều 25 và khoản 2 Điều 16; cấm quay đầu đúng theo khoản 4 Điều 15."
+ },
+ {
+  "number": 114,
+  "verdict": "ok",
+  "reason": "Khớp khoản 2 Điều 25, mức 150 mét đúng; lời khuyên ra ngoài hộ lan an toàn."
+ },
+ {
+  "number": 115,
+  "verdict": "ok",
+  "reason": "Khớp khoản 2 Điều 16 và điểm c khoản 1 Điều 25; cấm quay đầu đúng theo Điều 15."
+ },
+ {
+  "number": 116,
+  "verdict": "ok",
+  "reason": "Khớp điểm c khoản 1 Điều 25; ùn tắc không phải ngoại lệ."
+ },
+ {
+  "number": 193,
+  "verdict": "fix",
+  "reason": "Lời khuyên bấm còi nhắc xe trước khi đèn xanh trái khoản 1 Điều 21: còi chỉ dùng khi có thể mất an toàn hoặc báo chuẩn bị vượt; đã thay.",
+  "replacement": {
+   "number": 193,
+   "why": "Còi là tín hiệu cảnh báo, không phải cách đòi đường. Người có văn hóa chỉ bấm khi thật cần, bấm ngắn, không bấm liên tục và dùng còi có âm lượng đúng quy định.",
+   "trap": "Không bao giờ dùng còi nghe có vẻ lịch sự, nhưng khi có nguy cơ va chạm mà không cảnh báo thì lại gây nguy hiểm.",
+   "realDriving": "Đèn vừa xanh mà xe trước chưa đi, hãy kiên nhẫn chờ. Để dành tiếng còi ngắn cho lúc có nguy cơ va chạm, ví dụ xe trước đang lùi về phía bạn.",
+   "basis": "law",
+   "citations": [
+    {
+     "docId": "ttatgt",
+     "article": "Điều 21",
+     "quote": "Không sử dụng còi liên tục; không sử dụng còi có âm lượng không đúng quy định;"
+    }
+   ]
+  }
+ },
+ {
+  "number": 210,
+  "verdict": "ok",
+  "reason": "Kỹ thuật quay đầu ở nơi nguy hiểm và lý do hướng đầu xe về phía nguy hiểm đúng với cách dạy hiện hành."
+ },
+ {
+  "number": 216,
+  "verdict": "ok",
+  "reason": "Khớp khoản 2 Điều 15; kỹ thuật quan sát bên phải đúng."
+ },
+ {
+  "number": 217,
+  "verdict": "ok",
+  "reason": "Khớp khoản 2 Điều 15; giữ bánh trước thẳng khi chờ rẽ trái là an toàn."
+ },
+ {
+  "number": 219,
+  "verdict": "fix",
+  "reason": "Người học chỉ được nhắc quan sát, dễ hiểu là không cần dừng ở đường ngang không có gác, chắn, chuông, đèn, trong khi khoản 2 Điều 24 buộc dừng trước vạch; đã bổ sung vào phần bẫy.",
+  "replacement": {
+   "number": 219,
+   "why": "Có chuông hoặc chắn đã hạ thì dừng đúng khoảng cách, giữ xe bằng phanh tay nếu dốc hoặc chờ lâu. Khi đủ an toàn để qua thì về số thấp, ga nhẹ và không đổi số, để máy không chết giữa đường ray. Cả hai nhóm thao tác đều đúng.",
+   "trap": "Thanh chắn chưa hạ không có nghĩa là an toàn, vẫn phải quan sát hai phía. Câu này không nhắc: ở đường ngang không có người gác, chắn, chuông, đèn thì phải dừng trước vạch, quan sát rồi mới qua.",
+   "realDriving": "Xe số tự động cứ để D, đạp ga nhẹ và đều, qua một mạch. Chỉ bắt đầu qua khi bên kia ray còn đủ chỗ cho cả xe.",
+   "basis": "technical",
+   "issue": "Phần “không có chuông báo hoặc thanh chắn không hạ xuống” không nhắc bước dừng lại; khoản 2 Điều 24 buộc dừng trước vạch dừng xe ở đường ngang không có người gác, chắn, chuông, đèn tín hiệu. Phần về số thấp, không đổi số là kỹ thuật cho xe số sàn."
+  }
+ },
+ {
+  "number": 225,
+  "verdict": "ok",
+  "reason": "Khớp điểm c khoản 2 Điều 20; nhìn chếch sang phải là kỹ thuật chuẩn."
+ },
+ {
+  "number": 235,
+  "verdict": "ok",
+  "reason": "Khớp khoản 2 Điều 24; lời khuyên kiểm tra tàu thứ hai an toàn."
+ }
+]

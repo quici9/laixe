@@ -1,0 +1,262 @@
+[
+ {
+  "number": 236,
+  "verdict": "ok",
+  "reason": "Thao tác khớp Điều 24 khoản 2: dừng trước vạch, quan sát hai phía, không có tàu mới qua."
+ },
+ {
+  "number": 248,
+  "verdict": "ok",
+  "reason": "Khớp Điều 25 khoản 1 điểm a về nhường đường và làn tăng tốc; lời khuyên an toàn."
+ },
+ {
+  "number": 249,
+  "verdict": "ok",
+  "reason": "Khớp Điều 25 khoản 1 điểm b và lệnh cấm lùi trên cao tốc ở Điều 16."
+ },
+ {
+  "number": 250,
+  "verdict": "ok",
+  "reason": "Khớp Điều 25 khoản 2, kể cả yêu cầu bật đèn khẩn cấp."
+ },
+ {
+  "number": 251,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu Điều 14; ba bước vượt đúng kỹ thuật, ghi chú về đường đôi là hợp lý."
+ },
+ {
+  "number": 256,
+  "verdict": "ok",
+  "reason": "Khớp Điều 19 khoản 2; cách mở cửa bằng tay xa cửa là đúng và an toàn."
+ },
+ {
+  "number": 257,
+  "verdict": "ok",
+  "reason": "Khớp Điều 15 về chuyển hướng, gồm cả quay đầu xe."
+ },
+ {
+  "number": 505,
+  "verdict": "ok",
+  "reason": "Phóng to thấy hai gạch chéo (P.130) và biển phụ hình xe tải; xe tải nằm sau biển."
+ },
+ {
+  "number": 508,
+  "verdict": "fix",
+  "reason": "Phóng to thấy biển có hai gạch chéo, tức là P.130 chứ không phải P.131a; biển phụ thấy được đầu mũi tên ở cả hai phía.",
+  "replacement": {
+   "number": 508,
+   "why": "Biển P.130 (hai gạch chéo) cấm cả dừng xe và đỗ xe. Biển phụ S.503e có mũi tên dọc chỉ hai hướng, nên lệnh cấm có tác dụng cả phía trước lẫn phía sau biển. Xe tải đỗ trước biển, mô tô đỗ sau biển: cả hai đều vi phạm.",
+   "trap": "Dễ chọn chỉ mô tô, vì bình thường biển cấm có hiệu lực từ vị trí đặt biển trở đi. Ở đây biển phụ kéo lệnh cấm về cả phía trước biển, nơi xe tải đỗ.",
+   "basis": "law",
+   "citations": [
+    {
+     "docId": "qcvn41",
+     "article": "B.30",
+     "quote": "Biển có hiệu lực cấm các loại xe cơ giới dừng và đỗ ở phía đường có đặt biển"
+    },
+    {
+     "docId": "qcvn41",
+     "article": "F.3",
+     "quote": "Biển số S.503e để chỉ đồng thời hai hướng tác dụng (trước và sau) nơi đặt biển báo nhắc lại lệnh cấm dừng và cấm đỗ xe"
+    }
+   ]
+  }
+ },
+ {
+  "number": 509,
+  "verdict": "ok",
+  "reason": "Hình đúng: mô tô và đầu xe con trên vạch đi bộ, xe tải quay đầu ngược chiều; khớp Điều 18."
+ },
+ {
+  "number": 513,
+  "verdict": "ok",
+  "reason": "Biển P.126 có xe tải đỏ, vạch tim đường đứt nét; mục B.26 cho xe khác vượt ô tô tải."
+ },
+ {
+  "number": 527,
+  "verdict": "ok",
+  "reason": "Xe con quay đầu cắt vạch vàng liền, mô tô vẫn ở nửa đường của mình; khớp vạch 1.2."
+ },
+ {
+  "number": 530,
+  "verdict": "ok",
+  "reason": "Mũi tên xe tải rẽ trái, xe con qua bên phải; đúng ngoại lệ Điều 14 khoản 2, mâu thuẫn đã ghi ở issue."
+ },
+ {
+  "number": 531,
+  "verdict": "ok",
+  "reason": "Phóng to thấy nét đứt ở phía xe con, nét liền ở phía xe tải xanh; khớp vạch 1.4."
+ },
+ {
+  "number": 542,
+  "verdict": "ok",
+  "reason": "Mũi tên quay đầu nằm trên vạch đi bộ phía xa, đèn xanh; khớp Điều 15 khoản 4."
+ },
+ {
+  "number": 543,
+  "verdict": "ok",
+  "reason": "Phóng to biển: ô tô, ô tô, xe máy, xe máy; C ở làn 2 và E ở làn 3 nên sai làn."
+ },
+ {
+  "number": 546,
+  "verdict": "ok",
+  "reason": "Mũi tên của B cắt vạch phân làn sang làn của A; khớp Điều 13 khoản 2."
+ },
+ {
+  "number": 548,
+  "verdict": "ok",
+  "reason": "Phóng to biển: ô tô, ô tô và xe máy, xe máy, ô tô kèm mũi tên; E ở làn 3 và D ở làn 4 nên sai."
+ },
+ {
+  "number": 550,
+  "verdict": "unverified",
+  "reason": "Phóng to thấy hướng B không nằm trên vạch đi bộ và chỉ cắt vạch vàng đứt nét, nên nguồn luật không chứng minh được vì sao B sai.",
+  "replacement": {
+   "number": 550,
+   "why": "Biển P.123a chỉ cấm rẽ trái, không cấm quay đầu. Đề chọn hướng A, có lẽ vì A đi qua vạch đi bộ, vào nơi giao nhau rồi mới vòng lại, còn B vòng ngay trước vạch đi bộ. Hình không cho thấy rõ B phạm quy tắc nào, nên hãy nhớ đáp án của đề là hướng A.",
+   "trap": "Dễ chọn cấm quay đầu vì thấy mũi tên rẽ trái bị gạch. Biển cấm quay đầu vẽ mũi tên vòng ngược lại hình chữ U.",
+   "realDriving": "Trước khi quay đầu, nhường người đi bộ và xe ngược chiều. Không vòng xe ngay trên vạch đi bộ.",
+   "basis": "unverified",
+   "issue": "QCVN 41 mục B.23 nói biển P.123a không cấm quay đầu, đủ để loại phương án cấm. Nhưng hướng B nằm trước vạch đi bộ và cắt vạch vàng đứt nét (vạch 1.1 cho phép cắt qua); Điều 15 khoản 4 không nêu lý do cấm B. Chưa có căn cứ để chỉ công nhận hướng A."
+  }
+ },
+ {
+  "number": 552,
+  "verdict": "ok",
+  "reason": "Hình có xe tải cùng làn và vạch đôi vàng bên trái; báo hiệu trước khi vượt khớp Điều 14 khoản 5."
+ },
+ {
+  "number": 554,
+  "verdict": "ok",
+  "reason": "Phóng to thấy B đè vạch đôi vàng, D đè vạch liền của làn xe buýt; khớp vạch 1.3 và 2.3."
+ },
+ {
+  "number": 555,
+  "verdict": "ok",
+  "reason": "Xe tải ở ngay trước vạch đi bộ và nơi giao nhau; khớp Điều 14 khoản 6 điểm đ."
+ },
+ {
+  "number": 556,
+  "verdict": "ok",
+  "reason": "Biển W.208 và mô tô ở vạch dừng sát nơi giao nhau; khớp Điều 14 khoản 6 điểm đ."
+ },
+ {
+  "number": 557,
+  "verdict": "ok",
+  "reason": "Biển một gạch chỉ cấm đỗ, vị trí A ở bên trái đường; khớp mục B.31 và Điều 18."
+ },
+ {
+  "number": 558,
+  "verdict": "unverified",
+  "reason": "Biển phụ trong hình quá mờ để đọc và lượt giải độc lập ra kết quả khác; Phóng to thấy biển P.130 và biển phụ có nét dọc đối xứng; ảnh mờ không rõ đầu mũi tên, nhưng chỉ S.503e (cấm cả trước và sau biển) cho kết quả cấm cả A lẫn B, nên đáp án giải thích được.",
+  "replacement": {
+   "number": 558,
+   "why": "Biển P.130 (hai gạch chéo) cấm cả dừng và đỗ. Biển phụ có mũi tên dọc chỉ hai hướng, nên cấm cả đoạn trước biển (A) lẫn sau biển (B).",
+   "trap": "Dễ chọn A vì A nằm trước biển, mà thường biển chỉ cấm từ chỗ đặt trở đi. Biển phụ ở đây làm lệnh cấm có tác dụng cả hai phía.",
+   "realDriving": "Thấy xe khác đang đậu dưới biển cấm cũng đừng làm theo. Đi tiếp và tìm chỗ khác.",
+   "basis": "law",
+   "citations": [
+    {
+     "docId": "qcvn41",
+     "article": "B.30",
+     "quote": "Biển có hiệu lực cấm các loại xe cơ giới dừng và đỗ ở phía đường có đặt biển"
+    },
+    {
+     "docId": "qcvn41",
+     "article": "F.3",
+     "quote": "Biển số S.503e để chỉ đồng thời hai hướng tác dụng (trước và sau) nơi đặt biển báo nhắc lại lệnh cấm dừng và cấm đỗ xe"
+    }
+   ],
+   "issue": "Biển phụ trong ảnh rất mờ, chỉ thấy vạch thẳng đứng trên nền trắng; suy ra S.503e vì khớp đáp án. Nên đối chiếu ảnh gốc nét hơn."
+  }
+ },
+ {
+  "number": 564,
+  "verdict": "ok",
+  "reason": "Xe hỏng chắn bên phải, đường không có vạch hay biển cấm; quan sát và báo hiệu là đúng Điều 14."
+ },
+ {
+  "number": 566,
+  "verdict": "ok",
+  "reason": "Cùng hình với câu 554: B đè vạch đôi vàng, D lấn làn xe buýt."
+ },
+ {
+  "number": 577,
+  "verdict": "ok",
+  "reason": "Đoàn xe đạp chiếm làn, nửa đường bên trái có ô tô; điều kiện vượt ở Điều 14 khoản 3 không đạt, thiếu quy định riêng đã ghi ở issue."
+ },
+ {
+  "number": 578,
+  "verdict": "ok",
+  "reason": "Hình có xe đang lùi vào chỗ đỗ và xe con chuyển trái; khớp Điều 13 và Điều 12."
+ },
+ {
+  "number": 579,
+  "verdict": "ok",
+  "reason": "Xe màu trắng lùi ra chắn đường; giảm tốc độ, dừng lại khớp Điều 12 khoản 3."
+ },
+ {
+  "number": 580,
+  "verdict": "ok",
+  "reason": "Xe xanh ở trên làn của mình, ngược chiều; giảm tốc độ và đi về bên phải khớp Điều 17."
+ },
+ {
+  "number": 581,
+  "verdict": "ok",
+  "reason": "Phóng to thấy đèn bên trái xe tải sáng và xe chếch trái; khớp Điều 12 khoản 3 điểm h."
+ },
+ {
+  "number": 592,
+  "verdict": "fix",
+  "reason": "Lời khuyên viết \"dừng sau vạch\" trái với \"dừng trước vạch\" ở phần giải thích, dễ làm người học hiểu ngược.",
+  "replacement": {
+   "number": 592,
+   "why": "Đèn đỏ ở đường ngang đang sáng và tàu đang tới, nên phải dừng trước vạch dừng xe. Xe con dừng trước vạch là đúng. Mô tô đã vượt qua vạch, chỉ còn cách đường ray 3 m theo hình.",
+   "trap": "Mô tô cũng đứng yên và chưa lên đường ray nên dễ tưởng là đúng. Mốc để xét là vạch dừng, không phải mép đường ray.",
+   "realDriving": "Dừng hẳn trước vạch, giữ phanh hoặc về P và kéo phanh tay để xe số tự động không tự bò về phía đường ray.",
+   "basis": "law",
+   "citations": [
+    {
+     "docId": "ttatgt",
+     "article": "Điều 24",
+     "quote": "Khi có hiệu lệnh của nhân viên gác chắn, đèn đỏ sáng nhấp nháy, chuông kêu, chắn đường bộ đang dịch chuyển hoặc đã đóng, người tham gia giao thông đường bộ phải dừng lại về bên phải đường của mình, trước vạch dừng xe"
+    }
+   ]
+  }
+ },
+ {
+  "number": 594,
+  "verdict": "ok",
+  "reason": "Hướng 2 cắt vạch giữa sang phần đường ngược chiều, hướng 1 giữ bên phải; khớp Điều 10."
+ },
+ {
+  "number": 595,
+  "verdict": "ok",
+  "reason": "Hình có xe ngược chiều bật pha và xe cùng chiều phía trước; khớp Điều 20 và Điều 14."
+ },
+ {
+  "number": 596,
+  "verdict": "ok",
+  "reason": "Đèn đỏ sáng, rào đang được kéo; khớp Điều 24 khoản 1."
+ },
+ {
+  "number": 597,
+  "verdict": "ok",
+  "reason": "Mũi tên cắt thẳng vào giữa xe xanh và xe tải nhỏ, bỏ qua làn tăng tốc; khớp Điều 25."
+ },
+ {
+  "number": 598,
+  "verdict": "ok",
+  "reason": "Xe xanh ngay phía trước đang vượt xe tải; khớp điều kiện ở Điều 14 khoản 3."
+ },
+ {
+  "number": 599,
+  "verdict": "ok",
+  "reason": "Phóng to thấy nét đứt ở phía xe vàng, xe vượt bên trái và không có xe ngược chiều; khớp vạch 1.4."
+ },
+ {
+  "number": 600,
+  "verdict": "ok",
+  "reason": "Xe container rẽ phải tại ngã tư; khớp Điều 14 khoản 6 và kiến thức chung về vệt bánh rơ moóc."
+ }
+]

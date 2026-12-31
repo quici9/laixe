@@ -12,9 +12,12 @@ import sys
 
 from phase0 import ROOT
 from phase1 import OUT
+from sources import INDEX
 
 PACK_ID = "csgt-2025"
 PACK = ROOT / "data/packs" / PACK_ID
+EXPLANATIONS = ROOT / "data/work/phase3/explanations.json"
+GROUPS = ROOT / "data/work/phase3/groups.json"
 TOPICS = ["signs", "priority", "safety", "maneuvers", "technique", "general"]  # study order
 
 # Options that point at each other, or at numbered signs, must keep their printed order.
@@ -57,7 +60,31 @@ def build() -> dict:
         if note := notes.get(q["number"]):
             item["lawNote"] = {k: note[k] for k in ("status", "provision", "note")}
         items.append(item)
-    return {"id": PACK_ID, "title": "Bộ 600 câu của Cục CSGT (2025)", "topicOrder": TOPICS, "questions": items}
+    documents = {k: {"title": d["title"], "version": d["version"]} for k, d in json.loads(INDEX.read_text()).items()}
+    pack = {"id": PACK_ID, "title": "Bộ 600 câu của Cục CSGT (2025)", "topicOrder": TOPICS, "documents": documents}
+    return pack | {"groups": add_study_notes(items), "questions": items}
+
+
+def add_study_notes(items: list[dict]) -> list[dict]:
+    """Attach explanations and confusion groups, if they have been written; return the groups."""
+    from phase3 import digest, is_cut, seals
+
+    notes = {n["number"]: n for n in json.loads(EXPLANATIONS.read_text())} if EXPLANATIONS.exists() else {}
+    groups = json.loads(GROUPS.read_text()) if GROUPS.exists() else []
+    group_of = {m["number"]: g["id"] for g in groups for m in g["members"]}
+    for item in items:
+        if note := notes.get(item["number"]):
+            item["explanation"] = {k: v for k, v in note.items() if k not in {"number", "issue"}} | {
+                "citations": [c | {"quote": c["quote"] + " …"} if is_cut(c) else c for c in note["citations"]]
+            }
+        if group := group_of.get(item["number"]):
+            item["confusionGroup"] = group
+    sealed = seals()["groups"]
+    return [
+        g | {"status": "verified" if sealed.get(g["id"]) == digest(g) else "needs_review",
+             "members": [{"questionId": f"{PACK_ID}:{m['number']}", "label": m["label"]} for m in g["members"]]}
+        for g in groups
+    ]
 
 
 def main() -> None:

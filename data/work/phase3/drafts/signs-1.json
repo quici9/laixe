@@ -1,0 +1,535 @@
+[
+ {
+  "number": 5,
+  "why": "Vạch kẻ đường nằm trên mặt đường, dùng để chia làn, chỉ vị trí hoặc hướng đi và chỗ phải dừng lại. Dấu hiệu nhận ra câu đúng là cụm \"phân chia làn đường\".",
+  "trap": "Hai ý còn lại là của báo hiệu khác: hỗ trợ cảnh báo nguy hiểm là thiết bị âm thanh, báo thông tin của đường bộ là cột Km, cọc H. Vì vậy không thể chọn \"Cả ba ý trên\".",
+  "realDriving": "Nhìn vạch và mũi tên trên mặt đường từ xa để vào đúng làn trước khi tới nơi giao nhau.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 11",
+    "quote": "Vạch kẻ đường là vạch chỉ sự phân chia làn đường, vị trí hoặc hướng đi, vị trí dừng lại."
+   }
+  ]
+ },
+ {
+  "number": 33,
+  "why": "Có năm nhóm: biển báo cấm, biển báo nguy hiểm, biển hiệu lệnh, biển chỉ dẫn và biển phụ. Bốn nhóm đầu tự mang nội dung báo hiệu, biển phụ thuyết minh thêm cho bốn nhóm đó.",
+  "trap": "Câu nêu bốn nhóm thiếu biển chỉ dẫn; câu nêu ba nhóm thiếu cả biển chỉ dẫn lẫn biển phụ.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "Điều 11",
+    "quote": "Biển báo hiệu đường bộ trong Quy chuẩn này được chia thành 5 nhóm cơ bản sau đây: biển báo cấm; biển hiệu lệnh; biển báo nguy hiểm và cảnh báo; biển chỉ dẫn; biển phụ, biển viết bằng chữ."
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 11",
+    "quote": "Biển phụ để thuyết minh bổ sung cho biển báo cấm, biển báo nguy hiểm, biển hiệu lệnh và biển chỉ dẫn."
+   }
+  ]
+ },
+ {
+  "number": 36,
+  "why": "Cảnh sát giao thông dang ngang hai tay: người ở phía trước và phía sau phải dừng, người ở bên phải và bên trái được đi. Mẹo nhớ: nhìn thấy ngực hoặc lưng cảnh sát thì dừng, nhìn thấy vai thì đi.",
+  "trap": "Dễ chọn nhầm câu nói ngược lại, cho phía trước và phía sau được đi. Hai tay dang ngang giống như thanh chắn trước ngực và sau lưng cảnh sát.",
+  "realDriving": "Thấy ngực hoặc lưng cảnh sát đang dang tay thì dừng trước vạch dừng, dù đèn đang xanh.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 11",
+    "quote": "Hai tay hoặc một tay dang ngang để báo hiệu cho người tham gia giao thông đường bộ ở phía trước và ở phía sau người điều khiển giao thông phải dừng lại; người tham gia giao thông đường bộ ở phía bên phải và bên trái người điều khiển giao thông được đi;"
+   }
+  ],
+  "issue": "Đáp án ghi hai bên \"được đi tất cả các hướng\", còn điểm b khoản 3 Điều 11 chỉ ghi \"được đi\". Không làm thay đổi đáp án đúng."
+ },
+ {
+  "number": 37,
+  "why": "Cảnh sát giao thông giơ tay thẳng đứng, gậy chỉ lên trời: mọi hướng đều phải dừng lại. Theo đáp án, xe đã ở trong khu vực giao nhau là ngoại lệ, không phải dừng lại giữa nơi giao nhau.",
+  "trap": "Mũi tên màu xanh trên bục không phải là hiệu lệnh cho rẽ phải. Phải nhìn tay của cảnh sát.",
+  "realDriving": "Thấy cảnh sát giơ thẳng tay thì phanh êm, dừng trước vạch dừng. Nếu đã vào trong nơi giao nhau thì quan sát và đi ra khỏi đó.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 11",
+    "quote": "Tay bên phải giơ thẳng đứng để báo hiệu cho người tham gia giao thông đường bộ ở tất cả các hướng phải dừng lại;"
+   }
+  ],
+  "issue": "Phần \"trừ các xe đã ở trong khu vực giao nhau\" trong đáp án không có trong điểm a khoản 3 Điều 11; trích dẫn chỉ chứng minh phần tất cả các hướng phải dừng lại."
+ },
+ {
+  "number": 38,
+  "why": "Hiệu lệnh của người điều khiển giao thông đứng đầu thứ tự ưu tiên, trên cả đèn tín hiệu và biển báo. Khi chúng trái nhau thì làm theo người điều khiển.",
+  "trap": "Đèn tín hiệu chỉ đứng thứ hai, biển báo đứng thứ ba. Đèn xanh mà cảnh sát ra hiệu dừng thì vẫn phải dừng.",
+  "realDriving": "Tới nơi giao nhau có cảnh sát, hãy nhìn cảnh sát trước rồi mới nhìn đèn.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 11",
+    "quote": "Người tham gia giao thông đường bộ phải chấp hành báo hiệu đường bộ theo thứ tự ưu tiên từ trên xuống dưới như sau: a) Hiệu lệnh của người điều khiển giao thông; b) Tín hiệu đèn giao thông; c) Biển báo hiệu đường bộ;"
+   }
+  ]
+ },
+ {
+  "number": 39,
+  "why": "Biển tạm thời được đặt cho tình huống đang diễn ra, như sửa đường hay sự cố. Khi nó khác nghĩa với biển cố định ở cùng vị trí thì phải theo biển tạm thời.",
+  "trap": "Biển cố định có sẵn từ trước nên chưa phản ánh tình huống mới; ở vị trí này không được theo nó khi biển tạm thời có nghĩa khác.",
+  "realDriving": "Qua đoạn đang sửa đường, giảm tốc độ sớm và tìm biển tạm thời trước khi chọn làn.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 11",
+    "quote": "Khi ở một vị trí vừa có biển báo hiệu đặt cố định vừa có biển báo hiệu tạm thời mà hai biển có ý nghĩa khác nhau, người tham gia giao thông đường bộ phải chấp hành hiệu lệnh của biển báo hiệu tạm thời."
+   }
+  ]
+ },
+ {
+  "number": 40,
+  "why": "Đèn vàng nghĩa là phải dừng trước vạch dừng. Chỉ được đi tiếp khi xe đang ở trên vạch dừng hoặc đã qua vạch. Riêng đèn vàng nhấp nháy thì được đi, nhưng phải quan sát, giảm tốc độ hoặc dừng lại nhường đường.",
+  "trap": "\"Quan sát, giảm tốc độ, từ từ vượt qua\" nghe an toàn nhưng chỉ gần với đèn vàng nhấp nháy. Gặp đèn vàng thường mà chưa tới vạch thì phải dừng.",
+  "realDriving": "Gần tới đèn, nhả ga và đặt chân sẵn trên bàn đạp phanh; đừng tăng ga để kịp qua đèn vàng.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 11",
+    "quote": "Tín hiệu đèn màu vàng phải dừng lại trước vạch dừng; trường hợp đang đi trên vạch dừng hoặc đã đi qua vạch dừng mà tín hiệu đèn màu vàng thì được đi tiếp; trường hợp tín hiệu đèn màu vàng nhấp nháy, người điều khiển phương tiện tham gia giao thông đường bộ được đi nhưng phải quan sát, giảm tốc độ hoặc dừng lại nhường đường"
+   }
+  ]
+ },
+ {
+  "number": 301,
+  "why": "Biển 1 vẽ đầu xe ô tô con nhìn từ phía trước: P.103a \"Cấm xe ô tô\". Hình là ô tô con nhưng biển cấm chung các loại xe cơ giới, chỉ trừ xe máy 2 bánh, xe gắn máy và xe ưu tiên.",
+  "trap": "Biển 2 (P.107) chỉ nhắm vào ô tô khách, ô tô tải, máy kéo và xe máy chuyên dùng. Biển 3 (P.108) chỉ nhắm vào xe cơ giới kéo rơ moóc.",
+  "realDriving": "Thấy biển vẽ đầu ô tô có gạch chéo đỏ thì không đi vào, tìm đường khác.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.3",
+    "quote": "Để báo đường cấm các loại xe cơ giới kể cả xe máy 3 bánh có thùng đi qua, trừ xe máy 2 bánh, xe gắn máy và các xe được ưu tiên theo quy định, đặt biển số P.103a \"Cấm xe ô tô\"."
+   }
+  ]
+ },
+ {
+  "number": 302,
+  "why": "Biển 1 là P.103a \"Cấm xe ô tô\", cấm chung xe cơ giới nên gồm cả ô tô tải. Biển 2 là P.107, vẽ xe khách và xe tải, cấm cả hai loại này. Biển 3 không cấm ô tô tải chạy một mình.",
+  "trap": "Biển 3 vẽ xe có kéo thùng phía sau: P.108, chỉ cấm xe cơ giới kéo rơ moóc. Xe tải không kéo rơ moóc không thuộc diện cấm của biển này.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.3",
+    "quote": "Để báo đường cấm các loại xe cơ giới kể cả xe máy 3 bánh có thùng đi qua, trừ xe máy 2 bánh, xe gắn máy và các xe được ưu tiên theo quy định, đặt biển số P.103a \"Cấm xe ô tô\"."
+   },
+   {
+    "docId": "qcvn41",
+    "article": "B.7",
+    "quote": "Để báo đường cấm xe ô tô chở khách và các loại xe ô tô tải kể cả các loại máy kéo và xe máy chuyên dùng đi qua"
+   }
+  ]
+ },
+ {
+  "number": 303,
+  "why": "Biển 3 vẽ máy kéo: P.109 \"Cấm máy kéo\". Biển 2 vẽ xe tải: P.106a \"Cấm xe ô tô tải\", nhưng có hiệu lực với cả máy kéo và xe máy chuyên dùng. Biển 1 (P.104) chỉ cấm xe máy.",
+  "trap": "Dễ bỏ sót Biển 2 vì trên biển chỉ vẽ xe tải. Nhớ: cấm xe tải là cấm luôn máy kéo.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.6",
+    "quote": "Biển có hiệu lực cấm đối với cả máy kéo và các xe máy chuyên dùng đi vào đoạn đường đặt biển số P.106a."
+   },
+   {
+    "docId": "qcvn41",
+    "article": "B.9",
+    "quote": "Để báo đường cấm các loại máy kéo, kể cả máy kéo bánh hơi và bánh xích đi qua, đặt biển số P.109 \"Cấm máy kéo\"."
+   }
+  ]
+ },
+ {
+  "number": 304,
+  "why": "Xe mô tô ba bánh vẫn là xe máy nên bị Biển 1 (P.104 \"Cấm xe máy\") cấm. Biển 2 (P.103a \"Cấm xe ô tô\") cấm cả xe máy 3 bánh có thùng, chỉ trừ xe máy 2 bánh và xe gắn máy.",
+  "trap": "Chở hàng không biến xe ba bánh thành ô tô tải. Biển 3 (P.106a) cấm ô tô tải, máy kéo và xe máy chuyên dùng, không cấm mô tô ba bánh.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.3",
+    "quote": "Để báo đường cấm các loại xe cơ giới kể cả xe máy 3 bánh có thùng đi qua, trừ xe máy 2 bánh, xe gắn máy và các xe được ưu tiên theo quy định, đặt biển số P.103a \"Cấm xe ô tô\"."
+   },
+   {
+    "docId": "qcvn41",
+    "article": "B.4",
+    "quote": "Để báo đường cấm các loại xe máy, trừ các xe được ưu tiên theo quy định, đặt biển số P.104 \"Cấm xe máy\"."
+   }
+  ]
+ },
+ {
+  "number": 305,
+  "why": "Biển 1 là P.104 \"Cấm xe máy\"; quy chuẩn coi xe máy là xe mô tô, còn xe gắn máy là loại riêng, có biển cấm riêng P.111a. Biển 2 là P.103a \"Cấm xe ô tô\", ghi rõ trừ xe gắn máy. Vì vậy cả hai biển đều không cấm xe gắn máy.",
+  "trap": "Xe gắn máy trông giống xe máy nên dễ nghĩ Biển 1 cũng cấm. Đây là hai loại xe khác nhau.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.3",
+    "quote": "Để báo đường cấm các loại xe cơ giới kể cả xe máy 3 bánh có thùng đi qua, trừ xe máy 2 bánh, xe gắn máy và các xe được ưu tiên theo quy định, đặt biển số P.103a \"Cấm xe ô tô\"."
+   },
+   {
+    "docId": "qcvn41",
+    "article": "B.11",
+    "quote": "Để báo đường cấm xe gắn máy đi qua, đặt biển số P.111a \"Cấm xe gắn máy\"."
+   }
+  ]
+ },
+ {
+  "number": 306,
+  "why": "Biển 1 vẽ người đi xe máy: P.104 \"Cấm xe máy\", nên cấm xe mô tô hai bánh.",
+  "trap": "Biển 2 (P.103a \"Cấm xe ô tô\") cấm nhiều loại xe cơ giới nhưng trừ xe máy 2 bánh. Biển 3 (P.106a) chỉ nhắm vào ô tô tải, máy kéo và xe máy chuyên dùng.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.4",
+    "quote": "Để báo đường cấm các loại xe máy, trừ các xe được ưu tiên theo quy định, đặt biển số P.104 \"Cấm xe máy\"."
+   }
+  ]
+ },
+ {
+  "number": 307,
+  "why": "Biển 2 (P.103a \"Cấm xe ô tô\") ghi rõ trừ xe máy 2 bánh. Biển 3 (P.106a \"Cấm xe ô tô tải\") không cấm xe máy. Chỉ Biển 1 (P.104 \"Cấm xe máy\") không cho mô tô hai bánh đi vào.",
+  "trap": "Câu hỏi là \"được đi vào\", không phải \"bị cấm\". Đọc vội dễ chọn ngược.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.3",
+    "quote": "Để báo đường cấm các loại xe cơ giới kể cả xe máy 3 bánh có thùng đi qua, trừ xe máy 2 bánh, xe gắn máy và các xe được ưu tiên theo quy định, đặt biển số P.103a \"Cấm xe ô tô\"."
+   },
+   {
+    "docId": "qcvn41",
+    "article": "B.6",
+    "quote": "Để báo đường cấm các loại xe ô tô tải trừ các xe được ưu tiên theo quy định, đặt biển số P.106a \"Cấm xe ô tô tải\"."
+   }
+  ]
+ },
+ {
+  "number": 308,
+  "why": "Biển 1 viền xanh, có các gạch chéo đen: DP.133 \"Hết cấm vượt\". Biển 3 có xe tải màu đỏ bên trái: P.126, chỉ cấm ô tô tải vượt nên xe con vẫn được vượt.",
+  "trap": "Biển 2 có hai xe con, xe bên trái màu đỏ: P.125 \"Cấm vượt\", cấm mọi xe cơ giới vượt nhau, chỉ được vượt xe máy 2 bánh và xe gắn máy.",
+  "realDriving": "Biển cho vượt chưa đủ: chỉ vượt khi phía trước trống, nhìn gương, bật xi nhan rồi mới chuyển làn.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.33",
+    "quote": "Biển có tác dụng báo cho người tham gia giao thông biết hiệu lực của các biển số P.125 và biển số P.126 hết tác dụng."
+   },
+   {
+    "docId": "qcvn41",
+    "article": "B.26",
+    "quote": "Biển không có giá trị cấm các loại xe cơ giới khác vượt nhau và vượt ô tô tải."
+   }
+  ]
+ },
+ {
+  "number": 309,
+  "why": "Biển 2 vẽ hai xe con, xe bên trái màu đỏ: P.125 \"Cấm vượt\". Biển cấm mọi xe cơ giới vượt nhau, trong đó có ô tô con; chỉ được vượt xe máy 2 bánh và xe gắn máy.",
+  "trap": "Biển 3 cũng có xe màu đỏ, nhưng đó là xe tải: P.126 chỉ cấm ô tô tải vượt. Xe màu đỏ cho biết loại xe bị cấm vượt.",
+  "realDriving": "Gặp biển này thì giữ khoảng cách sau xe trước, chờ qua biển hết cấm vượt.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.25",
+    "quote": "Biển có hiệu lực cấm tất cả các loại xe cơ giới vượt nhau (kể cả xe được ưu tiên theo quy định) nhưng được phép vượt xe máy 2 bánh, xe gắn máy."
+   }
+  ]
+ },
+ {
+  "number": 310,
+  "why": "Biển 2 (P.125 \"Cấm vượt\") cấm mọi xe cơ giới vượt nhau, nên gồm cả ô tô tải. Biển 3 có xe tải màu đỏ bên trái: P.126 \"Cấm xe ô tô tải vượt\".",
+  "trap": "Dễ chỉ nhìn Biển 3 mà quên Biển 2 cũng cấm xe tải. Biển 1 viền xanh có gạch chéo là DP.133 \"Hết cấm vượt\".",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.25",
+    "quote": "Biển có hiệu lực cấm tất cả các loại xe cơ giới vượt nhau (kể cả xe được ưu tiên theo quy định) nhưng được phép vượt xe máy 2 bánh, xe gắn máy."
+   },
+   {
+    "docId": "qcvn41",
+    "article": "B.26",
+    "quote": "Để báo cấm các loại ô tô tải vượt xe cơ giới khác, đặt biển số P.126 \"Cấm xe ô tô tải vượt\"."
+   }
+  ],
+  "issue": "Theo điểm b mục B.26, biển P.126 chỉ có hiệu lực với ô tô tải có khối lượng chuyên chở lớn hơn 3.500 kg. Câu hỏi nói chung \"xe ô tô tải\"; đáp án vẫn hợp lý."
+ },
+ {
+  "number": 311,
+  "why": "Biển 1 (P.125 \"Cấm vượt\", hai xe con) cấm mọi xe cơ giới vượt nhau, kể cả xe tải. Biển 2 (P.126, xe tải màu đỏ) cấm riêng ô tô tải vượt. Vì vậy cả hai biển đều cấm xe tải vượt.",
+  "trap": "Biển 1 không vẽ xe tải nên dễ tưởng xe tải được vượt. Hình hai xe con ở biển này đại diện cho mọi xe cơ giới.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.25",
+    "quote": "Biển có hiệu lực cấm tất cả các loại xe cơ giới vượt nhau (kể cả xe được ưu tiên theo quy định) nhưng được phép vượt xe máy 2 bánh, xe gắn máy."
+   },
+   {
+    "docId": "qcvn41",
+    "article": "B.26",
+    "quote": "Để báo cấm các loại ô tô tải vượt xe cơ giới khác, đặt biển số P.126 \"Cấm xe ô tô tải vượt\"."
+   }
+  ],
+  "issue": "Theo điểm b mục B.26, biển P.126 chỉ có hiệu lực với ô tô tải có khối lượng chuyên chở lớn hơn 3.500 kg. Câu hỏi nói chung \"xe tải\"; đáp án vẫn hợp lý."
+ },
+ {
+  "number": 312,
+  "why": "Biển 2 có xe tải màu đỏ bên trái: P.126 \"Cấm xe ô tô tải vượt\". Biển chỉ cấm ô tô tải, nên ô tô con vẫn được vượt, kể cả vượt ô tô tải.",
+  "trap": "Biển 1 vẽ hai xe con: P.125 \"Cấm vượt\", cấm cả ô tô con vượt xe cơ giới khác.",
+  "realDriving": "Trước khi vượt xe tải, giữ khoảng cách đủ xa để nhìn rõ phía trước, đừng bám sát đuôi xe.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.26",
+    "quote": "Biển không có giá trị cấm các loại xe cơ giới khác vượt nhau và vượt ô tô tải."
+   },
+   {
+    "docId": "qcvn41",
+    "article": "B.25",
+    "quote": "Biển có hiệu lực cấm tất cả các loại xe cơ giới vượt nhau (kể cả xe được ưu tiên theo quy định) nhưng được phép vượt xe máy 2 bánh, xe gắn máy."
+   }
+  ]
+ },
+ {
+  "number": 313,
+  "why": "Biển 2 có mũi tên uốn hình chữ U bị gạch chéo: P.124a \"Cấm quay đầu xe\". Biển 1 là P.123a \"Cấm rẽ trái\", không có giá trị cấm quay đầu.",
+  "trap": "Dễ chọn cả hai vì nghĩ cấm rẽ trái là cấm luôn quay đầu. Quy chuẩn hiện hành ghi rõ biển cấm rẽ trái không cấm quay đầu.",
+  "realDriving": "Trước khi quay đầu, tìm biển có mũi tên hình chữ U rồi mới quan sát xe ngược chiều.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.24",
+    "quote": "Để báo cấm các loại xe quay đầu (theo kiểu chữ U), đặt biển số P.124a \"Cấm quay đầu xe\"."
+   },
+   {
+    "docId": "qcvn41",
+    "article": "B.23",
+    "quote": "Biển không có giá trị cấm quay đầu xe."
+   }
+  ]
+ },
+ {
+  "number": 314,
+  "why": "Biển 1 có mũi tên quẹo sang trái bị gạch chéo: P.123a \"Cấm rẽ trái\". Biển 2 là P.124a \"Cấm quay đầu xe\", không cấm rẽ trái sang đường khác.",
+  "trap": "Mũi tên chữ U cũng vòng về bên trái nên dễ nhầm. Biển cấm quay đầu không cấm rẽ trái.",
+  "realDriving": "Gặp biển cấm rẽ trái thì đi tiếp và tìm chỗ khác để đổi hướng, đừng dừng giữa nơi giao nhau.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.23",
+    "quote": "Để báo cấm rẽ trái hoặc rẽ phải (theo hướng mũi tên chỉ) ở những vị trí đường giao nhau, đặt biển số P.123a \"Cấm rẽ trái\" hoặc biển số P.123b \"Cấm rẽ phải\". Biển không có giá trị cấm quay đầu xe."
+   },
+   {
+    "docId": "qcvn41",
+    "article": "B.24",
+    "quote": "Biển không có giá trị cấm rẽ trái để đi sang hướng đường khác."
+   }
+  ]
+ },
+ {
+  "number": 315,
+  "why": "Biển 2 là P.124a \"Cấm quay đầu xe\" (mũi tên chữ U). Biển này không cấm rẽ trái để sang hướng đường khác, nên xe được rẽ trái.",
+  "trap": "Biển 1 là P.123a \"Cấm rẽ trái\". Đừng nghĩ cấm quay đầu là cấm luôn rẽ trái: hai biển cấm hai việc khác nhau.",
+  "realDriving": "Khi rẽ trái, bật xi nhan sớm, giảm tốc độ và nhường xe đi ngược chiều.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.24",
+    "quote": "Biển không có giá trị cấm rẽ trái để đi sang hướng đường khác."
+   }
+  ]
+ },
+ {
+  "number": 316,
+  "why": "Biển 1 là P.123a \"Cấm rẽ trái\", cấm các loại xe nên gồm cả ô tô. Biển 2 có thêm hình ô tô, mũi tên rẽ trái và quay đầu: P.124e, cấm ô tô rẽ trái và quay đầu. Cả hai đều cấm ô tô rẽ trái.",
+  "trap": "Biển 1 không vẽ ô tô nên dễ bỏ sót. Biển cấm rẽ không vẽ hình xe thì áp dụng cho mọi loại xe.",
+  "realDriving": "Lái ô tô, thấy mũi tên trái bị gạch chéo thì không rẽ trái, dù biển có vẽ hình xe hay không.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.23",
+    "quote": "Biển có hiệu lực cấm các loại xe (cơ giới và thô sơ) rẽ sang phía trái hoặc phía phải trừ các xe được ưu tiên theo quy định."
+   },
+   {
+    "docId": "qcvn41",
+    "article": "B.24",
+    "quote": "Để báo cấm xe ô tô rẽ trái và đồng thời cấm quay đầu, đặt biển số P.124e \"Cấm ô tô rẽ trái và quay đầu xe\"."
+   }
+  ]
+ },
+ {
+  "number": 317,
+  "why": "Biển 1 là P.123b \"Cấm rẽ phải\". Biển 2 là P.124d \"Cấm rẽ phải và quay đầu xe\". Cả hai không vẽ hình xe nên cấm mọi loại xe rẽ phải.",
+  "trap": "Biển 3 có hình ô tô phía trên mũi tên: P.124f, chỉ cấm ô tô. Câu hỏi nói \"các phương tiện\" nên không tính biển này.",
+  "realDriving": "Lái ô tô thì cả ba biển này đều không cho rẽ phải.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.23",
+    "quote": "Biển có hiệu lực cấm các loại xe (cơ giới và thô sơ) rẽ sang phía trái hoặc phía phải trừ các xe được ưu tiên theo quy định."
+   },
+   {
+    "docId": "qcvn41",
+    "article": "B.24",
+    "quote": "Để báo cấm các loại xe rẽ phải đồng thời cấm quay đầu, đặt biển số P.124d \"Cấm rẽ phải và quay đầu xe\"."
+   }
+  ]
+ },
+ {
+  "number": 318,
+  "why": "Biển 1 là P.123a \"Cấm rẽ trái\". Biển 2 là P.124c \"Cấm rẽ trái và quay đầu xe\". Cả hai không vẽ hình xe nên cấm mọi loại xe rẽ trái.",
+  "trap": "Biển 3 có hình ô tô phía trên mũi tên: P.124e, chỉ cấm ô tô. Câu hỏi nói \"các phương tiện\" nên không tính biển này.",
+  "realDriving": "Lái ô tô thì cả ba biển này đều không cho rẽ trái.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.23",
+    "quote": "Biển có hiệu lực cấm các loại xe (cơ giới và thô sơ) rẽ sang phía trái hoặc phía phải trừ các xe được ưu tiên theo quy định."
+   },
+   {
+    "docId": "qcvn41",
+    "article": "B.24",
+    "quote": "Để báo cấm các loại xe rẽ trái đồng thời cấm quay đầu, đặt biển số P.124c \"Cấm rẽ trái và quay đầu xe\"."
+   }
+  ]
+ },
+ {
+  "number": 319,
+  "why": "Biển 1 có hình ô tô và chỉ một mũi tên chữ U: P.124b \"Cấm ô tô quay đầu xe\". Biển chỉ cấm quay đầu, không cấm rẽ.",
+  "trap": "Biển 2 (P.124e) và Biển 3 (P.124f) cũng cấm ô tô quay đầu, nhưng có thêm mũi tên ngang nên cấm cả rẽ trái hoặc rẽ phải. Chữ \"chỉ\" loại hai biển này.",
+  "realDriving": "Khi đọc biển, đếm số đầu mũi tên: mỗi đầu mũi tên là một hướng bị cấm.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.24",
+    "quote": "Để báo cấm xe ô tô quay đầu (theo kiểu chữ U), đặt biển số P.124b \"Cấm ô tô quay đầu xe\"."
+   }
+  ]
+ },
+ {
+  "number": 320,
+  "why": "Biển 2 có hình ô tô, một mũi tên sang trái và một mũi tên quay xuống: P.124e \"Cấm ô tô rẽ trái và quay đầu xe\".",
+  "trap": "Biển 3 gần giống nhưng mũi tên ngang chỉ sang phải: P.124f, cấm ô tô rẽ phải và quay đầu. Biển 1 (P.124b) chỉ cấm ô tô quay đầu.",
+  "realDriving": "Gặp biển này khi lái ô tô thì đi tiếp, tìm chỗ khác để rẽ trái hoặc quay đầu.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.24",
+    "quote": "Để báo cấm xe ô tô rẽ trái và đồng thời cấm quay đầu, đặt biển số P.124e \"Cấm ô tô rẽ trái và quay đầu xe\"."
+   }
+  ]
+ },
+ {
+  "number": 321,
+  "why": "Biển 2 vẽ ô tô có chữ TAXI trên nóc: P.107b \"Cấm xe ô tô taxi\", chỉ cấm taxi.",
+  "trap": "Biển 1 là P.103a \"Cấm xe ô tô\". Biển này cũng cấm taxi, nhưng cấm luôn nhiều loại xe cơ giới khác nên không đúng yêu cầu.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.7b",
+    "quote": "Để báo đường cấm xe ô tô taxi đi lại, đặt biển số P.107b \"Cấm xe ô tô taxi\"."
+   }
+  ]
+ },
+ {
+  "number": 322,
+  "why": "Biển 1 là P.123a \"Cấm rẽ trái\". Biển 2 hình vuông nền xanh, có hai mũi tên vòng: I.410 \"Khu vực quay xe\". Đây là biển chỉ dẫn, không cấm rẽ trái, nên theo đáp án xe được rẽ trái ở Biển 2.",
+  "trap": "Đừng chọn \"Không biển nào\" chỉ vì Biển 2 vẽ quay đầu. Biển này chỉ dẫn nơi được quay đầu, không cấm hướng đi khác.",
+  "realDriving": "Ở khu vực quay xe, đi chậm và quan sát kỹ xe ngược chiều trước khi vòng.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.23",
+    "quote": "Để báo cấm rẽ trái hoặc rẽ phải (theo hướng mũi tên chỉ) ở những vị trí đường giao nhau, đặt biển số P.123a \"Cấm rẽ trái\" hoặc biển số P.123b \"Cấm rẽ phải\". Biển không có giá trị cấm quay đầu xe."
+   },
+   {
+    "docId": "qcvn41",
+    "article": "E.10",
+    "quote": "Để chỉ dẫn khu vực được phép quay đầu xe, đặt biển số I.410 \"Khu vực quay xe\"."
+   }
+  ],
+  "issue": "Mục E.10 chỉ nói biển I.410 báo khu vực được phép quay đầu xe, không nói trực tiếp về rẽ trái. Đáp án dựa vào suy luận là biển này không cấm rẽ trái."
+ },
+ {
+  "number": 323,
+  "why": "Biển 1 là P.123a \"Cấm rẽ trái\", không có giá trị cấm quay đầu. Biển 2 là I.410 \"Khu vực quay xe\", chỉ nơi được phép quay đầu. Vì vậy cả hai biển đều không cấm quay đầu.",
+  "trap": "Dễ chỉ chọn Biển 2 vì nghĩ cấm rẽ trái là cấm luôn quay đầu. Muốn cấm quay đầu phải có biển với mũi tên hình chữ U bị gạch chéo.",
+  "realDriving": "Dù biển không cấm, chỉ quay đầu khi nhìn rõ cả hai chiều và đủ chỗ.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.23",
+    "quote": "Biển không có giá trị cấm quay đầu xe."
+   },
+   {
+    "docId": "qcvn41",
+    "article": "E.10",
+    "quote": "Để chỉ dẫn khu vực được phép quay đầu xe, đặt biển số I.410 \"Khu vực quay xe\"."
+   }
+  ]
+ },
+ {
+  "number": 324,
+  "why": "Biển 1 là P.123a \"Cấm rẽ trái\": cấm rẽ trái nhưng không có giá trị cấm quay đầu. Biển 2 tròn, nền xanh, mũi tên trắng sang trái là biển hiệu lệnh, bắt buộc rẽ trái, nên không khớp với \"không được rẽ trái\".",
+  "trap": "Hai biển có mũi tên cùng hướng nhưng nghĩa ngược nhau: viền đỏ có gạch chéo là cấm, nền xanh là phải đi theo.",
+  "realDriving": "Nhìn màu biển trước, mũi tên sau: đỏ là cấm hướng đó, tròn xanh là phải đi hướng đó.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.23",
+    "quote": "Để báo cấm rẽ trái hoặc rẽ phải (theo hướng mũi tên chỉ) ở những vị trí đường giao nhau, đặt biển số P.123a \"Cấm rẽ trái\" hoặc biển số P.123b \"Cấm rẽ phải\". Biển không có giá trị cấm quay đầu xe."
+   },
+   {
+    "docId": "qcvn41",
+    "article": "D.1a",
+    "quote": "Biển số R.301e: các xe chỉ được rẽ trái;"
+   }
+  ]
+ },
+ {
+  "number": 325,
+  "why": "Biển 2 hình tròn nền đỏ, có vạch ngang màu trắng ở giữa: P.102 \"Cấm đi ngược chiều\". Các loại xe không được đi vào theo chiều đặt biển, trừ xe ưu tiên.",
+  "trap": "Biển 1 nền trắng, viền đỏ là P.101 \"Đường cấm\", cấm cả hai hướng. Biển 3 nền xanh, một gạch chéo đỏ là P.131a \"Cấm đỗ xe\".",
+  "realDriving": "Thấy biển đỏ có vạch trắng ngang ở đầu đường thì không rẽ vào; đó là đầu ra của đường một chiều.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.2",
+    "quote": "Để báo đường cấm các loại xe (cơ giới và thô sơ) đi vào theo chiều đặt biển, trừ các xe được ưu tiên theo quy định, đặt biển số P.102 \"Cấm đi ngược chiều\"."
+   }
+  ]
+ }
+]

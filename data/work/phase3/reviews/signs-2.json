@@ -1,0 +1,218 @@
+[
+ {
+  "number": 326,
+  "verdict": "ok",
+  "reason": "Đã xem hình: mô tả và mã biển đúng; trích dẫn B.1, B.2 đúng nội dung và dẫn đến đáp án."
+ },
+ {
+  "number": 327,
+  "verdict": "ok",
+  "reason": "Đã xem hình: mô tả và mã biển đúng; trích dẫn B.31 đúng nội dung và dẫn đến đáp án."
+ },
+ {
+  "number": 328,
+  "verdict": "ok",
+  "reason": "Đã xem hình: mô tả và mã biển đúng; trích dẫn B.31 đúng nội dung và dẫn đến đáp án."
+ },
+ {
+  "number": 329,
+  "verdict": "ok",
+  "reason": "Đã xem hình: mô tả và mã biển đúng; trích dẫn D.1 đúng nội dung và dẫn đến đáp án."
+ },
+ {
+  "number": 330,
+  "verdict": "ok",
+  "reason": "Đã xem hình: mô tả và mã biển đúng; trích dẫn B.1 đúng nội dung và dẫn đến đáp án."
+ },
+ {
+  "number": 331,
+  "verdict": "ok",
+  "reason": "Đã xem hình: mô tả và mã biển đúng; trích dẫn B.6 đúng nội dung và dẫn đến đáp án."
+ },
+ {
+  "number": 332,
+  "verdict": "ok",
+  "reason": "Đã xem hình: mô tả và mã biển đúng; trích dẫn B.11 đúng nội dung và dẫn đến đáp án."
+ },
+ {
+  "number": 333,
+  "verdict": "ok",
+  "reason": "Đã xem hình: mô tả và mã biển đúng; trích dẫn B.11 đúng nội dung và dẫn đến đáp án."
+ },
+ {
+  "number": 334,
+  "verdict": "ok",
+  "reason": "Đã xem hình: mô tả và mã biển đúng; trích dẫn B.14 đúng nội dung và dẫn đến đáp án."
+ },
+ {
+  "number": 335,
+  "verdict": "ok",
+  "reason": "Hình đúng P.127a, số 70, khung giờ 22:00 - 5:00; khớp mục B.27a."
+ },
+ {
+  "number": 336,
+  "verdict": "fix",
+  "reason": "Bản nháp nói cả ba giới hạn là \"giới hạn chịu đựng của cầu, đường\", sai với biển chiều cao (liên quan đến vật chướng ngại phía trên đường).",
+  "replacement": {
+   "number": 336,
+   "why": "Ba biển này hạn chế chiều cao (P.117), tải trọng trục (P.116) và trọng tải toàn bộ xe (P.115). Quy chuẩn ghi rõ cả ba biển áp dụng kể cả với xe ưu tiên: xe vượt trị số ghi trên biển thì không được đi qua.",
+   "trap": "Nhiều biển cấm có ngoại lệ cho xe ưu tiên nên dễ chọn \"Được phép\". Các biển giới hạn tải trọng và kích thước này thì không có ngoại lệ đó.",
+   "basis": "law",
+   "citations": [
+    {
+     "docId": "qcvn41",
+     "article": "B.15",
+     "quote": "Để báo đường cấm các xe (cơ giới và thô sơ) kể cả các xe được ưu tiên theo quy định, có trọng tải toàn bộ xe (trọng tải bản thân xe cộng với khối lượng người, hành lý và hàng hóa xếp trên xe) vượt quá trị số ghi trên biển đi qua"
+    },
+    {
+     "docId": "qcvn41",
+     "article": "B.17",
+     "quote": "Biển số P.117 có hiệu lực cấm các xe (cơ giới và thô sơ) có chiều cao vượt quá trị số ghi trên biển đi qua, kể cả các xe được ưu tiên theo quy định"
+    }
+   ]
+  }
+ },
+ {
+  "number": 337,
+  "verdict": "ok",
+  "reason": "Đã xem hình: mô tả và mã biển đúng; trích dẫn B.17 đúng nội dung và dẫn đến đáp án."
+ },
+ {
+  "number": 338,
+  "verdict": "ok",
+  "reason": "Đã xem hình: mô tả và mã biển đúng; trích dẫn B.16 đúng nội dung và dẫn đến đáp án."
+ },
+ {
+  "number": 339,
+  "verdict": "ok",
+  "reason": "Đã xem hình: mô tả và mã biển đúng; trích dẫn B.15 đúng nội dung và dẫn đến đáp án."
+ },
+ {
+  "number": 340,
+  "verdict": "ok",
+  "reason": "Đã xem hình: mô tả và mã biển đúng; trích dẫn B.8, B.9 đúng nội dung và dẫn đến đáp án."
+ },
+ {
+  "number": 341,
+  "verdict": "fix",
+  "reason": "Bản nháp nói câu hỏi nêu \"xe tải không kèm rơ moóc\", nhưng câu hỏi chỉ ghi \"xe ô tô tải\".",
+  "replacement": {
+   "number": 341,
+   "why": "Biển 1 vẽ xe kéo theo rơ moóc, là P.108 \"Cấm xe kéo rơ-moóc\". Biển này chỉ cấm xe cơ giới có kéo rơ moóc. Câu hỏi chỉ ghi \"xe ô tô tải\", không nói xe có kéo rơ moóc, nên xe được đi vào.",
+   "trap": "Biển cấm xe tải là Biển 3 (P.106a, hình một xe tải). Nếu xe tải có kéo rơ moóc thì Biển 1 mới cấm.",
+   "basis": "law",
+   "citations": [
+    {
+     "docId": "qcvn41",
+     "article": "B.8",
+     "quote": "Để báo đường cấm các loại xe cơ giới kéo theo rơ-moóc kể cả xe máy, máy kéo, ô tô khách kéo theo rơ-moóc đi lại"
+    }
+   ]
+  }
+ },
+ {
+  "number": 342,
+  "verdict": "ok",
+  "reason": "Đã xem hình: mô tả và mã biển đúng; trích dẫn B.8, B.9 đúng nội dung và dẫn đến đáp án."
+ },
+ {
+  "number": 343,
+  "verdict": "ok",
+  "reason": "Đã xem hình: mô tả và mã biển đúng; trích dẫn B.9, B.6 đúng nội dung và dẫn đến đáp án."
+ },
+ {
+  "number": 344,
+  "verdict": "ok",
+  "reason": "Đã xem hình: mô tả và mã biển đúng; trích dẫn B.5, F.3 đúng nội dung và dẫn đến đáp án."
+ },
+ {
+  "number": 345,
+  "verdict": "fix",
+  "reason": "Bản nháp nói hình trên biển chỉ vẽ xe hai bánh, trong khi biển vẽ cả ô tô; bản nháp cũng bỏ sót biển phụ mũi tên hai đầu trong hình.",
+  "replacement": {
+   "number": 345,
+   "why": "Biển chính vẽ ô tô và xe máy là P.105 \"Cấm xe ô tô và xe máy\", có hiệu lực với các loại xe cơ giới và xe máy. Xe mô tô gồm cả loại hai bánh và loại ba bánh, nên cả hai đều phải chấp hành. Biển phụ mũi tên hai đầu chỉ hướng chịu lệnh cấm là bên trái và bên phải.",
+   "trap": "Hình xe máy trên biển là loại hai bánh nên dễ tưởng xe ba bánh chở hàng được miễn. Hình đó là ký hiệu chung cho xe máy.",
+   "basis": "law",
+   "citations": [
+    {
+     "docId": "qcvn41",
+     "article": "B.5",
+     "quote": "Để báo đường cấm các loại xe cơ giới và xe máy đi qua trừ các xe được ưu tiên theo quy định"
+    },
+    {
+     "docId": "ttatgt",
+     "article": "Điều 34",
+     "quote": "Xe mô tô gồm: xe có hai hoặc ba bánh chạy bằng động cơ, được thiết kế, sản xuất để hoạt động trên đường bộ, trừ xe gắn máy"
+    }
+   ]
+  }
+ },
+ {
+  "number": 346,
+  "verdict": "ok",
+  "reason": "Đã xem hình: mô tả và mã biển đúng; trích dẫn B.5, F.3 đúng nội dung và dẫn đến đáp án."
+ },
+ {
+  "number": 347,
+  "verdict": "ok",
+  "reason": "Đã xem hình: mô tả và mã biển đúng; trích dẫn B.28, F.1 đúng nội dung và dẫn đến đáp án."
+ },
+ {
+  "number": 348,
+  "verdict": "ok",
+  "reason": "Đã xem hình: mô tả và mã biển đúng; trích dẫn B.28, F.1 đúng nội dung và dẫn đến đáp án."
+ },
+ {
+  "number": 349,
+  "verdict": "ok",
+  "reason": "Đã xem hình: mô tả và mã biển đúng; trích dẫn F.5 đúng nội dung và dẫn đến đáp án."
+ },
+ {
+  "number": 350,
+  "verdict": "ok",
+  "reason": "Đã xem hình: mô tả và mã biển đúng; trích dẫn F.5 đúng nội dung và dẫn đến đáp án."
+ },
+ {
+  "number": 351,
+  "verdict": "ok",
+  "reason": "Đã xem hình: mô tả và mã biển đúng; trích dẫn F.5 đúng nội dung và dẫn đến đáp án."
+ },
+ {
+  "number": 352,
+  "verdict": "ok",
+  "reason": "Đã xem hình: mô tả và mã biển đúng; trích dẫn B.21 đúng nội dung và dẫn đến đáp án."
+ },
+ {
+  "number": 353,
+  "verdict": "ok",
+  "reason": "Đã xem hình: mô tả và mã biển đúng; trích dẫn F.2 đúng nội dung và dẫn đến đáp án."
+ },
+ {
+  "number": 354,
+  "verdict": "ok",
+  "reason": "Đã xem hình: mô tả và mã biển đúng; trích dẫn B.30, F.3 đúng nội dung và dẫn đến đáp án."
+ },
+ {
+  "number": 355,
+  "verdict": "ok",
+  "reason": "Đã xem hình: mô tả và mã biển đúng; trích dẫn B.30, F.3 đúng nội dung và dẫn đến đáp án."
+ },
+ {
+  "number": 356,
+  "verdict": "ok",
+  "reason": "Đã xem hình: mô tả và mã biển đúng; trích dẫn B.20 đúng nội dung và dẫn đến đáp án."
+ },
+ {
+  "number": 357,
+  "verdict": "unverified",
+  "reason": "Bốn văn bản nguồn không có giới hạn hàng nhô 10%, và mục B.20 chỉ cấm khi tổng chiều dài lớn hơn trị số trên biển, nên không chứng minh được đáp án.",
+  "replacement": {
+   "number": 357,
+   "why": "Đáp án của bộ đề là không được phép. Cách hiểu hợp lý nhất: tổng chiều dài nhỏ hơn 14 m nên xe không vượt giới hạn của biển P.120, nhưng hàng nhô quá 10% chiều dài thân xe ở mỗi phía bị coi là xếp hàng quá giới hạn. Phần giới hạn 10% này chưa đối chiếu được với văn bản luật.",
+   "trap": "Thấy tổng chiều dài nhỏ hơn số trên biển rồi chọn \"Được phép\" là mắc bẫy: đề đã cài thêm chi tiết hàng nhô quá 10% ở mỗi phía.",
+   "basis": "unverified",
+   "issue": "Đáp án dựa vào giới hạn hàng nhô quá 10% chiều dài xe, nhưng bốn văn bản nguồn không có quy định này; cần đối chiếu văn bản về xếp hàng hóa trên xe. Mục B.20 chỉ cấm khi tổng chiều dài lớn hơn trị số trên biển, nên riêng biển P.120 không dẫn đến đáp án. Ngoài ra hình là biển cho xe kéo moóc, còn câu hỏi chỉ nói \"xe ô tô chở hàng\"."
+  }
+ }
+]

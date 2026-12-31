@@ -1,0 +1,145 @@
+[
+ {
+  "number": 207,
+  "verdict": "ok",
+  "reason": "Đã kiểm tra trình tự khởi hành xe số tự động, an toàn."
+ },
+ {
+  "number": 208,
+  "verdict": "ok",
+  "reason": "Đã kiểm tra chiều kéo, đẩy cần phanh tay và cách gỡ khóa hãm bị kẹt."
+ },
+ {
+  "number": 209,
+  "verdict": "ok",
+  "reason": "Đã kiểm tra trình tự côn, số, phanh tay và lỗi của câu còn lại."
+ },
+ {
+  "number": 211,
+  "verdict": "ok",
+  "reason": "Đã kiểm tra tư thế ngồi, vị trí tay và lời khuyên về túi khí."
+ },
+ {
+  "number": 212,
+  "verdict": "ok",
+  "reason": "Đã kiểm tra kỹ thuật lên dốc và lý do đi chậm ở đỉnh dốc."
+ },
+ {
+  "number": 213,
+  "verdict": "ok",
+  "reason": "Đã kiểm tra phanh động cơ và tác hại của số 0, số cao."
+ },
+ {
+  "number": 214,
+  "verdict": "ok",
+  "reason": "Đã kiểm tra trình tự dừng trên dốc và hướng xi nhan, lề đường của hai câu sai."
+ },
+ {
+  "number": 218,
+  "verdict": "ok",
+  "reason": "Đã kiểm tra trình tự qua rãnh và chỗ khác nhau giữa hai câu gần giống."
+ },
+ {
+  "number": 220,
+  "verdict": "ok",
+  "reason": "Đã kiểm tra an toàn khi chạy và nâng ben, hai ý đúng đều được giải thích."
+ },
+ {
+  "number": 221,
+  "verdict": "ok",
+  "reason": "Đã kiểm tra nội dung tăng số và lỗi nhìn xuống buồng lái."
+ },
+ {
+  "number": 222,
+  "verdict": "ok",
+  "reason": "Đã kiểm tra lý do vù ga khi giảm số và lỗi nhìn xuống buồng lái."
+ },
+ {
+  "number": 223,
+  "verdict": "ok",
+  "reason": "Đã kiểm tra phanh động cơ và tác hại của việc đạp hết côn."
+ },
+ {
+  "number": 224,
+  "verdict": "ok",
+  "reason": "Đã kiểm tra kỹ thuật lội nước, không khởi động lại máy khi chết máy là đúng."
+ },
+ {
+  "number": 237,
+  "verdict": "ok",
+  "reason": "Đã kiểm tra kỹ thuật trên đường trơn; cảnh báo về phanh đỗ và số N đúng."
+ },
+ {
+  "number": 238,
+  "verdict": "ok",
+  "reason": "Đã kiểm tra vị trí cần số khi chỉnh ghế và lời khuyên khóa ghế."
+ },
+ {
+  "number": 239,
+  "verdict": "ok",
+  "reason": "Đã kiểm tra cách dùng một chân phải cho phanh và ga."
+ },
+ {
+  "number": 240,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu khoản 1 Điều 20 và điểm b khoản 2 Điều 11."
+ },
+ {
+  "number": 241,
+  "verdict": "ok",
+  "reason": "Đã kiểm tra cách xử lý khi bị chói, đúng kỹ thuật chung."
+ },
+ {
+  "number": 242,
+  "verdict": "ok",
+  "reason": "Đã kiểm tra phân bố lực phanh và tác dụng của dùng cả hai phanh."
+ },
+ {
+  "number": 243,
+  "verdict": "ok",
+  "reason": "Đã kiểm tra kỹ thuật qua ổ gà, lời khuyên an toàn."
+ },
+ {
+  "number": 244,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu Điều 20 và khoản 2 Điều 12; việc dừng ngoài phần xe chạy là an toàn."
+ },
+ {
+  "number": 258,
+  "verdict": "ok",
+  "reason": "Đã kiểm tra tác dụng của tay ga, hai ý đúng đều được giải thích."
+ },
+ {
+  "number": 261,
+  "verdict": "ok",
+  "reason": "Đã kiểm tra: mâu thuẫn với quy tắc dùng cả hai phanh đã được giải thích rõ cho người học."
+ },
+ {
+  "number": 262,
+  "verdict": "fix",
+  "reason": "Cụm \"rà phanh chân\" trong đề dễ bị hiểu là đạp giữ liên tục, trái kỹ thuật an toàn, nhưng bản nháp chỉ ghi ở issue mà không nói cho người học.",
+  "replacement": {
+   "number": 262,
+   "why": "Cả ba việc đều cần: kiểm tra phanh, hệ thống an toàn và pin trước khi đi; nhả chân ga để phanh tái sinh ghì xe lại; dùng phanh chân hỗ trợ để luôn sẵn sàng khi có tình huống khẩn cấp.",
+   "trap": "\"Rà phanh chân\" ở đây nên hiểu là sẵn sàng đạp phanh từng đợt; đạp giữ liên tục khi đổ đèo làm phanh quá nóng. Phanh tái sinh không thay được phanh chân, nhất là khi pin gần đầy.",
+   "realDriving": "Chọn mức phanh tái sinh cao trước khi xuống dốc; đạp phanh chân từng đợt để hạ tốc độ rồi nhả ra.",
+   "basis": "technical",
+   "issue": "Ý \"Rà phanh chân\" trong đề nên hiểu là sẵn sàng và đạp phanh từng đợt. Nếu hiểu là đạp giữ liên tục khi đổ đèo thì trái với kỹ thuật chung vì phanh dễ quá nhiệt."
+  }
+ },
+ {
+  "number": 263,
+  "verdict": "ok",
+  "reason": "Đã kiểm tra lời khuyên lội nước cho xe điện, thận trọng và đúng."
+ },
+ {
+  "number": 290,
+  "verdict": "ok",
+  "reason": "Đã xem hình: nút ENGINE START STOP và chìa khóa thông minh; thao tác đạp phanh đúng."
+ },
+ {
+  "number": 590,
+  "verdict": "ok",
+  "reason": "Đã phóng to hình: đường cong phải, cây che bên phải, vạch giữa màu vàng nét liền; Vạch 1.2 khớp."
+ }
+]

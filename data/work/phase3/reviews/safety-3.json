@@ -1,0 +1,158 @@
+[
+ {
+  "number": 153,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu Bảng 2 Điều 6: nhóm đầu 90/80, nhóm thứ hai 80/70 đúng như phần giải thích và bẫy."
+ },
+ {
+  "number": 154,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu Bảng 2 Điều 6: nhóm thứ hai 80/70, nhóm có xe buýt 70/60."
+ },
+ {
+  "number": 155,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu Bảng 2 Điều 6: nhóm xe buýt, xe mô tô 70/60, nhóm cuối 60/50."
+ },
+ {
+  "number": 156,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu Bảng 2 Điều 6: nhóm cuối 60/50; đầu kéo không xi téc thuộc nhóm 60."
+ },
+ {
+  "number": 157,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu Điều 7 và Điều 8: 40, 30 và 50 km/h đều đúng."
+ },
+ {
+  "number": 158,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu Bảng 3 Điều 11 và điểm b về mưa, sương mù, đèo dốc."
+ },
+ {
+  "number": 159,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu Bảng 3 Điều 11; lời khuyên lái xe hợp lý."
+ },
+ {
+  "number": 160,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu Bảng 3 Điều 11; lời khuyên khi có xe chen vào là an toàn."
+ },
+ {
+  "number": 161,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu Bảng 3 Điều 11: V = 60 ứng với 35 m, trên 60 mới là 55 m."
+ },
+ {
+  "number": 162,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu Điều 11: quy định dưới 60 km/h chứa đủ cả hai ý."
+ },
+ {
+  "number": 163,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu điểm b khoản 3 Điều 12 và mô tả hình dạng biển cảnh báo trong quy chuẩn."
+ },
+ {
+  "number": 165,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu các điểm a, d, e khoản 3 Điều 12, đủ cả ba nhóm nơi."
+ },
+ {
+  "number": 166,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu khoản 2 Điều 4 về trường hợp không có biển."
+ },
+ {
+  "number": 167,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu điểm i khoản 3 Điều 12; lời khuyên an toàn."
+ },
+ {
+  "number": 197,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu khoản 26 Điều 9; thao tác khi gặp tai nạn an toàn."
+ },
+ {
+  "number": 198,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu điểm a khoản 3 Điều 12 và toàn đoạn Vạch 7.3 về nơi không có đèn."
+ },
+ {
+  "number": 206,
+  "verdict": "fix",
+  "reason": "Bẫy nói nhả hết ga là xe trôi tự do ngay là chưa đúng: ly hợp chỉ ngắt khi vòng tua xuống thấp.",
+  "replacement": {
+   "number": 206,
+   "why": "Giữ ga ở mức nhỏ phù hợp giúp bộ truyền động của xe tay ga còn nối với bánh xe, động cơ góp phần ghìm xe. Dùng cả phanh trước và phanh sau để chia lực, giảm tốc ổn định và phanh đỡ nóng.",
+   "trap": "Tắt động cơ thì mất hẳn lực ghìm. Nhả hết ga thì khi máy xuống vòng tua thấp, ly hợp tự ngắt và xe trôi tự do; phanh phải gánh hết, dễ quá nóng và giảm tác dụng.",
+   "basis": "technical"
+  }
+ },
+ {
+  "number": 215,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu điểm d khoản 3 Điều 12; kỹ thuật giảm tốc trước khi vào cua đúng, lỗi chính tả đã được ghi nhận."
+ },
+ {
+  "number": 226,
+  "verdict": "ok",
+  "reason": "Đã kiểm tra kỹ thuật đi đường trơn và điểm khác nhau giữa hai câu."
+ },
+ {
+  "number": 234,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu Điều 19; cách mở cửa bằng tay phải đúng với ghế lái bên trái."
+ },
+ {
+  "number": 245,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu Điều 12 và Điều 20; cách xử lý khi lốp trượt nước đúng."
+ },
+ {
+  "number": 246,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu khoản 1 Điều 16; lời khuyên lùi xe số tự động đúng."
+ },
+ {
+  "number": 247,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu điểm e khoản 3 Điều 12 và khoản 2 Điều 13."
+ },
+ {
+  "number": 252,
+  "verdict": "ok",
+  "reason": "Đã kiểm tra kỹ thuật phanh động cơ và tác hại của số N, phanh tay khi xe đang chạy."
+ },
+ {
+  "number": 253,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu khoản 1 Điều 22, đúng cả ý từ bất kỳ hướng nào tới."
+ },
+ {
+  "number": 254,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu khoản 6 Điều 9: chỉ áp dụng khi xe đang di chuyển."
+ },
+ {
+  "number": 255,
+  "verdict": "ok",
+  "reason": "Đã kiểm tra: phanh trước đơn độc dễ khóa bánh trước, phanh cả hai là đúng kỹ thuật."
+ },
+ {
+  "number": 260,
+  "verdict": "ok",
+  "reason": "Đã kiểm tra: lý do tăng ga từ từ và giảm ga nhanh hợp với đáp án và an toàn."
+ },
+ {
+  "number": 293,
+  "verdict": "ok",
+  "reason": "Đã kiểm tra tác dụng và cách cài dây đai, đúng kỹ thuật hiện hành."
+ },
+ {
+  "number": 294,
+  "verdict": "ok",
+  "reason": "Đã kiểm tra tác dụng túi khí và phân biệt với dây đai."
+ }
+]

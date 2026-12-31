@@ -1,0 +1,182 @@
+[
+ {
+  "number": 17,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu định nghĩa ở Điều 2: tư thế ngồi hoặc nằm, va chạm hoặc giảm tốc đột ngột đều khớp."
+ },
+ {
+  "number": 19,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu khoản 20 Điều 9; khoản 3 Điều 25 chỉ cấm xe thô sơ trên đường cao tốc nên phần bẫy đúng."
+ },
+ {
+  "number": 20,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu khoản 8 Điều 9, điểm d khoản 6 Điều 39 và khoản 1 Điều 42; phần suy luận về niên hạn đã nêu rõ ở issue."
+ },
+ {
+  "number": 21,
+  "verdict": "unverified",
+  "reason": "Luật chỉ cấm đua xe trái phép; thẩm quyền cấp phép không có trong bốn văn bản nguồn, bản nháp đã nói đúng mức.",
+  "replacement": {
+   "number": 21,
+   "why": "Đua xe chỉ hợp pháp khi cơ quan có thẩm quyền cấp phép. Không có giấy phép thì là tổ chức đua xe trái phép, một hành vi bị nghiêm cấm.",
+   "trap": "Đường vắng hay được người dân ủng hộ đều không thay được giấy phép.",
+   "basis": "unverified",
+   "issue": "Điều 9 khoản 5 Luật Trật tự, an toàn giao thông đường bộ chỉ cấm đua xe trái phép. Bốn văn bản nguồn không có quy định về việc cấp phép tổ chức đua xe, cần bổ sung căn cứ."
+  }
+ },
+ {
+  "number": 22,
+  "verdict": "unverified",
+  "reason": "Chế tài hành chính và hình sự không có trong bốn văn bản nguồn; nội dung bản nháp hợp lý và đã nêu căn cứ còn thiếu.",
+  "replacement": {
+   "number": 22,
+   "why": "Đua xe trái phép là hành vi bị nghiêm cấm. Mức xử lý phụ thuộc mức độ vi phạm: có thể bị xử lý hành chính, trường hợp nghiêm trọng có thể bị xử lý hình sự.",
+   "trap": "\"Chỉ bị nhắc nhở\" sai vì vi phạm phải bị xử lý theo pháp luật, không dừng ở lời nhắc.",
+   "realDriving": "Gặp nhóm xe đang đua: không đua theo, giảm tốc độ, giữ làn và tạo khoảng cách với họ.",
+   "basis": "unverified",
+   "issue": "Bốn văn bản nguồn cấm đua xe trái phép nhưng không có chế tài. Cần đối chiếu nghị định xử phạt vi phạm hành chính về giao thông và Bộ luật Hình sự."
+  }
+ },
+ {
+  "number": 23,
+  "verdict": "unverified",
+  "reason": "Hình thức xử phạt nằm ở nghị định chưa có trong nguồn; bản nháp nêu rõ là theo đáp án chính thức.",
+  "replacement": {
+   "number": 23,
+   "why": "Lái ô tô khi trong cơ thể có chất ma túy bị nghiêm cấm. Theo đáp án chính thức, người vi phạm vừa bị phạt tiền vừa bị tước giấy phép lái xe, nên phải chọn câu gồm cả hai.",
+   "trap": "Chọn riêng phạt tiền hoặc riêng tước giấy phép lái xe là thiếu, vì hai hình thức được áp dụng cùng nhau.",
+   "basis": "unverified",
+   "issue": "Điều 9 khoản 3 Luật Trật tự, an toàn giao thông đường bộ chỉ nêu điều cấm. Hình thức xử phạt nằm trong nghị định xử phạt, không có trong bốn văn bản nguồn."
+  }
+ },
+ {
+  "number": 24,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu khoản 2 Điều 9: điều cấm không đặt ngưỡng."
+ },
+ {
+  "number": 25,
+  "verdict": "unverified",
+  "reason": "Hình thức xử phạt theo mức nồng độ cồn nằm ở nghị định chưa có trong nguồn; bản nháp nêu đúng ý \"có thể\".",
+  "replacement": {
+   "number": 25,
+   "why": "Lái ô tô khi có nồng độ cồn thì bị phạt tiền và tùy mức vi phạm còn có thể bị tước giấy phép lái xe. Hai ý đều đúng nên chọn câu gồm cả hai.",
+   "trap": "Chữ \"có thể\" không làm ý về tước giấy phép lái xe thành sai: hình thức này phụ thuộc mức vi phạm.",
+   "realDriving": "Trước buổi tiệc có rượu, bia, hãy tính sẵn cách về mà không phải tự lái.",
+   "basis": "unverified",
+   "issue": "Điều 9 khoản 2 Luật Trật tự, an toàn giao thông đường bộ chỉ nêu điều cấm. Hình thức xử phạt theo nồng độ cồn nằm trong nghị định xử phạt, không có trong bốn văn bản nguồn."
+  }
+ },
+ {
+  "number": 26,
+  "verdict": "ok",
+  "reason": "Khoản 2 Điều 9 chỉ nhắm vào người điều khiển phương tiện; việc dùng luật tương đương đã được nêu ở issue."
+ },
+ {
+  "number": 27,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu khoản 7 Điều 9, khoản 1 Điều 56 và khoản 3 Điều 58 về trường hợp hết điểm."
+ },
+ {
+  "number": 28,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu khoản 4 và khoản 5 Điều 9, cả hai hành vi đều bị cấm."
+ },
+ {
+  "number": 30,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu khoản 16 và khoản 21 Điều 9."
+ },
+ {
+  "number": 32,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu khoản 5 Điều 9; hai câu còn lại không có trong danh sách cấm."
+ },
+ {
+  "number": 34,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu điểm a khoản 3 Điều 12, câu đúng khớp cụm từ của luật."
+ },
+ {
+  "number": 35,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu điểm d, đ, m khoản 3 Điều 12; lời khuyên dùng số thấp khi xuống dốc là đúng."
+ },
+ {
+  "number": 41,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu khoản 1 Điều 12 và khoản 6 Điều 3 thông tư tốc độ."
+ },
+ {
+  "number": 42,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu khoản 3 Điều 10, kể cả hai ngoại lệ; ngoại lệ xe kinh doanh đã nêu ở issue."
+ },
+ {
+  "number": 47,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu điểm b, c khoản 6 Điều 14, không có ngoại lệ cho đường vắng."
+ },
+ {
+  "number": 48,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu khoản 5 Điều 14 và khoản 2 Điều 21 về còi liên tục."
+ },
+ {
+  "number": 52,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu khoản 6 Điều 9 và khoản 1 Điều 28 về chở người trên thùng xe."
+ },
+ {
+  "number": 53,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu điểm b, đ, g khoản 6 Điều 14."
+ },
+ {
+  "number": 55,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu khoản 4 Điều 15; quốc lộ và chỗ trước, sau vạch người đi bộ không nằm trong danh sách."
+ },
+ {
+  "number": 58,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu khoản 2 Điều 16, đủ cả ba nhóm."
+ },
+ {
+  "number": 63,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu điểm đ khoản 3 Điều 33, không có ngoại lệ."
+ },
+ {
+  "number": 64,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu điểm d, e khoản 3 và các ngoại lệ ở khoản 1 Điều 33."
+ },
+ {
+  "number": 65,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu điểm d, đ, e khoản 3 Điều 33; các câu còn lại không bị cấm."
+ },
+ {
+  "number": 66,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu khoản 4 Điều 33; điện thoại không được liệt kê cho người được chở."
+ },
+ {
+  "number": 67,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu điểm c khoản 4 Điều 33, không có ngoại lệ khi xe hỏng."
+ },
+ {
+  "number": 68,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu khoản 2 Điều 33, áp dụng cho cả hai người."
+ },
+ {
+  "number": 69,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu khoản 1 Điều 33, đủ bốn ngoại lệ."
+ }
+]

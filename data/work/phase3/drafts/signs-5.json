@@ -1,0 +1,466 @@
+[
+ {
+  "number": 422,
+  "why": "Đây là biển W.228(a,b) \"Đá lở\": hình vách dốc đen có các tảng đá đang lăn xuống. Hai biển chỉ khác nhau ở phía có vách dốc, còn ý nghĩa như nhau.",
+  "trap": "Dễ nhầm với biển \"Sỏi đá bắn lên\". Biển đó vẽ bánh xe làm văng sỏi từ mặt đường, còn ở đây đá rơi từ trên vách dốc xuống.",
+  "realDriving": "Không dừng, đỗ dưới vách dốc, nhất là sau mưa lớn. Quan sát cả mặt đường phía trước vì có thể có đá nằm sẵn.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "C.28",
+    "quote": "Để báo trước gần tới đoạn đường có hiện tượng đất đá từ trên ta luy dương sụt lở bất ngờ gây nguy hiểm cho xe cộ và người đi đường"
+   }
+  ]
+ },
+ {
+  "number": 423,
+  "why": "Đây là biển W.228c \"Sỏi đá bắn lên\": hình bánh xe đang làm các viên đá văng ra phía sau. Biển báo mặt đường rời rạc, xe chạy qua sẽ làm sỏi đá bắn lên.",
+  "trap": "Đất đá sụt lở từ trên cao là biển \"Đá lở\", vẽ vách dốc có đá lăn xuống và không có bánh xe.",
+  "realDriving": "Giảm tốc độ và giữ khoảng cách xa hơn với xe trước để đá không văng vào kính lái.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "C.28",
+    "quote": "Để báo trước nơi có kết cấu mặt đường rời rạc, khi phương tiện đi qua, làm cho các viên đá, sỏi băng lên gây nguy hiểm và mất an toàn cho người và phương tiện tham gia giao thông, đặt biển số W.228c \"Sỏi đá bắn lên\"."
+   }
+  ]
+ },
+ {
+  "number": 424,
+  "why": "Đây là biển W.230 \"Gia súc\": tam giác vàng viền đỏ, hình con bò. Người lái phải đi chậm, quan sát và dừng lại để gia súc qua đường an toàn.",
+  "trap": "Bấm còi to dễ làm gia súc hoảng sợ, chạy lung tung ra trước đầu xe. Tăng tốc để qua nhanh càng nguy hiểm.",
+  "realDriving": "Thấy một con qua đường thì chờ thêm, vì thường còn cả đàn phía sau. Giữ chân phanh, không bấm còi thúc.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "C.30",
+    "quote": "Người tham gia giao thông có trách nhiệm đi chậm, quan sát và dừng lại bảo đảm cho gia súc có thể qua đường không bị nguy hiểm."
+   }
+  ]
+ },
+ {
+  "number": 425,
+  "why": "Đây là biển W.239a \"Đường cáp điện ở phía trên\": tam giác vàng viền đỏ, hình tia điện có mũi tên chỉ xuống. Biển báo nơi có đường dây điện cắt ngang phía trên đường.",
+  "trap": "Hình tia chớp dễ làm ta nghĩ đến sét đánh. Ở biển này, tia đó chỉ dòng điện từ dây cáp phía trên.",
+  "realDriving": "Nếu chở đồ trên nóc xe, hãy so chiều cao cả xe lẫn đồ với chiều cao an toàn ghi ở biển phụ trước khi đi qua.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "C.39",
+    "quote": "Ở những nơi có đường dây điện cắt ngang phía trên tuyến đường, đặt biển số W.239a \"Đường cáp điện ở phía trên\""
+   }
+  ]
+ },
+ {
+  "number": 426,
+  "why": "Biển 2 là P.127c: mỗi làn có hình loại xe được đi và một mức tốc độ tối đa. Vì vậy xe vừa phải đi đúng làn của loại xe mình, vừa phải theo tốc độ của làn đó.",
+  "trap": "Biển 1 (P.127b) chỉ ghi tốc độ của từng làn, không có hình xe, nên không quy định loại xe nào đi làn nào.",
+  "realDriving": "Tìm hình ô tô trên biển trước để chọn làn, sau đó mới đọc số tốc độ ở đúng cột của làn đó.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.27c",
+    "quote": "Các loại phương tiện phải đi đúng làn đường và tuân thủ tốc độ tối đa cho phép trên làn đường đó."
+   }
+  ]
+ },
+ {
+  "number": 427,
+  "why": "Cả hai biển đều ghi tốc độ tối đa cho từng làn. Biển 1 (P.127b) áp dụng chung cho mọi xe trên làn, Biển 2 (P.127c) chia thêm theo loại xe. Xe chạy trên làn nào phải theo tốc độ của làn đó.",
+  "trap": "Dễ chọn riêng Biển 1 vì Biển 2 có thêm hình xe. Nhưng câu này chỉ hỏi tốc độ trên từng làn, mà cả hai biển đều có.",
+  "realDriving": "Khi chuyển sang làn có số nhỏ hơn, hãy giảm tốc độ cho phù hợp với làn mới.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.27b",
+    "quote": "Xe chạy trên làn nào phải tuân thủ tốc độ tối đa cho phép trên làn đường đó."
+   },
+   {
+    "docId": "qcvn41",
+    "article": "B.27c",
+    "quote": "Các loại phương tiện phải đi đúng làn đường và tuân thủ tốc độ tối đa cho phép trên làn đường đó."
+   }
+  ]
+ },
+ {
+  "number": 428,
+  "why": "Biển 1 là R.403a \"Đường dành cho xe ô tô\": hình ô tô trắng trên nền xanh, không có vạch chéo. Biển báo bắt đầu đoạn đường dành cho ô tô.",
+  "trap": "Biển 2 có cùng hình ô tô nhưng thêm vạch chéo đỏ, nghĩa là hết đoạn đường dành cho ô tô.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "D.11",
+    "quote": "Để báo hiệu bắt đầu đường dành cho các loại ô tô đi lại, đặt biển số R.403a \"Đường dành cho xe ô tô\"."
+   }
+  ]
+ },
+ {
+  "number": 429,
+  "why": "Biển 2 là R.404a \"Hết đoạn đường dành cho xe ô tô\": hình ô tô trên nền xanh có vạch chéo đỏ. Với biển hiệu lệnh, vạch chéo đỏ nghĩa là hết hiệu lực.",
+  "trap": "Vạch chéo đỏ ở đây không phải là cấm ô tô. Biển cấm có dạng hình tròn viền đỏ, còn biển này hình chữ nhật nền xanh.",
+  "realDriving": "Qua biển này, hãy chú ý xe máy, xe đạp có thể đi chung đường với bạn.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "D.12",
+    "quote": "Đến hết đoạn đường dành cho ô tô đi lại, đặt biển số R.404a \"Hết đoạn đường dành cho xe ô tô\"."
+   }
+  ]
+ },
+ {
+  "number": 430,
+  "why": "Biển 1 là R.403b \"Đường dành cho xe ô tô, xe máy\", có hình ô tô và mô tô, không có vạch chéo. Chỉ các loại xe vẽ trên biển được đi vào, các phương tiện khác không được vào.",
+  "trap": "Biển 2 có vạch chéo đỏ (R.404b), báo hết đoạn đường dành riêng, nên không còn hạn chế các xe khác nữa.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "D.11",
+    "quote": "Để báo hiệu bắt đầu đường dành cho các loại ô tô, xe máy đi lại, đặt biển số R.403b \"Đường dành cho xe ô tô, xe máy\"."
+   },
+   {
+    "docId": "qcvn41",
+    "article": "D.11",
+    "quote": "Ngoài các loại phương tiện quy định trên biển được đi lại, các loại phương tiện giao thông khác không được phép đi vào đoạn đường có đặt các biển số R.403a, R.403b"
+   }
+  ]
+ },
+ {
+  "number": 431,
+  "why": "Đây là biển R.411 \"Hướng đi trên mỗi làn đường phải theo\". Vạch đứt chia biển thành ba làn, mỗi làn có mũi tên riêng: làn trái đi thẳng và rẽ trái, làn giữa đi thẳng, làn phải rẽ phải.",
+  "trap": "Biển \"Hướng đi phải theo\" có hình tròn và áp dụng chung cho mọi xe. Biển này hình chữ nhật, chia theo từng làn.",
+  "realDriving": "Chọn làn theo hướng muốn đi ngay khi thấy biển. Lỡ vào sai làn thì đi theo mũi tên của làn đó rồi tìm chỗ quay lại.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "D.13",
+    "quote": "Để báo hiệu cho người tham gia giao thông biết số lượng làn đường trên mặt đường và hướng đi trên mỗi làn đường theo vạch kẻ đường, đặt biển số R.411"
+   }
+  ]
+ },
+ {
+  "number": 432,
+  "why": "Cả hai là biển \"Hướng đi phải theo\" (R.301), bắt buộc đi theo mũi tên. Biển 1 chỉ cho đi thẳng, Biển 2 chỉ cho rẽ trái hoặc rẽ phải. Không biển nào cho rẽ sang hướng khác với mũi tên.",
+  "trap": "Dễ chọn Biển 2 vì nó cho rẽ trái, rẽ phải. Trong câu này, \"hướng khác\" được hiểu là hướng không có trên mũi tên.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "D.1a",
+    "quote": "Biển có hiệu lực bắt buộc các loại xe phải đi theo hướng mũi tên chỉ (trừ xe được quyền ưu tiên theo quy định)"
+   }
+  ],
+  "issue": "Câu hỏi mơ hồ: Biển 2 (R.301h) cho rẽ trái và rẽ phải theo D.1a. Đáp án chỉ đúng khi hiểu \"hướng khác\" là hướng ngoài mũi tên. Ngoài ra, D.1a nói R.301h đặt sau nơi đường giao nhau, còn câu hỏi nói biển đặt trước ngã ba, ngã tư."
+ },
+ {
+  "number": 433,
+  "why": "Biển 1 là R.301a: hình tròn nền xanh, một mũi tên thẳng. Biển tròn nền xanh là biển hiệu lệnh, nên các xe chỉ được đi thẳng.",
+  "trap": "Biển 2 có mũi tên giống hệt nhưng hình vuông. Đó là biển chỉ dẫn \"Đường một chiều\" (I.407a). Phân biệt bằng hình dạng biển: tròn hay vuông.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "D.1a",
+    "quote": "Biển số R.301a: các xe chỉ được đi thẳng"
+   }
+  ]
+ },
+ {
+  "number": 434,
+  "why": "Biển 2 là I.407a \"Đường một chiều\": hình vuông nền xanh, một mũi tên trắng chỉ thẳng lên. Đây là biển chỉ dẫn, báo đoạn đường chạy một chiều theo mũi tên.",
+  "trap": "Biển 1 có mũi tên tương tự nhưng hình tròn. Đó là biển hiệu lệnh chỉ được đi thẳng (R.301a), không báo đường một chiều.",
+  "realDriving": "Trên đường một chiều, nếu lỡ qua chỗ cần đến thì đi tiếp rồi vòng lại, không quay đầu hoặc lùi ngược chiều.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "E.7",
+    "quote": "Để chỉ dẫn những đoạn đường chạy một chiều, đặt biển số I.407(a,b,c) \"Đường một chiều\"."
+   }
+  ]
+ },
+ {
+  "number": 435,
+  "why": "Biển 1 là DP.134 \"Hết tốc độ tối đa cho phép\": nền trắng viền xanh, có số 50 bị các vạch chéo đen gạch qua. Con số cho biết đúng giới hạn nào hết hiệu lực.",
+  "trap": "Biển 3 cũng có số bị gạch, nhưng nền xanh và vạch đỏ. Đó là hết tốc độ tối thiểu. Biển 2 không có số, là hết tất cả các lệnh cấm.",
+  "realDriving": "Hết biển giới hạn không có nghĩa là chạy tùy ý. Hãy trở về mức tốc độ chung của loại đường đang đi.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.34",
+    "quote": "Đến hết đoạn đường tốc độ tối đa, đặt biển số DP.134 \"Hết tốc độ tối đa cho phép\""
+   }
+  ]
+ },
+ {
+  "number": 436,
+  "why": "Biển 1 (DP.134) trực tiếp báo hết tốc độ tối đa cho phép. Biển 2 (DP.135) báo hết tất cả các lệnh cấm, trong đó có biển tốc độ tối đa P.127. Vì vậy gặp một trong hai biển này, giới hạn đều hết tác dụng.",
+  "trap": "Dễ chọn riêng Biển 1 vì chỉ biển đó có số tối đa. Biển 3 nền xanh, vạch đỏ là hết tốc độ tối thiểu, không liên quan đến tốc độ tối đa.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.34",
+    "quote": "Biển có giá trị báo cho người tham gia giao thông biết hiệu lực của biển số P.127 hết tác dụng."
+   },
+   {
+    "docId": "qcvn41",
+    "article": "B.35",
+    "quote": "Biển có giá trị báo cho người tham gia giao thông biết hiệu lực của biển số P.121 và nhiều biển cấm khác từ biển số P.125 đến biển số P.131 (a,b,c) được đặt trước đó cùng hết tác dụng."
+   }
+  ]
+ },
+ {
+  "number": 437,
+  "why": "Biển 3 là R.307 \"Hết tốc độ tối thiểu\": hình tròn nền xanh, số trắng, một vạch chéo đỏ. Tốc độ tối thiểu là biển hiệu lệnh nền xanh, nên biển báo hết cũng giữ nền xanh.",
+  "trap": "Biển 1 cũng có số nhưng nền trắng, vạch chéo đen. Đó là hết tốc độ tối đa cho phép.",
+  "realDriving": "Khi muốn chạy chậm lại sau biển này, nhìn gương rồi giảm tốc từ từ để không cản trở xe phía sau.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "D.7",
+    "quote": "Biển có giá trị báo cho người tham gia giao thông biết hiệu lực của biển số R.306 hết tác dụng, kể từ biển này các xe được phép chạy chậm hơn trị số ghi trên biển nhưng không được gây cản trở các xe khác."
+   }
+  ]
+ },
+ {
+  "number": 438,
+  "why": "Biển 3 (DP.133) có hình hai ô tô bị gạch chéo, báo hết cấm vượt. Biển 2 (DP.135) báo hết tất cả các lệnh cấm, trong đó có lệnh cấm vượt. Vì vậy cả hai biển này đều đúng.",
+  "trap": "Dễ chọn riêng Biển 3 vì có hình hai xe mà quên Biển 2. Biển 1 chỉ báo hết tốc độ tối đa, không bỏ lệnh cấm vượt.",
+  "realDriving": "Hết cấm vượt vẫn phải tự xét điều kiện: đường phía trước trống, đủ tầm nhìn, đã báo hiệu rồi mới vượt.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.33",
+    "quote": "Để báo hết đoạn đường cấm vượt, đặt biển số DP.133 \"Hết cấm vượt\" (hoặc đặt biển số DP.135 \"Hết tất cả các lệnh cấm\" nếu đồng thời có nhiều biển cấm khác hết tác dụng)."
+   }
+  ]
+ },
+ {
+  "number": 439,
+  "why": "Biển 2 là DP.135 \"Hết tất cả các lệnh cấm\": nền trắng viền xanh, chỉ có các vạch chéo đen, không có số hay hình xe. Không ghi riêng lệnh nào nên áp dụng chung cho nhiều lệnh cấm đặt trước đó.",
+  "trap": "Biển 1 và Biển 3 có con số bên trong nên mỗi biển chỉ kết thúc một quy định: tốc độ tối đa (Biển 1) và tốc độ tối thiểu (Biển 3).",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.35",
+    "quote": "Đến hết đoạn đường mà nhiều biển báo cấm cùng hết hiệu lực, đặt biển số DP.135 \"Hết tất cả các lệnh cấm\"."
+   }
+  ]
+ },
+ {
+  "number": 440,
+  "why": "Biển 3 là R.301g, có mũi tên đi thẳng và rẽ trái. Biển này đặt trước nơi giao nhau, cho đi thẳng, rẽ trái và được quay đầu xe để đi ngược lại.",
+  "trap": "Biển 2 (rẽ trái, rẽ phải) cũng cho quay đầu, nhưng loại này đặt sau nơi giao nhau. Câu hỏi nói biển đặt trước ngã ba, ngã tư nên chỉ Biển 3 phù hợp.",
+  "realDriving": "Trước khi quay đầu, kiểm tra xem có thêm biển cấm quay đầu không, rồi nhường xe đi ngược chiều và người đi bộ.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "D.1a",
+    "quote": "Biển số R.301g được đặt ở trước nơi đường giao nhau và người tham gia giao thông chỉ được phép đi thẳng hay rẽ trái và được phép quay đầu xe để đi theo hướng ngược lại."
+   }
+  ]
+ },
+ {
+  "number": 441,
+  "why": "Biển 1 là R.301e, chỉ có một mũi tên rẽ trái, nên các xe chỉ được rẽ trái và không được rẽ phải. Biển 2 và Biển 3 đều có mũi tên chỉ sang phải.",
+  "trap": "Dễ gộp cả Biển 3 vì có mũi tên đi thẳng. Nhưng nhánh ngang của Biển 3 chỉ sang phải, nên biển này cho đi thẳng và rẽ phải.",
+  "realDriving": "Với biển tròn nền xanh, chỉ đi theo hướng có mũi tên. Hướng nào không vẽ mũi tên thì coi như không được đi.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "D.1a",
+    "quote": "Biển số R.301e: các xe chỉ được rẽ trái"
+   }
+  ]
+ },
+ {
+  "number": 442,
+  "why": "Biển \"Hướng đi phải theo\" bắt buộc đi theo mũi tên. Biển 1 (R.301e) chỉ cho rẽ trái, Biển 2 (R.301h) chỉ cho rẽ trái hoặc rẽ phải. Cả hai không có mũi tên đi thẳng nên xe phải rẽ.",
+  "trap": "Biển 3 (R.301f) có mũi tên hướng thẳng lên, nên xe vẫn được đi thẳng hoặc rẽ phải.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "D.1a",
+    "quote": "Biển số R.301e: các xe chỉ được rẽ trái"
+   },
+   {
+    "docId": "qcvn41",
+    "article": "D.1a",
+    "quote": "Biển số R.301h: các xe chỉ được rẽ trái và rẽ phải."
+   }
+  ]
+ },
+ {
+  "number": 443,
+  "why": "Cả hai đều là biển chỉ dẫn hình vuông nền xanh cho phép quay đầu. Biển 1 là I.409 \"Chỗ quay xe\", chỉ một vị trí quay đầu. Biển 2 là I.410 \"Khu vực quay xe\", vẽ cách quay trong cả khu vực.",
+  "trap": "Biển 2 trông lạ vì có hai mũi tên cong, nên dễ bị bỏ qua. Hai mũi tên đó mô tả cách quay xe, không phải lệnh cấm.",
+  "realDriving": "Được phép quay đầu vẫn phải bật xi nhan trái, nhìn gương, nhường xe khác rồi mới quay.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "E.9",
+    "quote": "Để chỉ dẫn vị trí được phép quay đầu xe, đặt biển số I.409 \"Chỗ quay xe\"."
+   },
+   {
+    "docId": "qcvn41",
+    "article": "E.10",
+    "quote": "Để chỉ dẫn khu vực được phép quay đầu xe, đặt biển số I.410 \"Khu vực quay xe\"."
+   }
+  ]
+ },
+ {
+  "number": 444,
+  "why": "Biển 3 là I.449 \"Biển tên đường\", dùng cho các tuyến đường đối ngoại: nền xanh đậm, chữ trắng ghi tên đường, ở đây là AH112.",
+  "trap": "Biển 1 và Biển 2 có chữ ZONE và hình cấm đỗ xe. Chúng báo khu vực cấm đỗ xe, không ghi tên đường.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "E.52",
+    "quote": "Để báo tên đường cho các tuyến đường đối ngoại, sử dụng biển số I.449 \"Biển tên đường\"."
+   }
+  ]
+ },
+ {
+  "number": 445,
+  "why": "Biển 1 là R.E,10b \"Hết cấm đỗ xe theo giờ trong khu vực\". Đọc từng phần: ZONE là khu vực, hình tròn xanh viền đỏ một gạch là cấm đỗ, 6:00 - 18:00 là theo giờ, các vạch chéo đen là hết hiệu lực.",
+  "trap": "Hết khu vực đỗ xe là Biển 3, có chữ P trên nền xanh bị gạch chéo. Biển 1 dùng ký hiệu cấm đỗ và có ghi giờ.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "D.20",
+    "quote": "Để báo hiệu hết cấm đỗ xe theo giờ trong khu vực, đặt biển số R.E,10b \"Hết cấm đỗ xe theo giờ trong khu vực\""
+   }
+  ]
+ },
+ {
+  "number": 446,
+  "why": "Biển 3 là R.E,9d \"Hạn chế tốc độ tối đa trong khu vực\". Chữ ZONE nghĩa là áp dụng cho cả khu vực, bên dưới là biển tốc độ tối đa với số 50 trong vòng viền đỏ.",
+  "trap": "Các câu trả lời về đỗ xe ứng với biển có chữ P hoặc ký hiệu cấm đỗ. Biển 3 chỉ có con số tốc độ.",
+  "realDriving": "Khi rẽ sang đường khác trong khu vực, vẫn giữ giới hạn đó cho đến khi gặp biển ZONE có vạch chéo báo hết.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "D.19",
+    "quote": "Để quy định hạn chế tốc độ tối đa trong khu vực, đặt biển số R.E,9d \"Hạn chế tốc độ tối đa trong khu vực\"."
+   }
+  ]
+ },
+ {
+  "number": 447,
+  "why": "Biển 2 là I.413a. Hình chia đôi theo chiều dọc: một bên là làn có xe khách đi ngược lại, một bên là mũi tên chỉ thẳng lên. Biển báo ngay đường phía trước có làn riêng cho ô tô khách chạy ngược chiều.",
+  "trap": "Biển 3 cũng có xe khách nhưng các mũi tên nằm ngang: phải rẽ mới ra đường có làn đó. Biển 1 vẽ ô tô, không phải xe khách.",
+  "realDriving": "Không lấn sang làn của xe khách, kể cả khi làn đó đang trống, vì xe khách chạy ngược chiều với bạn.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "E.13",
+    "quote": "Để chỉ dẫn cho người tham gia giao thông biết đường phía trước có làn đường dành riêng cho ô tô khách theo chiều ngược lại, đặt biển số I.413a \"Đường phía trước có làn đường dành cho ô tô khách\"."
+   }
+  ]
+ },
+ {
+  "number": 448,
+  "why": "Biển 3 thuộc loại I.413(b,c). Các mũi tên và xe khách nằm ngang, nghĩa là ở chỗ giao nhau, khi rẽ thì sẽ ra đường có làn dành riêng cho ô tô khách.",
+  "trap": "Biển 2 cũng có làn xe khách nhưng mũi tên thẳng đứng: làn đó ở ngay đường phía trước, không cần rẽ.",
+  "realDriving": "Trước khi rẽ, xác định làn nào của xe khách để vào đúng phần đường còn lại.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "E.13",
+    "quote": "Để chỉ dẫn cho người tham gia giao thông biết ở nơi đường giao nhau rẽ phải hoặc rẽ trái là rẽ ra đường có làn đường dành riêng cho ô tô khách, đặt biển số I.413b hoặc biển số I.413c"
+   }
+  ]
+ },
+ {
+  "number": 449,
+  "why": "Biển 1 và Biển 2 là I.405(a,b): vẽ đường chính đi thẳng, bên cạnh có nhánh rẽ bị chặn bằng vạch đỏ. Loại này đặt trên đường chính, trước chỗ giao nhau, để báo nhánh rẽ là đường cụt.",
+  "trap": "Biển 3 (I.405c) cũng báo đường cụt, nhưng vạch đỏ chặn ngay phía trước: chính con đường đang đi là đường cụt, không phải nhánh rẽ.",
+  "realDriving": "Xem vạch đỏ nằm bên trái hay bên phải để biết nhánh nào cụt, tránh rẽ vào rồi phải lùi ra.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "E.5",
+    "quote": "Biển số I.405 (a,b) để chỉ lối rẽ vào đường cụt. Tùy theo lối rẽ vào đường cụt mà chọn kiểu biển cho phù hợp. Biển này đặt trên đường chính trước khi đến nơi đường giao nhau để rẽ vào đường cụt."
+   }
+  ]
+ },
+ {
+  "number": 450,
+  "why": "Biển 1 là biển I.424(a,b) \"Cầu vượt qua đường cho người đi bộ\". Người trong hình quay mặt về phía bậc thang cao dần, tức là đang đi lên cầu.",
+  "trap": "Biển 2 vẽ người đi xuống bậc thang, đó là hầm chui. Mẹo nhớ: đi lên là cầu vượt, đi xuống là hầm chui.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "E.24",
+    "quote": "Để chỉ dẫn cho người đi bộ sử dụng cầu vượt qua đường, đặt biển số I.424(a,b) \"Cầu vượt qua đường cho người đi bộ\"."
+   }
+  ]
+ },
+ {
+  "number": 451,
+  "why": "Biển 2 là biển I.424(c,d) \"Hầm chui qua đường cho người đi bộ\". Người trong hình quay mặt sang trái, về phía bậc thang thấp dần, tức là đang đi xuống hầm.",
+  "trap": "Đừng chỉ nhìn bậc thang dốc về bên nào, hãy xem người quay mặt về đâu. Ở Biển 1, người quay sang trái, về phía bậc cao, nên là đi lên cầu vượt.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "E.25",
+    "quote": "Để chỉ dẫn cho người đi bộ sử dụng hầm chui qua đường, đặt biển số I.424 (c,d) \"Hầm chui qua đường cho người đi bộ\"."
+   }
+  ]
+ },
+ {
+  "number": 452,
+  "why": "Biển 2 là I.446 \"Nơi đỗ xe dành cho người khuyết tật\": hình vuông nền xanh, có hình người ngồi xe lăn màu trắng.",
+  "trap": "Biển 1 là đường dành cho xe thô sơ, Biển 3 là đường dành cho người đi bộ. Hai biển này hình tròn, không chỉ nơi đỗ xe.",
+  "realDriving": "Không đỗ vào chỗ này nếu xe không chở người khuyết tật, kể cả khi chỉ dừng ít phút và bãi đang trống.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "E.49",
+    "quote": "Để báo hiệu nơi đỗ xe dành cho người khuyết tật, đặt biển số I.446 \"Nơi đỗ xe dành cho người khuyết tật\"."
+   }
+  ]
+ },
+ {
+  "number": 453,
+  "why": "Đây là biển I.408a \"Nơi đỗ xe một phần trên hè phố\": dưới chữ P là ô tô đứng nghiêng, bánh một bên trên hè, bánh bên kia dưới lòng đường. Vì vậy phải đỗ từ nửa thân xe trở lên trên hè.",
+  "trap": "Biển \"Nơi đỗ xe\" thông thường chỉ có chữ P. Ở biển này xe vẽ nghiêng trên bậc hè, nên không phải đỗ hẳn dưới đường hay hẳn trên hè.",
+  "realDriving": "Lên hè thật chậm, giữ chân phanh để không cạ lốp vào bó vỉa. Đỗ xong về P và kéo phanh tay.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "E.8a",
+    "quote": "Để chỉ dẫn những nơi được phép đỗ xe một phần trên hè phố rộng, đặt biển số I.408a \"Nơi đỗ xe một phần trên hè phố\". Xe phải đỗ sao cho các bánh phía ghế phụ trên hè phố."
+   }
+  ],
+  "issue": "Quy chuẩn hiện hành (E.8a) quy định \"các bánh phía ghế phụ trên hè phố\", không nêu mức \"từ 1/2 thân xe trở lên\" như đáp án. Đáp án vẫn là lựa chọn phù hợp nhất, nhưng con số 1/2 không có trong nguồn."
+ }
+]

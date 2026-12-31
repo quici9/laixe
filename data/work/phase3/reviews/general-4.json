@@ -1,0 +1,196 @@
+[
+ {
+  "number": 269,
+  "verdict": "ok",
+  "reason": "Yêu cầu về bánh và lốp đúng kỹ thuật; lời khuyên đo lốp nguội theo tem xe đúng."
+ },
+ {
+  "number": 270,
+  "verdict": "ok",
+  "reason": "Lý do kỹ thuật của hệ thống lái đúng, issue đã ghi rõ giới hạn nguồn."
+ },
+ {
+  "number": 271,
+  "verdict": "ok",
+  "reason": "Nội dung và lợi ích bảo dưỡng đúng."
+ },
+ {
+  "number": 272,
+  "verdict": "ok",
+  "reason": "Động cơ diesel tự cháy do nén, không cần tia lửa điện, nên cách loại trừ đúng."
+ },
+ {
+  "number": 273,
+  "verdict": "unverified",
+  "reason": "Hướng miệng ống xả là quy định kỹ thuật bắt buộc, không suy ra được chỉ bằng lý do kỹ thuật và không có trong nguồn.",
+  "replacement": {
+   "number": 273,
+   "why": "Ống xả rất nóng và thải khí độc, nên phải đặt xa chỗ dễ cháy, không ảnh hưởng người trên xe và hệ thống khác. Theo đáp án chính thức, miệng ống cũng không được hướng về phía trước hoặc sang phải. Có thể hiểu lý do là tránh khói tạt lại xe và tạt vào người đi bộ bên lề phải.",
+   "trap": "Dễ nhầm chiều: hai hướng không được đặt miệng xả là phía trước và bên phải theo chiều tiến của xe.",
+   "realDriving": "Không nổ máy lâu trong gara kín và không đỗ xe trên cỏ khô, lá khô vì ống xả rất nóng.",
+   "basis": "unverified",
+   "issue": "Quy định về vị trí ống xả và hướng miệng xả không có trong các văn bản nguồn; cần đối chiếu quy chuẩn kỹ thuật về xe cơ giới."
+  }
+ },
+ {
+  "number": 274,
+  "verdict": "ok",
+  "reason": "Cơ cấu hãm phải khóa khi giật dây; cách thử dây đai đúng."
+ },
+ {
+  "number": 275,
+  "verdict": "ok",
+  "reason": "Bốn hành trình và một lần sinh công là đúng."
+ },
+ {
+  "number": 276,
+  "verdict": "ok",
+  "reason": "Đủ các tác dụng của dầu bôi trơn; lời khuyên khi đèn dầu sáng an toàn."
+ },
+ {
+  "number": 277,
+  "verdict": "fix",
+  "reason": "Nay đã có Điều 18 Nghị định 89/2026 quy định đúng 25 năm cho xe tải; thay bản chưa xác minh.",
+  "replacement": {
+   "number": 277,
+   "why": "Xe ô tô tải (chở hàng) có niên hạn 25 năm, tính từ năm sản xuất chứ không phải từ năm mua hay năm đăng ký.",
+   "trap": "Dễ nhầm với 20 năm: đó là niên hạn của xe chở người trên 8 chỗ (không kể người lái). Cách nhớ: xe chở hàng 25, xe chở nhiều người 20.",
+   "basis": "law",
+   "citations": [
+    {
+     "docId": "nd89",
+     "article": "Điều 18",
+     "quote": "Hai mươi lăm (25) năm tính từ năm sản xuất đối với xe ô tô chở hàng (xe ô tô tải)"
+    }
+   ]
+  }
+ },
+ {
+  "number": 278,
+  "verdict": "fix",
+  "reason": "Nay đã có Điều 18 Nghị định 89/2026 quy định đúng 20 năm cho xe chở từ 09 người; thay bản chưa xác minh.",
+  "replacement": {
+   "number": 278,
+   "why": "Xe ô tô chở người trên 8 chỗ, tức từ 9 người trở lên (không kể người lái), có niên hạn 20 năm tính từ năm sản xuất.",
+   "trap": "Dễ nhầm với 25 năm: đó là niên hạn của xe tải. Xe chở nhiều người có niên hạn ngắn hơn xe chở hàng.",
+   "basis": "law",
+   "citations": [
+    {
+     "docId": "nd89",
+     "article": "Điều 18",
+     "quote": "Hai mươi (20) năm tính từ năm sản xuất đối với xe ô tô chở người có số người cho phép chở từ 09 người trở lên (không kể người lái xe)"
+    }
+   ]
+  }
+ },
+ {
+  "number": 279,
+  "verdict": "ok",
+  "reason": "Chiều biến đổi nhiệt năng thành cơ năng đúng."
+ },
+ {
+  "number": 280,
+  "verdict": "ok",
+  "reason": "Phân biệt đúng hệ thống truyền lực, lái và phanh."
+ },
+ {
+  "number": 281,
+  "verdict": "ok",
+  "reason": "Vị trí và tác dụng ly hợp đúng; lời khuyên dùng một chân ở xe tự động đúng."
+ },
+ {
+  "number": 282,
+  "verdict": "ok",
+  "reason": "Phân biệt đúng hộp số, các đăng và cầu chủ động."
+ },
+ {
+  "number": 283,
+  "verdict": "ok",
+  "reason": "Tác dụng hệ thống lái và lý do loại hai câu kia đều đúng."
+ },
+ {
+  "number": 284,
+  "verdict": "ok",
+  "reason": "Tác dụng phanh đúng; trình tự đỗ xe trên dốc an toàn."
+ },
+ {
+  "number": 285,
+  "verdict": "ok",
+  "reason": "Lời giải nói trung thực rằng đáp án dựa vào cụm đèn sau dùng chung."
+ },
+ {
+  "number": 286,
+  "verdict": "ok",
+  "reason": "Hình đúng là nhiệt kế trong sóng nước; cảnh báo không mở nắp két nước nóng đúng."
+ },
+ {
+  "number": 287,
+  "verdict": "ok",
+  "reason": "Hình đúng là khối động cơ màu vàng; cách xử lý đèn nhấp nháy đúng."
+ },
+ {
+  "number": 288,
+  "verdict": "ok",
+  "reason": "Hình đúng là mặt cắt lốp hở trên, có dấu chấm than."
+ },
+ {
+  "number": 289,
+  "verdict": "ok",
+  "reason": "Hình đúng là chữ ABS trong vòng tròn; hậu quả nêu đúng."
+ },
+ {
+  "number": 291,
+  "verdict": "ok",
+  "reason": "Tác dụng ắc quy và ba hệ thống bị loại đều mô tả đúng."
+ },
+ {
+  "number": 292,
+  "verdict": "ok",
+  "reason": "Phân biệt đúng máy phát điện và ắc quy."
+ },
+ {
+  "number": 295,
+  "verdict": "ok",
+  "reason": "Hình đúng là vô lăng và dấu chấm than màu đỏ; lời khuyên an toàn."
+ },
+ {
+  "number": 296,
+  "verdict": "ok",
+  "reason": "Hình đúng là kích cắt kéo có trục vít ngang và tay quay rời; lưu ý an toàn đúng."
+ },
+ {
+  "number": 297,
+  "verdict": "ok",
+  "reason": "Hình đúng là búa đỏ có hai mũi kim loại; hướng dẫn đập góc kính bên đúng."
+ },
+ {
+  "number": 298,
+  "verdict": "ok",
+  "reason": "Hình đúng là bình chữa cháy đỏ gắn trên xe, có đồng hồ áp suất."
+ },
+ {
+  "number": 299,
+  "verdict": "ok",
+  "reason": "Hình đúng là hai tam giác đỏ lồng nhau; bẫy dùng đèn khi đi thẳng đúng."
+ },
+ {
+  "number": 300,
+  "verdict": "ok",
+  "reason": "Hình đúng là chữ ECO trên nền xanh lá."
+ },
+ {
+  "number": 510,
+  "verdict": "ok",
+  "reason": "Đã phóng to: xe tải kéo mô tô ba bánh bằng dây, biển đúng là P.108; khoản 1 Điều 29 hỗ trợ đáp án, ngoại lệ Điều 53 không áp dụng."
+ },
+ {
+  "number": 515,
+  "verdict": "ok",
+  "reason": "Hình đúng là xe kéo rơ moóc rồi kéo thêm xe tải; khoản 3 Điều 29 cấm."
+ },
+ {
+  "number": 518,
+  "verdict": "ok",
+  "reason": "Hình đúng là xe đầu kéo có sơ mi rơ moóc và kéo thêm xe tải; khoản 3 Điều 29 cấm."
+ }
+]

@@ -6,13 +6,18 @@ Web app học lý thuyết lái xe hạng B, chạy offline trên iPhone.
 - Thiết kế: `thiet-ke-app-hoc-lai-xe.md`
 - Triển khai, cập nhật, sao lưu, xử lý sự cố: `docs/RUNBOOK.md`
 
-Trạng thái: Giai đoạn 2 (phiên học hằng ngày, lịch ôn, offline, sao lưu). Chưa có phần giải thích, thi thử và tiến độ chi tiết.
+Trạng thái: Giai đoạn 3 (phiên học hằng ngày, lịch ôn, offline, sao lưu, giải thích kèm căn cứ, nhóm dễ nhầm). Chưa có thi thử và tiến độ chi tiết.
+
+Phần giải thích và nhóm dễ nhầm do AI viết, một lượt AI khác rà lại. Máy đối chiếu từng chữ các đoạn trích với văn bản nguồn. Câu chưa đủ căn cứ hiện "Chưa xác minh".
 
 ## Dữ liệu
 
     uv sync
     uv run python pipeline/phase1.py extract
     uv run python pipeline/phase1.py compare data/work/phase1/blind.json
+    uv run python pipeline/phase3.py check data/work/phase3/drafts/*.json
+    uv run python pipeline/phase3.py groups
+    uv run python pipeline/phase3.py merge
     uv run python pipeline/build_pack.py
     uv run pytest
 

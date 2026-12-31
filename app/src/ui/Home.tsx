@@ -15,6 +15,7 @@ type Props = {
   onUpdate: (() => void) | undefined;
   onBegin: () => void;
   onData: () => void;
+  onConfusing: (() => void) | undefined;
 };
 
 function describe({ plan, session, minutes }: Props) {
@@ -35,7 +36,7 @@ function describe({ plan, session, minutes }: Props) {
 }
 
 export function Home(props: Props) {
-  const { plan, session, learned, total, firstReviewAt, lastBackupAt, offlinePercent, onUpdate, onBegin, onData } = props;
+  const { plan, session, learned, total, firstReviewAt, lastBackupAt, offlinePercent, onUpdate, onBegin, onData, onConfusing } = props;
   const { title, detail, action } = describe(props);
   const since = lastBackupAt ?? firstReviewAt;
   const backupDue = since !== undefined && Date.now() - Date.parse(since) >= WEEK;
@@ -54,6 +55,7 @@ export function Home(props: Props) {
       <section className="overall">
         <p><b>{learned}</b> trên {total} câu đã học</p>
         <progress max={total} value={learned} aria-label="Số câu đã học" />
+        {onConfusing && <button className="quiet" onClick={onConfusing}>Xem các câu dễ nhầm</button>}
       </section>
       {backupDue && (
         <button className="reminder" onClick={onData}>

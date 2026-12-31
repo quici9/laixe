@@ -1,0 +1,422 @@
+[
+ {
+  "number": 534,
+  "why": "Biển W.205 báo các đường cùng cấp, không đường nào ưu tiên. Xe khách và xe tải đều rẽ phải, đường đi không cắt nhau nên đi cùng lúc được. Xe con rẽ trái vào cùng nhánh đường với xe khách đang đi ngược chiều, nên phải nhường và đi sau cùng.",
+  "trap": "Xe con có bên phải trống nên dễ bị xếp đi đầu. Nhưng xe con rẽ trái, phải nhường xe khách đi ngược chiều.",
+  "realDriving": "Khi rẽ trái, chờ cả xe đối diện đang rẽ phải vào cùng nhánh đường với bạn.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 15",
+    "quote": "Khi chuyển hướng, người lái xe, người điều khiển xe máy chuyên dùng phải nhường đường cho người đi bộ, xe thô sơ, xe đi ngược chiều và chỉ chuyển hướng khi không gây trở ngại hoặc nguy hiểm cho người, phương tiện khác."
+   }
+  ]
+ },
+ {
+  "number": 536,
+  "why": "Xe công an làm nhiệm vụ khẩn cấp đi đầu dù ở phía có biển W.208. Tiếp theo là xe con và xe tải trên đường ưu tiên (biển W.207). Trong hai xe này, xe con có bên phải trống khi xe công an đã qua, còn bên phải xe tải là xe khách. Xe khách ở đường không ưu tiên nên đi cuối.",
+  "trap": "Đừng xếp xe khách trước xe tải chỉ vì xe khách ở bên phải xe tải. Xét đường ưu tiên trước, sau đó mới xét bên phải.",
+  "realDriving": "Nghe còi hoặc thấy đèn ưu tiên gần nơi giao nhau thì giảm tốc, tìm hướng xe đó đang tới rồi mới đi tiếp.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 27",
+    "quote": "Xe ưu tiên được quyền đi trước xe khác khi qua đường giao nhau từ bất kỳ hướng nào tới theo thứ tự ưu tiên từ trên xuống dưới như sau:"
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 22",
+    "quote": "xe đi từ đường không ưu tiên hoặc đường nhánh phải nhường đường cho xe đi trên đường ưu tiên hoặc đường chính từ bất kỳ hướng nào tới;"
+   }
+  ],
+  "issue": "Xe con và xe tải đi ngược chiều, cùng ở đường ưu tiên và cùng rẽ trái. Luật không nêu rõ xe nào đi trước; thứ tự xe con rồi xe tải là suy theo cách xét bên phải trống khi ôn thi. Đáp án vẫn xác định được vì chỉ có một lựa chọn xếp xe công an đầu và xe khách cuối."
+ },
+ {
+  "number": 540,
+  "why": "Xe quân sự và xe công an làm nhiệm vụ khẩn cấp cùng một bậc ưu tiên và cùng ở đường ưu tiên. Xe quân sự đến từ bên phải xe công an nên đi trước. Xe con và mô tô ở đường không ưu tiên, đi song song sau cùng.",
+  "trap": "Xe công an không đứng trên xe quân sự: luật xếp hai xe chung một bậc, nên phải xét tiếp bên phải.",
+  "realDriving": "Khi một xe ưu tiên vừa qua, hãy quan sát thêm: có thể còn xe ưu tiên khác từ hướng khác tới.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 27",
+    "quote": "Xe của lực lượng quân sự, công an, kiểm sát đi làm nhiệm vụ khẩn cấp;"
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 22",
+    "quote": "Tại nơi đường giao nhau không có báo hiệu đi theo vòng xuyến, phải nhường đường cho xe đi đến từ bên phải;"
+   }
+  ]
+ },
+ {
+  "number": 541,
+  "why": "Biển W.220 báo dốc lên đặt bên phải chiều đi của xe B, nên xe B đang lên dốc và xe A đang xuống dốc. Xe xuống dốc phải nhường xe lên dốc.",
+  "trap": "Biển trong hình dành cho xe B, không dành cho xe A. Đọc nhầm phía biển sẽ dẫn tới chọn ngược.",
+  "realDriving": "Khi xuống dốc gặp xe đang lên, giảm tốc sớm, đi sát bên phải và dừng ở chỗ đủ rộng nếu đường hẹp.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 17",
+    "quote": "Xe xuống dốc phải nhường đường cho xe lên dốc;"
+   }
+  ]
+ },
+ {
+  "number": 544,
+  "why": "Xe con màu xanh đã qua vạch đi bộ và vào trong nơi giao nhau, còn xe bạn vẫn ở sau vạch dừng. Theo cách xét thứ tự khi ôn thi, xe đã vào nơi giao nhau được đi trước, nên bạn chờ xe con rẽ trái xong rồi đi thẳng.",
+  "trap": "Biển trong hình là W.205, đường giao nhau cùng cấp, không phải biển cho bạn quyền ưu tiên. Đừng vì mình đi thẳng mà cho rằng không cần nhường.",
+  "realDriving": "Thấy đầu xe khác đã vào giữa nơi giao nhau thì nhả ga, đặt chân lên phanh và để xe đó đi hết.",
+  "basis": "unverified",
+  "issue": "Bốn văn bản nguồn không có quy định nêu rõ xe đã vào nơi giao nhau được đi trước. Nếu chỉ áp dụng khoản 2 Điều 22 (nhường xe đến từ bên phải) ở nơi giao nhau cùng cấp thì xe con mới phải nhường, vì xe của bạn ở bên phải xe con. Khoản 3 Điều 15 cũng đòi hỏi xe con không gây trở ngại khi rẽ. Đáp án dường như dựa vào việc xe con đã vào trong nơi giao nhau."
+ },
+ {
+  "number": 547,
+  "why": "Đèn xanh cho phép đi, nhưng khi rẽ trái bạn vẫn phải nhường xe buýt đi thẳng ngược chiều. Xe tải bên phải đã vào nơi giao nhau và đang đi ngang hướng rẽ của bạn, nên cũng phải để xe tải qua trước.",
+  "trap": "Đèn xanh không cho quyền rẽ trái trước xe đối diện. Rẽ ngay là cắt đầu xe buýt.",
+  "realDriving": "Đèn vừa xanh, nhìn hai bên xem còn xe đang qua không, rồi mới nhả phanh.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 15",
+    "quote": "Khi chuyển hướng, người lái xe, người điều khiển xe máy chuyên dùng phải nhường đường cho người đi bộ, xe thô sơ, xe đi ngược chiều và chỉ chuyển hướng khi không gây trở ngại hoặc nguy hiểm cho người, phương tiện khác."
+   }
+  ]
+ },
+ {
+  "number": 549,
+  "why": "Trước mặt bạn là biển W.208, giao nhau với đường ưu tiên. Xe tải đang chạy trên đường ưu tiên, nên bạn phải để xe tải qua rồi mới rẽ phải.",
+  "trap": "Xe tải đến từ bên trái nên dễ tưởng bạn được đi trước. Quy tắc bên phải chỉ xét khi biển chưa phân định đường ưu tiên.",
+  "realDriving": "Trước khi rẽ phải ra đường lớn, nhìn kỹ bên trái và chờ khoảng trống đủ rộng, đừng ép xe đang tới phải phanh.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "C.8",
+    "quote": "Các xe đi trên đường có đặt biển số W.208 phải nhường đường cho xe đi trên đường ưu tiên khi qua nơi giao nhau (trừ các loại xe được quyền ưu tiên theo quy định)."
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 22",
+    "quote": "xe đi từ đường không ưu tiên hoặc đường nhánh phải nhường đường cho xe đi trên đường ưu tiên hoặc đường chính từ bất kỳ hướng nào tới;"
+   }
+  ]
+ },
+ {
+  "number": 551,
+  "why": "Biển W.207 cho biết bạn đang ở đường ưu tiên nên được đi trước. Xe con rẽ phải vào nửa đường ngược chiều với bạn, không cắt đường bạn nên đi cùng lúc được. Xe tải từ đường không ưu tiên rẽ trái, cắt ngang hướng của bạn nên đi sau cùng.",
+  "trap": "Câu ghép xe tải với xe con sai vì cả hai cùng rẽ vào một nhánh đường: xe tải rẽ trái phải nhường xe con đi ngược chiều.",
+  "realDriving": "Dù ở đường ưu tiên, hãy giảm tốc và nhìn bánh trước của xe chờ ở đường nhánh xem có lăn ra không.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "C.7",
+    "quote": "Các xe đi trên đường có đặt biển này được quyền ưu tiên qua nơi giao nhau, chỉ phải nhường đường cho các loại xe được quyền ưu tiên theo quy định."
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 15",
+    "quote": "Khi chuyển hướng, người lái xe, người điều khiển xe máy chuyên dùng phải nhường đường cho người đi bộ, xe thô sơ, xe đi ngược chiều và chỉ chuyển hướng khi không gây trở ngại hoặc nguy hiểm cho người, phương tiện khác."
+   }
+  ]
+ },
+ {
+  "number": 567,
+  "why": "Biển W.208 kèm biển phụ S.506b có nét đậm nối nhánh trái với nhánh phía trước: đường ưu tiên rẽ ngoặt theo hướng này. Mô tô đi trên đường ưu tiên nên đi đầu. Bạn và xe con đều ở đường không ưu tiên; xe con ở bên phải bạn nên đi trước bạn.",
+  "trap": "Mô tô ở bên trái bạn nhưng vẫn đi trước, vì nét đậm trên biển phụ cho thấy mô tô đang ở đường ưu tiên.",
+  "realDriving": "Gặp biển phụ có nét đậm, tìm xem nhánh của mình là nét đậm hay nét mảnh trước khi xét các xe khác.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 22",
+    "quote": "xe đi từ đường không ưu tiên hoặc đường nhánh phải nhường đường cho xe đi trên đường ưu tiên hoặc đường chính từ bất kỳ hướng nào tới;"
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 22",
+    "quote": "Tại nơi đường giao nhau không có báo hiệu đi theo vòng xuyến, phải nhường đường cho xe đi đến từ bên phải;"
+   }
+  ]
+ },
+ {
+  "number": 568,
+  "why": "Nơi giao nhau không có biển hay đèn, nên xét bên phải. Xe con đến từ bên phải bạn nên đi trước. Mô tô rẽ trái, phải nhường bạn đang đi thẳng ngược chiều, nên đi sau cùng.",
+  "trap": "Mô tô nhỏ gọn không có nghĩa là được đi trước: khi rẽ trái, mô tô phải nhường xe đi ngược chiều.",
+  "realDriving": "Ở nơi giao nhau không biển, không đèn, giảm tốc và nhìn bên phải trước khi đi thẳng.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 22",
+    "quote": "Tại nơi đường giao nhau không có báo hiệu đi theo vòng xuyến, phải nhường đường cho xe đi đến từ bên phải;"
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 15",
+    "quote": "Khi chuyển hướng, người lái xe, người điều khiển xe máy chuyên dùng phải nhường đường cho người đi bộ, xe thô sơ, xe đi ngược chiều và chỉ chuyển hướng khi không gây trở ngại hoặc nguy hiểm cho người, phương tiện khác."
+   }
+  ]
+ },
+ {
+  "number": 572,
+  "why": "Bạn rẽ phải sẽ cắt qua phần đường của xe đạp đang đi thẳng bên phải bạn, nên phải nhường xe đạp. Xe tải đang đi ngang qua phía trước, vào đúng nhánh bạn định rẽ, nên bạn giảm tốc và rẽ sau cả hai xe.",
+  "trap": "Tăng tốc để rẽ trước xe đạp là cắt đầu xe đạp. Khi chuyển hướng, ô tô phải nhường xe thô sơ.",
+  "realDriving": "Trước khi đánh lái sang phải, nhìn gương phải và ngoái nhìn điểm mù để tìm xe đạp, xe máy.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 15",
+    "quote": "Khi chuyển hướng, người lái xe, người điều khiển xe máy chuyên dùng phải nhường đường cho người đi bộ, xe thô sơ, xe đi ngược chiều và chỉ chuyển hướng khi không gây trở ngại hoặc nguy hiểm cho người, phương tiện khác."
+   }
+  ],
+  "issue": "Xe tải đến từ bên trái; nếu chỉ xét khoản 2 Điều 22 thì xe tải phải nhường xe của bạn. Đáp án yêu cầu rẽ sau xe tải, phù hợp với điều kiện chỉ chuyển hướng khi không gây trở ngại, nguy hiểm ở khoản 3 Điều 15."
+ },
+ {
+  "number": 573,
+  "why": "Người đi bộ đang ở ngay lối rẽ phải, và xe con màu xanh phía trước cũng đang rẽ vào đó. Khi rẽ, bạn phải nhường người đi bộ và không gây trở ngại cho xe khác. Vì vậy hãy giảm tốc, chờ người đi bộ qua rồi rẽ sau xe con.",
+  "trap": "Nhường người đi bộ rồi vượt lên rẽ trước xe con vẫn sai: xe con ở phía trước và đang rẽ cùng hướng.",
+  "realDriving": "Giữ khoảng cách sau xe đang rẽ phải, vì xe đó có thể dừng đột ngột để chờ người đi bộ.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 15",
+    "quote": "Khi chuyển hướng, người lái xe, người điều khiển xe máy chuyên dùng phải nhường đường cho người đi bộ, xe thô sơ, xe đi ngược chiều và chỉ chuyển hướng khi không gây trở ngại hoặc nguy hiểm cho người, phương tiện khác."
+   }
+  ]
+ },
+ {
+  "number": 574,
+  "why": "Phía bạn có biển R.122 (STOP): phải dừng và chỉ đi khi an toàn. Xe đạp đang đi trên đường cắt ngang; xe khách đi thẳng ngược chiều. Bạn rẽ trái nên phải nhường cả xe thô sơ lẫn xe đi ngược chiều.",
+  "trap": "Phía xe khách cũng có biển STOP, nhưng bạn không vì thế được đi trước: bạn rẽ trái còn xe khách đi thẳng.",
+  "realDriving": "Gặp biển STOP, đạp phanh cho xe dừng hẳn, nhìn trái, phải và phía trước rồi mới đi.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 15",
+    "quote": "Khi chuyển hướng, người lái xe, người điều khiển xe máy chuyên dùng phải nhường đường cho người đi bộ, xe thô sơ, xe đi ngược chiều và chỉ chuyển hướng khi không gây trở ngại hoặc nguy hiểm cho người, phương tiện khác."
+   },
+   {
+    "docId": "qcvn41",
+    "article": "D.1",
+    "quote": "thì người tham gia giao thông chỉ được phép đi khi trên đường không còn nguy cơ mất an toàn giao thông."
+   }
+  ]
+ },
+ {
+  "number": 575,
+  "why": "Biển bên phải bạn là W.207, nét đậm đi thẳng và nhánh mảnh bên trái: bạn và xe con ngược chiều đang ở đường ưu tiên. Xe tải ở nhánh trái, có biển tam giác ngược W.208, nên phải nhường cả hai xe.",
+  "realDriving": "Khi qua nhánh đường có xe lớn đang chờ, giảm tốc và sẵn sàng phanh vì tài xế có thể chưa thấy bạn.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 22",
+    "quote": "xe đi từ đường không ưu tiên hoặc đường nhánh phải nhường đường cho xe đi trên đường ưu tiên hoặc đường chính từ bất kỳ hướng nào tới;"
+   },
+   {
+    "docId": "qcvn41",
+    "article": "C.8",
+    "quote": "Các xe đi trên đường có đặt biển số W.208 phải nhường đường cho xe đi trên đường ưu tiên khi qua nơi giao nhau (trừ các loại xe được quyền ưu tiên theo quy định)."
+   }
+  ]
+ },
+ {
+  "number": 576,
+  "why": "Bên phần đường của bạn có xe đang đỗ, mở cửa, chắn lối đi. Xe ngược chiều không có vật cản phía trước. Xe có chướng ngại vật phía trước phải nhường, nên bạn chờ xe kia qua rồi mới lách sang.",
+  "trap": "Đừng nghĩ xe ngược chiều phải tránh cho bạn: bạn mới là xe phải lấn sang phần đường của họ.",
+  "realDriving": "Dừng cách xe đỗ một đoạn để còn chỗ đánh lái, và đề phòng có người bước ra từ cửa xe đang mở.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 17",
+    "quote": "Xe có chướng ngại vật phía trước phải nhường đường cho xe không có chướng ngại vật phía trước."
+   }
+  ]
+ },
+ {
+  "number": 582,
+  "why": "Biển W.208 yêu cầu nhường xe trên đường ưu tiên, không bắt buộc dừng khi đường trống. Hình không có xe nào đi tới trên đường cắt ngang, nên bạn giảm tốc, quan sát rồi đi thẳng.",
+  "trap": "Dừng trước vạch là yêu cầu của biển STOP hoặc đèn đỏ. Với biển W.208, chỉ dừng khi cần để nhường đường.",
+  "realDriving": "Nhả ga, đặt chân lên phanh, nhìn trái rồi phải; chỉ đi tiếp khi thấy rõ cả hai phía đều trống.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "C.8",
+    "quote": "Các xe đi trên đường có đặt biển số W.208 phải nhường đường cho xe đi trên đường ưu tiên khi qua nơi giao nhau (trừ các loại xe được quyền ưu tiên theo quy định)."
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 22",
+    "quote": "Khi đến gần đường giao nhau, người điều khiển phương tiện tham gia giao thông đường bộ phải quan sát, giảm tốc độ và nhường đường theo quy định sau đây:"
+   }
+  ]
+ },
+ {
+  "number": 583,
+  "why": "Không có biển hay đèn nên xét bên phải. Xe đạp có bên phải trống nên đi trước. Bên phải mô tô là xe đạp, nên mô tô đi thứ hai. Bên phải bạn là mô tô, bạn lại rẽ trái và phải nhường xe đạp ngược chiều, nên đi cuối.",
+  "trap": "Mô tô ở ngay bên phải bạn nên dễ bị xếp đầu tiên, nhưng chính mô tô phải nhường xe đạp ở bên phải nó.",
+  "realDriving": "Trước khi rẽ trái, tìm cả xe đạp ở phía đối diện vì xe đạp nhỏ và khó thấy hơn ô tô.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 22",
+    "quote": "Tại nơi đường giao nhau không có báo hiệu đi theo vòng xuyến, phải nhường đường cho xe đi đến từ bên phải;"
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 15",
+    "quote": "Khi chuyển hướng, người lái xe, người điều khiển xe máy chuyên dùng phải nhường đường cho người đi bộ, xe thô sơ, xe đi ngược chiều và chỉ chuyển hướng khi không gây trở ngại hoặc nguy hiểm cho người, phương tiện khác."
+   }
+  ]
+ },
+ {
+  "number": 584,
+  "why": "Biển I.401 kèm biển phụ S.506a có nét đậm nối nhánh của bạn với nhánh trái: bạn rẽ trái theo đường ưu tiên nên đi đầu. Xe con và xe tải đều ở đường không ưu tiên. Xe con ở bên phải xe tải nên đi trước xe tải.",
+  "trap": "Rẽ trái thường phải nhường, nhưng ở đây đường ưu tiên rẽ ngoặt sang trái và bạn đi đúng theo đường đó.",
+  "realDriving": "Đường ưu tiên rẽ ngoặt thì vẫn bật xi nhan, giảm tốc và quan sát xe đối diện trước khi vào cua.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 22",
+    "quote": "xe đi từ đường không ưu tiên hoặc đường nhánh phải nhường đường cho xe đi trên đường ưu tiên hoặc đường chính từ bất kỳ hướng nào tới;"
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 22",
+    "quote": "Tại nơi đường giao nhau không có báo hiệu đi theo vòng xuyến, phải nhường đường cho xe đi đến từ bên phải;"
+   }
+  ]
+ },
+ {
+  "number": 585,
+  "why": "Bạn gặp biển W.208, kèm biển phụ S.506b có nét đậm nối nhánh trái với nhánh phía trước. Xe con từ bên trái rẽ theo đúng đường ưu tiên này, nên bạn ở đường không ưu tiên phải nhường.",
+  "trap": "Nếu chỉ thấy xe con ở bên trái và đang rẽ trái, bạn dễ tưởng xe con phải nhường. Biển báo đường ưu tiên được xét trước quy tắc bên phải.",
+  "realDriving": "Thấy tam giác ngược thì giảm tốc ngay, rồi đọc biển phụ để biết đường ưu tiên đi theo hướng nào.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 22",
+    "quote": "xe đi từ đường không ưu tiên hoặc đường nhánh phải nhường đường cho xe đi trên đường ưu tiên hoặc đường chính từ bất kỳ hướng nào tới;"
+   },
+   {
+    "docId": "qcvn41",
+    "article": "C.8",
+    "quote": "Các xe đi trên đường có đặt biển số W.208 phải nhường đường cho xe đi trên đường ưu tiên khi qua nơi giao nhau (trừ các loại xe được quyền ưu tiên theo quy định)."
+   }
+  ]
+ },
+ {
+  "number": 586,
+  "why": "Biển tròn viền đỏ có mũi tên đỏ và mũi tên đen ngược chiều là P.132: phía đặt biển phải nhường xe cơ giới đi ngược chiều qua đường hẹp. Biển ở phía bạn và xe con đang tới, nên bạn phải nhường.",
+  "trap": "Dễ nhầm với biển I.406 hình vuông nền xanh, biển này mới cho bạn quyền qua đường hẹp trước.",
+  "realDriving": "Dừng trước đoạn hẹp, lệch về bên phải, để xe ngược chiều ra hết rồi mới vào.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.32",
+    "quote": "phải nhường đường cho các loại xe cơ giới đang đi theo hướng ngược lại qua các đoạn đường hẹp hoặc cầu hẹp"
+   }
+  ]
+ },
+ {
+  "number": 587,
+  "why": "Biển I.423 và vạch trên mặt đường báo vị trí người đi bộ sang ngang; bên trái có người đứng sát lối qua đường. Tại đây bạn phải giảm tốc độ hoặc dừng lại, để người đi bộ qua trước rồi mới cho xe đi qua vạch.",
+  "trap": "Giảm tốc nhưng vẫn đi qua trước người đi bộ là chưa đủ: giảm tốc là để nhường họ.",
+  "realDriving": "Thấy người đứng ở đầu vạch, nhả ga sớm và dừng trước vạch, đừng dừng đè lên vạch.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 12",
+    "quote": "Tại nơi có vạch kẻ đường hoặc báo hiệu khác dành cho người đi bộ hoặc tại nơi mà người đi bộ, xe lăn của người khuyết tật đang qua đường;"
+   }
+  ]
+ },
+ {
+  "number": 588,
+  "why": "Biển W.207 có nét dọc đậm, hai nhánh ngang mảnh: bạn đang ở đường ưu tiên. Xe con đi ra từ nhánh bên phải, tức đường không ưu tiên, nên phải nhường bạn dù bạn rẽ trái.",
+  "trap": "Xe con ở bên phải bạn nên dễ tưởng được đi trước. Khi biển đã xác định đường ưu tiên thì không xét bên phải giữa hai xe này nữa.",
+  "realDriving": "Trước khi rẽ trái, nhìn xe ở nhánh phải đã chậm lại chưa, đừng chỉ dựa vào quyền ưu tiên.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "C.7",
+    "quote": "Các xe đi trên đường có đặt biển này được quyền ưu tiên qua nơi giao nhau, chỉ phải nhường đường cho các loại xe được quyền ưu tiên theo quy định."
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 22",
+    "quote": "xe đi từ đường không ưu tiên hoặc đường nhánh phải nhường đường cho xe đi trên đường ưu tiên hoặc đường chính từ bất kỳ hướng nào tới;"
+   }
+  ]
+ },
+ {
+  "number": 589,
+  "why": "Không có biển hay đèn nên xét bên phải. Bên phải xe tải trống, xe tải đi trước. Bên phải xe con là xe tải, nên xe con đi thứ hai. Bên phải bạn là xe con, bạn lại rẽ trái và phải nhường xe tải ngược chiều, nên đi cuối.",
+  "trap": "Xe con ở bên phải bạn nhưng chưa phải xe đi đầu, vì xe con còn phải nhường xe tải ở bên phải nó.",
+  "realDriving": "Khi rẽ trái, chờ xe đối diện và xe bên phải qua hết, giữ bánh lái thẳng trong lúc chờ.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 22",
+    "quote": "Tại nơi đường giao nhau không có báo hiệu đi theo vòng xuyến, phải nhường đường cho xe đi đến từ bên phải;"
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 15",
+    "quote": "Khi chuyển hướng, người lái xe, người điều khiển xe máy chuyên dùng phải nhường đường cho người đi bộ, xe thô sơ, xe đi ngược chiều và chỉ chuyển hướng khi không gây trở ngại hoặc nguy hiểm cho người, phương tiện khác."
+   }
+  ]
+ },
+ {
+  "number": 591,
+  "why": "Đèn xanh cho phép bạn đi, nhưng bạn rẽ trái nên phải nhường xe đi ngược chiều. Xe tải từ phía đối diện đang tới, vì vậy xe tải được đi trước.",
+  "trap": "Đèn xanh không có nghĩa là được rẽ trái trước. Người rẽ vẫn phải nhường xe đi ngược chiều.",
+  "realDriving": "Chờ rẽ trái thì giữ chân phanh vì xe số tự động có thể tự trườn tới, khi đường đối diện trống mới rẽ.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 15",
+    "quote": "Khi chuyển hướng, người lái xe, người điều khiển xe máy chuyên dùng phải nhường đường cho người đi bộ, xe thô sơ, xe đi ngược chiều và chỉ chuyển hướng khi không gây trở ngại hoặc nguy hiểm cho người, phương tiện khác."
+   }
+  ]
+ },
+ {
+  "number": 593,
+  "why": "Không có biển hay đèn nên xét bên phải. Bên phải bạn trống, bạn đi trước. Bên phải xe tải là bạn, nên xe tải đi thứ hai. Bên phải xe đạp là xe tải, xe đạp lại rẽ trái, nên đi cuối.",
+  "trap": "Xe đạp không tự động được đi trước. Ô tô phải nhường xe thô sơ khi ô tô chuyển hướng, còn ở đây bạn và xe tải đều đi thẳng.",
+  "realDriving": "Dù được đi trước, hãy giảm tốc và chắc chắn xe tải bên trái đã chậm lại rồi mới đi qua.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 22",
+    "quote": "Tại nơi đường giao nhau không có báo hiệu đi theo vòng xuyến, phải nhường đường cho xe đi đến từ bên phải;"
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 15",
+    "quote": "Khi chuyển hướng, người lái xe, người điều khiển xe máy chuyên dùng phải nhường đường cho người đi bộ, xe thô sơ, xe đi ngược chiều và chỉ chuyển hướng khi không gây trở ngại hoặc nguy hiểm cho người, phương tiện khác."
+   }
+  ]
+ }
+]

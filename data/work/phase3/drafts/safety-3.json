@@ -1,0 +1,399 @@
+[
+ {
+  "number": 153,
+  "why": "Ngoài khu đông dân cư, đường hai chiều hoặc đường một chiều có một làn xe cơ giới, bốn nhóm xe có mức tối đa giảm dần 80 - 70 - 60 - 50 km/h. Nhóm đầu tiên, gồm ô tô chở người đến 28 chỗ và ô tô tải đến 3,5 tấn, được mức cao nhất là 80 km/h.",
+  "trap": "Nhóm ô tô trên 28 chỗ, xe tải trên 3,5 tấn dễ bị chọn nhầm vì cũng có mức 80 km/h, nhưng đó là trên đường đôi hoặc đường một chiều có từ hai làn xe cơ giới. Ở loại đường trong câu này họ chỉ được 70 km/h.",
+  "realDriving": "Lái xe con trên đường hai chiều ngoài khu đông dân cư, không có biển tốc độ: giữ kim dưới 80 km/h, gặp biển ghi số thấp hơn thì theo biển.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "tocdo",
+    "article": "Điều 6",
+    "quote": "Xe ô tô chở người đến 28 chỗ không kể chỗ của người lái xe (trừ xe buýt); ô tô tải có trọng tải không lớn hơn 3,5 tấn 90 80"
+   }
+  ]
+ },
+ {
+  "number": 154,
+  "why": "Trên loại đường này, bốn nhóm xe có mức tối đa 80 - 70 - 60 - 50 km/h. Mức 70 km/h dành cho nhóm thứ hai: ô tô chở người trên 28 chỗ và ô tô tải trên 3,5 tấn, trừ xe buýt và ô tô xi téc.",
+  "trap": "Nhóm có xe buýt, xe mô tô cũng có mức 70 km/h, nhưng chỉ trên đường đôi hoặc đường một chiều có từ hai làn xe cơ giới. Trên đường hai chiều, nhóm này là 60 km/h.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "tocdo",
+    "article": "Điều 6",
+    "quote": "Xe ô tô chở người trên 28 chỗ không kể chỗ người lái xe (trừ xe buýt); ô tô tải có trọng tải trên 3,5 tấn (trừ ô tô xi téc) 80 70"
+   }
+  ]
+ },
+ {
+  "number": 155,
+  "why": "Trên đường hai chiều ngoài khu đông dân cư, mức tối đa của bốn nhóm xe là 80 - 70 - 60 - 50 km/h. Mức 60 km/h là của nhóm có xe buýt, ô tô đầu kéo kéo sơ mi rơ moóc, xe mô tô và ô tô chuyên dùng. Nhớ hai xe quen thuộc: xe buýt và xe mô tô.",
+  "trap": "Nhóm ô tô kéo rơ moóc, xe xi téc, xe trộn bê tông chỉ có mức 60 km/h trên đường đôi hoặc đường một chiều có từ hai làn xe cơ giới. Trên đường trong câu này, nhóm đó là 50 km/h.",
+  "realDriving": "Khi đi sau xe buýt hoặc xe máy trên đường hai chiều, hãy tính trước là họ chạy chậm hơn, giữ khoảng cách và không vượt vội.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "tocdo",
+    "article": "Điều 6",
+    "quote": "Xe buýt; ô tô đầu kéo kéo sơ mi rơ moóc (trừ ô tô đầu kéo kéo sơ mi rơ moóc xi téc); xe mô tô; ô tô chuyên dùng (trừ ô tô trộn vữa, ô tô trộn bê tông lưu động) 70 60"
+   }
+  ]
+ },
+ {
+  "number": 156,
+  "why": "Mức 50 km/h là mức thấp nhất trong bốn mức 80 - 70 - 60 - 50 km/h của loại đường này. Mức đó dành cho nhóm cuối: ô tô kéo rơ moóc hoặc kéo xe khác, xe trộn vữa, trộn bê tông và các loại xe xi téc.",
+  "trap": "Nhóm có xe buýt và ô tô đầu kéo dễ gây nhầm vì cũng có sơ mi rơ moóc. Nhưng nhóm đó trừ loại xi téc ra và được 60 km/h.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "tocdo",
+    "article": "Điều 6",
+    "quote": "Ô tô kéo rơ moóc; ô tô kéo xe khác; ô tô trộn vữa, ô tô trộn bê tông lưu động, ô tô xi téc, ô tô đầu kéo kéo sơ mi rơ moóc xi téc, ô tô kéo theo rơ moóc xi téc) 60 50"
+   }
+  ]
+ },
+ {
+  "number": 157,
+  "why": "Xe chở hàng bốn bánh có gắn động cơ có tốc độ khai thác tối đa 50 km/h khi chạy trong phạm vi và thời gian được phép. Ba mức cần nhớ: xe chở hàng bốn bánh 50, xe máy chuyên dùng và xe gắn máy 40, xe chở người bốn bánh 30 km/h.",
+  "trap": "Hai loại xe bốn bánh chỉ khác nhau một chữ: loại chở người phải chậm hơn, tối đa 30 km/h; loại chở hàng là 50 km/h.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "tocdo",
+    "article": "Điều 8",
+    "quote": "Xe chở hàng bốn bánh có gắn động cơ khi tham gia giao thông trong phạm vi và thời gian cho phép hoạt động, tốc độ khai thác tối đa là 50 km/h."
+   }
+  ]
+ },
+ {
+  "number": 158,
+  "why": "Khoảng cách tối thiểu khi đường khô, tầm nhìn tốt tăng theo bốn mức: 60 km/h là 35 m, đến 80 là 55 m, đến 100 là 70 m, đến 120 là 100 m. Tốc độ trên 80 đến 100 km/h ứng với 70 m.",
+  "trap": "55 m chỉ dùng cho tốc độ trên 60 đến 80 km/h. Mẹo: nhìn số lớn hơn trong khoảng tốc độ rồi tra mức, đến 100 km/h là 70 m.",
+  "realDriving": "Đường mưa, sương mù hoặc đèo dốc thì giữ xa hơn hẳn 70 m, vì con số này chỉ tính cho đường khô và tầm nhìn tốt.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "tocdo",
+    "article": "Điều 11",
+    "quote": "80 < V ≤ 100 70"
+   }
+  ]
+ },
+ {
+  "number": 159,
+  "why": "Khoảng cách tối thiểu khi đường khô, tầm nhìn tốt tăng theo bốn mức: 60 km/h là 35 m, đến 80 là 55 m, đến 100 là 70 m, đến 120 là 100 m. Trên 100 đến 120 km/h là mức cao nhất, phải giữ 100 m.",
+  "trap": "70 m là của mức ngay dưới, tốc độ trên 80 đến 100 km/h.",
+  "realDriving": "Trên đường cao tốc, dùng các biển kiểm tra cự ly ven đường để ước lượng 100 m; thiếu khoảng cách thì nhả ga sớm.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "tocdo",
+    "article": "Điều 11",
+    "quote": "100 < V ≤ 120 100"
+   }
+  ]
+ },
+ {
+  "number": 160,
+  "why": "Khoảng cách tối thiểu khi đường khô, tầm nhìn tốt tăng theo bốn mức: 60 km/h là 35 m, đến 80 là 55 m, đến 100 là 70 m, đến 120 là 100 m. Trên 60 đến 80 km/h phải giữ 55 m.",
+  "trap": "Dễ nhầm với 70 m, nhưng 70 m là của tốc độ trên 80 đến 100 km/h.",
+  "realDriving": "Có xe chen vào khoảng trống phía trước thì nhả ga để lập lại khoảng cách, đừng bám sát để giữ chỗ.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "tocdo",
+    "article": "Điều 11",
+    "quote": "V = 60 35 60 < V ≤ 80 55"
+   }
+  ]
+ },
+ {
+  "number": 161,
+  "why": "Đúng 60 km/h ứng với mức đầu tiên của bảng khoảng cách an toàn là 35 m. Bốn mức cần nhớ theo tốc độ tăng dần: 35 - 55 - 70 - 100 m.",
+  "trap": "55 m chỉ áp dụng khi tốc độ đã vượt quá 60 km/h, đến 80 km/h. Câu này hỏi đúng 60 km/h.",
+  "realDriving": "Trời mưa hoặc đường trơn thì tăng khoảng cách lên hơn 35 m dù vẫn chạy 60 km/h.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "tocdo",
+    "article": "Điều 11",
+    "quote": "Tốc độ lưu hành (V km/h) Khoảng cách an toàn (m) V = 60 35"
+   }
+  ]
+ },
+ {
+  "number": 162,
+  "why": "Dưới 60 km/h không có con số mét cố định. Người lái phải tự giữ khoảng cách phù hợp với xe liền trước, và khoảng cách đó tùy mật độ xe, tình hình thực tế. Hai ý này nằm trong cùng một quy định nên đều đúng.",
+  "trap": "Chỉ chọn một trong hai ý là thiếu: một ý nói phải làm gì, ý kia nói dựa vào đâu để xác định khoảng cách.",
+  "realDriving": "Trong phố, khi dừng sau xe khác hãy chừa khoảng trống đủ thấy bánh sau của xe trước chạm mặt đường.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "tocdo",
+    "article": "Điều 11",
+    "quote": "Khi điều khiển xe chạy với tốc độ dưới 60 km/h, người lái xe, người điều khiển xe máy chuyên dùng phải chủ động giữ khoảng cách an toàn phù hợp với xe chạy liền trước xe của mình; khoảng cách này tùy thuộc vào mật độ phương tiện, tình hình giao thông thực tế để đảm bảo an toàn giao thông."
+   }
+  ]
+ },
+ {
+  "number": 163,
+  "why": "Biển báo nguy hiểm và cảnh báo cho biết phía trước có thể có tình huống mất an toàn, nên phải quan sát, giảm tốc độ và sẵn sàng xử lý. Các biển còn lại chỉ dẫn đường hoặc báo hết hạn chế, không báo nguy hiểm.",
+  "realDriving": "Thấy biển tam giác viền đỏ, nền vàng thì nhả ga, đặt chân sẵn lên bàn đạp phanh và tìm mối nguy mà biển báo.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 12",
+    "quote": "Người điều khiển phương tiện tham gia giao thông đường bộ phải quan sát, giảm tốc độ hoặc dừng lại để bảo đảm an toàn trong các trường hợp sau đây:"
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 12",
+    "quote": "Có báo hiệu cảnh báo nguy hiểm hoặc có chướng ngại vật trên đường;"
+   }
+  ]
+ },
+ {
+  "number": 165,
+  "why": "Luật liệt kê cả ba nhóm nơi này vào danh sách phải quan sát, giảm tốc độ hoặc dừng lại: chỗ người đi bộ qua đường; nơi giao nhau, đường hẹp, vòng, dốc; khu vực đông người, thi công hoặc có tai nạn. Điểm chung là dễ có người, xe xuất hiện bất ngờ hoặc khó quan sát.",
+  "realDriving": "Đến gần trường học, chợ hay khúc cua khuất, nhả ga và đặt chân sẵn lên bàn đạp phanh trước khi vào.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 12",
+    "quote": "Người điều khiển phương tiện tham gia giao thông đường bộ phải quan sát, giảm tốc độ hoặc dừng lại để bảo đảm an toàn trong các trường hợp sau đây: a) Tại nơi có vạch kẻ đường hoặc báo hiệu khác dành cho người đi bộ hoặc tại nơi mà người đi bộ, xe lăn của người khuyết tật đang qua đường;"
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 12",
+    "quote": "d) Nơi đường bộ giao nhau cùng mức với đường bộ, đường bộ giao nhau cùng mức với đường sắt; đường hẹp, đường vòng, đường quanh co, đường đèo, dốc; đ) Nơi cầu, cống hẹp, đập tràn, đường ngầm, hầm chui, hầm đường bộ; e) Khu vực có trường học, bệnh viện, bến xe, công trình công cộng tập trung đông người, khu vực đông dân cư, chợ, khu vực đang thi công trên đường bộ, hiện trường vụ tai nạn giao thông đường bộ;"
+   }
+  ]
+ },
+ {
+  "number": 166,
+  "why": "Không có biển không có nghĩa là không có giới hạn. Khi đó vẫn áp dụng mức tốc độ tối đa và khoảng cách an toàn chung đã quy định cho từng loại đường, loại xe.",
+  "trap": "Hai câu \"không hạn chế tốc độ\" đều sai; thêm cụm \"đường nhánh\" cũng không tạo ra ngoại lệ nào.",
+  "realDriving": "Vào đoạn đường không thấy biển tốc độ, tự hỏi: trong hay ngoài khu đông dân cư, đường đôi hay hai chiều, rồi chọn tốc độ.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "tocdo",
+    "article": "Điều 4",
+    "quote": "Tại những đoạn đường không bố trí biển báo tốc độ khai thác tối đa, không bố trí biển báo khoảng cách an toàn giữa hai xe, người điều khiển phương tiện tham gia giao thông phải thực hiện theo quy định tại Điều 6, Điều 7, Điều 8 và Điều 11 Thông tư này."
+   }
+  ]
+ },
+ {
+  "number": 167,
+  "why": "Nơi xe buýt đón, trả khách là điểm có người đang lên, xuống xe, nên phải quan sát, giảm tốc độ hoặc dừng lại. Khách có thể bước xuống hoặc băng qua đường từ chỗ bị thân xe buýt che khuất.",
+  "realDriving": "Đi ngang xe buýt đang dừng, hãy chạy chậm, chừa khoảng cách bên hông và để ý chân người trước đầu xe buýt.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 12",
+    "quote": "Người điều khiển phương tiện tham gia giao thông đường bộ phải quan sát, giảm tốc độ hoặc dừng lại để bảo đảm an toàn trong các trường hợp sau đây:"
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 12",
+    "quote": "Điểm dừng xe, đỗ xe trên đường bộ có khách đang lên, xuống xe;"
+   }
+  ]
+ },
+ {
+  "number": 197,
+  "why": "Bỏ trốn sau khi gây tai nạn để trốn tránh trách nhiệm, hoặc có điều kiện mà cố ý không cứu giúp người bị nạn, đều nằm trong danh sách hành vi bị nghiêm cấm.",
+  "trap": "Cụm \"tuỳ từng trường hợp cụ thể\" sai vì hành vi nêu trong câu bị cấm hẳn, không có trường hợp nào được phép.",
+  "realDriving": "Gặp tai nạn: dừng xe an toàn, bật đèn khẩn cấp, gọi cấp cứu và giúp người bị nạn trong khả năng của mình.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 9",
+    "quote": "Bỏ trốn sau khi gây tai nạn giao thông đường bộ để trốn tránh trách nhiệm; khi có điều kiện mà cố ý không cứu giúp người bị tai nạn giao thông đường bộ;"
+   }
+  ]
+ },
+ {
+  "number": 198,
+  "why": "Người đi bộ đang qua đường trên vạch dành cho họ thì người lái phải giảm tốc độ, dừng lại khi cần và nhường đường cho họ đi hết.",
+  "trap": "Thấy khoảng trống đủ rộng vẫn không được lách qua: người đi bộ có thể đổi tốc độ, và xe của bạn che khuất họ với xe bên cạnh.",
+  "realDriving": "Thấy xe làn bên dừng trước vạch đi bộ, hãy dừng theo vì có thể có người đang đi khuất phía trước xe đó.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 12",
+    "quote": "Người điều khiển phương tiện tham gia giao thông đường bộ phải quan sát, giảm tốc độ hoặc dừng lại để bảo đảm an toàn trong các trường hợp sau đây: a) Tại nơi có vạch kẻ đường hoặc báo hiệu khác dành cho người đi bộ hoặc tại nơi mà người đi bộ, xe lăn của người khuyết tật đang qua đường;"
+   },
+   {
+    "docId": "qcvn41",
+    "article": "Vạch 7.3",
+    "quote": "các phương tiện phải dừng lại nhường đường cho người đi bộ qua đường khi có dấu hiệu người đi bộ qua đường trong khu vực kẻ vạch dừng xe."
+   }
+  ]
+ },
+ {
+  "number": 206,
+  "why": "Giữ ga ở mức nhỏ phù hợp giúp bộ truyền động của xe tay ga còn nối với bánh xe, động cơ góp phần ghìm xe. Dùng cả phanh trước và phanh sau để chia lực, giảm tốc ổn định và phanh đỡ nóng.",
+  "trap": "Tắt động cơ hoặc nhả hết ga làm xe trôi tự do, không còn lực ghìm của động cơ; phanh phải làm việc liên tục, dễ quá nóng và giảm tác dụng.",
+  "basis": "technical"
+ },
+ {
+  "number": 215,
+  "why": "Vào đường vòng, xe bị lực ly tâm đẩy ra phía ngoài; chạy càng nhanh, cua càng gắt thì lực càng lớn. Vì vậy phải giảm tốc và về số thấp trước khi vào cua, rồi quay vòng với tốc độ hợp với độ cong.",
+  "trap": "Tăng tốc để qua cua cho nhanh làm xe dễ văng khỏi làn hoặc lật. Phải giảm tốc trước khi vào cua, không phải sau khi qua cua.",
+  "realDriving": "Phanh khi xe còn chạy thẳng, vào cua thì giữ ga nhẹ và đều, tránh phanh mạnh giữa cua.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 12",
+    "quote": "Người điều khiển phương tiện tham gia giao thông đường bộ phải quan sát, giảm tốc độ hoặc dừng lại để bảo đảm an toàn trong các trường hợp sau đây:"
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 12",
+    "quote": "đường hẹp, đường vòng, đường quanh co, đường đèo, dốc;"
+   }
+  ],
+  "issue": "Lỗi chính tả trong dữ liệu nguồn: câu trả lời đúng ghi \"báo hiệu bằng coi, đèn\", đúng ra là \"còi\". Nên đối chiếu với bản gốc."
+ },
+ {
+  "number": 226,
+  "why": "Đường trơn làm lốp bám kém, nên mọi thao tác phải nhẹ và đều: số thấp, đi chậm, đều ga, đi theo vệt bánh xe trước. Đánh lái ngoặt hoặc phanh gấp đều dễ làm bánh xe mất bám và xe trượt.",
+  "trap": "Hai câu mở đầu giống nhau; câu sai nằm ở đoạn cuối, cho phép \"đánh lái ngoặt và phanh gấp khi cần thiết\".",
+  "realDriving": "Nhả phanh và đạp ga thật êm, giữ khoảng cách xa hơn bình thường để không phải phanh gấp.",
+  "basis": "technical"
+ },
+ {
+  "number": 234,
+  "why": "Trước khi mở cửa phải quan sát đủ phía trước, phía sau và bên phía mở cửa. Mở hé trước để xe đi tới kịp nhận ra, thấy an toàn mới mở đủ để xuống.",
+  "trap": "Câu chỉ quan sát phía trước bị sai vì xe đi từ phía sau tới mới là mối nguy chính, và phải nhìn trước rồi mới mở cửa.",
+  "realDriving": "Dùng tay xa cửa để mở (người lái dùng tay phải): thân người tự xoay ra sau và bạn nhìn thấy xe đang tới.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 19",
+    "quote": "Trước khi mở cửa xe, người mở cửa phải quan sát phía trước, phía sau và bên phía mở cửa xe, khi thấy an toàn mới được mở cửa xe, ra khỏi xe;"
+   }
+  ]
+ },
+ {
+  "number": 245,
+  "why": "Trời mưa đường trơn và khó nhìn, nên phải giảm tốc, quan sát kỹ và tránh phanh, tăng ga hay đánh lái đột ngột để lốp không mất bám. Đèn chiếu gần và gạt nước phù hợp giúp nhìn rõ và để xe khác thấy mình.",
+  "trap": "Đèn chiếu xa gặp màn mưa bị hắt sáng trở lại, càng khó nhìn và làm chói xe ngược chiều. Tăng tốc trên đường ướt dễ làm xe trượt.",
+  "realDriving": "Nếu thấy vô lăng nhẹ bỗng khi qua vũng nước, nhả ga từ từ và giữ thẳng lái, không phanh gấp.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 12",
+    "quote": "Điều kiện trời mưa, gió, sương, khói, bụi, mặt đường trơn trượt, lầy lội, có nhiều đất đá, vật liệu rơi vãi ảnh hưởng đến an toàn giao thông đường bộ;"
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 20",
+    "quote": "phải bật đèn chiếu sáng phía trước trong thời gian từ 18 giờ ngày hôm trước đến 06 giờ ngày hôm sau hoặc khi có sương mù, khói, bụi, trời mưa, thời tiết xấu làm hạn chế tầm nhìn."
+   }
+  ]
+ },
+ {
+  "number": 246,
+  "why": "Khi lùi, xe đi về phía sau, nơi có nhiều điểm mù. Vì vậy phải quan sát hai bên và phía sau, có tín hiệu lùi và đi với tốc độ đủ chậm để dừng ngay được.",
+  "trap": "Hai câu còn lại đều có \"tốc độ nhanh\" và đều bỏ sót phía sau xe.",
+  "realDriving": "Nhìn camera lùi kết hợp cả hai gương và ngoái lại phía sau; dùng phanh để giữ xe bò chậm, không cần đạp ga.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 16",
+    "quote": "Khi lùi xe, người điều khiển phương tiện tham gia giao thông đường bộ phải quan sát hai bên và phía sau xe, có tín hiệu lùi và chỉ lùi xe khi bảo đảm an toàn."
+   }
+  ]
+ },
+ {
+  "number": 247,
+  "why": "Khu đông dân cư có nhiều người và xe xuất hiện bất ngờ nên phải giảm tốc, quan sát, nhường người đi bộ và giữ khoảng cách. Đồng thời vẫn phải đi đúng làn, chỉ chuyển làn ở nơi cho phép và sau khi quan sát. Hai ý đều đúng.",
+  "realDriving": "Trong phố, đặt chân sẵn lên bàn đạp phanh khi đi ngang ngõ, xe đang đỗ hoặc nhóm người đứng sát mép đường.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 12",
+    "quote": "Khu vực có trường học, bệnh viện, bến xe, công trình công cộng tập trung đông người, khu vực đông dân cư, chợ,"
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 13",
+    "quote": "phải cho xe đi trong một làn đường và chỉ được chuyển làn đường ở những nơi cho phép;"
+   }
+  ]
+ },
+ {
+  "number": 252,
+  "why": "Nhả ga và về số thấp để động cơ ghìm xe lại (phanh động cơ), phanh chân chỉ hỗ trợ ở mức vừa đủ. Nhờ vậy phanh không phải làm việc liên tục, tránh quá nóng và mất tác dụng.",
+  "trap": "Về N làm động cơ tách khỏi bánh xe, mất lực ghìm nên xe trôi nhanh hơn. Kéo phanh tay khi xe đang chạy có thể làm bánh bị khóa và xe trượt.",
+  "realDriving": "Trước khi xuống dốc dài, chuyển sang L, 2 hoặc chế độ số tay tùy xe; đạp phanh từng đợt, không rà phanh liên tục.",
+  "basis": "technical"
+ },
+ {
+  "number": 253,
+  "why": "Nơi đường nhánh gặp đường chính, xe từ đường nhánh phải nhường xe trên đường chính, dù xe đó đến từ bên trái hay bên phải. Vì vậy phải quan sát, giảm tốc, báo hiệu và chờ đến khi đủ an toàn mới ra.",
+  "trap": "Quyền đi trước không phụ thuộc xe to hay nhỏ. Nháy đèn, bấm còi rồi tăng tốc cũng không làm bạn được đi trước.",
+  "realDriving": "Ở miệng đường nhánh, dừng hẳn nếu khó nhìn, quan sát trái - phải - trái, để ý xe máy khuất sau cột cửa kính.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 22",
+    "quote": "xe đi từ đường không ưu tiên hoặc đường nhánh phải nhường đường cho xe đi trên đường ưu tiên hoặc đường chính từ bất kỳ hướng nào tới;"
+   }
+  ]
+ },
+ {
+  "number": 254,
+  "why": "Cấm dùng tay cầm và sử dụng điện thoại khi xe đang di chuyển trên đường. Muốn nhắn tin, gọi điện thì phải giảm tốc, dừng xe ở nơi cho phép rồi mới dùng.",
+  "trap": "Giảm tốc để vừa đi vừa dùng điện thoại vẫn sai, vì xe còn đang di chuyển và người lái mất tập trung.",
+  "realDriving": "Đặt bản đồ và nhạc trước khi chạy, bật chế độ không làm phiền; có việc gấp thì tìm chỗ được dừng xe.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 9",
+    "quote": "Dùng tay cầm và sử dụng điện thoại hoặc thiết bị điện tử khác khi điều khiển phương tiện tham gia giao thông đang di chuyển trên đường bộ."
+   }
+  ]
+ },
+ {
+  "number": 255,
+  "why": "Khi phanh, trọng lượng dồn về bánh trước. Nếu chỉ bóp phanh trước, nhất là phanh mạnh, đường trơn hoặc đang vào cua, bánh trước dễ bị khóa và trượt, người lái mất thăng bằng và ngã.",
+  "trap": "Phanh đồng thời cả trước và sau là cách làm đúng: lực phanh được chia cho hai bánh nên xe giảm tốc nhanh và ổn định hơn.",
+  "basis": "technical"
+ },
+ {
+  "number": 260,
+  "why": "Tăng ga từ từ để xe không vọt lên làm mất thăng bằng hoặc mất lái. Giảm ga thật nhanh để xe thôi tăng tốc ngay khi gặp tình huống nguy hiểm và kịp chuyển sang phanh.",
+  "trap": "Giảm ga từ từ nghe êm hơn nhưng khi có nguy hiểm, xe vẫn bị động cơ kéo đi thêm một đoạn, làm chậm việc giảm tốc.",
+  "basis": "technical"
+ },
+ {
+  "number": 293,
+  "why": "Khi xe dừng đột ngột, người trên xe vẫn lao về phía trước theo quán tính. Dây đai giữ người lại trên ghế, giảm nguy cơ đập vào vô lăng, kính hoặc văng khỏi xe.",
+  "trap": "Dây đai giữ người, không tác động đến chuyển động của xe. Xe ổn định khi vào đường vòng là nhờ tốc độ phù hợp, lốp và hệ thống treo, lái.",
+  "realDriving": "Kéo dây không bị xoắn, phần dưới ôm sát hông, phần trên qua giữa vai và ngực; nhắc cả người ngồi sau cài dây.",
+  "basis": "technical"
+ },
+ {
+  "number": 294,
+  "why": "Khi va chạm mạnh, túi khí bung ra thành lớp đệm giữa người và các bộ phận trong xe. Nó vừa giảm khả năng đầu, ngực đập vào vật cứng, vừa hấp thụ một phần lực va đập, nên cả hai tác dụng này đều đúng.",
+  "trap": "Giữ chặt người trên ghế là việc của dây đai an toàn, không phải của túi khí.",
+  "realDriving": "Luôn cài dây đai vì túi khí chỉ hỗ trợ thêm; ngồi cách vô lăng một khoảng, không để đồ vật lên chỗ túi khí bung ra.",
+  "basis": "technical"
+ }
+]

@@ -113,6 +113,36 @@ describe('plan', () => {
   });
 });
 
+describe('look-alikes', () => {
+  const [a, b, c] = studyOrder(pack).slice(200, 203);
+  const grouped: Pack = {
+    ...pack,
+    groups: [{ id: 'g', title: 'g', difference: 'd', status: 'verified', members: [a!, b!, c!].map((q) => ({ questionId: q.id, label: 'x' })) }],
+  };
+  const plan = (reviews: Review[], now: Date) => makePlan({ pack: grouped, cards: replay(reviews), now, minutes: 12, reviews });
+  const miss = review({ questionId: a!.id, at: day(0).toISOString(), ...wrong });
+
+  it('puts one unseen look-alike first on the day after a mistake', () => {
+    expect(plan([miss], day(1)).fresh.map((q) => q.id).slice(0, 2)).toEqual([b!.id, studyOrder(pack)[0]!.id]);
+  });
+  it('waits for the next day, stops once answered, and forgets old mistakes', () => {
+    const wants = (reviews: Review[], now: Date) => {
+      const p = plan(reviews, now);
+      return [...p.reviews, ...p.fresh].some((q) => q === b || q === c);
+    };
+    expect(wants([miss], day(0, 21))).toBe(false);
+    expect(wants([miss], day(9))).toBe(false);
+    const one = review({ questionId: b!.id, at: day(1).toISOString() });
+    expect(wants([miss, one], day(2))).toBe(false);
+  });
+  it('brings a known look-alike forward, without duplicates', () => {
+    const known = [b!, c!].map((q) => review({ questionId: q.id, at: day(-1).toISOString() }));
+    const p = plan([...known, miss], day(1));
+    expect(p.reviews.filter((q) => q === b || q === c)).toHaveLength(1);
+    expect(new Set(p.reviews).size).toBe(p.reviews.length);
+  });
+});
+
 describe('session', () => {
   it('asks wrong questions again before finishing', () => {
     let s = startSession(['a', 'b'], 12, day(0));

@@ -1,0 +1,188 @@
+[
+ {
+  "number": 486,
+  "verdict": "ok",
+  "reason": "Đã xem đèn, làn và mũi tên của năm xe: chỉ xe con vừa đúng đèn vừa đúng làn; hai trích dẫn đúng."
+ },
+ {
+  "number": 499,
+  "verdict": "ok",
+  "reason": "Đèn xanh phía xe con và xe khách, đèn đỏ phía xe mô tô, hướng đi mô tả đúng; trích dẫn khớp Điều 11."
+ },
+ {
+  "number": 500,
+  "verdict": "ok",
+  "reason": "Đã phóng to giàn đèn phía xa: hình được vẽ nhìn từ mặt sau, đèn sát dải phân cách ứng với làn rẽ trái, khớp mũi tên trên mặt đường và đáp án; xe khách và xe mô tô gặp đèn đỏ."
+ },
+ {
+  "number": 502,
+  "verdict": "ok",
+  "reason": "Đèn chính đỏ kèm mũi tên xanh rẽ phải, hướng 1 rẽ ngay tại đèn; trích dẫn 6.4.3 đúng cả nghĩa vụ nhường đường."
+ },
+ {
+  "number": 503,
+  "verdict": "ok",
+  "reason": "Đã phóng to: xe khách đi thẳng khi đèn đỏ, hai xe tải và xe mô tô rẽ sai làn, xe con đúng."
+ },
+ {
+  "number": 507,
+  "verdict": "ok",
+  "reason": "Hai biển P.103a và P.104 mô tả đúng; Bảng 3 Điều 13 của quy chuẩn ghi \"Xe mô tô (Xe máy)\" tách với \"Xe gắn máy\", nên cách hiểu P.104 trong lời giải là có cơ sở."
+ },
+ {
+  "number": 511,
+  "verdict": "ok",
+  "reason": "Biển cấm ô tô chỉ đặt ở lối ra 1, các lối khác không có biển; trích dẫn B.3 đúng."
+ },
+ {
+  "number": 512,
+  "verdict": "ok",
+  "reason": "Biển P.123a, hướng 3 là rẽ trái, hướng 2 là quay đầu; B.23 ghi rõ không cấm quay đầu."
+ },
+ {
+  "number": 514,
+  "verdict": "fix",
+  "reason": "Câu \"hướng nào không có mũi tên thì không được đi\" là sai với R.301g, vì D.1a cho phép cả quay đầu dù biển không vẽ mũi tên quay đầu.",
+  "replacement": {
+   "number": 514,
+   "why": "Biển tròn nền xanh có mũi tên thẳng và mũi tên sang trái là R.301g, đặt trước ngã tư: chỉ được đi thẳng (hướng 2) hoặc rẽ trái (hướng 3). Hướng 1 là rẽ phải, không có trên biển nên không được đi.",
+   "trap": "Biển nền xanh không phải gợi ý đường đi. Đây là biển hiệu lệnh, xe bắt buộc phải theo, nên không được rẽ phải dù không có biển cấm rẽ phải.",
+   "basis": "law",
+   "citations": [
+    {
+     "docId": "qcvn41",
+     "article": "D.1a",
+     "quote": "Biển số R.301g: các xe chỉ được đi thẳng và rẽ trái"
+    }
+   ]
+  }
+ },
+ {
+  "number": 519,
+  "verdict": "ok",
+  "reason": "P.103a ở hướng 2, R.301d kèm biển phụ hình xe tải; trích dẫn B.3 và F.5 đúng."
+ },
+ {
+  "number": 521,
+  "verdict": "ok",
+  "reason": "R.301d kèm biển phụ hình xe tải buộc xe tải rẽ phải, P.106a ở hướng 2; trích dẫn đúng."
+ },
+ {
+  "number": 522,
+  "verdict": "ok",
+  "reason": "P.106a kèm biển phụ mũi tên sang phải; F.3 xác nhận mũi tên chỉ hướng tác dụng của lệnh cấm."
+ },
+ {
+  "number": 523,
+  "verdict": "ok",
+  "reason": "P.103a ở đầu dải phân cách; hướng 1 và 5 không đi qua vị trí biển, phù hợp khoản 26.1 và đáp án."
+ },
+ {
+  "number": 524,
+  "verdict": "ok",
+  "reason": "P.106a đặt ở đầu đường hướng 2, các hướng còn lại không đi vào đoạn đó; trích dẫn B.6 đúng."
+ },
+ {
+  "number": 526,
+  "verdict": "ok",
+  "reason": "R.301a trước ngã tư, mũi tên quay đầu nằm trên vạch người đi bộ; hai trích dẫn đều đúng."
+ },
+ {
+  "number": 528,
+  "verdict": "ok",
+  "reason": "Cảnh sát giơ tay phải thẳng đứng, xe tải đã ở trong ngã tư; Điều 11 đúng và phần chưa có nguồn đã được ghi ở issue."
+ },
+ {
+  "number": 529,
+  "verdict": "ok",
+  "reason": "Cảnh sát dang hai tay, xe con ở phía trước, xe mô tô và xe tải ở hai bên; trích dẫn đúng."
+ },
+ {
+  "number": 532,
+  "verdict": "ok",
+  "reason": "Đã phóng to biển P.124c trước xe tải và P.102 phía xe chữa cháy; B.24 và khoản 4 Điều 27 đúng."
+ },
+ {
+  "number": 535,
+  "verdict": "ok",
+  "reason": "P.102 ở đầu đường hướng 4, ba hướng còn lại không có biển cấm; trích dẫn B.2 đúng."
+ },
+ {
+  "number": 537,
+  "verdict": "ok",
+  "reason": "P.123a cấm rẽ trái nhưng không cấm quay đầu, biển ở hướng 4 là hình máy kéo P.109; trích dẫn đúng."
+ },
+ {
+  "number": 538,
+  "verdict": "ok",
+  "reason": "Đã phóng to giàn đèn phía xa: hình được vẽ nhìn từ mặt sau, đèn sát dải phân cách ứng với làn rẽ trái, khớp mũi tên trên mặt đường và đáp án; xe khách và xe mô tô không có mũi tên nên đang chờ, bốn xe còn lại đi đúng đèn xanh, đúng làn."
+ },
+ {
+  "number": 539,
+  "verdict": "ok",
+  "reason": "P.104 ở hướng 2 và P.103a ở hướng 3; B.3 trừ xe máy 2 bánh nên lời giải đúng."
+ },
+ {
+  "number": 545,
+  "verdict": "ok",
+  "reason": "P.102 ở nửa đường bên trái, P.123b bên phải, hướng 1 vòng qua chỗ mở dải phân cách; trích dẫn đúng."
+ },
+ {
+  "number": 553,
+  "verdict": "ok",
+  "reason": "Đã phóng to giàn đèn phía xa: hình được vẽ nhìn từ mặt sau, đèn sát dải phân cách ứng với làn rẽ trái, khớp mũi tên trên mặt đường và đáp án; xe tải và xe con ở cả hai phía gặp đèn đỏ."
+ },
+ {
+  "number": 559,
+  "verdict": "unverified",
+  "reason": "Lời giải khẳng định xe mô tô báo rẽ phải, nhưng khi phóng to chỉ thấy một mảng trắng lẫn với cột biển nên không thể xác nhận.",
+  "replacement": {
+   "number": 559,
+   "why": "Biển R.301a trước ngã tư chỉ cho đi thẳng. Xe con đang bật đèn báo rẽ trái nên trái lệnh của biển. Đáp án tính cả xe mô tô, nhiều khả năng vì đề coi xe này đang báo rẽ phải, nhưng hình quá mờ để nhìn rõ đèn đó.",
+   "trap": "Đèn xe con rất rõ nên dễ chỉ chọn xe con. Đáp án chính thức là cả hai xe.",
+   "realDriving": "Trước khi bật xi nhan ở ngã tư, nhìn biển nền xanh xem hướng định rẽ có được phép không.",
+   "basis": "unverified",
+   "issue": "Đã phóng to hình: cạnh phải xe mô tô chỉ có một mảng trắng chồng lên cột biển báo, không xác nhận được là đèn báo rẽ phải. D.1a chứng minh cấm rẽ trái và rẽ phải, nhưng lỗi của xe mô tô chưa chứng minh được từ hình. Cần hình gốc rõ hơn."
+  }
+ },
+ {
+  "number": 560,
+  "verdict": "ok",
+  "reason": "Đã phóng to giàn đèn phía xa: hình được vẽ nhìn từ mặt sau, đèn sát dải phân cách ứng với làn rẽ trái, khớp mũi tên trên mặt đường và đáp án; xe tải phía gần sai đèn và làn, xe tải phía xa sai làn, hai xe con đúng."
+ },
+ {
+  "number": 561,
+  "verdict": "ok",
+  "reason": "Xe khách đi thẳng khi đèn đỏ, xe tải rẽ trái từ làn giữa, xe con và xe mô tô ở làn phải rẽ phải đúng đèn."
+ },
+ {
+  "number": 562,
+  "verdict": "ok",
+  "reason": "Đèn đi thẳng hai phía đều đỏ; ba xe đi thẳng, chỉ xe con rẽ phải theo đèn xanh."
+ },
+ {
+  "number": 563,
+  "verdict": "ok",
+  "reason": "Hai xe tải rẽ trái khi đèn đỏ, xe khách đi thẳng từ làn trái, xe con đi thẳng đúng; trích dẫn đúng."
+ },
+ {
+  "number": 565,
+  "verdict": "ok",
+  "reason": "Đã phóng to giàn đèn phía xa: hình được vẽ nhìn từ mặt sau, đèn sát dải phân cách ứng với làn rẽ trái, khớp mũi tên trên mặt đường và đáp án; chỉ xe khách và xe mô tô rẽ trái theo đèn xanh."
+ },
+ {
+  "number": 569,
+  "verdict": "ok",
+  "reason": "Đèn đỏ đặt trên đảo, mũi tên xe của bạn đi nhánh bên phải đảo; phần suy luận đã ghi rõ ở issue."
+ },
+ {
+  "number": 570,
+  "verdict": "ok",
+  "reason": "Đèn xanh, xe ở làn có mũi tên thẳng và trái, làn phải ngăn bằng vạch liền; hai trích dẫn đúng."
+ },
+ {
+  "number": 571,
+  "verdict": "ok",
+  "reason": "Đèn chính đỏ, mũi tên xanh rẽ phải, xe ở làn thẳng và trái; trích dẫn đúng."
+ }
+]

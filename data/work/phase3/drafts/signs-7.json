@@ -1,0 +1,583 @@
+[
+ {
+  "number": 486,
+  "why": "Đèn mũi tên: rẽ trái và rẽ phải xanh, đi thẳng đỏ. Xe con ở làn phải, rẽ phải theo đèn xanh nên đúng. Xe khách đi thẳng khi đèn đỏ. Hai xe tải và xe mô tô rẽ trái, rẽ phải từ làn không dành cho hướng đó.",
+  "trap": "Xe tải và xe mô tô rẽ đúng hướng có đèn xanh nhưng vẫn sai vì đứng sai làn: xe tải rẽ trái từ làn giữa hoặc làn phải, xe mô tô rẽ phải từ làn sát dải phân cách.",
+  "realDriving": "Nhìn mũi tên trên mặt đường và vào đúng làn từ sớm. Lỡ vào sai làn thì đi theo hướng của làn đó rồi quay lại sau.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "Điều 6",
+    "quote": "Nếu đèn có lắp đèn hình mũi tên màu xanh thì các loại phương tiện giao thông chỉ được đi khi tín hiệu mũi tên bật sáng cho phép."
+   },
+   {
+    "docId": "qcvn41",
+    "article": "Vạch 9.3",
+    "quote": "Vạch mũi tên chỉ hướng trên mặt đường được sử dụng để chỉ hướng xe phải đi."
+   }
+  ]
+ },
+ {
+  "number": 499,
+  "why": "Hướng của xe con và xe khách có đèn xanh nên cả hai được đi: xe con đi thẳng, xe khách rẽ trái. Xe mô tô ở đường bên phải đang có đèn đỏ, phải dừng trước vạch dừng.",
+  "realDriving": "Đèn vừa chuyển xanh, liếc nhanh hai bên xem có xe cố vượt đèn đỏ không rồi mới nhả phanh.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 11",
+    "quote": "Tín hiệu đèn màu xanh là được đi"
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 11",
+    "quote": "Tín hiệu đèn màu đỏ là cấm đi"
+   }
+  ]
+ },
+ {
+  "number": 500,
+  "why": "Xét đèn trên làn của từng xe. Phía gần: xe khách ở làn rẽ trái gặp đèn đỏ; xe tải đi thẳng và xe con rẽ phải có đèn xanh. Phía xa: xe tải và xe con có đèn xanh; xe mô tô ở làn rẽ trái, sát dải phân cách, gặp đèn đỏ.",
+  "trap": "Dễ tưởng xe mô tô được đi. Giàn đèn phía xa được nhìn từ mặt sau nên trái phải bị đảo: đèn đỏ nằm đúng trên làn rẽ trái của xe mô tô.",
+  "realDriving": "Khi có đèn riêng cho từng hướng, chỉ nhìn đèn của làn mình, đừng chạy theo xe làn bên cạnh.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "Điều 6",
+    "quote": "Nếu đèn có lắp đèn hình mũi tên màu xanh thì các loại phương tiện giao thông chỉ được đi khi tín hiệu mũi tên bật sáng cho phép."
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 11",
+    "quote": "Tín hiệu đèn màu đỏ là cấm đi"
+   }
+  ],
+  "issue": "Hình vẽ giàn đèn phía xa từ mặt sau, mũi tên hiển thị ngược trái phải so với người lái ở hướng đó. Lời giải hiểu theo vị trí đèn trên từng làn, cách này khớp đáp án; cần người duyệt xác nhận."
+ },
+ {
+  "number": 502,
+  "why": "Đèn chính đỏ, chỉ mũi tên xanh rẽ phải ở bảng phụ sáng. Xe tải chỉ được rẽ phải ngay tại đèn, tức hướng 1, và phải nhường các xe từ hướng khác đang được đi.",
+  "trap": "Hướng 2 cũng vòng sang phải nhưng xe phải chạy thẳng qua đèn đỏ, vượt đảo phân cách rồi mới rẽ, nên không thuộc phần mũi tên xanh cho phép.",
+  "realDriving": "Rẽ phải theo mũi tên xanh khi đèn chính đỏ: đi chậm, nhìn bên trái và người đi bộ trước khi nhập vào đường mới.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "Điều 6",
+    "quote": "Khi tín hiệu mũi tên màu xanh được bật sáng cùng một lúc với tín hiệu đỏ hoặc vàng thì các phương tiện đi theo hướng mũi tên nhưng phải nhường đường cho các loại phương tiện đi từ các hướng khác đang được phép đi."
+   }
+  ]
+ },
+ {
+  "number": 503,
+  "why": "Đèn đi thẳng đỏ, đèn rẽ trái và rẽ phải xanh. Xe khách đi thẳng là vượt đèn đỏ. Hai xe tải rẽ trái từ làn giữa hoặc làn phải, xe mô tô rẽ phải từ làn trái: đều sai làn. Chỉ xe con ở làn phải rẽ phải là đúng.",
+  "trap": "Đừng chỉ nhìn đèn: xe tải và xe mô tô rẽ theo hướng đèn xanh nhưng đứng ở làn dành cho hướng khác nên vẫn vi phạm.",
+  "realDriving": "Chọn làn trước khi tới vạch liền gần ngã tư, đừng đợi sát đèn mới tạt sang.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "Điều 6",
+    "quote": "Nếu đèn có lắp đèn hình mũi tên màu xanh thì các loại phương tiện giao thông chỉ được đi khi tín hiệu mũi tên bật sáng cho phép."
+   },
+   {
+    "docId": "qcvn41",
+    "article": "Vạch 9.3",
+    "quote": "Vạch mũi tên chỉ hướng trên mặt đường được sử dụng để chỉ hướng xe phải đi."
+   }
+  ]
+ },
+ {
+  "number": 507,
+  "why": "Người trong hình đi xe gắn máy. Hướng 3 có P.103a \"Cấm xe ô tô\", biển này trừ xe gắn máy. Hướng 2 có P.104 \"Cấm xe máy\", theo đáp án không áp dụng cho xe gắn máy, vì cấm xe gắn máy có biển riêng P.111a. Hướng 1 không có biển.",
+  "trap": "Hay nhầm P.104 cấm luôn xe gắn máy. Đề phân biệt xe mô tô với xe gắn máy: nếu là xe mô tô thì hướng 2 bị cấm.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.3",
+    "quote": "Để báo đường cấm các loại xe cơ giới kể cả xe máy 3 bánh có thùng đi qua, trừ xe máy 2 bánh, xe gắn máy và các xe được ưu tiên theo quy định, đặt biển số P.103a \"Cấm xe ô tô\"."
+   },
+   {
+    "docId": "qcvn41",
+    "article": "B.11",
+    "quote": "Để báo đường cấm xe gắn máy đi qua, đặt biển số P.111a \"Cấm xe gắn máy\"."
+   }
+  ],
+  "issue": "Phần B.4 chỉ ghi P.104 cấm \"các loại xe máy\", không nói rõ là trừ xe gắn máy. Lời giải suy ra từ việc có biển riêng P.111a; cần người duyệt xác nhận."
+ },
+ {
+  "number": 511,
+  "why": "Chỉ lối ra 1 có biển P.103a \"Cấm xe ô tô\": biển tròn viền đỏ, hình đầu ô tô bị gạch chéo. Xe con là ô tô nên không được vào hướng 1; các lối ra khác không có biển cấm.",
+  "realDriving": "Lỡ lối ra trong vòng xuyến thì đi thêm một vòng, đừng phanh gấp hoặc cắt ngang làn.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.3",
+    "quote": "Để báo đường cấm các loại xe cơ giới kể cả xe máy 3 bánh có thùng đi qua, trừ xe máy 2 bánh, xe gắn máy và các xe được ưu tiên theo quy định, đặt biển số P.103a \"Cấm xe ô tô\"."
+   }
+  ]
+ },
+ {
+  "number": 512,
+  "why": "Biển P.123a \"Cấm rẽ trái\" có mũi tên cong sang trái bị gạch đỏ. Biển cấm mọi loại xe rẽ trái, tức hướng 3. Đi thẳng, rẽ phải và quay đầu không bị biển này cấm.",
+  "trap": "Hướng 2 là quay đầu. P.123a chỉ cấm rẽ trái, không cấm quay đầu; muốn cấm quay đầu phải có biển P.124.",
+  "realDriving": "Gặp biển cấm rẽ trái thì đi thẳng tới chỗ khác có thể vòng lại, đừng dừng giữa ngã tư để tính đường.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.23",
+    "quote": "Biển có hiệu lực cấm các loại xe (cơ giới và thô sơ) rẽ sang phía trái hoặc phía phải trừ các xe được ưu tiên theo quy định."
+   },
+   {
+    "docId": "qcvn41",
+    "article": "B.23",
+    "quote": "Biển không có giá trị cấm quay đầu xe."
+   }
+  ]
+ },
+ {
+  "number": 514,
+  "why": "Biển tròn nền xanh có mũi tên thẳng và mũi tên sang trái là R.301g, đặt trước ngã tư: chỉ được đi thẳng (hướng 2) hoặc rẽ trái (hướng 3). Hướng 1 là rẽ phải, không có trên biển nên không được đi.",
+  "trap": "Biển nền xanh không phải gợi ý đường đi. Đây là biển hiệu lệnh: hướng nào không có mũi tên thì không được đi.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "D.1a",
+    "quote": "Biển số R.301g: các xe chỉ được đi thẳng và rẽ trái"
+   }
+  ]
+ },
+ {
+  "number": 519,
+  "why": "Hướng 2 có biển P.103a \"Cấm xe ô tô\" nên xe con không được đi. Biển R.301d \"chỉ được rẽ phải\" có biển phụ hình xe tải, nên chỉ bắt buộc xe tải. Xe con vẫn được đi các hướng 1, 3 và 4.",
+  "trap": "Nếu bỏ qua biển phụ hình xe tải, bạn sẽ tưởng xe con cũng chỉ được rẽ phải theo hướng 1.",
+  "realDriving": "Thấy biển nền xanh hay biển cấm thì nhìn luôn bảng nhỏ bên dưới, nó cho biết biển có áp dụng cho xe mình không.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.3",
+    "quote": "Để báo đường cấm các loại xe cơ giới kể cả xe máy 3 bánh có thùng đi qua, trừ xe máy 2 bánh, xe gắn máy và các xe được ưu tiên theo quy định, đặt biển số P.103a \"Cấm xe ô tô\"."
+   },
+   {
+    "docId": "qcvn41",
+    "article": "F.5",
+    "quote": "để chỉ loại xe chịu hiệu lực của biển báo cấm, biển hiệu lệnh hay biển chỉ dẫn"
+   }
+  ]
+ },
+ {
+  "number": 521,
+  "why": "Trước ngã tư có biển R.301d với mũi tên sang phải, kèm biển phụ hình xe tải. Xe tải bắt buộc phải rẽ phải, tức chỉ hướng 1. Hướng 2 còn có thêm biển P.106a \"Cấm xe ô tô tải\".",
+  "trap": "Hướng 3 và 4 không có biển cấm riêng nhưng xe tải vẫn không được đi, vì biển hiệu lệnh đã buộc xe tải rẽ phải ngay tại ngã tư.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "D.1a",
+    "quote": "Biển số R.301d: các xe chỉ được rẽ phải"
+   },
+   {
+    "docId": "qcvn41",
+    "article": "F.5",
+    "quote": "để chỉ loại xe chịu hiệu lực của biển báo cấm, biển hiệu lệnh hay biển chỉ dẫn"
+   }
+  ]
+ },
+ {
+  "number": 522,
+  "why": "Biển P.106a \"Cấm xe ô tô tải\" có biển phụ mũi tên sang phải. Biển phụ này cho biết lệnh cấm áp dụng cho đường bên phải, tức hướng 1. Xe tải vẫn được đi thẳng và rẽ trái, hướng 2 và 3.",
+  "trap": "Mũi tên ở biển phụ dưới biển cấm chỉ hướng bị cấm, không phải hướng được phép đi.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.6",
+    "quote": "Để báo đường cấm các loại xe ô tô tải trừ các xe được ưu tiên theo quy định, đặt biển số P.106a \"Cấm xe ô tô tải\"."
+   },
+   {
+    "docId": "qcvn41",
+    "article": "F.3",
+    "quote": "đặt bên dưới các biển báo cấm, biển hiệu lệnh để chỉ hướng tác dụng của biển là hướng vuông góc với chiều đi"
+   }
+  ]
+ },
+ {
+  "number": 523,
+  "why": "Biển P.103a \"Cấm xe ô tô\" cấm xe cơ giới trừ xe máy 2 bánh, xe gắn máy, nên cấm cả ô tô tải. Lệnh cấm tính từ chỗ đặt biển trở đi: hướng 2, 3 và 4 phải chạy qua vị trí biển nên bị cấm. Hướng 1 và 5 rẽ hoặc quay đầu trước biển nên được đi.",
+  "trap": "Hình trên biển là ô tô con nhưng biển không chỉ cấm xe con. Biển chỉ cấm riêng xe tải là P.106a, có hình xe tải.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.3",
+    "quote": "Để báo đường cấm các loại xe cơ giới kể cả xe máy 3 bánh có thùng đi qua, trừ xe máy 2 bánh, xe gắn máy và các xe được ưu tiên theo quy định, đặt biển số P.103a \"Cấm xe ô tô\"."
+   },
+   {
+    "docId": "qcvn41",
+    "article": "Điều 26",
+    "quote": "Biển có hiệu lực bắt đầu từ vị trí đặt biển trở đi."
+   }
+  ],
+  "issue": "Biển đặt ở đầu dải phân cách của đường nhánh, có thể hiểu là chỉ cấm hướng 2. Đáp án chỉ khớp khi hiểu biển cấm mọi hướng đi qua vị trí đặt biển."
+ },
+ {
+  "number": 524,
+  "why": "Biển P.106a \"Cấm xe ô tô tải\" đặt ở đầu đường phía trước, tức hướng 2, nên xe tải không được đi thẳng. Rẽ phải, rẽ trái và quay đầu không đi vào đoạn đường đó nên được phép.",
+  "trap": "Biển đặt sau ngã tư, ngay đầu đường hướng 2, nên chỉ cấm đoạn đường đó. Nó không cấm xe tải quay đầu theo hướng 4.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.6",
+    "quote": "Để báo đường cấm các loại xe ô tô tải trừ các xe được ưu tiên theo quy định, đặt biển số P.106a \"Cấm xe ô tô tải\"."
+   }
+  ]
+ },
+ {
+  "number": 526,
+  "why": "Biển R.301a, mũi tên thẳng trên nền xanh, đặt trước ngã tư: trong khu vực ngã tư xe chỉ được đi thẳng. Xe con chạy tới bên kia rồi quay đầu là sai lệnh của biển. Mũi tên còn cho thấy xe quay đầu trên phần đường dành cho người đi bộ.",
+  "trap": "Biển không ghi \"cấm quay đầu\" nên dễ tưởng được phép. Biển chỉ cho đi thẳng thì mọi hướng khác tại ngã tư đều không được đi.",
+  "realDriving": "Cần quay đầu thì qua hẳn ngã tư, tìm chỗ rộng, thoáng và không có biển cấm.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "D.1a",
+    "quote": "Biển số R.301a: các xe chỉ được đi thẳng"
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 15",
+    "quote": "Không được quay đầu xe ở phần đường dành cho người đi bộ qua đường"
+   }
+  ]
+ },
+ {
+  "number": 528,
+  "why": "Cảnh sát giơ tay thẳng đứng: xe ở tất cả các hướng phải dừng trước ngã tư. Xe tải đã ở trong ngã tư thì đi tiếp để ra khỏi giao lộ, tránh gây ùn tắc.",
+  "trap": "Xe ở bên trái và bên phải cảnh sát được đi là khi cảnh sát dang ngang tay, không phải khi giơ tay thẳng đứng.",
+  "realDriving": "Thấy cảnh sát giơ tay lên thì nhả ga, phanh êm và dừng trước vạch, kể cả khi đèn đang xanh.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 11",
+    "quote": "Tay bên phải giơ thẳng đứng để báo hiệu cho người tham gia giao thông đường bộ ở tất cả các hướng phải dừng lại"
+   }
+  ],
+  "issue": "Điều 11 chỉ quy định các hướng phải dừng; phần xe đã ở trong ngã tư được đi tiếp chưa tìm thấy trong bốn văn bản nguồn."
+ },
+ {
+  "number": 529,
+  "why": "Cảnh sát dang ngang hai tay: xe ở phía trước và phía sau phải dừng, xe ở bên trái và bên phải được đi. Xe mô tô và xe tải ở hai bên tay nên được đi. Xe con ở phía trước mặt cảnh sát nên phải dừng.",
+  "trap": "Xe con rẽ phải nhưng vẫn phải dừng. Hiệu lệnh dang ngang tay không cho xe ở phía trước cảnh sát rẽ phải.",
+  "realDriving": "Mẹo nhớ: thấy ngực hoặc lưng cảnh sát đang dang tay thì dừng, thấy cạnh sườn thì được đi.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 11",
+    "quote": "Hai tay hoặc một tay dang ngang để báo hiệu cho người tham gia giao thông đường bộ ở phía trước và ở phía sau người điều khiển giao thông phải dừng lại; người tham gia giao thông đường bộ ở phía bên phải và bên trái người điều khiển giao thông được đi"
+   }
+  ]
+ },
+ {
+  "number": 532,
+  "why": "Trước mặt xe tải là biển P.124c, cấm rẽ trái và quay đầu, nên xe tải quay đầu là vi phạm. Xe chữa cháy đi vào đường có biển P.102 \"Cấm đi ngược chiều\" nhưng là xe ưu tiên đang làm nhiệm vụ nên được phép.",
+  "trap": "Dễ chọn cả hai xe vì xe chữa cháy đi qua biển cấm đi ngược chiều. Xe chữa cháy đi làm nhiệm vụ được đi vào đường ngược chiều.",
+  "realDriving": "Nghe còi xe chữa cháy, giảm tốc và tấp sát phải; nhớ xe ưu tiên có thể tới từ chiều bạn không ngờ.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.24",
+    "quote": "Để báo cấm các loại xe rẽ trái đồng thời cấm quay đầu, đặt biển số P.124c \"Cấm rẽ trái và quay đầu xe\"."
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 27",
+    "quote": "được phép đi không phụ thuộc vào tín hiệu đèn giao thông, đi vào đường ngược chiều, các đường khác có thể đi được"
+   }
+  ]
+ },
+ {
+  "number": 535,
+  "why": "Biển đỏ có vạch trắng ngang là P.102 \"Cấm đi ngược chiều\", đặt ở đầu đường hướng 4. Mọi loại xe đều không được đi vào chiều đó, trừ xe ưu tiên. Rẽ phải, rẽ trái và quay đầu không có biển cấm nên được đi.",
+  "trap": "Hướng 3 là quay đầu về đường cũ, không đi vào đường có biển P.102, nên không bị cấm.",
+  "realDriving": "Thấy biển đỏ vạch trắng ở đầu đường thì không rẽ vào dù đường vắng, vì xe sẽ lao ra ngược chiều với bạn.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.2",
+    "quote": "Để báo đường cấm các loại xe (cơ giới và thô sơ) đi vào theo chiều đặt biển, trừ các xe được ưu tiên theo quy định, đặt biển số P.102 \"Cấm đi ngược chiều\"."
+   }
+  ]
+ },
+ {
+  "number": 537,
+  "why": "Biển P.123a \"Cấm rẽ trái\" cấm hướng 2 nhưng không cấm quay đầu, nên hướng 3 vẫn được đi. Biển ở đầu hướng 4 có hình máy kéo, là P.109 \"Cấm máy kéo\", không cấm ô tô tải. Vậy xe tải được đi hướng 1, 3 và 4.",
+  "trap": "Hai chỗ dễ nhầm: tưởng cấm rẽ trái là cấm luôn quay đầu, và tưởng hình máy kéo trên P.109 là xe tải.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.23",
+    "quote": "Biển không có giá trị cấm quay đầu xe."
+   },
+   {
+    "docId": "qcvn41",
+    "article": "B.9",
+    "quote": "Để báo đường cấm các loại máy kéo, kể cả máy kéo bánh hơi và bánh xích đi qua, đặt biển số P.109 \"Cấm máy kéo\"."
+   }
+  ]
+ },
+ {
+  "number": 538,
+  "why": "Phía gần: đèn trái đỏ, xe khách dừng chờ; xe tải đi thẳng và xe con rẽ phải theo đèn xanh. Phía xa: xe tải rẽ phải, xe con đi thẳng, đều có đèn xanh; xe mô tô ở làn rẽ trái gặp đèn đỏ và đang dừng. Tất cả đi đúng làn, đúng đèn.",
+  "trap": "Dễ tưởng xe tải phía xa vượt đèn đỏ khi rẽ phải. Giàn đèn đó được nhìn từ mặt sau nên trái phải bị đảo: đèn đỏ nằm trên làn rẽ trái của xe mô tô.",
+  "realDriving": "Đang ở làn có đèn đỏ thì cứ chờ, dù xe hai làn bên cạnh đã chạy.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "Điều 6",
+    "quote": "Nếu đèn có lắp đèn hình mũi tên màu xanh thì các loại phương tiện giao thông chỉ được đi khi tín hiệu mũi tên bật sáng cho phép."
+   },
+   {
+    "docId": "qcvn41",
+    "article": "Vạch 9.3",
+    "quote": "Vạch mũi tên chỉ hướng trên mặt đường được sử dụng để chỉ hướng xe phải đi."
+   }
+  ],
+  "issue": "Hình vẽ giàn đèn phía xa từ mặt sau, mũi tên hiển thị ngược trái phải so với người lái ở hướng đó. Lời giải hiểu theo vị trí đèn trên từng làn, cách này khớp đáp án; cần người duyệt xác nhận."
+ },
+ {
+  "number": 539,
+  "why": "Hướng 2 có biển P.104 \"Cấm xe máy\" nên xe mô tô không được đi. Hướng 3 có P.103a \"Cấm xe ô tô\", biển này trừ xe máy 2 bánh nên xe mô tô vẫn đi được. Hướng 1 không có biển cấm.",
+  "trap": "Thấy biển cấm ở hướng 3 dễ loại luôn hướng này. Hình trên biển đó là ô tô, không cấm xe mô tô hai bánh.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.4",
+    "quote": "Để báo đường cấm các loại xe máy, trừ các xe được ưu tiên theo quy định, đặt biển số P.104 \"Cấm xe máy\"."
+   },
+   {
+    "docId": "qcvn41",
+    "article": "B.3",
+    "quote": "Để báo đường cấm các loại xe cơ giới kể cả xe máy 3 bánh có thùng đi qua, trừ xe máy 2 bánh, xe gắn máy và các xe được ưu tiên theo quy định, đặt biển số P.103a \"Cấm xe ô tô\"."
+   }
+  ]
+ },
+ {
+  "number": 545,
+  "why": "Biển P.123b \"Cấm rẽ phải\" cấm hướng 4. Biển P.102 \"Cấm đi ngược chiều\" đặt ở nửa đường bên trái dải phân cách, cấm hướng 3. Hướng 2 đi thẳng đúng phần đường; hướng 1 quay đầu qua chỗ mở dải phân cách, không có biển cấm.",
+  "trap": "Hướng 1 và 3 đều vòng sang trái. Hướng 1 vòng về nên xuôi chiều phần đường bên kia; hướng 3 đi tiếp lên phía trước nên thành ngược chiều.",
+  "realDriving": "Khi quay đầu qua chỗ mở dải phân cách, chờ hết xe ngược chiều rồi vòng hẳn sang phần đường bên kia.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.2",
+    "quote": "Để báo đường cấm các loại xe (cơ giới và thô sơ) đi vào theo chiều đặt biển"
+   },
+   {
+    "docId": "qcvn41",
+    "article": "B.23",
+    "quote": "Biển có hiệu lực cấm các loại xe (cơ giới và thô sơ) rẽ sang phía trái hoặc phía phải trừ các xe được ưu tiên theo quy định."
+   }
+  ]
+ },
+ {
+  "number": 553,
+  "why": "Phía gần chỉ đèn rẽ trái xanh: xe khách ở làn trái được đi, xe tải và xe con phải dừng. Phía xa, đèn xanh nằm trên làn rẽ trái của xe mô tô; xe con ở làn đi thẳng và xe tải ở làn rẽ phải gặp đèn đỏ nên phải dừng.",
+  "trap": "Dễ tưởng xe tải phía xa được rẽ phải còn xe mô tô phải dừng. Giàn đèn đó được nhìn từ mặt sau nên trái phải bị đảo.",
+  "realDriving": "Dừng ở làn đi thẳng, đừng nhích theo khi làn rẽ trái bên cạnh bắt đầu chạy.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 11",
+    "quote": "Tín hiệu đèn màu đỏ là cấm đi"
+   },
+   {
+    "docId": "qcvn41",
+    "article": "Điều 6",
+    "quote": "Nếu đèn có lắp đèn hình mũi tên màu xanh thì các loại phương tiện giao thông chỉ được đi khi tín hiệu mũi tên bật sáng cho phép."
+   }
+  ],
+  "issue": "Hình vẽ giàn đèn phía xa từ mặt sau, mũi tên hiển thị ngược trái phải so với người lái ở hướng đó. Lời giải hiểu theo vị trí đèn trên từng làn, cách này khớp đáp án; cần người duyệt xác nhận."
+ },
+ {
+  "number": 559,
+  "why": "\"Tín hiệu đèn của xe cơ giới\" ở đây là đèn báo rẽ của xe. Xe con đang báo rẽ trái, xe mô tô báo rẽ phải, trong khi biển R.301a trước ngã tư chỉ cho đi thẳng. Cả hai xe định rẽ nên đều vi phạm.",
+  "trap": "Dễ chỉ thấy đèn xe con mà bỏ sót đèn xe mô tô. Mũi tên thẳng trên nền xanh cấm rẽ cả hai phía.",
+  "realDriving": "Trước khi bật xi nhan ở ngã tư, nhìn biển nền xanh xem hướng định rẽ có được phép không.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "D.1a",
+    "quote": "Khi đặt biển số R.301a ở trước nơi đường giao nhau thì hiệu lực tác dụng của biển là ở phạm vi khu vực nơi đường giao nhau phía sau biển tức là cấm xe rẽ phải hay rẽ trái."
+   }
+  ]
+ },
+ {
+  "number": 560,
+  "why": "Xe tải phía gần ở làn đi thẳng lại rẽ trái khi đèn rẽ trái đỏ. Xe tải phía xa ở làn rẽ phải lại đi thẳng. Hai xe con đi đúng làn, đúng đèn xanh: một xe rẽ phải, một xe đi thẳng.",
+  "trap": "Xe con phía xa đi thẳng song song với xe tải nên dễ bị cho là cùng lỗi. Xe con ở làn giữa dành cho đi thẳng, chỉ xe tải là sai làn.",
+  "realDriving": "Trước ngã tư, đối chiếu mũi tên trên mặt đường với hướng mình định đi, không chỉ nhìn đèn.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "Điều 6",
+    "quote": "Nếu đèn có lắp đèn hình mũi tên màu xanh thì các loại phương tiện giao thông chỉ được đi khi tín hiệu mũi tên bật sáng cho phép."
+   },
+   {
+    "docId": "qcvn41",
+    "article": "Vạch 9.3",
+    "quote": "Vạch mũi tên chỉ hướng trên mặt đường được sử dụng để chỉ hướng xe phải đi."
+   }
+  ],
+  "issue": "Hình vẽ giàn đèn phía xa từ mặt sau, mũi tên hiển thị ngược trái phải so với người lái ở hướng đó. Lời giải hiểu theo vị trí đèn trên từng làn, cách này khớp đáp án; cần người duyệt xác nhận."
+ },
+ {
+  "number": 561,
+  "why": "Đèn đi thẳng đỏ, đèn rẽ trái và rẽ phải xanh. Xe khách ở làn trái lại đi thẳng, vừa vượt đèn đỏ vừa sai làn. Xe tải ở làn đi thẳng lại rẽ trái là sai làn. Xe con và xe mô tô ở làn phải rẽ phải theo đèn xanh nên đúng.",
+  "trap": "Đèn rẽ trái đang xanh nên dễ tưởng xe tải đúng. Xe tải đứng ở làn giữa dành cho đi thẳng nên không được rẽ trái từ đó.",
+  "realDriving": "Muốn rẽ trái, chuyển dần sang làn trái từ xa, trước khi vạch chia làn thành nét liền.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "Điều 6",
+    "quote": "Nếu đèn có lắp đèn hình mũi tên màu xanh thì các loại phương tiện giao thông chỉ được đi khi tín hiệu mũi tên bật sáng cho phép."
+   },
+   {
+    "docId": "qcvn41",
+    "article": "Vạch 9.3",
+    "quote": "Vạch mũi tên chỉ hướng trên mặt đường được sử dụng để chỉ hướng xe phải đi."
+   }
+  ]
+ },
+ {
+  "number": 562,
+  "why": "Đèn đi thẳng ở cả hai phía đều đỏ. Xe tải, xe khách và xe mô tô cùng đi thẳng nên đều vượt đèn đỏ. Xe con ở làn phải rẽ phải, đèn rẽ phải xanh nên đúng.",
+  "trap": "Hai đèn hai bên xanh nên dễ tưởng hướng nào cũng được đi. Mỗi mũi tên chỉ cho phép đúng hướng của nó; mũi tên thẳng đang đỏ.",
+  "realDriving": "Nhìn hình mũi tên trong đèn chứ đừng chỉ nhìn màu, nhất là khi có nhiều đèn cạnh nhau.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 11",
+    "quote": "Tín hiệu đèn màu đỏ là cấm đi"
+   },
+   {
+    "docId": "qcvn41",
+    "article": "Điều 6",
+    "quote": "Nếu đèn có lắp đèn hình mũi tên màu xanh thì các loại phương tiện giao thông chỉ được đi khi tín hiệu mũi tên bật sáng cho phép."
+   }
+  ]
+ },
+ {
+  "number": 563,
+  "why": "Chỉ đèn đi thẳng xanh, đèn rẽ trái và rẽ phải đỏ. Hai xe tải rẽ trái khi đèn đỏ. Xe khách đi thẳng nhưng đang ở làn có mũi tên rẽ trái nên sai làn. Xe con ở làn giữa đi thẳng theo đèn xanh là đúng.",
+  "trap": "Xe khách đi thẳng đúng lúc đèn thẳng xanh nên dễ bị bỏ sót. Lỗi của nó là đi thẳng từ làn dành cho rẽ trái.",
+  "realDriving": "Lỡ vào làn rẽ trái thì rẽ trái theo đèn rồi tìm đường vòng lại, đừng đi thẳng cắt mặt xe làn bên.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "Điều 6",
+    "quote": "Nếu đèn có lắp đèn hình mũi tên màu xanh thì các loại phương tiện giao thông chỉ được đi khi tín hiệu mũi tên bật sáng cho phép."
+   },
+   {
+    "docId": "qcvn41",
+    "article": "Vạch 9.3",
+    "quote": "Vạch mũi tên chỉ hướng trên mặt đường được sử dụng để chỉ hướng xe phải đi."
+   }
+  ]
+ },
+ {
+  "number": 565,
+  "why": "Phía gần chỉ đèn rẽ trái xanh: xe khách ở làn trái rẽ trái là đúng, xe tải đi thẳng và xe con rẽ phải là vượt đèn đỏ. Phía xa cũng chỉ làn rẽ trái có đèn xanh: xe mô tô rẽ trái là đúng, xe tải rẽ phải và xe con đi thẳng là sai.",
+  "trap": "Xe con và xe tải rẽ phải vẫn phải theo đèn của làn rẽ phải. Đèn mũi tên rẽ phải đang đỏ thì không được rẽ.",
+  "realDriving": "Đừng mặc định được rẽ phải khi đèn đỏ. Không có mũi tên xanh hay biển cho phép thì dừng chờ.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "Điều 6",
+    "quote": "Nếu đèn có lắp đèn hình mũi tên màu xanh thì các loại phương tiện giao thông chỉ được đi khi tín hiệu mũi tên bật sáng cho phép."
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 11",
+    "quote": "Tín hiệu đèn màu đỏ là cấm đi"
+   }
+  ],
+  "issue": "Hình vẽ giàn đèn phía xa từ mặt sau, mũi tên hiển thị ngược trái phải so với người lái ở hướng đó. Lời giải hiểu theo vị trí đèn trên từng làn, cách này khớp đáp án; cần người duyệt xác nhận."
+ },
+ {
+  "number": 569,
+  "why": "Xe con phía trước đi thẳng và gặp đèn đỏ nên phải dừng. Xe của bạn rẽ phải theo nhánh tách riêng ở bên phải đảo; cột đèn đặt trên đảo điều khiển hướng đi thẳng, không điều khiển nhánh này.",
+  "trap": "Thấy đèn đỏ dễ chọn cả hai xe. Hãy nhìn đảo tam giác: mũi tên của bạn đi bên phải đảo, không đi qua cột đèn.",
+  "realDriving": "Vào nhánh rẽ phải thì vẫn giảm tốc, nhường người đi bộ và xe trên đường sắp nhập vào.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "Điều 6",
+    "quote": "Tín hiệu đèn màu đỏ là cấm đi: báo hiệu phải dừng lại trước vạch dừng."
+   }
+  ],
+  "issue": "Điều 6 chỉ chứng minh xe con phải dừng. Việc xe của bạn không phải dừng được suy ra từ đảo và vị trí đèn trong hình, chưa thấy câu quy định trực tiếp trong bốn văn bản nguồn."
+ },
+ {
+  "number": 570,
+  "why": "Đèn xanh sáng cho các hướng, nhưng xe bạn ở làn trái có mũi tên đi thẳng và rẽ trái, nên chỉ được đi hai hướng đó. Làn rẽ phải nằm bên cạnh, ngăn bằng vạch liền không được đè qua.",
+  "trap": "Mũi tên xanh rẽ phải đang sáng dễ khiến bạn nghĩ được rẽ phải. Mũi tên đó dành cho xe ở làn bên phải.",
+  "realDriving": "Đi đường lạ, nhìn mũi tên trên mặt đường từ xa để kịp chọn làn khi vạch còn đứt nét.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "Vạch 9.3",
+    "quote": "Vạch mũi tên chỉ hướng trên mặt đường được sử dụng để chỉ hướng xe phải đi."
+   },
+   {
+    "docId": "qcvn41",
+    "article": "Vạch 2.2",
+    "quote": "xe không được lấn làn, không được đè lên vạch"
+   }
+  ]
+ },
+ {
+  "number": 571,
+  "why": "Xe bạn ở làn có mũi tên đi thẳng và rẽ trái. Đèn chính đang đỏ nên phải dừng trước vạch dừng, chờ đèn xanh rồi đi thẳng hoặc rẽ trái. Mũi tên xanh rẽ phải chỉ dùng cho xe ở làn bên phải.",
+  "trap": "Đừng chuyển sang làn phải để đi theo mũi tên xanh: hai làn ngăn bằng vạch liền, không được đè qua.",
+  "realDriving": "Khi dừng chờ đèn đỏ, giữ chân phanh chắc và để ý đèn; xe số tự động nhả phanh là có thể tự bò tới.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 11",
+    "quote": "Tín hiệu đèn màu đỏ là cấm đi"
+   },
+   {
+    "docId": "qcvn41",
+    "article": "Vạch 9.3",
+    "quote": "Vạch mũi tên chỉ hướng trên mặt đường được sử dụng để chỉ hướng xe phải đi."
+   }
+  ]
+ }
+]

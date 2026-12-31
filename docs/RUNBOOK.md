@@ -24,6 +24,27 @@ Tiến độ chỉ nằm trong máy. Xóa app hoặc xóa dữ liệu trang web 
 - **Chọn file sao lưu**: gộp vào dữ liệu đang có, không ghi đè, nhập lại nhiều lần không bị trùng.
 - Không đưa file sao lưu lên repo này (repo công khai).
 
+## Sửa giải thích, cập nhật văn bản luật
+
+Sửa một câu giải thích:
+
+1. Nếu câu đó có mục `fix` hoặc `unverified` trong `data/work/phase3/reviews/`, sửa `replacement` ở đó (file xếp sau theo tên được ưu tiên). Nếu không, sửa trong `drafts/`. Nhóm dễ nhầm sửa trong `groups.json`.
+2. Chạy `phase3.py merge` rồi `build_pack.py`. Nội dung vừa sửa tự chuyển thành "Chưa xác minh".
+3. Sau khi một người khác đã đọc lại, chạy `phase3.py seal`, rồi `merge` và `build_pack.py` lần nữa.
+4. Chạy `pytest`, commit và push.
+
+Câu còn thiếu căn cứ được ghi trong `data/work/phase3/doubts.json`; lời ở đó hiện cho người học.
+
+Khi văn bản luật thay đổi:
+
+1. Tải PDF có chữ từ Công báo vào một thư mục riêng ngoài repo.
+2. Sửa mục tương ứng trong `data/sources/index.json`: tên file, URL, SHA-256, `version`, `checkedAt`.
+3. Chạy `uv run python pipeline/sources.py extract <thư mục PDF>`.
+4. Chạy `phase3.py check`. Câu nào có đoạn trích không còn khớp sẽ bị liệt kê; viết lại các câu đó.
+5. Đọc lại cả các câu vẫn khớp nhưng dẫn điều vừa sửa: máy chỉ so chữ, không hiểu nghĩa.
+
+Nghị định 168/2024 đang lưu bản gốc. Trước khi trích, xem điều đó có bị Nghị định 238/2026 sửa không.
+
 ## Sự cố
 
 | Hiện tượng | Cách xử lý |

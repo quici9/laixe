@@ -1,0 +1,236 @@
+[
+ {
+  "number": 269,
+  "why": "Một ý nói về bánh xe: chắc chắn, lắp đúng quy cách. Ý kia nói về lốp: đủ số lượng, đủ áp suất, không phồng rộp, đúng cỡ, cùng kiểu loại trên một trục. Bánh hỏng hoặc lốp hỏng đều có thể làm xe mất lái, nên phải đạt cả hai.",
+  "trap": "Chỉ chọn ý về lốp vì nó dài và chi tiết hơn là thiếu: câu hỏi hỏi cả bánh xe và lốp.",
+  "realDriving": "Đo áp suất khi lốp nguội và bơm theo tem của nhà sản xuất, thường dán ở khung cửa phía người lái.",
+  "basis": "technical",
+  "issue": "Nội dung là yêu cầu kỹ thuật của xe, văn bản quy định chi tiết không có trong bốn tài liệu nguồn; phần giải thích chỉ dựa trên lý do kỹ thuật."
+ },
+ {
+  "number": 270,
+  "why": "Hệ thống lái phải giúp xe chuyển hướng chính xác, nhẹ nhàng. Muốn vậy, các cơ cấu không được va chạm với bộ phận khác, và lực quay vô lăng sang hai bên phải gần như nhau. Hai ý bổ sung cho nhau nên đều đúng.",
+  "realDriving": "Nếu vô lăng nặng bất thường, có tiếng kêu hoặc xe tự lệch sang một bên, hãy đưa xe đi kiểm tra sớm.",
+  "basis": "technical",
+  "issue": "Nội dung là yêu cầu kỹ thuật của xe, văn bản quy định chi tiết không có trong bốn tài liệu nguồn; phần giải thích chỉ dựa trên lý do kỹ thuật."
+ },
+ {
+  "number": 271,
+  "why": "Bảo dưỡng thường xuyên gồm làm sạch, kiểm tra, siết chặt, bôi trơn. Nhờ đó chi tiết ít mòn, xe bền hơn, đồng thời phát hiện sớm hư hỏng và giữ được hình thức xe. Cả hai ý đều là lợi ích của bảo dưỡng.",
+  "realDriving": "Theo lịch bảo dưỡng trong sổ hướng dẫn của xe; định kỳ xem mức dầu máy, nước làm mát, dầu phanh và lốp.",
+  "basis": "technical"
+ },
+ {
+  "number": 272,
+  "why": "Động cơ diesel tự cháy nhờ không khí bị nén rất nóng, không dùng bugi đánh lửa. Vì vậy nó không nổ do thiếu nhiên liệu, thiếu khí (tắc lọc) hoặc nhiên liệu lẫn không khí, tạp chất; không phải do thiếu tia lửa điện.",
+  "trap": "Mẹo nhận ra câu sai: có cụm \"không có tia lửa điện\" là sai, vì tia lửa điện chỉ cần cho động cơ xăng.",
+  "basis": "technical"
+ },
+ {
+  "number": 273,
+  "why": "Ống xả rất nóng và thải khí độc, nên phải đặt xa chỗ dễ cháy, không ảnh hưởng người trên xe và các hệ thống khác. Miệng ống không hướng về trước để khói không tạt lại xe, không hướng sang phải vì bên đó thường có người đi bộ và vỉa hè.",
+  "trap": "Dễ nhầm chiều: hai hướng không được đặt miệng xả là phía trước và bên phải theo chiều tiến của xe.",
+  "realDriving": "Không nổ máy lâu trong gara kín và không đỗ xe trên cỏ khô, lá khô vì ống xả rất nóng.",
+  "basis": "technical",
+  "issue": "Nội dung là yêu cầu kỹ thuật của xe, văn bản quy định chi tiết không có trong bốn tài liệu nguồn; phần giải thích chỉ dựa trên lý do kỹ thuật."
+ },
+ {
+  "number": 274,
+  "why": "Dây đai giữ người khi xe dừng đột ngột hoặc va chạm. Vì vậy lúc dây bị giật mạnh, cơ cấu hãm phải khóa, giữ chặt dây; còn khi kéo từ từ thì dây ra vào dễ dàng.",
+  "trap": "Hai câu dài gần như giống hệt, chỉ khác đoạn cuối: \"giữ chặt dây\" là đúng, \"mở ra khi giật dây đột ngột\" là sai vì dây sẽ không giữ được người.",
+  "realDriving": "Thỉnh thoảng giật nhanh dây đai để thử: dây phải khóa lại ngay. Nếu không khóa, hãy đưa xe đi sửa.",
+  "basis": "technical",
+  "issue": "Nội dung là yêu cầu kỹ thuật của xe, văn bản quy định chi tiết không có trong bốn tài liệu nguồn; phần giải thích chỉ dựa trên lý do kỹ thuật."
+ },
+ {
+  "number": 275,
+  "why": "\"4 kỳ\" nghĩa là 4 hành trình của pít tông trong một chu trình: nạp, nén, nổ (sinh công), xả. Chỉ kỳ nổ sinh công, nên mỗi chu trình có một lần sinh công.",
+  "trap": "Câu nói 2 hành trình là động cơ 2 kỳ. Hai loại đều có một lần sinh công trong mỗi chu trình, chỉ khác số hành trình.",
+  "basis": "technical"
+ },
+ {
+  "number": 276,
+  "why": "Hệ thống bôi trơn đưa dầu sạch, có áp suất đến các chi tiết chuyển động của động cơ. Dầu giúp giảm ma sát, giảm mòn, đồng thời làm kín, làm sạch, làm mát và chống gỉ.",
+  "trap": "Cung cấp nhiên liệu là việc của hệ thống nhiên liệu, không phải bôi trơn. Vì vậy \"Cả hai ý trên\" cũng sai.",
+  "realDriving": "Nếu đèn báo áp suất dầu (hình bình dầu màu đỏ) sáng khi đang chạy, hãy dừng ở nơi an toàn và tắt máy.",
+  "basis": "technical"
+ },
+ {
+  "number": 277,
+  "why": "Đáp án chính thức là 25 năm đối với xe ô tô tải (chở hàng). Luật Trật tự, an toàn giao thông đường bộ chỉ nêu niên hạn tính từ năm sản xuất, còn số năm cụ thể do Chính phủ quy định.",
+  "trap": "Dễ nhầm với 20 năm: đó là đáp án của câu hỏi về xe chở người trên 8 chỗ. Cách nhớ: xe chở hàng 25, xe chở nhiều người 20.",
+  "basis": "unverified",
+  "issue": "Điều 40 Luật Trật tự, an toàn giao thông đường bộ chỉ quy định cách tính và giao Chính phủ quy định chi tiết. Mức 25 năm không có trong bốn tài liệu nguồn, cần đối chiếu nghị định về niên hạn sử dụng xe cơ giới."
+ },
+ {
+  "number": 278,
+  "why": "Đáp án chính thức là 20 năm đối với xe ô tô chở người trên 8 chỗ (không kể người lái). Luật Trật tự, an toàn giao thông đường bộ chỉ nêu niên hạn tính từ năm sản xuất, còn số năm cụ thể do Chính phủ quy định.",
+  "trap": "Dễ nhầm với 25 năm: đó là đáp án của câu hỏi về xe tải. Xe chở nhiều người có niên hạn ngắn hơn xe chở hàng.",
+  "basis": "unverified",
+  "issue": "Điều 40 Luật Trật tự, an toàn giao thông đường bộ không nêu số năm cho xe chở người trên 8 chỗ. Mức 20 năm ở Điều 46 chỉ dành cho xe chở trẻ em mầm non, học sinh nên không dùng làm căn cứ được. Cần đối chiếu nghị định về niên hạn."
+ },
+ {
+  "number": 279,
+  "why": "Động cơ đốt nhiên liệu tạo ra nhiệt, rồi biến nhiệt năng thành cơ năng làm quay trục khuỷu. Lực quay này được truyền đến bánh xe chủ động để xe chạy.",
+  "trap": "Câu còn lại đảo ngược chiều biến đổi: \"cơ năng thành nhiệt năng\" là điều xảy ra ở phanh khi ma sát, không phải ở động cơ.",
+  "basis": "technical"
+ },
+ {
+  "number": 280,
+  "why": "Tên gọi đã nói lên công dụng: \"truyền lực\" là truyền mô men quay từ động cơ tới các bánh xe chủ động. Hệ thống này gồm các bộ phận như ly hợp, hộp số, trục truyền động, cầu chủ động.",
+  "trap": "Hai câu kia tả hệ thống khác: đổi hướng hoặc giữ hướng là hệ thống lái; giảm tốc độ, dừng xe là hệ thống phanh.",
+  "basis": "technical"
+ },
+ {
+  "number": 281,
+  "why": "Ly hợp nằm giữa động cơ và hộp số. Nó nối để truyền lực, hoặc ngắt để người lái chuyển số và dừng xe mà không tắt máy. Từ khóa là \"truyền hoặc ngắt\" và \"đến hộp số\".",
+  "trap": "Câu nói về góc lệch trục luôn thay đổi là tả truyền động các đăng. Câu \"từ hộp số đến bánh xe\" là phần truyền lực phía sau hộp số.",
+  "realDriving": "Xe số tự động không có bàn đạp côn. Chỉ dùng chân phải cho cả ga và phanh, chân trái để nghỉ.",
+  "basis": "technical"
+ },
+ {
+  "number": 282,
+  "why": "Hộp số làm ba việc: thay đổi mô men truyền đến bánh xe chủ động, cắt truyền động ở số N và cho xe chạy lùi ở số R. Từ khóa nhận ra là \"chuyển động lùi\".",
+  "trap": "Câu có \"chuyển số êm dịu\" dễ gây nhầm, nhưng \"góc lệch trục luôn thay đổi\" là tả truyền động các đăng. Câu có \"trục vuông góc\" là tả cầu chủ động và bộ vi sai.",
+  "realDriving": "Dừng xe hẳn và đạp giữ phanh rồi mới chuyển giữa D và R.",
+  "basis": "technical"
+ },
+ {
+  "number": 283,
+  "why": "Người lái dùng hệ thống lái để đổi hướng xe hoặc giữ xe đi ổn định theo hướng đã chọn. Từ khóa là \"hướng chuyển động\".",
+  "trap": "Hai câu kia cũng có chữ \"hướng xác định\" ở cuối, nhưng nói về thay đổi mô men. Đó là việc của hệ thống truyền lực.",
+  "realDriving": "Cầm vô lăng bằng hai tay, mắt nhìn xa theo hướng muốn đi và đánh lái đều tay.",
+  "basis": "technical"
+ },
+ {
+  "number": 284,
+  "why": "Phanh có ba việc: giảm tốc độ, dừng xe và giữ xe đứng yên, kể cả trên dốc. Phanh chân dùng khi xe chạy, phanh đỗ giữ xe khi đã dừng.",
+  "trap": "Đổi hướng là việc của hệ thống lái. Truyền hoặc ngắt truyền động là việc của ly hợp.",
+  "realDriving": "Khi đỗ trên dốc, đạp phanh chân, kéo phanh đỗ rồi mới về P, để phanh đỗ giữ xe thay vì dồn tải lên hộp số.",
+  "basis": "technical"
+ },
+ {
+  "number": 285,
+  "why": "Đèn phanh sáng lên khi người lái bóp hoặc đạp phanh, báo xe sau biết để giảm tốc. Ở xe mô tô, đèn phanh thường nằm chung cụm với đèn hậu, nên cụm đèn này còn giúp xe sau nhận ra vị trí xe vào ban đêm. Đề thi tính cả hai tác dụng.",
+  "trap": "Dễ chỉ chọn ý báo giảm tốc. Đề thi tính thêm tác dụng định vị ban đêm.",
+  "basis": "technical",
+  "issue": "Xét chặt chẽ, định vị ban đêm là chức năng của đèn hậu (đèn vị trí), không phải của đèn phanh. Đáp án chính thức chỉ hợp lý khi hiểu là cụm đèn sau dùng chung."
+ },
+ {
+  "number": 286,
+  "why": "Hình nhiệt kế nhúng trong sóng nước là đèn báo nhiệt độ nước làm mát. Đèn đỏ sáng khi máy đang chạy nghĩa là nước làm mát quá nóng, động cơ có thể hỏng nặng.",
+  "realDriving": "Dừng ở nơi an toàn, tắt máy và chờ nguội. Không mở nắp két nước khi còn nóng vì nước sôi có thể phun ra gây bỏng.",
+  "basis": "technical"
+ },
+ {
+  "number": 287,
+  "why": "Hình khối động cơ màu vàng là đèn báo kiểm tra động cơ. Đèn vẫn sáng sau khi đã nổ máy nghĩa là xe phát hiện lỗi ở động cơ hoặc hệ thống điều khiển, khí thải của động cơ.",
+  "realDriving": "Đèn sáng liên tục thì đưa xe đi kiểm tra sớm. Đèn nhấp nháy hoặc máy rung mạnh thì giảm ga, dừng ở nơi an toàn và gọi hỗ trợ.",
+  "basis": "technical"
+ },
+ {
+  "number": 288,
+  "why": "Hình mặt cắt chiếc lốp, đáy có gai và dấu chấm than ở giữa, là đèn cảnh báo áp suất lốp. Đèn sáng nghĩa là có lốp non hơi.",
+  "trap": "Dễ nhầm với đèn phanh vì cùng có dấu chấm than. Đèn phanh có hình tròn khép kín; đèn lốp hở ở phía trên và có gai ở đáy.",
+  "realDriving": "Giảm tốc độ, tránh phanh và đánh lái gấp, dừng ở nơi an toàn để xem lốp rồi bơm đúng áp suất.",
+  "basis": "technical"
+ },
+ {
+  "number": 289,
+  "why": "Chữ ABS trong vòng tròn là đèn của hệ thống chống bó cứng phanh. Đèn vẫn sáng sau khi đã nổ máy nghĩa là hệ thống này bị lỗi.",
+  "trap": "Đèn phanh tay thường là chữ P hoặc dấu chấm than trong vòng tròn, không có chữ ABS.",
+  "realDriving": "Phanh thường vẫn hoạt động nhưng bánh có thể bị bó cứng khi phanh gấp. Hãy giữ khoảng cách xa hơn và đi kiểm tra sớm.",
+  "basis": "technical"
+ },
+ {
+  "number": 291,
+  "why": "Ắc quy là nơi tích trữ điện. Nó cấp điện để khởi động xe và cho đèn, còi, các thiết bị khác khi động cơ chưa nổ, tức là lúc máy phát chưa làm việc.",
+  "trap": "Ba câu kia tả các hệ thống hỗ trợ lái: hỗ trợ phanh khẩn cấp, cân bằng điện tử và hỗ trợ khởi hành ngang dốc.",
+  "realDriving": "Tắt đèn và thiết bị điện trước khi rời xe để ắc quy không cạn, xe khỏi bị không nổ máy được.",
+  "basis": "technical"
+ },
+ {
+  "number": 292,
+  "why": "Máy phát điện chạy nhờ động cơ quay. Khi động cơ làm việc, nó phát điện cho các thiết bị trên xe và nạp lại cho ắc quy. Từ khóa là \"phát điện\" và \"nạp điện cho ắc quy\".",
+  "trap": "Câu có \"tích trữ điện năng\" là tả ắc quy. Máy phát tạo ra điện chứ không tích trữ điện.",
+  "realDriving": "Nếu đèn hình ắc quy vẫn sáng khi xe đang chạy, có thể ắc quy không được nạp. Tắt bớt thiết bị điện và đi kiểm tra sớm.",
+  "basis": "technical"
+ },
+ {
+  "number": 295,
+  "why": "Hình vô lăng kèm dấu chấm than là đèn cảnh báo hệ thống lái, thường là lỗi trợ lực lái. Đèn sáng mãi sau khi nổ máy nghĩa là hệ thống lái gặp sự cố, tay lái có thể nặng hẳn.",
+  "realDriving": "Giữ chắc vô lăng bằng hai tay, giảm tốc độ từ từ, dừng ở nơi an toàn và gọi hỗ trợ.",
+  "basis": "technical"
+ },
+ {
+  "number": 296,
+  "why": "Đây là kích nâng xe kiểu cắt kéo: khung hình thoi, có trục vít nằm ngang và tay quay kèm theo. Quay trục vít thì khung cao lên và nâng xe, dùng khi thay bánh.",
+  "trap": "Dễ chọn \"Vặn ốc lắp bánh xe\" vì thấy có tay quay. Tay quay này để quay kích; vặn ốc bánh xe phải dùng cờ lê riêng.",
+  "realDriving": "Đỗ nơi bằng phẳng, về P, kéo phanh đỗ, chèn bánh, đặt kích đúng điểm nâng. Không chui xuống gầm khi xe chỉ đứng trên kích.",
+  "basis": "technical"
+ },
+ {
+  "number": 297,
+  "why": "Đây là búa thoát hiểm: cán đỏ, hai đầu búa có mũi kim loại nhọn. Mũi nhọn dồn lực vào một điểm nhỏ nên phá được cửa kính để thoát ra khi cửa không mở được.",
+  "realDriving": "Để búa trong tầm tay người lái. Khi cần, đập vào góc kính cửa bên, không đập kính chắn gió vì kính này nhiều lớp, khó phá.",
+  "basis": "technical"
+ },
+ {
+  "number": 298,
+  "why": "Hình là bình chữa cháy: bình đỏ, có van bóp và đồng hồ áp suất ở đầu bình, gắn trên xe. Bình dùng để dập đám cháy khi mới phát sinh.",
+  "realDriving": "Gắn bình chắc chắn, dễ lấy và định kỳ xem kim đồng hồ còn ở vùng xanh. Nếu lửa lớn, rời xa xe và gọi 114.",
+  "basis": "technical"
+ },
+ {
+  "number": 299,
+  "why": "Hai hình tam giác đỏ lồng nhau là nút đèn cảnh báo nguy hiểm (đèn khẩn cấp). Bấm nút thì tất cả đèn xi nhan cùng nháy, báo cho xe khác biết xe mình đang gặp tình huống nguy hiểm.",
+  "trap": "Nhiều người bật đèn này để xin đi thẳng qua ngã tư. Đó là cách dùng sai: xe khác có thể chỉ thấy một bên đèn và tưởng bạn sắp rẽ.",
+  "realDriving": "Nhớ vị trí nút này trước khi chạy xe lạ. Khi xe hỏng phải dừng, bấm nút ngay.",
+  "basis": "technical"
+ },
+ {
+  "number": 300,
+  "why": "ECO là chế độ lái tiết kiệm nhiên liệu. Đèn màu xanh lá cho biết một chức năng đang bật, không phải cảnh báo lỗi.",
+  "realDriving": "Ở chế độ ECO, xe thường tăng tốc chậm hơn. Hãy tính thêm khoảng trống trước khi vượt hoặc nhập làn.",
+  "basis": "technical"
+ },
+ {
+  "number": 510,
+  "why": "Trong hình, xe tải dùng dây kéo xe mô tô ba bánh. Xe ô tô chỉ được kéo một xe ô tô hoặc xe máy chuyên dùng khác không tự chạy được. Mô tô ba bánh là xe mô tô, không thuộc hai loại này, nên kéo như vậy là sai.",
+  "trap": "Biển cấm trong hình là P.108 \"Cấm xe kéo rơ-moóc\". Xe mô tô không phải rơ moóc, nên lý do chính là loại xe được kéo; không có biển thì việc kéo này vẫn sai.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 29",
+    "quote": "Một xe ô tô chỉ được kéo theo một xe ô tô hoặc xe máy chuyên dùng khác khi xe được kéo không tự chạy được"
+   }
+  ]
+ },
+ {
+  "number": 515,
+  "why": "Đếm số xe trong hình: xe đi đầu đã kéo một rơ moóc chở thùng hàng, phía sau rơ moóc lại nối thêm một xe tải. Xe đang kéo rơ moóc không được kéo thêm bất kỳ xe nào khác, nên đây là vi phạm.",
+  "trap": "Dễ nghĩ là được vì thanh nối trông chắc chắn. Nối chắc chỉ là một điều kiện; đã kéo rơ moóc thì không được kéo thêm xe.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 29",
+    "quote": "xe kéo rơ moóc, xe ô tô đầu kéo kéo sơ mi rơ moóc không được kéo thêm rơ moóc, sơ mi rơ moóc hoặc xe khác"
+   }
+  ]
+ },
+ {
+  "number": 518,
+  "why": "Xe đi đầu là xe đầu kéo đang kéo sơ mi rơ moóc chở thùng hàng, phía sau lại kéo thêm một xe tải. Xe đầu kéo đã kéo sơ mi rơ moóc thì không được kéo thêm xe khác, dù xe đó bị hỏng.",
+  "trap": "Quy định cho kéo một xe hỏng áp dụng khi xe kéo chỉ kéo đúng một xe đó. Ở đây xe đầu kéo đã có sơ mi rơ moóc.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 29",
+    "quote": "xe kéo rơ moóc, xe ô tô đầu kéo kéo sơ mi rơ moóc không được kéo thêm rơ moóc, sơ mi rơ moóc hoặc xe khác"
+   }
+  ]
+ }
+]

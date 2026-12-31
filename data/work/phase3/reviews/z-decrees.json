@@ -1,0 +1,299 @@
+[
+ {
+  "number": 20,
+  "verdict": "fix",
+  "replacement": {
+   "number": 20,
+   "why": "Xe thuộc loại phải kiểm định thì phải có chứng nhận kiểm định; xe thuộc loại có niên hạn thì phải còn niên hạn. Đưa xe không có chứng nhận kiểm định ra đường thì bị phạt tiền; đưa xe quá niên hạn ra đường thì xe bị tịch thu. Cả hai đều là hành vi vi phạm.",
+   "trap": "Chỉ chọn một trong hai là thiếu: kiểm định và niên hạn là hai điều kiện riêng, vi phạm điều nào cũng bị xử phạt. Xe con đến 8 chỗ (không kể người lái) không có niên hạn, nhưng vẫn phải kiểm định.",
+   "realDriving": "Đặt lịch nhắc trên điện thoại trước ngày hết hạn đăng kiểm của xe vài tuần.",
+   "basis": "law",
+   "citations": [
+    {
+     "docId": "nd168",
+     "article": "Điều 32",
+     "quote": "Đưa xe cơ giới, xe máy chuyên dùng không có giấy chứng nhận hoặc tem kiểm định an toàn kỹ thuật và bảo vệ môi trường (đối với loại xe có quy định phải kiểm định)"
+    },
+    {
+     "docId": "nd168",
+     "article": "Điều 32",
+     "quote": "Đưa phương tiện quá niên hạn sử dụng tham gia giao thông"
+    }
+   ]
+  },
+  "reason": "Nghị định 168/2024 (Điều 32, các điểm này không bị Nghị định 238 sửa) nêu đích danh cả hai hành vi, thay cho phần suy luận về niên hạn trước đây."
+ },
+ {
+  "number": 21,
+  "verdict": "unverified",
+  "replacement": {
+   "number": 21,
+   "why": "Đua xe chỉ hợp pháp khi cơ quan có thẩm quyền cấp phép. Không có giấy phép thì là tổ chức đua xe trái phép: hành vi này bị nghiêm cấm và bị phạt tiền.",
+   "trap": "Đường vắng hay được người dân ủng hộ đều không thay được giấy phép.",
+   "basis": "unverified",
+   "issue": "Điều 9 khoản 5 Luật Trật tự, an toàn giao thông đường bộ và Điều 35 khoản 2 Nghị định 168/2024 chỉ cấm và xử phạt việc tổ chức đua xe trái phép. Các văn bản nguồn không quy định khi nào và cơ quan nào cấp phép đua xe, cần bổ sung căn cứ."
+  },
+  "reason": "Các văn bản mới chỉ phạt việc tổ chức đua xe trái phép, vẫn không nêu việc cấp phép, nên giữ chưa xác minh và cập nhật ghi chú."
+ },
+ {
+  "number": 22,
+  "verdict": "unverified",
+  "replacement": {
+   "number": 22,
+   "why": "Đua xe trái phép bị nghiêm cấm. Về hành chính, người đua ô tô, mô tô trái phép bị tịch thu xe và tước giấy phép lái xe. Theo đáp án chính thức, tùy mức độ vi phạm còn có thể bị xử lý hình sự.",
+   "trap": "\"Chỉ bị nhắc nhở\" sai: riêng xử lý hành chính đã có tịch thu xe và tước giấy phép lái xe.",
+   "realDriving": "Gặp nhóm xe đang đua: không đua theo, giảm tốc độ, giữ làn và tạo khoảng cách với họ.",
+   "basis": "unverified",
+   "issue": "Phần xử lý hành chính đã có căn cứ: Điều 35 khoản 3 và khoản 4 Nghị định 168/2024 (Nghị định 238 không sửa điều này). Phần xử lý hình sự chưa có căn cứ trong các văn bản nguồn, cần đối chiếu Bộ luật Hình sự."
+  },
+  "reason": "Điều 35 Nghị định 168/2024 chứng minh phần xử lý hành chính, nhưng phần xử lý hình sự cần Bộ luật Hình sự, chưa có trong nguồn."
+ },
+ {
+  "number": 23,
+  "verdict": "fix",
+  "replacement": {
+   "number": 23,
+   "why": "Lái ô tô khi trong cơ thể có chất ma túy thì bị phạt tiền, đồng thời bị tước quyền sử dụng giấy phép lái xe. Đây là hai hình thức áp dụng cùng nhau, nên phải chọn câu gồm cả hai.",
+   "trap": "Chọn riêng phạt tiền hoặc riêng tước giấy phép lái xe là thiếu: tước giấy phép là hình thức xử phạt bổ sung, đi kèm phạt tiền.",
+   "basis": "law",
+   "citations": [
+    {
+     "docId": "nd168",
+     "article": "Điều 6",
+     "quote": "11. Phạt tiền từ 30.000.000 đồng đến 40.000.000 đồng đối với người điều khiển xe thực hiện một trong các hành vi vi phạm sau đây: a) Điều khiển xe trên đường mà trong máu hoặc hơi thở có nồng độ cồn vượt quá 80 miligam/100 mililít máu hoặc vượt quá 0,4 miligam/1 lít khí thở; b) Không chấp hành yêu cầu kiểm tra về nồng độ cồn của người thi hành công vụ; c) Điều khiển xe trên đường mà trong cơ thể có chất ma túy"
+    },
+    {
+     "docId": "nd168",
+     "article": "Điều 6",
+     "quote": "Thực hiện hành vi quy định tại điểm a, điểm b, điểm c, điểm d khoản 11; khoản 13; khoản 14 Điều này bị tước quyền sử dụng giấy phép lái xe từ 22 tháng đến 24 tháng."
+    }
+   ]
+  },
+  "reason": "Điều 6 Nghị định 168/2024 xếp hành vi này vào khoản 11 (phạt tiền), và khoản 15 thêm tước giấy phép lái xe; Nghị định 238 không sửa các khoản này."
+ },
+ {
+  "number": 25,
+  "verdict": "fix",
+  "replacement": {
+   "number": 25,
+   "why": "Lái ô tô có nồng độ cồn thì mức nào cũng bị phạt tiền. Ở mức cao nhất, người lái còn bị tước quyền sử dụng giấy phép lái xe; các mức thấp hơn thì bị trừ điểm giấy phép. Vì vậy cả hai ý đều đúng.",
+   "trap": "Chữ \"có thể\" không làm ý về tước giấy phép lái xe thành sai: hình thức này chỉ áp dụng ở mức nồng độ cồn cao nhất.",
+   "realDriving": "Trước buổi tiệc có rượu, bia, hãy tính sẵn cách về mà không phải tự lái.",
+   "basis": "law",
+   "citations": [
+    {
+     "docId": "nd168",
+     "article": "Điều 6",
+     "quote": "11. Phạt tiền từ 30.000.000 đồng đến 40.000.000 đồng đối với người điều khiển xe thực hiện một trong các hành vi vi phạm sau đây: a) Điều khiển xe trên đường mà trong máu hoặc hơi thở có nồng độ cồn vượt quá 80 miligam/100 mililít máu hoặc vượt quá 0,4 miligam/1 lít khí thở"
+    },
+    {
+     "docId": "nd168",
+     "article": "Điều 6",
+     "quote": "Thực hiện hành vi quy định tại điểm a, điểm b, điểm c, điểm d khoản 11; khoản 13; khoản 14 Điều này bị tước quyền sử dụng giấy phép lái xe từ 22 tháng đến 24 tháng."
+    }
+   ]
+  },
+  "reason": "Điều 6 Nghị định 168/2024 quy định phạt tiền, riêng mức nồng độ cồn cao nhất còn bị tước giấy phép lái xe; Nghị định 238 không sửa các khoản này."
+ },
+ {
+  "number": 75,
+  "verdict": "fix",
+  "replacement": {
+   "number": 75,
+   "why": "Có hai lỗi riêng, mỗi người chịu một lỗi. Người lái bị phạt vì chở người không đội mũ hoặc không cài quai đúng cách. Người được chở bị phạt vì chính mình không đội mũ hoặc không cài quai đúng cách.",
+   "trap": "Phạt một người không làm người kia được miễn, nên các câu chỉ phạt người lái hoặc chỉ phạt người ngồi sau đều sai.",
+   "basis": "law",
+   "citations": [
+    {
+     "docId": "nd168",
+     "article": "Điều 7",
+     "quote": "Chở người ngồi trên xe không đội \"mũ bảo hiểm cho người đi mô tô, xe máy\" hoặc đội \"mũ bảo hiểm cho người đi mô tô, xe máy\" không cài quai đúng quy cách, trừ trường hợp chở người bệnh đi cấp cứu, trẻ em dưới 06 tuổi, áp giải người có hành vi vi phạm pháp luật"
+    },
+    {
+     "docId": "nd168",
+     "article": "Điều 12",
+     "quote": "đối với người được chở trên xe mô tô, xe gắn máy, các loại xe tương tự xe mô tô, các loại xe tương tự xe gắn máy thực hiện một trong các hành vi vi phạm sau đây: a) Bám, kéo, đẩy xe khác, vật khác, dẫn dắt vật nuôi, mang vác vật cồng kềnh, đứng trên yên, giá đèo hàng hoặc ngồi trên tay lái của xe; b) Không đội \"mũ bảo hiểm cho người đi mô tô, xe máy\""
+    }
+   ]
+  },
+  "reason": "Nghị định 168/2024 có quy định phạt riêng cho người lái (Điều 7) và cho người được chở (Điều 12); Nghị định 238 không sửa hai điểm này."
+ },
+ {
+  "number": 265,
+  "verdict": "unverified",
+  "replacement": {
+   "number": 265,
+   "why": "Hai câu liệt kê hai nhóm yêu cầu, nhóm nào cũng bắt buộc. Xe không có còi, thiếu đèn, phanh hoặc hệ thống lái không đạt chuẩn, lắp kính không phải kính an toàn, không có bộ phận giảm thanh, giảm khói đều bị xử phạt.",
+   "trap": "Mỗi câu nói về một nhóm bộ phận khác nhau của xe. Cả hai đều đúng nên chọn riêng một câu là thiếu.",
+   "realDriving": "Trước chuyến đi xa, thử phanh, còi, các loại đèn và nhìn kính lái xem có vết nứt không.",
+   "basis": "law",
+   "citations": [
+    {
+     "docId": "nd168",
+     "article": "Điều 32",
+     "quote": "Lắp kính chắn gió, kính cửa của xe không phải là loại kính an toàn"
+    },
+    {
+     "docId": "nd168",
+     "article": "Điều 13",
+     "quote": "Điều khiển xe không có còi hoặc có nhưng còi không có tác dụng; c) Điều khiển xe không có bộ phận giảm thanh, giảm khói hoặc có nhưng không có tác dụng, không bảo đảm quy chuẩn môi trường về khí thải, tiếng ồn"
+    }
+   ],
+   "issue": "Đèn, hệ thống hãm và hệ thống chuyển hướng cũng có ở Điều 13 Nghị định 168/2024 (điểm a khoản 2, điểm b khoản 5, điểm b khoản 3). Yêu cầu tay lái bên trái và kết cấu đủ độ bền không được nêu trực tiếp trong các văn bản nguồn; muốn đủ cần đối chiếu quy chuẩn kỹ thuật về xe cơ giới."
+  },
+  "reason": "Căn cứ chỉ chứng minh một phần đáp án. Nghị định 168/2024 phạt xe thiếu còi, giảm thanh, giảm khói và xe lắp kính không an toàn, là căn cứ cho cả hai nhóm yêu cầu."
+ },
+ {
+  "number": 266,
+  "verdict": "fix",
+  "replacement": {
+   "number": 266,
+   "why": "Cả ô tô và mô tô không có bộ phận giảm thanh, hoặc có nhưng không bảo đảm quy chuẩn về tiếng ồn, đều bị phạt tiền. Vì vậy đây là bộ phận bắt buộc với cả hai loại xe.",
+   "trap": "\"Tùy từng trường hợp\" nghe hợp lý nhưng sai: ô tô và mô tô đều phải có bộ phận này.",
+   "realDriving": "Nếu tiếng ống xả bỗng to hoặc rè, đưa xe đi kiểm tra vì ống xả hoặc bộ giảm thanh có thể bị thủng.",
+   "basis": "law",
+   "citations": [
+    {
+     "docId": "nd168",
+     "article": "Điều 13",
+     "quote": "Điều khiển xe không có bộ phận giảm thanh, giảm khói hoặc có nhưng không có tác dụng, không bảo đảm quy chuẩn môi trường về khí thải, tiếng ồn"
+    },
+    {
+     "docId": "nd168",
+     "article": "Điều 14",
+     "quote": "Điều khiển xe không có bộ phận giảm thanh, giảm khói hoặc có nhưng không bảo đảm quy chuẩn môi trường về khí thải, tiếng ồn"
+    }
+   ]
+  },
+  "reason": "Nghị định 168/2024 phạt cả ô tô (Điều 13) và mô tô (Điều 14) không có bộ phận giảm thanh; Nghị định 238 không sửa hai điểm này."
+ },
+ {
+  "number": 267,
+  "verdict": "fix",
+  "replacement": {
+   "number": 267,
+   "why": "Ô tô phải có đủ đèn chiếu sáng để nhìn đường, đèn soi biển số để đọc được biển ban đêm, đèn báo hãm để báo xe đang phanh và đèn tín hiệu. Thiếu loại nào cũng bị phạt tiền.",
+   "trap": "Dàn đèn pha trên nóc không phải đèn bắt buộc; tự lắp thêm đèn trên nóc còn bị phạt. Chỉ chọn đèn gần và xa thì thiếu đèn soi biển số, báo hãm và tín hiệu.",
+   "realDriving": "Định kỳ bật từng đèn và đi một vòng quanh xe; nhờ người đứng sau xem đèn phanh khi bạn đạp phanh.",
+   "basis": "law",
+   "citations": [
+    {
+     "docId": "nd168",
+     "article": "Điều 13",
+     "quote": "Điều khiển xe không có đủ đèn chiếu sáng, đèn soi biển số, đèn báo hãm, đèn tín hiệu"
+    },
+    {
+     "docId": "nd168",
+     "article": "Điều 13",
+     "quote": "Điều khiển xe lắp thêm đèn phía trước, phía sau, trên nóc, dưới gầm, một hoặc cả hai bên thành xe, trừ đèn sương mù dạng rời được lắp theo quy định"
+    }
+   ]
+  },
+  "reason": "Điều 13 Nghị định 168/2024 phạt xe thiếu đúng các loại đèn trong đáp án và phạt cả việc lắp thêm đèn trên nóc."
+ },
+ {
+  "number": 268,
+  "verdict": "unverified",
+  "replacement": {
+   "number": 268,
+   "why": "Kính chắn gió bắt buộc phải là loại kính an toàn; lắp loại khác thì chủ xe bị phạt. Kính an toàn nhiều lớp khi vỡ có lớp phim giữ các mảnh lại. Kính cũng không được rạn nứt hay làm méo hình, để người lái nhìn đúng khoảng cách.",
+   "trap": "Câu nói \"loại kính trong suốt\" nghe đúng nhưng thiếu điều quan trọng nhất là kính an toàn. Kính thường cũng trong suốt nhưng vỡ thành mảnh sắc.",
+   "realDriving": "Thấy vết nứt hoặc vết đá bắn trên kính lái thì xử lý sớm, vì rung xóc và thay đổi nhiệt độ làm vết nứt lan rộng.",
+   "basis": "law",
+   "citations": [
+    {
+     "docId": "nd168",
+     "article": "Điều 32",
+     "quote": "Lắp kính chắn gió, kính cửa của xe không phải là loại kính an toàn"
+    },
+    {
+     "docId": "nd168",
+     "article": "Điều 13",
+     "quote": "điều khiển xe không có kính chắn gió hoặc có nhưng vỡ không có tác dụng"
+    }
+   ],
+   "issue": "Căn cứ chỉ nêu kính an toàn và kính không bị vỡ. Các chi tiết nhiều lớp, đúng quy cách, không méo hình nằm ở quy chuẩn kỹ thuật về xe cơ giới, không có trong các văn bản nguồn."
+  },
+  "reason": "Căn cứ chỉ chứng minh một phần đáp án. Nghị định 168/2024 phạt việc lắp kính chắn gió không phải kính an toàn và xe có kính chắn gió vỡ, đúng điểm phân biệt hai câu trả lời."
+ },
+ {
+  "number": 269,
+  "verdict": "unverified",
+  "replacement": {
+   "number": 269,
+   "why": "Xe thiếu bánh lốp, lắp lốp sai cỡ hoặc không đạt tiêu chuẩn kỹ thuật thì bị phạt. Bánh lắp không chắc, lốp non hơi, phồng rộp hoặc khác kiểu loại trên một trục đều có thể làm xe mất lái. Vì vậy phải đạt cả hai ý.",
+   "trap": "Chỉ chọn ý về lốp vì nó dài và chi tiết hơn là thiếu: câu hỏi hỏi cả bánh xe và lốp.",
+   "realDriving": "Đo áp suất khi lốp nguội và bơm theo tem của nhà sản xuất, thường dán ở khung cửa phía người lái.",
+   "basis": "law",
+   "citations": [
+    {
+     "docId": "nd168",
+     "article": "Điều 13",
+     "quote": "Điều khiển xe không lắp đủ bánh lốp hoặc lắp bánh lốp không đúng kích cỡ hoặc không bảo đảm tiêu chuẩn kỹ thuật"
+    }
+   ],
+   "issue": "Căn cứ nêu trực tiếp việc đủ bánh lốp, đúng kích cỡ và đạt tiêu chuẩn kỹ thuật. Các chi tiết áp suất, phồng rộp, cùng kiểu loại trên một trục nằm ở quy chuẩn kỹ thuật, không có trong các văn bản nguồn; phần này giải thích theo lý do kỹ thuật."
+  },
+  "reason": "Căn cứ chỉ chứng minh một phần đáp án. Điều 13 Nghị định 168/2024 phạt xe thiếu bánh lốp, sai cỡ hoặc không đạt tiêu chuẩn kỹ thuật; các chi tiết còn lại ghi rõ là lý do kỹ thuật."
+ },
+ {
+  "number": 277,
+  "verdict": "fix",
+  "replacement": {
+   "number": 277,
+   "why": "Xe ô tô chở hàng (xe ô tô tải) có niên hạn 25 năm, tính từ năm sản xuất chứ không phải từ năm mua hay năm đăng ký xe.",
+   "trap": "Dễ nhầm với 20 năm: đó là niên hạn của xe chở người trên 8 chỗ. Cách nhớ: xe ô tô tải 25, xe ô tô chở trên 8 người 20.",
+   "basis": "law",
+   "citations": [
+    {
+     "docId": "nd89",
+     "article": "Điều 18",
+     "quote": "Hai mươi lăm (25) năm tính từ năm sản xuất đối với xe ô tô chở hàng (xe ô tô tải)"
+    }
+   ]
+  },
+  "reason": "Điều 18 khoản 1 Nghị định 89/2026 quy định trực tiếp niên hạn 25 năm của xe ô tô tải."
+ },
+ {
+  "number": 278,
+  "verdict": "fix",
+  "replacement": {
+   "number": 278,
+   "why": "Xe ô tô chở người từ 9 chỗ trở lên, không kể người lái, có niên hạn 20 năm tính từ năm sản xuất. \"Trên 8 chỗ\" trong câu hỏi chính là từ 9 chỗ trở lên.",
+   "trap": "Dễ nhầm với 25 năm: đó là niên hạn của xe tải. Xe chở nhiều người có niên hạn ngắn hơn xe ô tô tải.",
+   "basis": "law",
+   "citations": [
+    {
+     "docId": "nd89",
+     "article": "Điều 18",
+     "quote": "Hai mươi (20) năm tính từ năm sản xuất đối với xe ô tô chở người có số người cho phép chở từ 09 người trở lên (không kể người lái xe)"
+    }
+   ]
+  },
+  "reason": "Điều 18 khoản 2 Nghị định 89/2026 quy định trực tiếp niên hạn 20 năm của xe chở từ 09 người trở lên."
+ },
+ {
+  "number": 357,
+  "verdict": "fix",
+  "replacement": {
+   "number": 357,
+   "why": "Câu này có hai điều kiện riêng. Tổng chiều dài nhỏ hơn 14 m nên xe không vượt giới hạn của biển P.120. Nhưng hàng nhô ra trước và sau thùng xe, mỗi phía quá 10% chiều dài xe, là chở hàng quá mức cho phép và bị xử phạt, nên xe không được đi vào.",
+   "trap": "Thấy tổng chiều dài nhỏ hơn số trên biển rồi chọn \"Được phép\" là mắc bẫy: đề đã cài thêm chi tiết hàng nhô quá 10% ở mỗi phía.",
+   "basis": "law",
+   "citations": [
+    {
+     "docId": "nd238",
+     "article": "Điều 8",
+     "quote": "chở hàng vượt phía trước, phía sau thùng xe (kể cả rơ moóc và sơ mi rơ moóc) trên 10% chiều dài toàn bộ của xe theo thiết kế"
+    },
+    {
+     "docId": "qcvn41",
+     "article": "B.20",
+     "quote": "Trị số ghi trên biển là chỉ độ dài cho phép lớn nhất tính bằng mét đối với toàn bộ chiều dài đoàn xe kể cả hàng"
+    }
+   ],
+   "issue": "Lý do cấm là cách xếp hàng, không phải biển: mục B.20 chỉ cấm khi tổng chiều dài lớn hơn trị số trên biển. Hình là biển cho xe kéo moóc, còn câu hỏi chỉ nói \"xe ô tô chở hàng\"."
+  },
+  "reason": "Nghị định 238 (Điều 8, sửa Điều 21 Nghị định 168/2024) phạt việc chở hàng vượt phía trước, phía sau thùng xe trên 10% chiều dài xe, đúng điểm quyết định đáp án."
+ }
+]

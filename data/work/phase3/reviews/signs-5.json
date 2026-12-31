@@ -1,0 +1,210 @@
+[
+ {
+  "number": 422,
+  "verdict": "ok",
+  "reason": "Hình đúng là hai biển Đá lở (vách dốc đổi phía); C.28 điểm a khớp nguyên văn đáp án."
+ },
+ {
+  "number": 423,
+  "verdict": "fix",
+  "reason": "Hình vẽ đầu ô tô nhìn từ phía trước, đá văng sang bên; bản nháp nói văng ra phía sau là sai hình.",
+  "replacement": {
+   "number": 423,
+   "why": "Đây là biển W.228c \"Sỏi đá bắn lên\": hình đầu ô tô, các viên đá văng sang bên từ bánh xe. Biển báo mặt đường rời rạc, xe chạy qua sẽ làm sỏi đá bắn lên.",
+   "trap": "Đất đá sụt lở từ trên cao là biển \"Đá lở\", vẽ vách dốc có đá lăn xuống và không có bánh xe.",
+   "realDriving": "Giảm tốc độ và giữ khoảng cách xa hơn với xe trước để đá không văng vào kính lái.",
+   "basis": "law",
+   "citations": [
+    {
+     "docId": "qcvn41",
+     "article": "C.28",
+     "quote": "Để báo trước nơi có kết cấu mặt đường rời rạc, khi phương tiện đi qua, làm cho các viên đá, sỏi băng lên gây nguy hiểm và mất an toàn cho người và phương tiện tham gia giao thông, đặt biển số W.228c \"Sỏi đá bắn lên\"."
+    }
+   ]
+  }
+ },
+ {
+  "number": 424,
+  "verdict": "ok",
+  "reason": "Hình con bò, W.230; C.30 nêu đúng việc đi chậm, quan sát và dừng lại."
+ },
+ {
+  "number": 425,
+  "verdict": "fix",
+  "reason": "Hình là tia chớp phóng từ trên xuống, không có mũi tên như bản nháp mô tả.",
+  "replacement": {
+   "number": 425,
+   "why": "Đây là biển W.239a \"Đường cáp điện ở phía trên\": tam giác vàng viền đỏ, hình tia chớp phóng từ trên xuống. Biển báo nơi có đường dây điện cắt ngang phía trên đường.",
+   "trap": "Hình tia chớp dễ làm ta nghĩ đến sét đánh. Ở biển này, tia đó chỉ dòng điện từ dây cáp phía trên.",
+   "realDriving": "Nếu chở đồ trên nóc xe, hãy so chiều cao cả xe lẫn đồ với chiều cao an toàn ghi ở biển phụ trước khi đi qua.",
+   "basis": "law",
+   "citations": [
+    {
+     "docId": "qcvn41",
+     "article": "C.39",
+     "quote": "Ở những nơi có đường dây điện cắt ngang phía trên tuyến đường, đặt biển số W.239a \"Đường cáp điện ở phía trên\""
+    }
+   ]
+  }
+ },
+ {
+  "number": 426,
+  "verdict": "ok",
+  "reason": "Biển 1 chỉ có tốc độ từng làn, Biển 2 có thêm hình xe; B.27c nêu đủ hai yêu cầu."
+ },
+ {
+  "number": 427,
+  "verdict": "ok",
+  "reason": "Cả hai biển đều có tốc độ riêng từng làn; B.27b và B.27c đều buộc tuân thủ."
+ },
+ {
+  "number": 428,
+  "verdict": "ok",
+  "reason": "Biển 1 không gạch chéo, Biển 2 có gạch đỏ; D.11 đúng với R.403a."
+ },
+ {
+  "number": 429,
+  "verdict": "ok",
+  "reason": "Biển 2 có vạch chéo đỏ; D.12 đúng với R.404a."
+ },
+ {
+  "number": 430,
+  "verdict": "ok",
+  "reason": "Biển 1 có hình ô tô và mô tô, không gạch; D.11 điểm b và l hỗ trợ đáp án."
+ },
+ {
+  "number": 431,
+  "verdict": "ok",
+  "reason": "Mũi tên ba làn được mô tả đúng hình; D.13 nêu số làn và hướng đi từng làn."
+ },
+ {
+  "number": 432,
+  "verdict": "unverified",
+  "reason": "D.1a cho rẽ trái và rẽ phải tại Biển 2 (R.301h); đáp án chỉ đứng vững nhờ một cách hiểu \"hướng khác\" mà câu 442 lại dùng ngược lại.",
+  "replacement": {
+   "number": 432,
+   "why": "Đáp án chính thức là không biển nào. Cách hiểu hợp lý nhất: hai biển tròn nền xanh đều là \"Hướng đi phải theo\" (R.301), xe phải đi theo mũi tên, không được rẽ sang hướng khác với mũi tên. Biển 1 chỉ cho đi thẳng, Biển 2 chỉ cho rẽ trái hoặc rẽ phải.",
+   "trap": "Dễ chọn Biển 2 vì biển này thật sự cho rẽ trái, rẽ phải. Câu hỏi diễn đạt mơ hồ, nên khi thi hãy nhớ đáp án chính thức là không biển nào.",
+   "basis": "unverified",
+   "issue": "Chưa chứng minh chắc chắn được đáp án. D.1a cho xe rẽ trái, quay đầu hoặc rẽ phải tại R.301h (Biển 2). Đáp án chỉ đúng nếu \"hướng khác\" là hướng ngoài mũi tên, nhưng câu 442 lại dùng \"rẽ sang hướng khác\" cho chính biển này. Cách giải thích khác: R.301h đặt sau nơi giao nhau, còn câu hỏi nói biển đặt trước."
+  }
+ },
+ {
+  "number": 433,
+  "verdict": "fix",
+  "reason": "Mũi tên ở Biển 2 to và ngắn hơn rõ rệt, nói giống hệt là sai hình.",
+  "replacement": {
+   "number": 433,
+   "why": "Biển 1 là R.301a: hình tròn nền xanh, một mũi tên thẳng. Biển tròn nền xanh là biển hiệu lệnh, nên các xe chỉ được đi thẳng.",
+   "trap": "Biển 2 cũng có mũi tên chỉ thẳng nhưng là hình vuông. Đó là biển chỉ dẫn \"Đường một chiều\" (I.407a). Phân biệt bằng hình dạng biển: tròn hay vuông.",
+   "basis": "law",
+   "citations": [
+    {
+     "docId": "qcvn41",
+     "article": "D.1a",
+     "quote": "Biển số R.301a: các xe chỉ được đi thẳng"
+    }
+   ]
+  }
+ },
+ {
+  "number": 434,
+  "verdict": "ok",
+  "reason": "Biển 2 vuông là I.407a, Biển 1 tròn là R.301a; E.7 đúng, kể cả việc cấm quay đầu."
+ },
+ {
+  "number": 435,
+  "verdict": "ok",
+  "reason": "Ba biển DP.134, DP.135, R.307 được mô tả đúng; B.34 đúng và nêu việc trở lại tốc độ chung."
+ },
+ {
+  "number": 436,
+  "verdict": "ok",
+  "reason": "B.34 hết hiệu lực P.127, B.35 hết các biển P.125 đến P.131 nên gồm P.127."
+ },
+ {
+  "number": 437,
+  "verdict": "ok",
+  "reason": "Biển 3 nền xanh gạch đỏ là R.307; D.7 đúng, kể cả yêu cầu không cản trở xe khác."
+ },
+ {
+  "number": 438,
+  "verdict": "ok",
+  "reason": "Biển 3 là DP.133, Biển 2 là DP.135; B.33 nêu cả hai biển."
+ },
+ {
+  "number": 439,
+  "verdict": "ok",
+  "reason": "Biển 2 chỉ có vạch chéo đen, không có số; B.35 đúng."
+ },
+ {
+  "number": 440,
+  "verdict": "ok",
+  "reason": "Hình Biển 3 là R.301g; D.1a cho quay đầu và đặt trước nơi giao nhau, còn R.301h đặt sau."
+ },
+ {
+  "number": 441,
+  "verdict": "ok",
+  "reason": "Chỉ Biển 1 không có mũi tên sang phải; D.1a đúng với R.301e."
+ },
+ {
+  "number": 442,
+  "verdict": "ok",
+  "reason": "Biển 1 và Biển 2 không có mũi tên thẳng, Biển 3 có; các câu trích D.1a đúng."
+ },
+ {
+  "number": 443,
+  "verdict": "ok",
+  "reason": "Hai biển vuông I.409 và I.410 đúng hình; E.9 và E.10 đều cho phép quay đầu."
+ },
+ {
+  "number": 444,
+  "verdict": "ok",
+  "reason": "Biển 3 ghi AH112 nền xanh đậm; E.52 đúng."
+ },
+ {
+  "number": 445,
+  "verdict": "ok",
+  "reason": "Biển 1 có ZONE, cấm đỗ, giờ và vạch chéo; D.20 đúng với R.E,10b."
+ },
+ {
+  "number": 446,
+  "verdict": "ok",
+  "reason": "Biển 3 có ZONE và số 50 viền đỏ; D.19 đúng với R.E,9d."
+ },
+ {
+  "number": 447,
+  "verdict": "ok",
+  "reason": "Biển 2 có làn xe khách ngược chiều; E.13 điểm a đúng."
+ },
+ {
+  "number": 448,
+  "verdict": "ok",
+  "reason": "Biển 3 có mũi tên ngang và xe khách; E.13 điểm b đúng."
+ },
+ {
+  "number": 449,
+  "verdict": "ok",
+  "reason": "Biển 1 và Biển 2 có nhánh cụt bên đường chính, Biển 3 cụt phía trước; E.5 đúng."
+ },
+ {
+  "number": 450,
+  "verdict": "ok",
+  "reason": "Đã phóng to: người ở Biển 1 bước về phía bậc cao, Biển 2 về phía bậc thấp; E.24 đúng."
+ },
+ {
+  "number": 451,
+  "verdict": "ok",
+  "reason": "Đã phóng to: ở Biển 2 người quay trái về phía bậc thấp; E.25 đúng."
+ },
+ {
+  "number": 452,
+  "verdict": "ok",
+  "reason": "Biển 2 là hình xe lăn; E.49 đúng, tên hai biển còn lại đúng theo D.4 và D.5."
+ },
+ {
+  "number": 453,
+  "verdict": "ok",
+  "reason": "Hình có bánh một bên trên hè; E.8a hỗ trợ, phần issue đã nói rõ mức 1/2 không có trong nguồn."
+ }
+]

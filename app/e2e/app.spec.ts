@@ -42,6 +42,24 @@ async function settled(page: Page, state: 'question' | 'result') {
   await expect(page.locator('.actions [aria-disabled]')).toHaveCount(0);
 }
 
+/** Resume a stored session at a chosen question. */
+async function jumpTo(page: Page, number: number) {
+  await page.evaluate((id) => new Promise<void>((resolve) => {
+    const request = indexedDB.open('laixe');
+    request.onsuccess = () => {
+      const d = new Date();
+      const p = (n: number) => String(n).padStart(2, '0');
+      const day = `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}`;
+      const t = request.result.transaction('meta', 'readwrite');
+      t.objectStore('meta').put({ key: 'session', value: {
+        day, minutes: 12, elapsed: 0, queue: [], retry: [], retried: {}, answered: 0, correct: 0, current: id } });
+      t.oncomplete = () => { request.result.close(); resolve(); };
+    };
+  }), `csgt-2025:${number}`);
+  await page.reload();
+  await page.getByRole('button', { name: 'Học tiếp' }).click();
+}
+
 const count = (page: Page) => page.evaluate(() => new Promise<number>((resolve, reject) => {
   const request = indexedDB.open('laixe');
   request.onerror = () => reject(request.error);
@@ -215,21 +233,46 @@ test('the correct option stays visible after answering on a small phone', async 
   await page.setViewportSize({ width: 375, height: 647 });
   await open(page);
   for (const number of [14, 150, 154, 172]) {
-    await page.evaluate((id) => new Promise<void>((resolve) => {
-      const request = indexedDB.open('laixe');
-      request.onsuccess = () => {
-        const d = new Date();
-        const p = (n: number) => String(n).padStart(2, '0');
-        const day = `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}`;
-        const t = request.result.transaction('meta', 'readwrite');
-        t.objectStore('meta').put({ key: 'session', value: {
-          day, minutes: 12, elapsed: 0, queue: [], retry: [], retried: {}, answered: 0, correct: 0, current: id } });
-        t.oncomplete = () => { request.result.close(); resolve(); };
-      };
-    }), `csgt-2025:${number}`);
-    await page.reload();
-    await page.getByRole('button', { name: 'Học tiếp' }).click();
+    await jumpTo(page, number);
     await page.getByRole('button', { name: 'Không biết' }).click();
     await expect(page.locator('.options .right .key')).toBeInViewport();
   }
+});
+
+test('explains the answer, shows the quoted law, and marks what is not verified', async ({ page }) => {
+  await open(page);
+  await jumpTo(page, 478);
+  await expect(page.getByRole('region', { name: 'Giải thích' })).toHaveCount(0);
+  await page.getByRole('button', { name: 'Không biết' }).click();
+  const explanation = page.getByRole('region', { name: 'Giải thích' });
+  const note = pack.questions[477].explanation;
+  await expect(explanation).toContainText(note.why);
+  await expect(explanation).not.toContainText('Chưa xác minh');
+  await expect(page.locator('blockquote')).toBeHidden();
+  await explanation.locator('summary').first().click();
+  await expect(page.locator('blockquote').first()).toHaveText(note.citations[0].quote);
+  await page.getByRole('button', { name: 'Xem lại hình' }).click();
+  await expect(page.getByRole('dialog').getByRole('img')).toBeVisible();
+
+  await jumpTo(page, 550);
+  await page.getByRole('button', { name: 'Không biết' }).click();
+  await expect(explanation).toContainText(`Chưa xác minh. ${pack.questions[549].explanation.caveat}`);
+});
+
+test('Enter on a citation opens it instead of moving on', async ({ page }) => {
+  await open(page);
+  await jumpTo(page, 478);
+  await page.getByRole('button', { name: 'Không biết' }).click();
+  await page.locator('.explanation summary').first().press('Enter');
+  await expect(page.locator('blockquote').first()).toBeVisible();
+  await expect(page.getByRole('button', { name: 'Câu tiếp' })).toBeVisible();
+});
+
+test('look-alikes are listed side by side', async ({ page }) => {
+  await open(page);
+  await page.getByRole('button', { name: 'Xem các câu dễ nhầm' }).click();
+  const group = pack.groups[0];
+  await page.getByText(group.title, { exact: true }).click();
+  await expect(page.getByText(group.difference)).toBeVisible();
+  await expect(page.locator('details[open] li')).toHaveCount(group.members.length);
 });

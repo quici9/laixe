@@ -1,0 +1,183 @@
+[
+ {
+  "number": 129,
+  "verdict": "ok",
+  "reason": "Khớp điểm e khoản 1 Điều 57, hạng C gồm cả B và C1."
+ },
+ {
+  "number": 130,
+  "verdict": "ok",
+  "reason": "Khớp điểm g khoản 1 Điều 57; quan hệ giữa D1 và D2 đúng."
+ },
+ {
+  "number": 131,
+  "verdict": "ok",
+  "reason": "Khớp điểm h khoản 1 Điều 57, hạng D2 gồm cả D1."
+ },
+ {
+  "number": 132,
+  "verdict": "fix",
+  "reason": "Câu bẫy viết hạng D 'chỉ bao gồm hạng C' là sai theo Điều 57, vì hạng D còn gồm B, C1, D1, D2.",
+  "replacement": {
+   "number": 132,
+   "why": "Hạng D dành cho xe chở người trên 29 chỗ và xe giường nằm, đồng thời lái được các loại xe của hạng B, C1, C, D1 và D2. Xe trên 16 chỗ đến 29 chỗ là xe của hạng D2, nên hai nhóm xe chở người này đều đúng.",
+   "trap": "Xe đầu kéo kéo sơ mi rơ moóc và xe hạng C kéo rơ moóc trên 750 kg cần hạng CE. Hạng D lái được xe của hạng C nhưng không lái được xe của hạng CE.",
+   "basis": "law",
+   "citations": [
+    {
+     "docId": "ttatgt",
+     "article": "Điều 57",
+     "quote": "Hạng D cấp cho người lái xe ô tô chở người (kể cả xe buýt) trên 29 chỗ (không kể chỗ của người lái xe); xe ô tô chở người giường nằm; các loại xe ô tô chở người quy định cho giấy phép lái xe hạng D kéo rơ moóc có khối lượng toàn bộ theo thiết kế đến 750 kg; các loại xe quy định cho giấy phép lái xe các hạng B, C1, C, D1, D2"
+    }
+   ]
+  }
+ },
+ {
+  "number": 133,
+  "verdict": "ok",
+  "reason": "Khớp điểm k khoản 1 Điều 57; mốc 750 kg của hạng B đúng."
+ },
+ {
+  "number": 134,
+  "verdict": "ok",
+  "reason": "Khớp điểm m khoản 1 Điều 57; bẫy D1E đúng theo điểm n."
+ },
+ {
+  "number": 135,
+  "verdict": "ok",
+  "reason": "Khớp điểm p khoản 1 Điều 57; bẫy CE đúng."
+ },
+ {
+  "number": 136,
+  "verdict": "ok",
+  "reason": "Khớp khoản 5 Điều 56, giấy tờ đúng là do giáo viên mang theo."
+ },
+ {
+  "number": 137,
+  "verdict": "ok",
+  "reason": "Khớp khoản 1 Điều 56; luật không yêu cầu người lái đứng tên đăng ký."
+ },
+ {
+  "number": 138,
+  "verdict": "ok",
+  "reason": "Khớp khoản 1 (điểm a đến d) và khoản 3 Điều 56."
+ },
+ {
+  "number": 139,
+  "verdict": "ok",
+  "reason": "Khớp đủ ba điểm ở khoản 5 Điều 62."
+ },
+ {
+  "number": 140,
+  "verdict": "ok",
+  "reason": "Khớp khoản 2 Điều 58; bẫy đúng theo khoản 3."
+ },
+ {
+  "number": 141,
+  "verdict": "ok",
+  "reason": "Khớp khoản 3 Điều 58; lời khuyên dừng lái đúng."
+ },
+ {
+  "number": 142,
+  "verdict": "ok",
+  "reason": "Khớp điểm c khoản 2 Điều 43; chuyển quyền sở hữu thuộc diện phải thu hồi theo khoản 6 Điều 39."
+ },
+ {
+  "number": 143,
+  "verdict": "ok",
+  "reason": "Khớp khoản 2 Điều 35; phần xe vận tải nội bộ đã ghi ở issue."
+ },
+ {
+  "number": 164,
+  "verdict": "ok",
+  "reason": "Khớp khoản 6 Điều 46, không nêu xe dẫn đường."
+ },
+ {
+  "number": 168,
+  "verdict": "ok",
+  "reason": "Khớp điểm a khoản 1 Điều 45, là chỗ khác nhau duy nhất giữa hai câu."
+ },
+ {
+  "number": 169,
+  "verdict": "ok",
+  "reason": "Khớp khoản 14 Điều 9; phần 'trái phép' của động vật hoang dã được nêu rõ."
+ },
+ {
+  "number": 170,
+  "verdict": "ok",
+  "reason": "Khớp khoản 15 Điều 9."
+ },
+ {
+  "number": 171,
+  "verdict": "ok",
+  "reason": "Khớp khoản 1 Điều 64, có nêu ngoại lệ."
+ },
+ {
+  "number": 172,
+  "verdict": "unverified",
+  "reason": "Điều 64 khoản 1 hiện dẫn sang Bộ luật Lao động, không có mốc 10 giờ trong nguồn nên chưa xác minh được; giữ bản nháp.",
+  "issue": "Đáp án mâu thuẫn với luật hiện hành: Điều 64 khoản 1 ghi \"Thời gian làm việc của người lái xe trong một ngày, một tuần thực hiện theo quy định của Bộ luật Lao động\", không còn mốc 10 giờ. Bộ luật Lao động không có trong bốn văn bản nguồn nên chưa đối chiếu được số giờ. Cần theo dõi xem bộ đề có được sửa không.",
+  "replacement": {
+   "number": 172,
+   "why": "Đề thi lấy mốc không quá 10 giờ làm việc trong một ngày cho người lái xe ô tô kinh doanh vận tải. Khi thi hãy chọn 10 giờ. Luật hiện hành không còn ghi con số này mà dẫn sang Bộ luật Lao động.",
+   "trap": "Dễ nhầm với mốc 4 giờ: đó là thời gian lái liên tục, còn câu này hỏi thời gian làm việc cả ngày. Hãy đọc kỹ chữ \"liên tục\" và \"trong một ngày\".",
+   "basis": "unverified",
+   "issue": "Đáp án mâu thuẫn với luật hiện hành: Điều 64 khoản 1 ghi \"Thời gian làm việc của người lái xe trong một ngày, một tuần thực hiện theo quy định của Bộ luật Lao động\", không còn mốc 10 giờ. Bộ luật Lao động không có trong bốn văn bản nguồn nên chưa đối chiếu được số giờ. Cần theo dõi xem bộ đề có được sửa không."
+  }
+ },
+ {
+  "number": 173,
+  "verdict": "ok",
+  "reason": "Khớp điểm b và điểm d khoản 2 Điều 45; không có việc kiểm tra nhân thân."
+ },
+ {
+  "number": 174,
+  "verdict": "ok",
+  "reason": "Khớp khoản 1 Điều 46 và khoản 2 Điều 35; mốc 01/01/2029 trong issue đúng theo Điều 88."
+ },
+ {
+  "number": 175,
+  "verdict": "ok",
+  "reason": "Khớp đủ ba điểm khoản 1 Điều 50."
+ },
+ {
+  "number": 176,
+  "verdict": "ok",
+  "reason": "Khớp khoản 2 Điều 51; biểu trưng nhận diện đúng theo khoản 3."
+ },
+ {
+  "number": 177,
+  "verdict": "ok",
+  "reason": "Khớp điểm a, b, c khoản 3 Điều 55."
+ },
+ {
+  "number": 178,
+  "verdict": "ok",
+  "reason": "Khớp điểm a, b, c khoản 1 Điều 47; khác biệt nhỏ đã ghi ở issue."
+ },
+ {
+  "number": 179,
+  "verdict": "ok",
+  "reason": "Khớp khoản 4 Điều 53; hai lỗi của câu sai nêu đúng."
+ },
+ {
+  "number": 180,
+  "verdict": "ok",
+  "reason": "Khớp khoản 2 và khoản 3 Điều 54; lời khuyên dùng xe sàn cho xe số tự động đúng."
+ },
+ {
+  "number": 181,
+  "verdict": "ok",
+  "reason": "Nội dung đạo đức phù hợp; Điều 58 chỉ có trừ và phục hồi điểm, không cộng thưởng."
+ },
+ {
+  "number": 182,
+  "verdict": "ok",
+  "reason": "Nội dung phù hợp và lời khuyên nhường nhập làn an toàn."
+ },
+ {
+  "number": 183,
+  "verdict": "ok",
+  "reason": "Hai câu bổ sung cho nhau, giải thích đúng nội dung."
+ }
+]

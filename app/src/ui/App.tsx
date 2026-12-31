@@ -5,6 +5,7 @@ import { makePlan, reviewSeconds, type Plan } from '../core/plan';
 import { replay } from '../core/schedule';
 import { dayKey, isOver, startSession, type Session } from '../core/session';
 import type { Pack, Question, Review } from '../core/types';
+import { ConfusingScreen } from './ConfusingScreen';
 import { DataScreen } from './DataScreen';
 import { Home } from './Home';
 import { InstallGuide, SafetyNote } from './Notices';
@@ -48,7 +49,7 @@ async function loadState(pack: Pack): Promise<Loaded> {
   return {
     pack, byId, deviceId, reviews, minutes: length,
     session: stored?.day === dayKey(now) ? stored : null,
-    plan: makePlan({ pack, cards, now, minutes: length, secondsPerReview: reviewSeconds(reviews) }),
+    plan: makePlan({ pack, cards, now, minutes: length, reviews, secondsPerReview: reviewSeconds(reviews) }),
     learned: cards.size,
     lastBackupAt,
     safetyNoteSeen: safetyNoteSeen ?? false,
@@ -59,7 +60,7 @@ export function App() {
   const [pack, setPack] = useState<Pack>();
   const [state, setState] = useState<Loaded>();
   const [failed, setFailed] = useState(false);
-  const [screen, setScreen] = useState<'home' | 'session' | 'data'>('home');
+  const [screen, setScreen] = useState<'home' | 'session' | 'data' | 'confusing'>('home');
   const [showInstall, setShowInstall] = useState(isIosBrowserTab);
   const offlinePercent = useOfflineProgress(pack);
   const { needRefresh: [needRefresh], updateServiceWorker } = useRegisterSW();
@@ -140,11 +141,14 @@ export function App() {
       <SessionScreen
         initial={state.session}
         byId={state.byId}
-        packId={state.pack.id}
+        pack={state.pack}
         deviceId={state.deviceId}
         onExit={() => void goHome()}
       />
     );
+  }
+  if (screen === 'confusing') {
+    return <ConfusingScreen pack={state.pack} byId={state.byId} onBack={() => void goHome()} />;
   }
   if (screen === 'data') {
     return (
@@ -169,6 +173,7 @@ export function App() {
       onUpdate={needRefresh ? update : undefined}
       onBegin={() => void begin().catch(() => setFailed(true))}
       onData={() => setScreen('data')}
+      onConfusing={state.pack.groups.length > 0 ? () => setScreen('confusing') : undefined}
     />
   );
 }

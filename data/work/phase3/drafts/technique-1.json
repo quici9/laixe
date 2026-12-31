@@ -1,0 +1,221 @@
+[
+ {
+  "number": 207,
+  "why": "Xe số tự động có thể tự bò ngay khi vào D hoặc R và nhả phanh. Vì vậy phải đạp giữ phanh chân trước, rồi mới vào số, nhả phanh đỗ và kiểm tra lại số.",
+  "trap": "Tăng ga khi vào số làm xe có thể vọt đi ngay, càng nguy hiểm nếu vào nhầm giữa D và R.",
+  "realDriving": "Giữ phanh chân, nhìn đèn báo số trên bảng đồng hồ để chắc là D hay R, rồi mới nhả phanh từ từ.",
+  "basis": "technical"
+ },
+ {
+  "number": 208,
+  "why": "Cần phanh tay được khóa bằng khóa hãm. Muốn nhả phải bóp khóa hãm rồi đẩy cần về phía trước. Nếu khóa bị kẹt, kéo cần về phía sau thêm một chút để giảm lực đè lên khóa, đồng thời bóp khóa hãm.",
+  "trap": "Kéo về phía sau là siết phanh, không phải nhả. Khi khóa đang kẹt, đẩy mạnh về phía trước cũng không mở được khóa.",
+  "realDriving": "Đạp giữ phanh chân trước khi nhả phanh đỗ để xe không tự trôi; nhả xong, xem đèn báo phanh đỗ đã tắt chưa.",
+  "basis": "technical"
+ },
+ {
+  "number": 209,
+  "why": "Muốn vào số 1 êm thì phải đạp hết côn để ngắt động cơ khỏi hộp số. Sau khi vào số mới nhả côn từ từ đến nửa hành trình, giữ khoảng 3 giây cho xe bắt đầu lăn êm, rồi vừa tăng ga vừa nhả hết côn.",
+  "trap": "Câu còn lại cho nhả côn đến nửa hành trình trước rồi mới vào số 1. Lúc đó côn chưa ngắt hẳn nên khó vào số và dễ kêu, hại hộp số.",
+  "basis": "technical"
+ },
+ {
+  "number": 211,
+  "why": "Ghế phải ở khoảng cách mà chân đạp hết phanh và ga dễ dàng, lưng thẳng và tựa vào ghế. Hai tay nắm hai bên vô lăng (tay trái 9-10 giờ, tay phải 2-4 giờ) thì giữ lái chắc và xoay nhanh khi cần.",
+  "trap": "Ngồi quá sát thì khó xoay vô lăng và dễ bị thương khi túi khí bung; ngả nhiều về sau thì tầm nhìn kém và khó đạp hết phanh.",
+  "realDriving": "Chỉnh ghế, gương và vô lăng khi xe đang đỗ; đạp hết chân phanh mà đầu gối vẫn hơi cong là vừa.",
+  "basis": "technical"
+ },
+ {
+  "number": 212,
+  "why": "Số thấp cho lực kéo lớn, nên phải về số thấp ngay từ chân dốc để xe lên đều, không bị yếu giữa dốc. Gần đỉnh dốc không thấy được xe phía bên kia, nên phải đi chậm, sát bên phải và báo hiệu bằng còi, đèn.",
+  "trap": "Số cao làm xe yếu khi leo dốc. Tăng ga ở gần đỉnh dốc là lao nhanh vào chỗ chưa nhìn thấy.",
+  "realDriving": "Với dốc cao, chuyển sang số thấp (L, 2 hoặc chế độ số tay, tùy xe) từ chân dốc và giữ đều ga.",
+  "basis": "technical"
+ },
+ {
+  "number": 213,
+  "why": "Khi về số thấp và nhả ga, động cơ ghì xe lại (phanh động cơ). Nhờ vậy phanh chân chỉ cần hỗ trợ, tránh bị quá nóng và mất tác dụng trên dốc dài.",
+  "trap": "Ở số 0, động cơ tách khỏi bánh xe nên không ghì được xe; mọi việc dồn cho phanh chân. Số cao thì động cơ ghì rất yếu.",
+  "realDriving": "Trước khi xuống dốc, giảm tốc rồi chuyển sang L, 2 hoặc chế độ số tay; không về N để thả trôi.",
+  "basis": "technical"
+ },
+ {
+  "number": 214,
+  "why": "Báo rẽ phải vì xe sẽ tấp vào lề bên phải. Dốc kéo xe xuống nên phải phanh sớm và mạnh hơn trên đường bằng. Về số 1 để động cơ giúp ghì xe đến chỗ dừng; dừng hẳn mới về N, giữ phanh chân và dùng phanh đỗ.",
+  "trap": "Hai cách còn lại sai ngay ở hướng: báo rẽ một bên lại tấp sang bên kia. Về N khi xe còn đang trôi cũng làm mất lực ghì của động cơ.",
+  "realDriving": "Khi đỗ trên dốc: giữ phanh chân, kéo phanh đỗ, rồi mới về P; nhả phanh chân từ từ để chắc xe không trôi.",
+  "basis": "technical"
+ },
+ {
+  "number": 218,
+  "why": "Rãnh lớn phải qua lần lượt từng cầu xe. Dùng số 1 để đi chậm mà vẫn khỏe: hai bánh trước từ từ xuống rồi tăng ga lên khỏi rãnh, sau đó hai bánh sau cũng từ từ xuống rồi tăng dần ga để lên.",
+  "trap": "Câu gần giống chỉ sai ở đoạn cuối: tăng số, tăng tốc cho bánh sau vượt rãnh. Bánh sau sẽ đập mạnh vào rãnh, dễ hỏng gầm, lốp và làm xe mất ổn định.",
+  "realDriving": "Đi thật chậm, cho từng cặp bánh xuống và lên rãnh; nếu rãnh sâu có thể chạm gầm thì tìm đường khác.",
+  "basis": "technical"
+ },
+ {
+  "number": 220,
+  "why": "Cả hai điều này đều nhằm giữ thùng xe không bị lệch và xe không lật: đi chậm, không lái gấp hay phanh gấp trên đường xấu và đường vòng; khi đổ hàng, chọn nền cứng, phẳng, dừng hẳn và kéo hết phanh đỗ rồi mới nâng ben.",
+  "trap": "Đường bằng phẳng vẫn phải hạ hết thùng xe. Thùng còn nâng làm trọng tâm cao, dễ lật và có thể vướng cầu hoặc dây điện.",
+  "basis": "technical"
+ },
+ {
+  "number": 221,
+  "why": "Mắt phải luôn quan sát đường, nên người lái phải thuộc vị trí các số bằng tay. Tăng số lần lượt từ thấp đến cao, phối hợp côn, ga, cần số nhịp nhàng để xe chạy êm.",
+  "trap": "Câu còn lại nghe đầy đủ hơn nhưng bảo nhìn xuống buồng lái. Rời mắt khỏi đường khi xe đang chạy là nguy hiểm.",
+  "basis": "technical"
+ },
+ {
+  "number": 222,
+  "why": "Khi giảm số vẫn phải nhìn đường, không nhìn xuống cần số. Giảm lần lượt từ cao xuống thấp; vù ga phù hợp giúp vòng tua động cơ khớp với số thấp hơn, xe không bị giật.",
+  "trap": "Câu còn lại sai vì bảo nhìn xuống buồng lái để tìm tay số, dù phần sau nghe hợp lý.",
+  "basis": "technical"
+ },
+ {
+  "number": 223,
+  "why": "Trên dốc dài, về số thấp và nhả ga để động cơ ghì xe lại, rồi đạp phanh chân vừa phải để giảm thêm. Cách này tránh cho phanh bị quá nóng và mất tác dụng.",
+  "trap": "Đạp hết côn là ngắt động cơ khỏi bánh xe, mất lực ghì, chỉ còn phanh chân gánh. Tăng lên số cao thì lực ghì của động cơ yếu đi.",
+  "realDriving": "Phanh từng đợt vừa đủ để hạ tốc độ rồi nhả ra, không rà phanh liên tục suốt con dốc.",
+  "basis": "technical"
+ },
+ {
+  "number": 224,
+  "why": "Trước hết phải ước lượng nước có sâu quá mức xe qua được không. Nếu qua được thì đi số thấp để xe khỏe và chậm, giữ đều ga để không tạo sóng lớn và nước khó tràn vào ống xả, máy không bị tắt giữa chừng.",
+  "trap": "Tăng giảm ga liên tục làm sóng dâng và lực kéo thay đổi, dễ chết máy. Đạp hết côn thì động cơ không còn kéo được xe.",
+  "realDriving": "Không rõ nước sâu bao nhiêu thì quay lại. Nếu xe chết máy trong nước, không cố khởi động lại; qua được rồi thì rà phanh nhẹ cho khô.",
+  "basis": "technical"
+ },
+ {
+  "number": 237,
+  "why": "Đường trơn cần giảm tốc êm. Số thấp cho động cơ ghì bánh xe đều, phanh chân chỉ cần hỗ trợ nhẹ nên bánh ít bị khóa và trượt.",
+  "trap": "Phanh đỗ thường chỉ tác động lên bánh sau, dùng khi xe đang chạy dễ làm đuôi xe văng. Về N thì mất lực ghì của động cơ.",
+  "realDriving": "Giảm tốc trước khi vào đoạn trơn, đạp phanh và ga thật nhẹ, không đánh lái gấp.",
+  "basis": "technical"
+ },
+ {
+  "number": 238,
+  "why": "Động cơ đang nổ mà xe còn cài số thì khi ghế trượt, chân rời phanh hoặc chạm nhầm ga là xe có thể chạy. Để ở N, P hoặc số 0 thì động cơ không kéo bánh xe.",
+  "trap": "D, số 1 và R đều là số làm xe di chuyển, nên không an toàn khi đang chỉnh ghế.",
+  "realDriving": "Chỉnh ghế khi xe đã đỗ, cần số ở P và phanh đỗ đã kéo; chỉnh xong lắc nhẹ ghế xem đã khóa chưa.",
+  "basis": "technical"
+ },
+ {
+  "number": 239,
+  "why": "Xe số tự động không có bàn đạp côn nên chân trái không có việc gì. Dùng một chân phải cho cả phanh và ga thì tránh được việc vô ý đạp cả hai cùng lúc.",
+  "trap": "Mỗi chân một bàn đạp nghe có vẻ nhanh, nhưng khi giật mình rất dễ đạp cả phanh lẫn ga. Chân trái quen đạp côn cũng dễ đạp phanh quá mạnh.",
+  "realDriving": "Đặt chân trái lên chỗ nghỉ chân; tì gót chân phải gần bàn đạp phanh rồi xoay mũi chân sang ga.",
+  "basis": "technical"
+ },
+ {
+  "number": 240,
+  "why": "Tầm nhìn ngắn thì cần thêm thời gian để kịp dừng: giảm tốc độ và giữ khoảng cách xa hơn. Đèn sương mù và đèn chiếu gần giúp thấy mặt đường và để xe khác thấy mình.",
+  "trap": "Bám theo đèn hậu xe trước là quá gần, xe đó phanh thì không kịp tránh. Đèn pha chiếu xa bị sương, mưa hắt ngược lại gây chói.",
+  "realDriving": "Tự bật đèn chiếu gần, đừng chỉ dựa vào đèn tự động; giảm tốc đến mức dừng được trong đoạn đường nhìn thấy.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 20",
+    "quote": "phải bật đèn chiếu sáng phía trước trong thời gian từ 18 giờ ngày hôm trước đến 06 giờ ngày hôm sau hoặc khi có sương mù, khói, bụi, trời mưa, thời tiết xấu làm hạn chế tầm nhìn"
+   },
+   {
+    "docId": "tocdo",
+    "article": "Điều 11",
+    "quote": "Trong điều kiện trời mưa, có sương mù, mặt đường trơn trượt, đường có địa hình quanh co, đèo dốc, tầm nhìn hạn chế, người lái xe phải điều chỉnh khoảng cách an toàn lớn hơn"
+   }
+  ]
+ },
+ {
+  "number": 241,
+  "why": "Khi bị chói, mắt gần như không thấy đường, nên phải giảm tốc độ và giữ vững tay lái. Nhìn chếch sang lề phải giúp tránh luồng sáng mà vẫn có mép đường để giữ hướng đi.",
+  "trap": "Bật đèn pha đáp trả làm người đối diện cũng bị chói, cả hai xe cùng không thấy đường.",
+  "realDriving": "Nhả ga, nhìn theo vạch mép đường bên phải cho đến khi xe kia đi qua; không nhìn thẳng vào đèn.",
+  "basis": "technical"
+ },
+ {
+  "number": 242,
+  "why": "Khi phanh, trọng lượng dồn về bánh trước nên phanh trước rất quan trọng, còn phanh sau giúp xe ổn định. Giảm hết ga và dùng cả hai phanh cùng lúc sẽ tận dụng được độ bám của cả hai bánh, dừng ngắn nhất.",
+  "trap": "Chỉ dùng phanh trước dễ khóa bánh trước và ngã; chỉ dùng phanh sau thì quãng đường dừng dài và bánh sau dễ trượt.",
+  "basis": "technical"
+ },
+ {
+  "number": 243,
+  "why": "Đi chậm ở số thấp và giữ đều ga thì bánh xe qua ổ gà nhẹ nhàng, xe ít xóc và tay lái không bị giật.",
+  "trap": "Đi nhanh không làm xe lướt êm qua ổ gà mà khiến bánh đập mạnh hơn, có thể nổ lốp hoặc mất lái. Đánh lái liên tục khi chạy nhanh dễ làm xe mất ổn định.",
+  "realDriving": "Giảm tốc xong trước khi tới ổ gà, rồi nhả phanh cho bánh lăn qua; giữ chắc vô lăng bằng hai tay.",
+  "basis": "technical"
+ },
+ {
+  "number": 244,
+  "why": "Mưa to, sương mù làm khó nhìn nên phải bật đèn chiếu gần, đèn vàng, gạt nước và chạy chậm ở mức còn quan sát được. Khi cần, tìm chỗ an toàn để dừng và bật đèn khẩn cấp cho xe khác nhận ra.",
+  "trap": "Tăng tốc để mau ra khỏi vùng mưa là nguy hiểm vì không kịp dừng. Đèn chiếu xa bị sương, mưa hắt ngược lại nên càng khó nhìn.",
+  "realDriving": "Nếu không còn nhìn rõ đường, giảm tốc từ từ, đưa xe hẳn ra khỏi phần đường xe chạy rồi mới dừng và bật đèn khẩn cấp.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 20",
+    "quote": "phải bật đèn chiếu sáng phía trước trong thời gian từ 18 giờ ngày hôm trước đến 06 giờ ngày hôm sau hoặc khi có sương mù, khói, bụi, trời mưa, thời tiết xấu làm hạn chế tầm nhìn"
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 12",
+    "quote": "phải bảo đảm tốc độ phù hợp điều kiện của cầu, đường, mật độ giao thông, địa hình, thời tiết và các yếu tố ảnh hưởng khác để bảo đảm an toàn"
+   }
+  ]
+ },
+ {
+  "number": 258,
+  "why": "Vặn tay ga làm công suất động cơ tăng hoặc giảm. Khi xe đã vào số, công suất đó đẩy xe chạy về phía trước và quyết định xe nhanh hay chậm, nên cả hai tác dụng này đều đúng.",
+  "trap": "Tay ga không dùng để lùi: xe mô tô hai bánh thông thường không có số lùi, người lái phải tự đẩy xe về phía sau.",
+  "basis": "technical"
+ },
+ {
+  "number": 261,
+  "why": "Cả ba điều đều giúp giữ thăng bằng trên đường xấu, hẹp: đi chậm và nhìn trước 5-10 m để chỉnh hướng sớm; tránh phanh trước vì bánh dẫn hướng bị khóa là dễ ngã; giữ người thẳng, trùng trọng tâm với xe.",
+  "trap": "Dễ phân vân ở ý không nên dùng phanh trước, vì muốn phanh hiệu quả nhất thì dùng cả hai phanh. Ở đây xe đi chậm trên đường xấu, nên ưu tiên là không khóa bánh trước.",
+  "basis": "technical"
+ },
+ {
+  "number": 262,
+  "why": "Cả ba việc đều cần: kiểm tra phanh, hệ thống an toàn và pin trước khi đi; nhả chân ga để phanh tái sinh ghì xe lại; dùng phanh chân hỗ trợ để luôn sẵn sàng khi có tình huống khẩn cấp.",
+  "trap": "Phanh tái sinh không thay được phanh chân. Khi pin gần đầy, lực ghì của nó có thể yếu đi, nên vẫn phải sẵn sàng đạp phanh.",
+  "realDriving": "Chọn mức phanh tái sinh cao trước khi xuống dốc; đạp phanh chân từng đợt, không đạp giữ liên tục làm phanh quá nóng.",
+  "basis": "technical",
+  "issue": "Ý \"Rà phanh chân\" trong đề nên hiểu là sẵn sàng và đạp phanh từng đợt. Nếu hiểu là đạp giữ liên tục khi đổ đèo thì trái với kỹ thuật chung vì phanh dễ quá nhiệt."
+ },
+ {
+  "number": 263,
+  "why": "Cả ba điều đều đúng: biết mức nước xe chịu được để chọn đường; giữ vững lái, đi đều ga, không dừng giữa chỗ ngập; đi chậm để không tạo sóng làm nước dâng và không gây nguy hiểm cho người xung quanh.",
+  "trap": "Xe điện không có ống xả hay cửa hút gió của động cơ, nhưng không có nghĩa là lội nước thoải mái. Mỗi xe chỉ chịu được một mức nước nhất định.",
+  "realDriving": "Xem mức lội nước cho phép trong sổ hướng dẫn của xe; nước sâu hơn hoặc không rõ độ sâu thì chọn đường khác.",
+  "basis": "technical"
+ },
+ {
+  "number": 290,
+  "why": "Hình là nút bấm khởi động và chìa khóa thông minh. Xe số tự động loại này cần đạp hết phanh chân rồi mới bấm nút: phanh vừa giữ xe đứng yên, vừa là tín hiệu cho phép động cơ khởi động.",
+  "trap": "Không đạp phanh mà bấm nút thì thường chỉ bật nguồn điện, động cơ không nổ. Đạp phanh là thao tác cố định, không tùy trường hợp.",
+  "realDriving": "Kiểm tra cần số ở P, đạp chắc phanh chân rồi bấm nút; giữ phanh cho đến khi vào số xong và sẵn sàng đi.",
+  "basis": "technical"
+ },
+ {
+  "number": 590,
+  "why": "Đường phía trước cong sang phải, cây bên phải che khuất đoạn sau khúc cua. Phải giảm tốc độ và đi sát bên phải để tránh xe ngược chiều có thể xuất hiện bất ngờ. Vạch giữa đường ở đoạn cong là nét liền, không được lấn sang trái.",
+  "trap": "Đã giảm tốc mà vẫn lấn sang trái thì vẫn sai: phần đường bên trái dành cho xe ngược chiều, mà khúc cua đang che khuất họ.",
+  "realDriving": "Giảm tốc xong trước khi vào cua, nhìn theo hướng cong của đường và giữ xe trọn trong phần đường của mình.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 12",
+    "quote": "đường hẹp, đường vòng, đường quanh co, đường đèo, dốc"
+   },
+   {
+    "docId": "qcvn41",
+    "article": "Vạch 1.2",
+    "quote": "dùng để phân chia hai chiều xe chạy ngược chiều; xe không được lấn làn, không được đè lên vạch"
+   }
+  ]
+ }
+]

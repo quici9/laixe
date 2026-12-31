@@ -1,0 +1,236 @@
+[
+ {
+  "number": 562,
+  "answer": 2,
+  "reason": "Đèn đi thẳng đang đỏ, đèn rẽ trái và rẽ phải xanh; xe khách, xe tải và xe mô tô đều đi thẳng nên vượt đèn đỏ, chỉ xe con rẽ phải theo đèn xanh là đúng.",
+  "sure": true
+ },
+ {
+  "number": 563,
+  "answer": 1,
+  "reason": "Chỉ đèn đi thẳng xanh: hai xe tải rẽ trái khi đèn rẽ trái đỏ, xe khách đi thẳng từ làn trong cùng dành cho rẽ trái nên sai làn, còn xe con đi thẳng đúng làn, đúng đèn.",
+  "sure": true
+ },
+ {
+  "number": 564,
+  "answer": 2,
+  "reason": "Phía trước có xe hỏng chiếm phần đường bên phải, muốn đi qua phải quan sát trước sau, đủ an toàn mới báo hiệu bằng đèn hoặc còi rồi vượt.",
+  "sure": true
+ },
+ {
+  "number": 565,
+  "answer": 2,
+  "reason": "Xe khách rẽ trái theo đèn trái xanh; giàn đèn phía đối diện nhìn từ mặt sau nên bị ngược, thực tế cũng là rẽ trái xanh, vì vậy xe mô tô rẽ trái đúng, còn các xe đi thẳng và rẽ phải gặp đèn đỏ.",
+  "sure": true
+ },
+ {
+  "number": 566,
+  "answer": 3,
+  "reason": "Xe tải (D) đè vạch liền, đi vào làn dành riêng cho xe buýt và xe con (B) đè lên vạch vàng đôi nét liền ở tim đường nên hai xe này vi phạm.",
+  "sure": true
+ },
+ {
+  "number": 567,
+  "answer": 3,
+  "reason": "Biển phụ cho thấy đường ưu tiên từ bên trái rẽ lên phía trước nên xe mô tô đi trước; xe con và xe của bạn cùng ở đường không ưu tiên, xe con ở bên phải nên đi trước xe của bạn.",
+  "sure": true
+ },
+ {
+  "number": 568,
+  "answer": 2,
+  "reason": "Ngã ba không có biển ưu tiên: xe con đến từ bên phải đi trước, xe của bạn đi thẳng đi tiếp, xe mô tô rẽ trái phải nhường xe đi ngược chiều nên đi sau cùng.",
+  "sure": true
+ },
+ {
+  "number": 569,
+  "answer": 1,
+  "reason": "Đèn đỏ đặt trên đảo, điều khiển hướng đi thẳng của xe con phía trước, còn xe của bạn rẽ phải theo nhánh trước đảo và cột đèn nên chỉ xe con phải dừng.",
+  "sure": false
+ },
+ {
+  "number": 570,
+  "answer": 1,
+  "reason": "Đèn xanh sáng và xe của bạn ở làn bên trái có mũi tên đi thẳng kết hợp rẽ trái nên chỉ được đi thẳng hoặc rẽ trái.",
+  "sure": true
+ },
+ {
+  "number": 571,
+  "answer": 3,
+  "reason": "Đèn chính đỏ, chỉ mũi tên rẽ phải xanh, trong khi xe của bạn ở làn đi thẳng và rẽ trái nên phải dừng trước vạch chờ đèn xanh rồi đi thẳng hoặc rẽ trái.",
+  "sure": true
+ },
+ {
+  "number": 572,
+  "answer": 2,
+  "reason": "Xe tải đang đi ngang từ bên trái, xe đạp ở bên phải đi cắt qua hướng rẽ của bạn; khi chuyển hướng phải giảm tốc độ, nhường xe thô sơ và chỉ rẽ khi không gây nguy hiểm nên rẽ sau cả hai.",
+  "sure": true
+ },
+ {
+  "number": 573,
+  "answer": 3,
+  "reason": "Xe con màu xanh phía trước đang rẽ phải và có người đi bộ ở vạch qua đường; phải giảm tốc độ, nhường người đi bộ và rẽ sau xe con.",
+  "sure": true
+ },
+ {
+  "number": 574,
+  "answer": 3,
+  "reason": "Xe của bạn gặp biển STOP và rẽ trái, xe đạp đi trên đường cắt ngang, xe khách đi thẳng ngược chiều nên phải nhường đường cho cả hai.",
+  "sure": true
+ },
+ {
+  "number": 575,
+  "answer": 2,
+  "reason": "Xe tải đi ra từ đường nhánh bên trái có biển nhường đường, còn xe của bạn và xe con đi trên đường chính nên xe tải phải nhường.",
+  "sure": true
+ },
+ {
+  "number": 576,
+  "answer": 2,
+  "reason": "Xe tải van đang đỗ mở cửa là chướng ngại vật nằm bên phần đường của bạn, xe nào có chướng ngại vật phía trước phải nhường đường cho xe đi ngược chiều.",
+  "sure": true
+ },
+ {
+  "number": 577,
+  "answer": 2,
+  "reason": "Đoàn xe đạp đang đi trên làn phía trước, bên trái là phần đường ngược chiều đang có xe đi tới nên không đủ điều kiện để vượt.",
+  "sure": true
+ },
+ {
+  "number": 578,
+  "answer": 4,
+  "reason": "Làn của bạn bị xe đang lùi vào nơi đỗ cản trở: nếu phía sau không có xe xin vượt thì chuyển sang làn trái, nếu có thì giảm tốc độ, ở lại làn và dừng khi cần.",
+  "sure": true
+ },
+ {
+  "number": 579,
+  "answer": 3,
+  "reason": "Xe màu trắng phía trước đang lùi ngang ra đường, để bảo đảm an toàn phải giảm tốc độ, dừng lại nhường đường.",
+  "sure": true
+ },
+ {
+  "number": 580,
+  "answer": 1,
+  "reason": "Xe màu xanh ngược chiều đang vượt trên làn của bạn, phải giảm tốc độ và đi sát lề đường bên phải để tránh va chạm đối đầu.",
+  "sure": true
+ },
+ {
+  "number": 581,
+  "answer": 2,
+  "reason": "Xe tải phía trước bật tín hiệu và đang chuyển sang làn bên trái, phải giảm tốc độ, giữ khoảng cách và chờ xe tải chuyển làn xong.",
+  "sure": true
+ },
+ {
+  "number": 582,
+  "answer": 3,
+  "reason": "Có biển giao nhau với đường ưu tiên (W.208) nhưng không thấy xe trên đường cắt ngang; biển này yêu cầu giảm tốc độ, nhường đường chứ không bắt buộc dừng nên giảm tốc độ rồi đi thẳng.",
+  "sure": true
+ },
+ {
+  "number": 583,
+  "answer": 3,
+  "reason": "Không có biển ưu tiên: xe đạp đi thẳng ngược chiều không vướng bên phải nên đi trước, xe mô tô nhường xe đạp ở bên phải mình, xe của bạn rẽ trái phải nhường cả hai.",
+  "sure": true
+ },
+ {
+  "number": 584,
+  "answer": 4,
+  "reason": "Biển đường ưu tiên kèm biển phụ chỉ hướng ưu tiên rẽ trái nên xe của bạn đi trước; hai xe còn lại cùng không ưu tiên, xe con ở bên phải xe tải nên đi trước xe tải.",
+  "sure": true
+ },
+ {
+  "number": 585,
+  "answer": 1,
+  "reason": "Xe của bạn gặp biển giao nhau với đường ưu tiên, biển phụ chỉ đường ưu tiên từ bên trái rẽ lên phía trước đúng hướng xe con nên xe của bạn phải nhường.",
+  "sure": true
+ },
+ {
+  "number": 586,
+  "answer": 2,
+  "reason": "Trước hầm chui hẹp có biển P.132, mũi tên đỏ chỉ hướng xe của bạn phải nhường đường cho xe cơ giới đi ngược chiều.",
+  "sure": true
+ },
+ {
+  "number": 587,
+  "answer": 3,
+  "reason": "Có biển và vạch người đi bộ sang ngang, người đi bộ đang chờ ở lề trái nên phải giảm tốc độ, nhường người đi bộ sang đường trước.",
+  "sure": true
+ },
+ {
+  "number": 588,
+  "answer": 2,
+  "reason": "Biển W.207 cho biết xe của bạn đang đi trên đường ưu tiên giao với đường không ưu tiên nên được đi trước xe con từ đường nhánh bên phải.",
+  "sure": true
+ },
+ {
+  "number": 589,
+  "answer": 2,
+  "reason": "Không có biển ưu tiên: xe tải đi thẳng không vướng bên phải đi trước, xe con phải nhường xe tải ở bên phải mình, xe của bạn rẽ trái phải nhường cả hai.",
+  "sure": true
+ },
+ {
+  "number": 590,
+  "answer": 3,
+  "reason": "Đường cong bên phải bị cây che khuất tầm nhìn, phải giảm tốc độ và đi sát phần đường bên phải, không lấn sang trái.",
+  "sure": true
+ },
+ {
+  "number": 591,
+  "answer": 1,
+  "reason": "Đèn xanh, xe tải ngược chiều rẽ phải còn xe của bạn rẽ trái vào cùng một đường nên xe của bạn phải nhường, xe tải đi trước.",
+  "sure": true
+ },
+ {
+  "number": 592,
+  "answer": 1,
+  "reason": "Đèn đỏ ở đường ngang đường sắt đang sáng, xe con dừng trước vạch dừng là đúng, xe mô tô đã vượt qua vạch dừng và chỉ cách đường ray 3 m là sai.",
+  "sure": true
+ },
+ {
+  "number": 593,
+  "answer": 3,
+  "reason": "Không có biển ưu tiên: xe của bạn đi thẳng không vướng bên phải đi trước, xe tải nhường xe của bạn ở bên phải mình, xe đạp rẽ trái có xe tải ở bên phải nên đi sau cùng.",
+  "sure": true
+ },
+ {
+  "number": 594,
+  "answer": 1,
+  "reason": "Hướng 1 đi trên phần đường bên phải đến nơi giao nhau rồi mới rẽ trái, còn hướng 2 cắt sang phần đường ngược chiều từ sớm là sai.",
+  "sure": true
+ },
+ {
+  "number": 595,
+  "answer": 2,
+  "reason": "Ban đêm xe ngược chiều bật đèn pha gây chói mắt, phía trước có xe cùng chiều nên phải giữ đèn chiếu gần, giảm tốc độ và đi sau xe phía trước.",
+  "sure": true
+ },
+ {
+  "number": 596,
+  "answer": 2,
+  "reason": "Đèn đỏ đường ngang đang sáng và nhân viên gác đang kéo rào chắn, người lái xe phải dừng lại trước rào chắn một khoảng cách an toàn.",
+  "sure": true
+ },
+ {
+  "number": 597,
+  "answer": 2,
+  "reason": "Xe con màu đỏ cắt thẳng vào giữa khoảng cách của hai xe trên cao tốc mà không chạy trên làn tăng tốc trước khi nhập làn nên sai.",
+  "sure": true
+ },
+ {
+  "number": 598,
+  "answer": 2,
+  "reason": "Xe con màu xanh phía trước đang vượt xe tải, xe xin vượt chỉ được vượt khi xe chạy trước không có tín hiệu vượt xe khác nên xe màu đỏ không được vượt.",
+  "sure": true
+ },
+ {
+  "number": 599,
+  "answer": 1,
+  "reason": "Tim đường là vạch đôi một liền một đứt, vạch đứt nằm về phía xe màu vàng nên được cắt qua để vượt bên trái; phần đường ngược chiều trống nên vượt đúng.",
+  "sure": true
+ },
+ {
+  "number": 600,
+  "answer": 2,
+  "reason": "Xe container đang rẽ phải chiếm nhiều phần đường và có điểm mù lớn, các xe phía sau phải giảm tốc độ, chờ xe rẽ xong rồi mới đi tiếp.",
+  "sure": true
+ }
+]

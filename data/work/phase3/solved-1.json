@@ -1,0 +1,230 @@
+[
+ {
+  "number": 486,
+  "answer": 3,
+  "reason": "Đèn cho rẽ trái và rẽ phải, cấm đi thẳng; chỉ xe con ở làn phải rẽ phải là đúng, còn các xe khác đi thẳng khi đèn đỏ hoặc rẽ sai làn đường.",
+  "sure": true
+ },
+ {
+  "number": 487,
+  "answer": 2,
+  "reason": "Xe tải và xe mô tô ở đường ưu tiên, xe mô tô rẽ trái phải nhường xe tải đi thẳng; sau đó trên đường có biển nhường đường, xe khách đi thẳng đi trước xe con rẽ trái.",
+  "sure": true
+ },
+ {
+  "number": 488,
+  "answer": 1,
+  "reason": "Xe công an làm nhiệm vụ khẩn cấp đi trước, rồi xe con trên đường ưu tiên; hai xe gặp biển nhường đường thì xe tải đi thẳng trước, xe khách rẽ trái đi sau.",
+  "sure": true
+ },
+ {
+  "number": 489,
+  "answer": 4,
+  "reason": "Xe công an làm nhiệm vụ đi trước, xe tải trên đường ưu tiên đi tiếp; xe khách và xe con cùng gặp biển nhường đường, xe khách ở bên phải xe con nên đi trước.",
+  "sure": true
+ },
+ {
+  "number": 490,
+  "answer": 3,
+  "reason": "Nơi giao nhau không có biển báo nên áp dụng quyền bên phải không vướng: xe mô tô đi trước, xe con có xe mô tô bên phải, xe tải có xe con bên phải nên đi cuối.",
+  "sure": true
+ },
+ {
+  "number": 491,
+  "answer": 1,
+  "reason": "Có biển báo đi theo vòng xuyến nên phải nhường xe đến từ bên trái; xe tải đang ở bên trái xe con nên xe con phải nhường.",
+  "sure": true
+ },
+ {
+  "number": 492,
+  "answer": 2,
+  "reason": "Hướng xe mô tô có biển STOP nên phải dừng lại nhường đường, xe con được đi trước.",
+  "sure": true
+ },
+ {
+  "number": 493,
+  "answer": 1,
+  "reason": "Xe con (A) đã vào trong nơi giao nhau nên đi trước, tiếp theo là xe cứu thương làm nhiệm vụ, cuối cùng là xe con (B).",
+  "sure": true
+ },
+ {
+  "number": 494,
+  "answer": 2,
+  "reason": "Thứ tự xe ưu tiên là xe chữa cháy, rồi xe cứu thương làm nhiệm vụ, sau đó mới đến xe con.",
+  "sure": true
+ },
+ {
+  "number": 495,
+  "answer": 2,
+  "reason": "Xe cứu thương đi làm nhiệm vụ cấp cứu được đi trước từ bất kỳ hướng nào, dù xe mô tô ở trên đường ưu tiên.",
+  "sure": true
+ },
+ {
+  "number": 496,
+  "answer": 1,
+  "reason": "Xe con ở đường ưu tiên đi trước; xe tải và xe khách gặp biển nhường đường, xe khách rẽ trái phải nhường xe tải rẽ phải nên đi cuối cùng.",
+  "sure": true
+ },
+ {
+  "number": 497,
+  "answer": 1,
+  "reason": "Cả hai xe đều gặp biển nhường đường nên xét bên phải; xe tải đến từ bên phải xe con nên xe con phải nhường.",
+  "sure": true
+ },
+ {
+  "number": 498,
+  "answer": 2,
+  "reason": "Xe chữa cháy đi làm nhiệm vụ xếp trên xe công an trong thứ tự xe ưu tiên nên đi trước dù ở đường có biển nhường đường.",
+  "sure": true
+ },
+ {
+  "number": 499,
+  "answer": 1,
+  "reason": "Đèn phía xe con và xe khách màu xanh, đèn phía xe mô tô màu đỏ nên xe con và xe khách được đi.",
+  "sure": true
+ },
+ {
+  "number": 500,
+  "answer": 2,
+  "reason": "Đèn đỏ ở hướng rẽ trái nên xe khách và xe mô tô ở làn rẽ trái phải dừng, còn xe con và xe tải ở làn đi thẳng, rẽ phải có đèn xanh được đi.",
+  "sure": true
+ },
+ {
+  "number": 501,
+  "answer": 2,
+  "reason": "Cả hai xe cùng nhóm ưu tiên và cùng ở đường ưu tiên, xe quân sự đến từ bên phải xe công an nên được đi trước.",
+  "sure": true
+ },
+ {
+  "number": 502,
+  "answer": 2,
+  "reason": "Đèn chính màu đỏ, chỉ đèn mũi tên phụ rẽ phải màu xanh nên xe tải chỉ được đi hướng 1.",
+  "sure": true
+ },
+ {
+  "number": 503,
+  "answer": 1,
+  "reason": "Đèn đi thẳng màu đỏ, chỉ xe con ở làn phải rẽ phải là đúng; xe khách, xe tải và xe mô tô đi thẳng khi đèn đỏ hoặc rẽ sai làn đường.",
+  "sure": true
+ },
+ {
+  "number": 504,
+  "answer": 3,
+  "reason": "Không có biển báo đi theo vòng xuyến nên nhường xe bên phải: xe mô tô không vướng bên phải đi trước, rồi đến xe tải, xe khách và xe con.",
+  "sure": true
+ },
+ {
+  "number": 505,
+  "answer": 1,
+  "reason": "Biển cấm dừng xe và đỗ xe có biển phụ hình xe tải nên chỉ xe tải đỗ vi phạm.",
+  "sure": true
+ },
+ {
+  "number": 506,
+  "answer": 2,
+  "reason": "Xe con (B) ở đường ưu tiên, còn xe con (A) và xe tải gặp biển nhường đường nên xe con (B) đi trước.",
+  "sure": true
+ },
+ {
+  "number": 507,
+  "answer": 1,
+  "reason": "Hướng 2 có biển P.104 cấm xe máy (mô tô), hướng 3 có biển cấm xe ô tô; cả hai không cấm xe gắn máy, vốn có biển cấm riêng P.111a, nên đi được cả ba hướng.",
+  "sure": false
+ },
+ {
+  "number": 508,
+  "answer": 1,
+  "reason": "Biển cấm dừng xe và đỗ xe có biển phụ mũi tên hai chiều trước và sau nên cả xe tải và xe mô tô đều vi phạm.",
+  "sure": true
+ },
+ {
+  "number": 509,
+  "answer": 3,
+  "reason": "Xe mô tô và đầu xe con nằm trên vạch người đi bộ qua đường, xe tải đỗ sát vạch và ngược chiều đi nên cả ba xe đều vi phạm.",
+  "sure": true
+ },
+ {
+  "number": 510,
+  "answer": 2,
+  "reason": "Xe tải kéo xe mô tô ba bánh trên đường có biển cấm xe kéo rơ moóc, mà ô tô chỉ được kéo ô tô hoặc xe máy chuyên dùng bị hỏng, nên không đúng.",
+  "sure": true
+ },
+ {
+  "number": 511,
+  "answer": 2,
+  "reason": "Biển cấm xe ô tô đặt ở đầu đường hướng 1 nên xe con chỉ không được đi hướng 1.",
+  "sure": true
+ },
+ {
+  "number": 512,
+  "answer": 2,
+  "reason": "Biển P.123a cấm rẽ trái không có giá trị cấm quay đầu xe nên chỉ hướng 3 không được đi.",
+  "sure": true
+ },
+ {
+  "number": 513,
+  "answer": 1,
+  "reason": "Biển P.126 chỉ cấm xe ô tô tải vượt, không cấm xe con và xe khách nên cả hai xe đều vượt đúng.",
+  "sure": true
+ },
+ {
+  "number": 514,
+  "answer": 1,
+  "reason": "Biển hướng đi phải theo có mũi tên đi thẳng và rẽ trái nên xe chỉ được đi hướng 2 và 3.",
+  "sure": true
+ },
+ {
+  "number": 515,
+  "answer": 2,
+  "reason": "Xe đầu kéo đã kéo một thùng hàng lại kéo thêm rơ moóc và xe tải, trong khi luật cấm kéo thêm xe khác, nên vi phạm.",
+  "sure": true
+ },
+ {
+  "number": 516,
+  "answer": 1,
+  "reason": "Phía xe khách có biển nhường đường cho xe đi ngược chiều qua đường hẹp, còn xe tải có biển được ưu tiên, nên xe khách phải nhường.",
+  "sure": true
+ },
+ {
+  "number": 517,
+  "answer": 2,
+  "reason": "Cả hai xe đều có đèn xanh; xe con rẽ trái phải nhường xe mô tô đi ngược chiều đang rẽ phải nên xe mô tô đi trước.",
+  "sure": true
+ },
+ {
+  "number": 518,
+  "answer": 1,
+  "reason": "Xe ô tô đầu kéo đang kéo sơ mi rơ moóc lại kéo thêm một xe tải, luật không cho phép nên không đúng.",
+  "sure": true
+ },
+ {
+  "number": 519,
+  "answer": 2,
+  "reason": "Biển chỉ được rẽ phải có biển phụ hình xe tải nên không áp dụng cho xe con; hướng 2 có biển cấm xe ô tô nên xe con được đi hướng 1, 3 và 4.",
+  "sure": true
+ },
+ {
+  "number": 520,
+  "answer": 4,
+  "reason": "Nơi giao nhau không có biển báo nên nhường xe bên phải: xe mô tô và xe đạp không vướng bên phải đi trước, rồi đến xe con (A), xe con (B) đi cuối.",
+  "sure": true
+ },
+ {
+  "number": 521,
+  "answer": 1,
+  "reason": "Biển chỉ được rẽ phải có biển phụ hình xe tải nên xe tải chỉ được đi hướng 1.",
+  "sure": true
+ },
+ {
+  "number": 522,
+  "answer": 2,
+  "reason": "Biển cấm xe ô tô tải có biển phụ mũi tên chỉ sang phải nên chỉ cấm hướng 1, xe tải được đi hướng 2 và 3.",
+  "sure": true
+ },
+ {
+  "number": 523,
+  "answer": 3,
+  "reason": "Biển cấm xe ô tô đặt trên dải phân cách sau lối rẽ hướng 1 có hiệu lực từ vị trí đặt biển trở đi, nên xe tải chỉ được rẽ hướng 1 hoặc quay đầu hướng 5.",
+  "sure": true
+ }
+]

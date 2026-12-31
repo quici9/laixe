@@ -1,0 +1,588 @@
+[
+ {
+  "number": 43,
+  "why": "Giao thông Việt Nam đi bên phải, bên trái là phía để xe nhanh hơn vượt lên. Vì vậy xe đi chậm hơn phải dạt về bên phải theo chiều đi của mình.",
+  "trap": "Bật đèn cảnh báo nguy hiểm không cho quyền đi chậm ở bất cứ bên nào. Xe chậm vẫn phải đi về bên phải.",
+  "realDriving": "Nếu xe sau dồn lại mà phía trước xe bạn trống, hãy bật xi nhan phải và chuyển về làn bên phải khi an toàn.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 13",
+    "quote": "Phương tiện tham gia giao thông đường bộ di chuyển với tốc độ thấp hơn phải đi về bên phải theo chiều đi của mình."
+   }
+  ]
+ },
+ {
+  "number": 44,
+  "why": "Khi một chiều đường có vạch phân làn, làn bên phải trong cùng dành cho xe thô sơ. Xe cơ giới và xe máy chuyên dùng đi trên làn bên trái, tức là phía bên trái làn của xe thô sơ.",
+  "trap": "Dễ chọn làn bên phải trong cùng vì nhớ quy tắc đi bên phải. Nhưng ở đường có vạch phân làn, làn đó là của xe thô sơ.",
+  "realDriving": "Nhìn biển và mũi tên phân làn từ xa, chọn làn ô tô phù hợp với hướng sắp đi rồi giữ ổn định trong làn đó.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 13",
+    "quote": "Trên một chiều đường có vạch kẻ phân làn đường, xe thô sơ phải đi trên làn đường bên phải trong cùng, xe cơ giới, xe máy chuyên dùng đi trên làn đường bên trái."
+   }
+  ]
+ },
+ {
+  "number": 45,
+  "why": "Giảm tốc độ, bật tín hiệu rẽ phải và đi sát bên phải là cách nhường đường cho xe phía sau xin vượt khi đủ điều kiện an toàn. Tín hiệu rẽ phải ở đây báo cho xe sau biết là được vượt.",
+  "trap": "Xe sau vượt bên phải mà mình lại ép sang phải thì chắn đúng hướng đi của xe đó, dễ va chạm.",
+  "realDriving": "Thấy xe sau nháy đèn xin vượt, nhìn đường phía trước; nếu trống thì nhả ga, bật xi nhan phải và dạt nhẹ sang phải.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 14",
+    "quote": "nếu đủ điều kiện an toàn thì phải giảm tốc độ, có tín hiệu rẽ phải để báo hiệu cho người điều khiển phương tiện tham gia giao thông đường bộ phía sau biết được vượt và đi sát về bên phải của phần đường xe chạy"
+   }
+  ]
+ },
+ {
+  "number": 46,
+  "why": "Khái niệm vượt xe chỉ áp dụng trên đường mà mỗi chiều có một làn cho xe cơ giới: xe sau phải di chuyển sang bên trái để lên trước xe phía trước. Dấu hiệu nhận ra câu đúng là “chỉ có một làn” và “sang bên trái”.",
+  "trap": "Trên đường có từ hai làn cùng chiều trở lên, đi lên trước xe khác được xử lý theo quy tắc sử dụng làn đường, không gọi là vượt xe.",
+  "realDriving": "Trên đường mỗi chiều một làn, chỉ sang trái khi thấy rõ đoạn đường ngược chiều đủ trống để vượt xong và trở về làn.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 14",
+    "quote": "Vượt xe là tình huống giao thông trên đường mà mỗi chiều đường xe chạy chỉ có một làn đường dành cho xe cơ giới, xe đi phía sau di chuyển sang bên trái để di chuyển lên trước xe phía trước."
+   }
+  ]
+ },
+ {
+  "number": 49,
+  "why": "Trong khu đông dân cư và khu vực cơ sở khám, chữa bệnh, còi bị cấm từ 22 giờ hôm trước đến 05 giờ hôm sau. Vậy khoảng thời gian được dùng còi là từ 05 giờ đến 22 giờ.",
+  "trap": "Khoảng từ 22 giờ đến 05 giờ chính là giờ cấm. Câu hỏi hỏi giờ được dùng, đọc lướt rất dễ chọn ngược.",
+  "realDriving": "Đi đêm qua khu dân cư, hãy giảm tốc độ và nháy đèn để báo hiệu thay cho bấm còi.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 21",
+    "quote": "không sử dụng còi trong thời gian từ 22 giờ ngày hôm trước đến 05 giờ ngày hôm sau trong khu đông dân cư, khu vực cơ sở khám bệnh, chữa bệnh, trừ xe ưu tiên"
+   }
+  ]
+ },
+ {
+  "number": 50,
+  "why": "Còi chỉ dùng cho hai việc: báo khi có tình huống có thể mất an toàn và báo chuẩn bị vượt xe.",
+  "trap": "Từ 22 giờ đến 05 giờ trong khu đông dân cư, khu vực cơ sở khám, chữa bệnh là lúc cấm dùng còi, không phải trường hợp được dùng. Vì vậy không thể chọn cả hai.",
+  "realDriving": "Bấm còi ngắn để cảnh báo, đồng thời đặt chân sẵn ở phanh. Đừng bấm còi thay cho việc giảm tốc độ.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 21",
+    "quote": "Báo hiệu cho người tham gia giao thông đường bộ khi xuất hiện tình huống có thể mất an toàn giao thông;"
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 21",
+    "quote": "Báo hiệu chuẩn bị vượt xe."
+   }
+  ]
+ },
+ {
+  "number": 51,
+  "why": "Qua khu đông dân cư có đèn đường đang sáng, phải tắt đèn chiếu xa và bật đèn chiếu gần. Đèn đường đã đủ giúp quan sát, còn đèn pha làm chói mắt người khác.",
+  "trap": "Đường vắng cũng không được bật đèn pha ở đoạn này. Điều kiện quyết định là khu đông dân cư có đèn đường đang sáng, không phải có xe ngược chiều hay không.",
+  "realDriving": "Vào phố ban đêm, liếc bảng đồng hồ: nếu đèn báo pha màu xanh dương đang sáng thì chuyển ngay về cốt.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 20",
+    "quote": "Người lái xe, người điều khiển xe máy chuyên dùng phải tắt đèn chiếu xa, bật đèn chiếu gần trong các trường hợp sau đây:"
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 20",
+    "quote": "Khi đi trên các đoạn đường qua khu đông dân cư có hệ thống chiếu sáng đang hoạt động;"
+   }
+  ]
+ },
+ {
+  "number": 54,
+  "why": "Tất cả các vị trí nêu trong hai nhóm đều cấm quay đầu xe, vì quay đầu ở đó chắn ngang đường, thiếu chỗ hoặc bị che khuất tầm nhìn. Chỉ được quay khi có hiệu lệnh của người điều khiển giao thông hoặc chỉ dẫn của biển báo tạm thời.",
+  "trap": "Chỉ chọn một nhóm là thiếu. Gầm cầu vượt hay bị quên vì thực tế nhiều nơi có xe quay đầu ở đó.",
+  "realDriving": "Lỡ đường thì cứ đi tiếp đến chỗ quay đầu có biển cho phép, đừng cố quay ngay trên cầu hay đoạn cong.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 15",
+    "quote": "Không được quay đầu xe ở phần đường dành cho người đi bộ qua đường, trên cầu, đầu cầu, gầm cầu vượt, ngầm, tại nơi đường bộ giao nhau cùng mức với đường sắt, đường hẹp, đường dốc, đoạn đường cong tầm nhìn bị che khuất, trên đường cao tốc, trong hầm đường bộ, trên đường một chiều"
+   }
+  ]
+ },
+ {
+  "number": 56,
+  "why": "Chuyển hướng an toàn cần đủ các bước: quan sát và giữ khoảng cách với xe sau, giảm tốc độ, bật tín hiệu, chuyển dần sang làn gần hướng rẽ, rồi chỉ rẽ khi không gây trở ngại. Thiếu bước nào cũng chưa đủ.",
+  "realDriving": "Tập một thứ tự cố định: nhìn gương, bật xi nhan, nhả ga giảm tốc, vào làn gần hướng rẽ, liếc điểm mù rồi mới đánh lái.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 15",
+    "quote": "phải quan sát, bảo đảm khoảng cách an toàn với xe phía sau, giảm tốc độ và có tín hiệu báo hướng rẽ hoặc có tín hiệu bằng tay theo hướng rẽ đối với xe thô sơ không có đèn báo hướng rẽ, chuyển dần sang làn gần nhất với hướng rẽ"
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 15",
+    "quote": "Khi bảo đảm an toàn, không gây trở ngại cho người và phương tiện khác mới được chuyển hướng."
+   }
+  ]
+ },
+ {
+  "number": 57,
+  "why": "Tín hiệu rẽ dùng để báo trước cho xe xung quanh kịp nhường hoặc giảm tốc, nên phải bật trước khi thay đổi làn. Bật khi xe đã bắt đầu sang làn thì không còn là báo trước.",
+  "trap": "“Khi bắt đầu chuyển làn” nghe có vẻ đúng, nhưng lúc đó xe đã lấn sang làn khác, người phía sau không kịp phản ứng.",
+  "realDriving": "Bật xi nhan, nhìn gương và điểm mù, thấy đủ khoảng trống rồi mới đánh lái nhẹ sang làn. Xong thì kiểm tra xi nhan đã tắt.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 13",
+    "quote": "khi chuyển làn đường phải có tín hiệu báo trước"
+   }
+  ]
+ },
+ {
+  "number": 59,
+  "why": "Cả hai nhóm vị trí đều cấm dừng, đỗ: miệng cống, miệng hầm kỹ thuật và chỗ lấy nước chữa cháy phải luôn để trống; phạm vi an toàn đường sắt có nguy cơ bị tàu va.",
+  "realDriving": "Trước khi đỗ, nhìn cả mặt đường và vỉa hè xem có nắp cống, nắp hầm hay trụ nước chữa cháy không.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 18",
+    "quote": "Trong phạm vi an toàn của đường sắt;"
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 18",
+    "quote": "trên miệng cống thoát nước, miệng hầm của đường điện thoại, điện cao thế, chỗ dành riêng cho xe chữa cháy lấy nước"
+   }
+  ]
+ },
+ {
+  "number": 60,
+  "why": "Trên đường phố, xe phải dừng, đỗ sát lề đường hoặc vỉa hè bên phải theo chiều đi; bánh xe gần nhất không được cách quá 0,25 mét. Đỗ sát như vậy để ít lấn phần đường xe chạy nhất.",
+  "realDriving": "Khi đỗ, chỉnh gương phải thấp xuống để nhìn bánh sau và mép vỉa hè, lùi thật chậm cho xe song song với vỉa hè.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 18",
+    "quote": "bánh xe gần nhất không được cách xa lề đường, vỉa hè quá 0,25 mét"
+   }
+  ],
+  "issue": "Câu hỏi viết “không được cách xa lề đường, vỉa hè không quá”, thừa chữ “không”; luật viết “không được cách xa lề đường, vỉa hè quá 0,25 mét”. Không ảnh hưởng đáp án."
+ },
+ {
+  "number": 61,
+  "why": "Trên đường phố hẹp, không được dừng, đỗ cách xe ô tô đang đỗ ngược chiều dưới 20 mét. Hai xe đỗ đối diện quá gần nhau tạo thành nút thắt, xe khác khó đi qua.",
+  "trap": "Đừng nhầm với mức 40 mét: mức đó dành cho đường có một làn xe cơ giới trên một chiều đường. Câu này hỏi đường phố hẹp.",
+  "realDriving": "Vào phố hẹp, thấy bên kia đã có ô tô đỗ thì chạy thêm một đoạn, chọn chỗ không đối diện xe đó.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 18",
+    "quote": "Cách xe ô tô đang đỗ ngược chiều dưới 20 mét trên đường phố hẹp, dưới 40 mét trên đường có một làn xe cơ giới trên một chiều đường;"
+   }
+  ]
+ },
+ {
+  "number": 62,
+  "why": "Ba vị trí này đều cấm dừng, đỗ: song song với xe đang dừng, đỗ thì chiếm thêm một làn; đoạn cong hoặc gần đầu dốc bị che khuất thì xe khác không kịp thấy; bên trái đường một chiều là sai phía.",
+  "trap": "Nơi có lề đường rộng hoặc khu đất bên ngoài phần đường xe chạy lại chính là nơi được dừng, đỗ. Vì vậy không thể chọn cả hai.",
+  "realDriving": "Chỉ đón người vài giây cũng đừng dừng cạnh xe đang đỗ. Hãy đi tiếp tới chỗ trống sát lề rồi báo người đi cùng ra đó.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 18",
+    "quote": "Bên trái đường một chiều; b) Trên đoạn đường cong hoặc gần đầu dốc mà tầm nhìn bị che khuất;"
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 18",
+    "quote": "Song song cùng chiều với một xe khác đang dừng, đỗ trên đường;"
+   }
+  ]
+ },
+ {
+  "number": 78,
+  "why": "Mỗi xe phải đi gọn trong một làn và chỉ chuyển ở nơi cho phép. Mỗi lần chỉ sang một làn liền kề, có tín hiệu báo trước và quan sát đủ phía trước, phía sau, hai bên.",
+  "trap": "Đường vắng cũng không được đi giữa hai làn. Chuyển làn cũng không chỉ dành cho lúc vượt xe; đổi hướng hay nhường xe nhanh hơn vẫn được chuyển nếu đúng quy tắc.",
+  "realDriving": "Muốn sang hai làn thì làm hai lần: sang một làn, giữ ổn định, quan sát lại rồi mới sang làn tiếp theo.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 13",
+    "quote": "phải cho xe đi trong một làn đường và chỉ được chuyển làn đường ở những nơi cho phép; mỗi lần chuyển làn đường chỉ được phép chuyển sang một làn đường liền kề; khi chuyển làn đường phải có tín hiệu báo trước"
+   }
+  ]
+ },
+ {
+  "number": 79,
+  "why": "Trên một chiều đường có vạch phân làn, xe thô sơ chậm nên đi làn bên phải trong cùng; xe cơ giới và xe máy chuyên dùng đi làn bên trái. Cách chia này tách xe chậm khỏi xe nhanh.",
+  "trap": "Câu cho xe cơ giới đi trên tất cả các làn đúng phần xe thô sơ nhưng sai phần xe cơ giới: xe cơ giới đi làn bên trái, không đi vào làn của xe thô sơ.",
+  "realDriving": "Khi phải rẽ phải qua làn xe thô sơ, nhìn gương phải và điểm mù để nhường xe đạp trước khi đánh lái.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 13",
+    "quote": "Trên một chiều đường có vạch kẻ phân làn đường, xe thô sơ phải đi trên làn đường bên phải trong cùng, xe cơ giới, xe máy chuyên dùng đi trên làn đường bên trái."
+   }
+  ]
+ },
+ {
+  "number": 80,
+  "why": "Từ 22 giờ đến 05 giờ trong đô thị và khu đông dân cư, muốn xin vượt chỉ được báo bằng đèn. Còi bị cấm trong khung giờ này để giữ yên tĩnh.",
+  "trap": "Báo bằng cả còi và đèn tưởng là an toàn hơn, nhưng vẫn là dùng còi trong giờ cấm.",
+  "realDriving": "Nháy pha ngắn một hai lần rồi trả về cốt, chờ xe trước bật xi nhan phải và dạt sang mới vượt.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 14",
+    "quote": "trong đô thị và khu đông dân cư trong thời gian từ 22 giờ ngày hôm trước đến 05 giờ ngày hôm sau chỉ được báo hiệu xin vượt bằng đèn"
+   }
+  ]
+ },
+ {
+  "number": 81,
+  "why": "Khi đủ an toàn, xe phía trước phải giúp xe sau vượt nhanh và gọn: giảm tốc độ, bật tín hiệu rẽ phải để báo được vượt, đi sát bên phải cho đến khi xe sau vượt xong.",
+  "trap": "Tăng tốc làm xe sau phải chạy lâu hơn ở phần đường bên trái. Đi sát bên trái thì chắn đúng phía xe sau cần vượt.",
+  "realDriving": "Nhả ga cho xe chậm lại và giữ sát phải đến khi xe kia đã vượt hẳn lên, đừng vội tăng ga trở lại.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 14",
+    "quote": "nếu đủ điều kiện an toàn thì phải giảm tốc độ, có tín hiệu rẽ phải để báo hiệu cho người điều khiển phương tiện tham gia giao thông đường bộ phía sau biết được vượt và đi sát về bên phải của phần đường xe chạy cho đến khi xe sau đã vượt qua"
+   }
+  ]
+ },
+ {
+  "number": 82,
+  "why": "Chưa đủ an toàn thì xe trước bật tín hiệu rẽ trái để báo xe sau chưa được vượt. Nhớ theo cặp: tín hiệu phải là được vượt, tín hiệu trái là chưa được vượt.",
+  "trap": "Tiếp tục đi mà không ra hiệu khiến xe sau không biết phía trước có nguy hiểm. Tăng tốc cũng không phải là tín hiệu báo chưa được vượt.",
+  "realDriving": "Thấy xe ngược chiều khi xe sau xin vượt, bật xi nhan trái và giữ nguyên làn. Khi đường trống thì tắt, chuyển sang xi nhan phải.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 14",
+    "quote": "Trường hợp có chướng ngại vật hoặc không đủ điều kiện an toàn thì người điều khiển phương tiện tham gia giao thông đường bộ phía trước có tín hiệu rẽ trái để báo hiệu cho người điều khiển phương tiện tham gia giao thông đường bộ phía sau biết là chưa được vượt."
+   }
+  ]
+ },
+ {
+  "number": 83,
+  "why": "Xe chuyển hướng cắt ngang đường đi của người khác nên phải nhường người đi bộ, xe thô sơ và xe đi ngược chiều. Chỉ rẽ khi không gây trở ngại hoặc nguy hiểm.",
+  "trap": "Tín hiệu chuyển hướng chỉ báo ý định, không cho quyền buộc xe khác dừng lại. Rẽ thật nhanh cũng không thay được việc nhường đường.",
+  "realDriving": "Khi rẽ trái, giữ chân phanh và chờ xe ngược chiều đi hết. Nhìn cả vạch người đi bộ ở đường sắp rẽ vào rồi mới đi.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 15",
+    "quote": "phải nhường đường cho người đi bộ, xe thô sơ, xe đi ngược chiều và chỉ chuyển hướng khi không gây trở ngại hoặc nguy hiểm cho người, phương tiện khác"
+   }
+  ]
+ },
+ {
+  "number": 84,
+  "why": "Trước khi chuyển hướng phải làm đủ: quan sát, giữ khoảng cách với xe sau, giảm tốc độ, báo hướng rẽ và chuyển dần sang làn gần hướng rẽ. Tín hiệu phải giữ liên tục trong khi rẽ.",
+  "trap": "Nhìn gương thấy trống rồi rẽ nhanh vẫn sai vì thiếu giảm tốc độ và thiếu tín hiệu. Gương còn có điểm mù.",
+  "realDriving": "Khi rẽ góc rộng, xi nhan có thể tự tắt sớm do trả lái. Nghe tiếng tách và bật lại nếu chưa rẽ xong.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 15",
+    "quote": "phải quan sát, bảo đảm khoảng cách an toàn với xe phía sau, giảm tốc độ và có tín hiệu báo hướng rẽ"
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 15",
+    "quote": "Tín hiệu báo hướng rẽ hoặc tín hiệu bằng tay phải sử dụng liên tục trong quá trình chuyển hướng."
+   }
+  ]
+ },
+ {
+  "number": 99,
+  "why": "Đường ngang này không có gì báo tàu sắp tới, nên người lái phải tự kiểm tra. Bắt buộc dừng về bên phải, trước vạch dừng xe, quan sát hai phía và chỉ qua khi không có tàu tới.",
+  "trap": "Chỉ quan sát rồi đi qua là thiếu bước dừng lại. Mốc phải dừng là vạch dừng xe, không phải khoảng cách 3 mét tính từ ray.",
+  "realDriving": "Dừng hẳn, hạ kính, tắt nhạc để nghe tiếng tàu, nhìn trái phải rồi mới đi. Chỉ qua khi bên kia ray còn đủ chỗ cho xe.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 24",
+    "quote": "Khi tới đường ngang không có người gác, chắn đường bộ, chuông, đèn tín hiệu, người tham gia giao thông đường bộ phải dừng lại về bên phải đường của mình, trước vạch dừng xe và quan sát hai phía, khi không có phương tiện giao thông đường sắt tới mới được đi qua."
+   }
+  ]
+ },
+ {
+  "number": 100,
+  "why": "Các dấu hiệu này báo tàu sắp tới hoặc đường đang đóng. Phải dừng về bên phải đường của mình, trước vạch dừng xe, để không chắn xe ngược chiều đang thoát khỏi đường ngang.",
+  "trap": "Các câu đều nói dừng trước vạch, chỉ khác vị trí. Dừng giữa đường hoặc bên trái sẽ lấn sang phía xe ngược chiều.",
+  "realDriving": "Nghe chuông hoặc thấy đèn đỏ nháy là phanh dừng ngay trước vạch, dù chắn chưa hạ. Chờ lâu thì về P và kéo phanh tay.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 24",
+    "quote": "Khi có hiệu lệnh của nhân viên gác chắn, đèn đỏ sáng nhấp nháy, chuông kêu, chắn đường bộ đang dịch chuyển hoặc đã đóng, người tham gia giao thông đường bộ phải dừng lại về bên phải đường của mình, trước vạch dừng xe."
+   }
+  ]
+ },
+ {
+  "number": 101,
+  "why": "Xe kẹt trên đường ray có thể bị tàu đâm, mà tàu cần quãng đường rất dài mới dừng được. Vì vậy việc phải làm ngay là báo hiệu để dừng tàu và thực hiện các biện pháp bảo đảm an toàn.",
+  "trap": "Đi tìm nhà ga hoặc tự sửa xe đều làm mất thời gian trong khi tàu có thể tới bất cứ lúc nào.",
+  "realDriving": "Đưa mọi người ra khỏi xe và xa đường ray trước, rồi chạy dọc ngoài ray về phía tàu có thể tới, vẫy đèn hoặc vải sáng màu.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 24",
+    "quote": "người điều khiển phương tiện tham gia giao thông đường bộ và người có mặt phải ngay lập tức báo hiệu để dừng tàu, thực hiện các biện pháp bảo đảm an toàn"
+   }
+  ]
+ },
+ {
+  "number": 103,
+  "why": "Trong hầm: xe cơ giới bật đèn chiếu gần, xe thô sơ bật đèn hoặc có vật phát sáng, không dừng, đỗ. Gặp sự cố thì vào vị trí khẩn cấp; không di chuyển được thì bật đèn khẩn cấp và đặt cảnh báo phía sau xe.",
+  "trap": "Đèn trong hầm phải là đèn chiếu gần, không phải chiếu xa. Quay đầu xe và lùi xe trong hầm đều bị cấm, không có chuyện “khi cần thiết”.",
+  "realDriving": "Bật đèn cốt trước khi vào hầm và tháo kính râm. Để ý vị trí dừng khẩn cấp gần nhất khi chạy qua.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 26",
+    "quote": "Xe cơ giới, xe máy chuyên dùng phải bật đèn chiếu gần; xe thô sơ phải bật đèn hoặc có vật phát sáng báo hiệu; 2. Không dừng xe, đỗ xe trong hầm đường bộ;"
+   }
+  ]
+ },
+ {
+  "number": 108,
+  "why": "Chỉ được vượt khi phía trước không có chướng ngại vật và xe trước không đang xin vượt xe khác. Vướng một trong hai điều này thì phần đường bên trái không còn an toàn, không được vượt.",
+  "trap": "Xe trước đã bật tín hiệu rẽ phải và tránh về bên phải là điều kiện để được vượt, không phải trường hợp cấm. Vì vậy không thể chọn cả hai.",
+  "realDriving": "Trước khi sang trái, tự hỏi: đường trống chưa, xe trước có định vượt không, xe sau có đang vượt mình không. Còn nghi ngờ thì chờ.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 14",
+    "quote": "Xe xin vượt chỉ được vượt khi không có chướng ngại vật phía trước, không có xe chạy ngược chiều trong đoạn đường định vượt, xe chạy trước không có tín hiệu vượt xe khác, đã có tín hiệu rẽ phải và tránh về bên phải."
+   }
+  ]
+ },
+ {
+  "number": 109,
+  "why": "Bình thường phải vượt bên trái. Được vượt bên phải khi xe trước có tín hiệu rẽ trái, đang rẽ trái, hoặc khi xe chuyên dùng đang làm việc trên đường mà không thể vượt bên trái.",
+  "trap": "Xe trước chỉ đi sát lề bên trái, không có tín hiệu rẽ trái và không rẽ trái, thì không thuộc trường hợp được vượt bên phải.",
+  "realDriving": "Khi đi lên bên phải xe đang chờ rẽ trái, chạy chậm và nhìn gương phải vì xe máy hay luồn cùng lúc.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 14",
+    "quote": "trường hợp khi xe phía trước có tín hiệu rẽ trái hoặc đang rẽ trái hoặc khi xe chuyên dùng đang làm việc trên đường mà không thể vượt bên trái thì được vượt về bên phải"
+   }
+  ]
+ },
+ {
+  "number": 110,
+  "why": "Người lái xe mô tô cũng nhường vượt như mọi xe khác: giảm tốc độ, bật tín hiệu rẽ phải để báo được vượt và đi sát bên phải cho đến khi xe sau vượt xong.",
+  "trap": "Câu nói đi sát bên phải nhưng lại “tăng tốc độ” chỉ đúng một nửa: tăng tốc làm xe sau vượt lâu hơn và nguy hiểm hơn.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 14",
+    "quote": "nếu đủ điều kiện an toàn thì phải giảm tốc độ, có tín hiệu rẽ phải để báo hiệu cho người điều khiển phương tiện tham gia giao thông đường bộ phía sau biết được vượt và đi sát về bên phải của phần đường xe chạy cho đến khi xe sau đã vượt qua"
+   }
+  ]
+ },
+ {
+  "number": 111,
+  "why": "Đường cao tốc dành cho dòng xe chạy nhanh. Xe máy chuyên dùng có tốc độ thiết kế thấp hơn mức tối thiểu, xe bốn bánh có gắn động cơ chở người hoặc chở hàng, mô tô, xe gắn máy, xe thô sơ và người đi bộ đều không được vào.",
+  "trap": "Để ý chữ “nhỏ hơn” và “lớn hơn”. Xe có tốc độ thiết kế lớn hơn mức tối thiểu không thuộc diện bị cấm này.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 25",
+    "quote": "Xe máy chuyên dùng có tốc độ thiết kế nhỏ hơn tốc độ tối thiểu quy định đối với đường cao tốc, xe chở người bốn bánh có gắn động cơ, xe chở hàng bốn bánh có gắn động cơ, xe mô tô, xe gắn máy, các loại xe tương tự xe mô tô, xe gắn máy, xe thô sơ, người đi bộ không được đi trên đường cao tốc"
+   }
+  ]
+ },
+ {
+  "number": 113,
+  "why": "Cả hai nhóm hành vi đều bị cấm. Trên cao tốc chỉ được dừng, đỗ ở nơi quy định, trừ khi gặp sự cố buộc phải dừng; lùi xe và quay đầu xe thì không được làm. Xe phía sau chạy rất nhanh, khó tránh kịp.",
+  "realDriving": "Cần nghỉ, nghe điện thoại hay xem bản đồ thì chờ đến trạm dừng nghỉ, đừng tấp vào làn khẩn cấp.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 25",
+    "quote": "Chỉ được dừng xe, đỗ xe ở nơi quy định; trường hợp gặp sự cố kỹ thuật hoặc bất khả kháng khác buộc phải dừng xe, đỗ xe thì được dừng xe, đỗ xe ở làn dừng khẩn cấp cùng chiều xe chạy"
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 16",
+    "quote": "Không được lùi xe ở đường một chiều, khu vực cấm dừng, trên phần đường dành cho người đi bộ qua đường, nơi đường bộ giao nhau, đường bộ giao nhau cùng mức với đường sắt, nơi tầm nhìn bị che khuất, trong hầm đường bộ, trên đường cao tốc."
+   }
+  ]
+ },
+ {
+  "number": 114,
+  "why": "Ưu tiên đưa xe vào làn dừng khẩn cấp cùng chiều và bật đèn khẩn cấp. Nếu xe không vào được làn đó thì bật đèn khẩn cấp, đặt biển hoặc đèn cảnh báo phía sau xe tối thiểu 150 mét và báo ngay cho Cảnh sát giao thông hoặc cơ quan quản lý đường cao tốc.",
+  "trap": "Làn xe chạy bên phải trong cùng vẫn là làn đang có xe chạy, không phải làn dừng khẩn cấp. Dừng ngay tại chỗ cũng rất dễ bị đâm từ phía sau.",
+  "realDriving": "Xe yếu đi thì bật đèn khẩn cấp, lăn vào làn khẩn cấp khi còn đà. Cho mọi người ra ngoài hộ lan rồi mới gọi cứu hộ.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 25",
+    "quote": "được dừng xe, đỗ xe ở làn dừng khẩn cấp cùng chiều xe chạy và phải có báo hiệu bằng đèn khẩn cấp; trường hợp xe không thể di chuyển được vào làn dừng khẩn cấp, phải có báo hiệu bằng đèn khẩn cấp và đặt biển hoặc đèn cảnh báo về phía sau xe khoảng cách tối thiểu 150 mét"
+   }
+  ]
+ },
+ {
+  "number": 115,
+  "why": "Trên cao tốc không được quay đầu, lùi xe hay chạy trên lề đường. Lỡ lối ra thì chỉ còn cách đi tiếp và ra ở lối tiếp theo.",
+  "trap": "Lùi một đoạn ngắn trên lề có vẻ tiện, nhưng xe phía sau chạy nhanh và không ngờ có xe lùi ngược về phía mình.",
+  "realDriving": "Thấy biển báo lối ra từ xa thì chuyển dần sang làn phải sớm. Nếu đã lỡ, giữ tốc độ và để bản đồ tính lại đường.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 16",
+    "quote": "Không được lùi xe ở đường một chiều, khu vực cấm dừng, trên phần đường dành cho người đi bộ qua đường, nơi đường bộ giao nhau, đường bộ giao nhau cùng mức với đường sắt, nơi tầm nhìn bị che khuất, trong hầm đường bộ, trên đường cao tốc."
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 25",
+    "quote": "Không được cho xe chạy ở làn dừng xe khẩn cấp và phần lề đường;"
+   }
+  ]
+ },
+ {
+  "number": 116,
+  "why": "Không được chạy ở làn dừng xe khẩn cấp, kể cả khi ùn tắc. Làn này phải để trống cho xe gặp sự cố và xe cứu hộ, cứu thương đi tới.",
+  "trap": "Tắc đường không phải là sự cố kỹ thuật hay bất khả kháng buộc xe mình phải dừng, nên không phải lý do để vào làn khẩn cấp.",
+  "realDriving": "Gặp ùn tắc, bật đèn cảnh báo nguy hiểm để báo xe sau, giữ khoảng cách với xe trước và ở yên trong làn của mình.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 25",
+    "quote": "Không được cho xe chạy ở làn dừng xe khẩn cấp và phần lề đường;"
+   }
+  ]
+ },
+ {
+  "number": 193,
+  "why": "Còi là tín hiệu cảnh báo, không phải cách đòi đường. Người có văn hóa chỉ bấm khi thật cần, bấm ngắn, không bấm liên tục và dùng còi có âm lượng đúng quy định.",
+  "trap": "Không bao giờ dùng còi nghe có vẻ lịch sự, nhưng khi có nguy cơ va chạm mà không cảnh báo thì lại gây nguy hiểm.",
+  "realDriving": "Đèn vừa xanh mà xe trước chưa đi, chờ một chút. Nếu cần thì bấm một tiếng thật ngắn.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 21",
+    "quote": "Không sử dụng còi liên tục; không sử dụng còi có âm lượng không đúng quy định;"
+   }
+  ]
+ },
+ {
+  "number": 210,
+  "why": "Quay đầu phải chọn nơi được phép, đi chậm và báo tín hiệu thường xuyên. Ở nơi nguy hiểm như mép vực, quay đầu xe về phía nguy hiểm vì người lái nhìn phía trước rõ nhất, dễ dừng đúng lúc; đuôi xe khó quan sát nên để ở phía an toàn.",
+  "trap": "Hai câu gần giống nhau, chỉ cần soi hai chỗ: tốc độ phải thấp, không phải tối đa; và đầu xe hướng về phía nguy hiểm, không phải đuôi xe.",
+  "realDriving": "Dừng hẳn trước mỗi lần chuyển giữa D và R, kiểm tra đúng số rồi mới nhả phanh, cho xe bò bằng chân phanh.",
+  "basis": "technical"
+ },
+ {
+  "number": 216,
+  "why": "Rẽ phải theo thứ tự: bật tín hiệu từ xa, giảm tốc độ, quan sát phía trước, phía sau và nhất là bên phải, rồi từ từ rẽ. Bên phải hay có xe máy, xe đạp và người đi bộ nằm trong điểm mù.",
+  "trap": "Rẽ phải mà sang làn bên trái là ngược hướng rẽ. Câu có “bám sát bên phải” lại sai ở chỗ tăng tốc độ và chỉ quan sát bên trái.",
+  "realDriving": "Trước khi đánh lái, nhìn gương phải rồi ngoái liếc qua vai phải, vì xe máy hay vượt lên bên phải lúc bạn chậm lại.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 15",
+    "quote": "phải quan sát, bảo đảm khoảng cách an toàn với xe phía sau, giảm tốc độ và có tín hiệu báo hướng rẽ hoặc có tín hiệu bằng tay theo hướng rẽ đối với xe thô sơ không có đèn báo hướng rẽ, chuyển dần sang làn gần nhất với hướng rẽ"
+   }
+  ]
+ },
+ {
+  "number": 217,
+  "why": "Rẽ trái theo thứ tự: bật tín hiệu từ xa, giảm tốc độ, quan sát xung quanh, nhất là bên trái, chuyển sang làn bên trái rồi từ từ rẽ. Phải vào làn gần nhất với hướng rẽ để không cắt ngang xe khác.",
+  "trap": "Tăng tốc độ để qua nhanh và sang làn phải để mở rộng vòng cua đều sai: xe dễ mất kiểm soát và phải cắt ngang làn khác.",
+  "realDriving": "Khi chờ rẽ trái, giữ chân phanh và để bánh trước thẳng. Nếu bị đâm từ sau, xe sẽ không lao sang làn ngược chiều.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 15",
+    "quote": "phải quan sát, bảo đảm khoảng cách an toàn với xe phía sau, giảm tốc độ và có tín hiệu báo hướng rẽ hoặc có tín hiệu bằng tay theo hướng rẽ đối với xe thô sơ không có đèn báo hướng rẽ, chuyển dần sang làn gần nhất với hướng rẽ"
+   }
+  ]
+ },
+ {
+  "number": 219,
+  "why": "Có chuông hoặc chắn đã hạ thì dừng đúng khoảng cách, giữ xe bằng phanh tay nếu dốc hoặc chờ lâu. Khi đủ an toàn để qua thì về số thấp, ga nhẹ và không đổi số, để máy không chết giữa đường ray. Cả hai nhóm thao tác đều đúng.",
+  "trap": "Thanh chắn chưa hạ không có nghĩa là an toàn. Vẫn phải tự quan sát hai phía trước khi qua.",
+  "realDriving": "Xe số tự động cứ để D, đạp ga nhẹ và đều, qua một mạch. Chỉ bắt đầu qua khi bên kia ray còn đủ chỗ cho cả xe.",
+  "basis": "technical",
+  "issue": "Phần “không có chuông báo hoặc thanh chắn không hạ xuống” không nhắc bước dừng lại; khoản 2 Điều 24 buộc dừng trước vạch dừng xe ở đường ngang không có người gác, chắn, chuông, đèn tín hiệu. Phần về số thấp, không đổi số là kỹ thuật cho xe số sàn."
+ },
+ {
+  "number": 225,
+  "why": "Gặp xe ngược chiều ban đêm phải chuyển từ đèn chiếu xa sang chiếu gần để không làm chói mắt người đối diện. Mắt nhìn chếch sang phải theo chiều đi của mình để tránh lóa và vẫn bám được mép đường.",
+  "trap": "Đọc kỹ chiều chuyển đèn: từ xa sang gần, không phải từ gần sang xa. Nhìn thẳng vào đèn xe đối diện sẽ bị lóa, mất tầm nhìn trong chốc lát.",
+  "realDriving": "Xe đối diện vẫn để pha thì nhả ga, bám theo vạch mép đường bên phải. Đừng bật pha để trả đũa.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 20",
+    "quote": "Người lái xe, người điều khiển xe máy chuyên dùng phải tắt đèn chiếu xa, bật đèn chiếu gần trong các trường hợp sau đây:"
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 20",
+    "quote": "Khi gặp xe đi ngược chiều, trừ trường hợp dải phân cách có khả năng chống chói;"
+   }
+  ]
+ },
+ {
+  "number": 235,
+  "why": "Không có rào chắn và người điều khiển thì phải giảm tốc, dừng trước vạch dừng và quan sát hai phía. Không có tàu mới được qua; thấy tàu tới thì chờ tàu đi hết. Hai ý là hai tình huống của cùng một quy tắc nên đều đúng.",
+  "realDriving": "Sau khi một đoàn tàu đi qua, nhìn lại cả hai phía lần nữa vì có thể có tàu khác trên ray bên cạnh.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 24",
+    "quote": "phải dừng lại về bên phải đường của mình, trước vạch dừng xe và quan sát hai phía, khi không có phương tiện giao thông đường sắt tới mới được đi qua"
+   }
+  ]
+ }
+]

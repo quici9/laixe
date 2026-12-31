@@ -1,0 +1,149 @@
+[
+ {
+  "number": 534,
+  "verdict": "ok",
+  "reason": "Đã xem hình: xe khách và xe tải rẽ phải không cắt nhau, xe con rẽ trái phải nhường."
+ },
+ {
+  "number": 536,
+  "verdict": "ok",
+  "reason": "Đã xem hình: biển và hướng đi đúng; đáp án xác định được nhờ xe công an đi đầu, xe khách đi cuối; issue nêu trung thực."
+ },
+ {
+  "number": 540,
+  "verdict": "ok",
+  "reason": "Đã phóng to biển: hai xe ưu tiên cùng bậc, xe quân sự ở bên phải xe công an."
+ },
+ {
+  "number": 541,
+  "verdict": "ok",
+  "reason": "Đã phóng to biển W.220 phía xe B; điểm b khoản 2 Điều 17 đúng."
+ },
+ {
+  "number": 544,
+  "verdict": "unverified",
+  "reason": "Đã phóng to: biển W.205, xe con đã qua vạch đi bộ vào nơi giao nhau; Điều 22 và Điều 15 không trực tiếp hỗ trợ đáp án nên giữ bản nháp có ghi rõ cách hiểu.",
+  "replacement": {
+   "number": 544,
+   "why": "Xe con màu xanh đã qua vạch đi bộ và vào trong nơi giao nhau, còn xe bạn vẫn ở sau vạch dừng. Theo cách xét thứ tự khi ôn thi, xe đã vào nơi giao nhau được đi trước, nên bạn chờ xe con rẽ trái xong rồi đi thẳng.",
+   "trap": "Biển trong hình là W.205, đường giao nhau cùng cấp, không phải biển cho bạn quyền ưu tiên. Đừng vì mình đi thẳng mà cho rằng không cần nhường.",
+   "realDriving": "Thấy đầu xe khác đã vào giữa nơi giao nhau thì nhả ga, đặt chân lên phanh và để xe đó đi hết.",
+   "basis": "unverified",
+   "issue": "Bốn văn bản nguồn không có quy định nêu rõ xe đã vào nơi giao nhau được đi trước. Nếu chỉ áp dụng khoản 2 Điều 22 (nhường xe đến từ bên phải) ở nơi giao nhau cùng cấp thì xe con mới phải nhường, vì xe của bạn ở bên phải xe con. Khoản 3 Điều 15 cũng đòi hỏi xe con không gây trở ngại khi rẽ. Đáp án dường như dựa vào việc xe con đã vào trong nơi giao nhau."
+  }
+ },
+ {
+  "number": 547,
+  "verdict": "ok",
+  "reason": "Đã xem hình: đèn xanh, xe buýt ngược chiều, xe tải đang qua từ bên phải; khoản 3 Điều 15 đúng."
+ },
+ {
+  "number": 549,
+  "verdict": "ok",
+  "reason": "Đã xem hình: W.208 phía bạn, xe tải trên đường ưu tiên từ bên trái."
+ },
+ {
+  "number": 551,
+  "verdict": "ok",
+  "reason": "Đã xem hình: W.207 phía bạn, xe con rẽ phải, xe tải rẽ trái; thứ tự đúng."
+ },
+ {
+  "number": 567,
+  "verdict": "ok",
+  "reason": "Đã phóng to S.506b: nét đậm nối nhánh trái với nhánh phía trước; xe con ở bên phải bạn."
+ },
+ {
+  "number": 568,
+  "verdict": "ok",
+  "reason": "Đã xem hình: xe con từ bên phải, mô tô ngược chiều rẽ trái; thứ tự đúng."
+ },
+ {
+  "number": 572,
+  "verdict": "ok",
+  "reason": "Đã xem hình: xe đạp đi thẳng bên phải, xe tải từ trái vào đúng nhánh định rẽ; điều kiện chuyển hướng ở Điều 15 hỗ trợ đáp án."
+ },
+ {
+  "number": 573,
+  "verdict": "ok",
+  "reason": "Đã xem hình: xe con phía trước đang rẽ phải, người đi bộ ở lối rẽ; khoản 3 Điều 15 đúng."
+ },
+ {
+  "number": 574,
+  "verdict": "ok",
+  "reason": "Đã xem hình: STOP ở cả hai phía, xe khách đi thẳng ngược chiều, xe đạp cắt ngang; trích dẫn đúng."
+ },
+ {
+  "number": 575,
+  "verdict": "ok",
+  "reason": "Đã xem hình: W.207 có nhánh trái mảnh, xe tải ở nhánh có W.208."
+ },
+ {
+  "number": 576,
+  "verdict": "ok",
+  "reason": "Đã xem hình: xe đỗ mở cửa chắn phần đường của bạn; điểm c khoản 2 Điều 17 đúng."
+ },
+ {
+  "number": 582,
+  "verdict": "ok",
+  "reason": "Đã xem hình: W.208, đường cắt ngang trống; lời giải khớp mục C.8 và Điều 22."
+ },
+ {
+  "number": 583,
+  "verdict": "ok",
+  "reason": "Đã xem hình: xét bên phải ra xe đạp, mô tô, rồi xe của bạn rẽ trái."
+ },
+ {
+  "number": 584,
+  "verdict": "ok",
+  "reason": "Đã phóng to S.506a: nét đậm nối nhánh của bạn với nhánh trái; xe con ở bên phải xe tải."
+ },
+ {
+  "number": 585,
+  "verdict": "ok",
+  "reason": "Đã phóng to S.506b: đường ưu tiên từ nhánh trái ra nhánh phía trước."
+ },
+ {
+  "number": 586,
+  "verdict": "ok",
+  "reason": "Đã xem hình: P.132 phía bạn, xe con đang tới; mục B.32 đúng."
+ },
+ {
+  "number": 587,
+  "verdict": "fix",
+  "reason": "Nội dung đúng hình nhưng trích dẫn chỉ nêu địa điểm, thiếu phần buộc giảm tốc độ hoặc dừng lại; đã lấy cả đoạn đầu khoản 3 Điều 12.",
+  "replacement": {
+   "number": 587,
+   "why": "Biển I.423 và vạch trên mặt đường báo vị trí người đi bộ sang ngang; bên trái có người đứng sát lối qua đường. Tại đây bạn phải giảm tốc độ hoặc dừng lại, để người đi bộ qua trước rồi mới cho xe đi qua vạch.",
+   "trap": "Giảm tốc nhưng vẫn đi qua trước người đi bộ là chưa đủ: giảm tốc là để nhường họ.",
+   "realDriving": "Thấy người đứng ở đầu vạch, nhả ga sớm và dừng trước vạch, đừng dừng đè lên vạch.",
+   "basis": "law",
+   "citations": [
+    {
+     "docId": "ttatgt",
+     "article": "Điều 12",
+     "quote": "Người điều khiển phương tiện tham gia giao thông đường bộ phải quan sát, giảm tốc độ hoặc dừng lại để bảo đảm an toàn trong các trường hợp sau đây:\na) Tại nơi có vạch kẻ đường hoặc báo hiệu khác dành cho người đi bộ hoặc tại nơi mà người đi bộ, xe lăn của người khuyết tật đang qua đường;"
+    }
+   ]
+  }
+ },
+ {
+  "number": 588,
+  "verdict": "ok",
+  "reason": "Đã phóng to biển W.207: bạn ở đường ưu tiên, xe con từ nhánh bên phải."
+ },
+ {
+  "number": 589,
+  "verdict": "ok",
+  "reason": "Đã xem hình: xét bên phải ra xe tải, xe con, rồi xe của bạn rẽ trái."
+ },
+ {
+  "number": 591,
+  "verdict": "ok",
+  "reason": "Đã xem hình: đèn xanh, bạn rẽ trái, xe tải ngược chiều; khoản 3 Điều 15 đúng."
+ },
+ {
+  "number": 593,
+  "verdict": "ok",
+  "reason": "Đã xem hình: bên phải bạn trống, xe tải từ trái, xe đạp ngược chiều rẽ trái; thứ tự đúng."
+ }
+]

@@ -70,6 +70,7 @@ progress::-moz-progress-bar { background: var(--accent); }
 .home .today p:first-of-type { font-size: 19px; }
 .home .today button { margin-top: 16px; }
 .home .overall { display: grid; gap: 8px; margin-top: 12px; }
+.home .overall .quiet { justify-self: start; }
 .home .overall p { color: var(--muted); }
 .home .overall b { color: var(--text); }
 .home footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; column-gap: 16px; }
@@ -85,6 +86,8 @@ progress::-moz-progress-bar { background: var(--accent); }
 .question h1 { font-size: 20px; line-height: 1.4; letter-spacing: 0; font-weight: 650; }
 .figure { background: #fff; border-radius: var(--radius); padding: 10px; display: block; width: 100%; }
 .figure img { display: block; margin: 0 auto; width: auto; max-width: 100%; min-height: 120px; max-height: 38dvh; object-fit: contain; }
+.figure.again { padding: 6px; }
+.figure.again img { max-height: 22dvh; }
 .options { list-style: none; padding: 0; display: grid; gap: 10px; }
 .options button {
   width: 100%; min-height: 54px; display: flex; gap: 12px; align-items: baseline; text-align: left;
@@ -100,6 +103,14 @@ progress::-moz-progress-bar { background: var(--accent); }
 .options .wrong .key, .options .wrong small { color: var(--wrong); }
 .after { display: grid; gap: 12px; }
 .after aside { background: var(--note-bg); border-radius: var(--radius); padding: 14px 16px; display: grid; gap: 6px; }
+.explanation { display: grid; gap: 6px; }
+.explanation h2 { font-size: 15px; color: var(--muted); margin-top: 8px; }
+.explanation h2:first-child { margin-top: 0; }
+.explanation h2 small { font-size: 15px; font-weight: 400; }
+.explanation .unverified { background: var(--note-bg); border-radius: var(--radius); padding: 12px 16px; margin-bottom: 8px; }
+details summary { min-height: 44px; padding: 10px 0; cursor: pointer; color: var(--accent); }
+.explanation details { font-size: 16px; }
+.explanation blockquote { margin: 0 0 8px; padding-left: 14px; border-left: 3px solid var(--line); }
 .report { align-self: flex-start; font-size: 15px; color: var(--muted); text-decoration: underline; text-underline-offset: 3px; }
 .actions {
   display: grid; gap: 10px; background: var(--bg); border-top: 1px solid var(--line);
@@ -123,6 +134,13 @@ dialog::backdrop { background: rgb(0 0 0 / 0.6); }
 
 .data { gap: 28px; }
 .data section { display: grid; gap: 10px; }
+.confusing details { border-bottom: 1px solid var(--line); }
+.confusing { gap: 8px; }
+.confusing h1 { margin-bottom: 12px; }
+.confusing summary { font-weight: 600; }
+.confusing ul { list-style: none; margin: 0; padding: 12px 0 20px; display: grid; gap: 16px; }
+.confusing li { display: grid; gap: 8px; }
+.confusing li img { background: #fff; border-radius: 10px; padding: 8px; max-width: 100%; max-height: 180px; justify-self: start; }
 .back { align-self: flex-start; }
 .range { display: flex; align-items: center; gap: 16px; min-height: 48px; }
 .range input { flex: 1; accent-color: var(--accent); height: 32px; }

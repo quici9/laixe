@@ -1,0 +1,162 @@
+[
+ {
+  "number": 1,
+  "verdict": "ok",
+  "reason": "Khớp khoản 5 Điều 2; bẫy về phần đường xe cơ giới và lề đường đúng."
+ },
+ {
+  "number": 2,
+  "verdict": "ok",
+  "reason": "Khớp khoản 6 Điều 2; điểm khác biệt 'đủ chiều rộng' đúng."
+ },
+ {
+  "number": 3,
+  "verdict": "ok",
+  "reason": "Khớp khoản 2 Điều 27 Luật Đường bộ; hai câu sai đúng là chỉ nêu một chiều."
+ },
+ {
+  "number": 4,
+  "verdict": "ok",
+  "reason": "Khớp khoản 7 Điều 24 Luật Đường bộ, nêu đủ hai công dụng."
+ },
+ {
+  "number": 6,
+  "verdict": "ok",
+  "reason": "Khớp khoản 9 và khoản 10 Điều 2; phân biệt đúng hai khái niệm."
+ },
+ {
+  "number": 7,
+  "verdict": "ok",
+  "reason": "Khoản 9 Điều 2 chỉ gắn tên 'người lái xe' với xe cơ giới."
+ },
+ {
+  "number": 8,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu cả ba khoản đầu Điều 34: xe đạp là thô sơ, máy kéo là xe máy chuyên dùng."
+ },
+ {
+  "number": 9,
+  "verdict": "ok",
+  "reason": "Đủ các loại xe thô sơ ở khoản 2 Điều 34; xe gắn máy đúng là xe cơ giới."
+ },
+ {
+  "number": 10,
+  "verdict": "ok",
+  "reason": "Khớp khoản 2 Điều 2, hai ý ghép lại mới đủ."
+ },
+ {
+  "number": 11,
+  "verdict": "ok",
+  "reason": "Khớp khoản 8 Điều 2."
+ },
+ {
+  "number": 12,
+  "verdict": "ok",
+  "reason": "Khớp khoản 9 Điều 2; ví dụ xe máy chuyên dùng đúng theo Điều 34."
+ },
+ {
+  "number": 13,
+  "verdict": "ok",
+  "reason": "Khớp khoản 10 Điều 2; lời khuyên ưu tiên hiệu lệnh người điều khiển là đúng."
+ },
+ {
+  "number": 14,
+  "verdict": "ok",
+  "reason": "Khớp khoản 1 Điều 18, có nhắc ngoại lệ; thao tác xe số tự động an toàn."
+ },
+ {
+  "number": 15,
+  "verdict": "ok",
+  "reason": "Khớp khoản 2 Điều 18, gồm cả phần đánh lái và chèn bánh; thao tác an toàn."
+ },
+ {
+  "number": 16,
+  "verdict": "ok",
+  "reason": "Khớp khoản 1 Điều 44 Luật Đường bộ; bẫy đúng là định nghĩa quốc lộ ở Điều 8."
+ },
+ {
+  "number": 18,
+  "verdict": "ok",
+  "reason": "Đã dò đủ 7 khoản Điều 9 Luật Đường bộ; hai câu sai đúng là thiếu đường bên hoặc đường nội bộ."
+ },
+ {
+  "number": 29,
+  "verdict": "ok",
+  "reason": "Khớp khoản 10 và khoản 11 Điều 9; ngoại lệ quốc phòng, an ninh nêu đúng."
+ },
+ {
+  "number": 31,
+  "verdict": "ok",
+  "reason": "Khớp khoản 17 Điều 9, không có ngoại lệ."
+ },
+ {
+  "number": 104,
+  "verdict": "ok",
+  "reason": "Khớp điểm b khoản 1 Điều 29; lý do kỹ thuật và lời khuyên cứu hộ đúng."
+ },
+ {
+  "number": 105,
+  "verdict": "ok",
+  "reason": "Khớp khoản 2 Điều 29."
+ },
+ {
+  "number": 106,
+  "verdict": "ok",
+  "reason": "Đủ điểm a, b, c khoản 1 Điều 29; ngoại lệ hàng siêu trường, siêu trọng nêu đúng."
+ },
+ {
+  "number": 118,
+  "verdict": "ok",
+  "reason": "Khớp điểm b khoản 1 Điều 59 và hạng C1 ở Điều 57."
+ },
+ {
+  "number": 119,
+  "verdict": "ok",
+  "reason": "Khớp hạng A1, B ở Điều 57 và mốc 18 tuổi ở Điều 59."
+ },
+ {
+  "number": 120,
+  "verdict": "ok",
+  "reason": "Khớp điểm đ khoản 1 Điều 59 và hạng D ở Điều 57."
+ },
+ {
+  "number": 121,
+  "verdict": "ok",
+  "reason": "Khớp điểm e khoản 1 Điều 59."
+ },
+ {
+  "number": 122,
+  "verdict": "ok",
+  "reason": "Khớp điểm d khoản 1 Điều 59; dãy mốc tuổi 16, 18, 21, 24, 27 đúng."
+ },
+ {
+  "number": 123,
+  "verdict": "ok",
+  "reason": "Khớp Điều 59; mốc 50 km/h của xe gắn máy đúng theo Điều 34."
+ },
+ {
+  "number": 124,
+  "verdict": "ok",
+  "reason": "Khớp hạng A1, B1 ở Điều 57; trường hợp riêng của người khuyết tật đã ghi ở issue."
+ },
+ {
+  "number": 125,
+  "verdict": "ok",
+  "reason": "Khớp điểm a khoản 1 Điều 57; lỗi mất số mũ của nguồn đã được ghi chú."
+ },
+ {
+  "number": 126,
+  "verdict": "ok",
+  "reason": "Khớp điểm b khoản 1 Điều 57; lỗi mất số mũ của nguồn đã được ghi chú."
+ },
+ {
+  "number": 127,
+  "verdict": "ok",
+  "reason": "Khớp điểm d khoản 1 Điều 57."
+ },
+ {
+  "number": 128,
+  "verdict": "ok",
+  "reason": "Khớp điểm đ khoản 1 Điều 57; xe trên 7.500 kg đúng là hạng C."
+ }
+]

@@ -1,0 +1,267 @@
+[
+ {
+  "number": 184,
+  "verdict": "ok",
+  "reason": "Hai câu đều là phẩm chất đúng, lời giải nêu đủ hai mặt."
+ },
+ {
+  "number": 185,
+  "verdict": "ok",
+  "reason": "Hai câu bổ sung nhau; lời khuyên nhường xe nhập làn an toàn."
+ },
+ {
+  "number": 186,
+  "verdict": "ok",
+  "reason": "Lý do giảm tốc đúng và rà phanh sau khi qua nước là kỹ thuật chuẩn."
+ },
+ {
+  "number": 187,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu khoản 1 Điều 10 và khoản 28 Điều 9, đủ căn cứ kết luận là vi phạm."
+ },
+ {
+  "number": 188,
+  "verdict": "fix",
+  "reason": "Cách ép trực tiếp mà sơ cứu hiện nay ưu tiên chỉ nằm trong issue, người học không thấy; đã đưa vào lời giải và lời khuyên.",
+  "replacement": {
+   "number": 188,
+   "why": "Máu phun thành tia, mạnh lên theo nhịp mạch đập là dấu hiệu đứt động mạch. Đề thi chọn cầm máu không trực tiếp: ép chặn động mạch ở đoạn giữa vết thương và tim để giảm máu chảy tới. Lưu ý: hướng dẫn sơ cứu hiện nay khác đề thi, ưu tiên ép thật mạnh ngay lên vết thương trước.",
+   "trap": "Cầm máu trực tiếp là ép ngay lên vết thương. Ngoài đời nên làm việc này trước, nhưng đây không phải câu đề thi chọn. Khi thi, nhớ \"phun thành tia\" đi với \"chặn động mạch\".",
+   "realDriving": "Gọi 115. Đeo găng hoặc lót túi ni lông, dùng vải sạch ép mạnh liên tục lên vết thương. Tay, chân vẫn chảy ồ ạt thì buộc garô phía trên vết thương và ghi giờ buộc.",
+   "basis": "technical",
+   "issue": "Đáp án đề thi (chặn động mạch) khác hướng dẫn sơ cứu hiện nay (ép trực tiếp trước, garô nếu không cầm được). Lời giải đã nêu rõ sự khác biệt."
+  }
+ },
+ {
+  "number": 189,
+  "verdict": "ok",
+  "reason": "Phân biệt đúng hành vi có văn hóa và hành vi vi phạm."
+ },
+ {
+  "number": 190,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu Điều 10, Điều 30 và nghĩa vụ đội mũ ở Điều 33."
+ },
+ {
+  "number": 191,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu Điều 10 và khoản 2 Điều 33, khớp cả hai nghĩa vụ."
+ },
+ {
+  "number": 192,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu Điều 10 và khoản 2 Điều 9: cấm lái khi có nồng độ cồn, không có mức cho phép."
+ },
+ {
+  "number": 194,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu đủ ba điểm của khoản 1 Điều 80."
+ },
+ {
+  "number": 195,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu đủ năm trách nhiệm ở khoản 2 Điều 80."
+ },
+ {
+  "number": 196,
+  "verdict": "fix",
+  "reason": "Thiếu lưu ý cho người học rằng hồi sức hiện nay phải ép tim, chỉ nói hô hấp nhân tạo là chưa an toàn.",
+  "replacement": {
+   "number": 196,
+   "why": "Phải khai thông đường thở trước thì hơi thổi vào mới tới được phổi. Trình tự đề thi cần: đặt nạn nhân nằm ngửa, làm thông đường thở, rồi hô hấp nhân tạo. Lưu ý: đề chỉ nhắc phần hô hấp; hướng dẫn hiện nay còn yêu cầu ép tim khi nạn nhân không phản ứng và không thở bình thường.",
+   "trap": "Câu chỉ nói \"thực hiện hô hấp nhân tạo\" thiếu bước khai thông đường thở. Nếu lưỡi hoặc dị vật đang bịt họng thì thổi ngạt không có tác dụng.",
+   "realDriving": "Gọi 115, bật loa ngoài để được hướng dẫn. Nạn nhân không phản ứng, không thở bình thường: ép mạnh và nhanh ở giữa ngực; chưa biết thổi ngạt thì cứ ép tim liên tục.",
+   "basis": "technical",
+   "issue": "Hướng dẫn hồi sức hiện nay yêu cầu ép tim ngoài lồng ngực khi nạn nhân không phản ứng và không thở bình thường; câu hỏi chỉ nhắc hô hấp nhân tạo. Đáp án vẫn đúng trong hai câu cho sẵn."
+  }
+ },
+ {
+  "number": 199,
+  "verdict": "ok",
+  "reason": "Khoản 2 Điều 80 hỗ trợ đúng; lời khuyên giữ an toàn hiện trường hợp lý."
+ },
+ {
+  "number": 200,
+  "verdict": "ok",
+  "reason": "Khoản 1 Điều 10 hỗ trợ đúng việc đi bên phải, đúng phần đường."
+ },
+ {
+  "number": 201,
+  "verdict": "ok",
+  "reason": "Đã đối chiếu khoản 2 Điều 21 và Điều 10; bẫy đọc ngược đề là đúng."
+ },
+ {
+  "number": 202,
+  "verdict": "ok",
+  "reason": "Cả ba nhóm biện pháp phòng cháy đều đúng, lời khuyên an toàn."
+ },
+ {
+  "number": 203,
+  "verdict": "fix",
+  "reason": "Lời giải chấp nhận dùng nước mà không cảnh báo cho người học về cháy do điện, xăng dầu và pin xe điện.",
+  "replacement": {
+   "number": 203,
+   "why": "Cần làm cả hai: ngắt điện, gọi người giúp và gọi 114; đồng thời chọn cách dập lửa theo tình trạng nhiên liệu. Khi xăng dầu đã trào ra, phải dùng bình chữa cháy, cát hoặc vật phủ nhúng nước để ngăn không khí. Lưu ý: đề cho dùng nước khi nhiên liệu chưa trào ra, nhưng thực tế nên ưu tiên bình chữa cháy.",
+   "trap": "Điểm dễ nhầm là dùng nước. Xăng dầu nhẹ hơn nước, nổi lên và chảy lan, nên dội nước khi nhiên liệu đã trào ra có thể làm đám cháy lan rộng.",
+   "realDriving": "Không dội nước vào lửa do điện hoặc xăng dầu. Lửa lớn, lan nhanh, hoặc cháy pin xe điện: đưa mọi người ra xa và gọi 114, đừng cố dập.",
+   "basis": "technical",
+   "issue": "Đề cho phép dùng nước khi nhiên liệu chưa trào ra mà không loại trừ cháy do điện. Lời giải đã thêm lưu ý an toàn."
+  }
+ },
+ {
+  "number": 204,
+  "verdict": "ok",
+  "reason": "Trình tự dừng xe, tắt điện, sơ tán và cảnh báo không mở nắp ca-pô đều đúng chuẩn."
+ },
+ {
+  "number": 205,
+  "verdict": "fix",
+  "reason": "Điều kiện an toàn khi cho người bỏng uống nước chỉ nằm trong issue, người học không thấy; đã đưa vào lời khuyên.",
+  "replacement": {
+   "number": 205,
+   "why": "Sơ cứu bỏng gồm đủ các bước: gọi 115 và giữ an toàn cho mình; tách nạn nhân khỏi nguồn nhiệt, làm mát vết bỏng bằng nước sạch không quá lạnh; bù nước nếu còn tỉnh, giữ ấm và đưa đi cơ sở y tế.",
+   "trap": "Ba câu là ba giai đoạn nối tiếp nhau, không loại trừ nhau. Chọn riêng câu làm mát vết bỏng là thiếu gọi cấp cứu và chăm sóc sau đó.",
+   "realDriving": "Làm mát bằng nước sạch chảy nhẹ khoảng 20 phút, không chườm đá, không bôi kem đánh răng. Không bóc quần áo dính da. Chỉ cho uống từng ngụm nếu tỉnh hẳn, nuốt được, không nôn.",
+   "basis": "technical",
+   "issue": "Đề nói đơn giản \"cho uống bù nước\" khi nạn nhân còn tỉnh; người bỏng nặng nên để nhân viên y tế quyết định. Lời khuyên đã nêu điều kiện an toàn."
+  }
+ },
+ {
+  "number": 227,
+  "verdict": "ok",
+  "reason": "Hình đúng là chữ BRAKE và dấu chấm than trong vòng tròn; lưu ý dầu phanh đã có."
+ },
+ {
+  "number": 228,
+  "verdict": "ok",
+  "reason": "Hình đúng là bình dầu nhỏ giọt; lời khuyên tắt máy ngay là chuẩn."
+ },
+ {
+  "number": 229,
+  "verdict": "ok",
+  "reason": "Hình đúng là xe nhìn từ trên với hai cánh cửa mở."
+ },
+ {
+  "number": 230,
+  "verdict": "ok",
+  "reason": "Hình đúng là người ngồi có dây đai, không có hình túi khí."
+ },
+ {
+  "number": 231,
+  "verdict": "ok",
+  "reason": "Hình đúng là cột bơm nhiên liệu có vòi."
+ },
+ {
+  "number": 232,
+  "verdict": "ok",
+  "reason": "Lý do nhiên liệu sinh học thay một phần nhiên liệu hóa thạch là đúng."
+ },
+ {
+  "number": 233,
+  "verdict": "ok",
+  "reason": "Các biện pháp tiết kiệm nhiên liệu đều đúng kỹ thuật."
+ },
+ {
+  "number": 259,
+  "verdict": "ok",
+  "reason": "Tác dụng gương và lời khuyên kiểm tra điểm mù đều đúng."
+ },
+ {
+  "number": 264,
+  "verdict": "ok",
+  "reason": "Trình tự lau que, cắm lại và đọc giữa hai vạch là đúng."
+ },
+ {
+  "number": 265,
+  "verdict": "fix",
+  "reason": "Nay đã có Nghị định 168 làm căn cứ cho kính an toàn và các loại đèn; thay bản chưa xác minh.",
+  "replacement": {
+   "number": 265,
+   "why": "Cả hai câu đều là yêu cầu bắt buộc của ô tô: kính an toàn, phanh và lái có hiệu lực, còi đúng chuẩn; đủ đèn, có bộ phận giảm thanh, giảm khói. Xe lắp kính không an toàn hoặc thiếu các loại đèn này đều bị xử phạt.",
+   "trap": "Mỗi câu liệt kê một nhóm bộ phận khác nhau của xe. Cả hai đều đúng nên chọn riêng một câu là thiếu.",
+   "realDriving": "Trước chuyến đi xa, thử phanh, còi, các loại đèn và nhìn kính lái xem có vết nứt không.",
+   "basis": "law",
+   "issue": "Trích dẫn chỉ phủ kính an toàn và đèn. Yêu cầu tay lái ở bên trái và độ bền kết cấu nằm ở quy chuẩn kỹ thuật xe cơ giới, không có trong nguồn.",
+   "citations": [
+    {
+     "docId": "nd168",
+     "article": "Điều 32",
+     "quote": "Lắp kính chắn gió, kính cửa của xe không phải là loại kính an toàn;"
+    },
+    {
+     "docId": "nd168",
+     "article": "Điều 13",
+     "quote": "Điều khiển xe không có đủ đèn chiếu sáng, đèn soi biển số, đèn báo hãm, đèn tín hiệu"
+    }
+   ]
+  }
+ },
+ {
+  "number": 266,
+  "verdict": "fix",
+  "reason": "Nay đã có Nghị định 168 nêu rõ lỗi không có bộ phận giảm thanh với cả ô tô và mô tô; thay bản chưa xác minh.",
+  "replacement": {
+   "number": 266,
+   "why": "Bộ phận giảm thanh làm giảm tiếng ồn của khí thải từ động cơ. Nghị định xử phạt cả ô tô lẫn mô tô không có bộ phận này hoặc có nhưng không đạt quy chuẩn về tiếng ồn, nên đây là bộ phận bắt buộc.",
+   "trap": "\"Tùy từng trường hợp\" nghe hợp lý nhưng sai: yêu cầu này không phụ thuộc loại đường hay thời điểm.",
+   "realDriving": "Nếu tiếng ống xả bỗng to hoặc rè, đưa xe đi kiểm tra vì ống xả hoặc bộ giảm thanh có thể bị thủng.",
+   "basis": "law",
+   "citations": [
+    {
+     "docId": "nd168",
+     "article": "Điều 13",
+     "quote": "Điều khiển xe không có bộ phận giảm thanh, giảm khói hoặc có nhưng không có tác dụng, không bảo đảm quy chuẩn môi trường về khí thải, tiếng ồn."
+    },
+    {
+     "docId": "nd168",
+     "article": "Điều 14",
+     "quote": "Điều khiển xe không có bộ phận giảm thanh, giảm khói hoặc có nhưng không bảo đảm quy chuẩn môi trường về khí thải, tiếng ồn;"
+    }
+   ]
+  }
+ },
+ {
+  "number": 267,
+  "verdict": "fix",
+  "reason": "Nay đã có Nghị định 168 liệt kê đúng các loại đèn và cấm lắp thêm đèn trên nóc; thay bản chưa xác minh.",
+  "replacement": {
+   "number": 267,
+   "why": "Mỗi loại đèn có việc riêng: đèn gần và xa để nhìn đường; đèn soi biển số để đọc được biển ban đêm; đèn báo hãm báo xe đang phanh; đèn tín hiệu báo hướng đi. Ô tô phải có đủ cả hai nhóm này.",
+   "trap": "Dàn đèn pha trên nóc không phải đèn bắt buộc; tự lắp thêm đèn trên nóc còn bị xử phạt. Chỉ chọn đèn gần và xa thì thiếu đèn soi biển số, báo hãm và tín hiệu.",
+   "realDriving": "Định kỳ bật từng đèn và đi một vòng quanh xe; nhờ người đứng sau xem đèn phanh khi bạn đạp phanh.",
+   "basis": "law",
+   "citations": [
+    {
+     "docId": "nd168",
+     "article": "Điều 13",
+     "quote": "Điều khiển xe không có đủ đèn chiếu sáng, đèn soi biển số, đèn báo hãm, đèn tín hiệu"
+    },
+    {
+     "docId": "nd168",
+     "article": "Điều 13",
+     "quote": "Điều khiển xe lắp thêm đèn phía trước, phía sau, trên nóc, dưới gầm, một hoặc cả hai bên thành xe"
+    }
+   ]
+  }
+ },
+ {
+  "number": 268,
+  "verdict": "fix",
+  "reason": "Nay đã có Nghị định 168 làm căn cứ cho yêu cầu kính an toàn, là điểm phân biệt hai câu; thay bản chưa xác minh.",
+  "replacement": {
+   "number": 268,
+   "why": "Kính chắn gió phải là kính an toàn nhiều lớp: khi vỡ, lớp phim ở giữa giữ các mảnh lại, đỡ gây thương tích. Kính còn phải không rạn nứt và không làm méo hình để người lái nhìn đúng khoảng cách.",
+   "trap": "Câu nói \"loại kính trong suốt\" nghe đúng nhưng thiếu điều quan trọng nhất là kính an toàn. Kính thường cũng trong suốt nhưng vỡ thành mảnh sắc.",
+   "realDriving": "Thấy vết nứt hoặc vết đá bắn trên kính lái thì xử lý sớm, vì rung xóc và thay đổi nhiệt độ làm vết nứt lan rộng.",
+   "basis": "law",
+   "issue": "Trích dẫn chỉ phủ yêu cầu \"kính an toàn\". Chi tiết kính nhiều lớp, không méo hình nằm ở quy chuẩn kỹ thuật xe cơ giới, không có trong nguồn.",
+   "citations": [
+    {
+     "docId": "nd168",
+     "article": "Điều 32",
+     "quote": "Lắp kính chắn gió, kính cửa của xe không phải là loại kính an toàn;"
+    }
+   ]
+  }
+ }
+]

@@ -1,0 +1,470 @@
+[
+ {
+  "number": 70,
+  "why": "Tất cả hành vi được nêu đều nằm trong danh sách cấm đối với người lái xe mô tô, xe gắn máy: chúng làm xe mất thăng bằng, khó điều khiển hoặc cản trở người khác. Vì vậy phải chọn câu gộp đủ.",
+  "trap": "Chọn riêng một nhóm hành vi là thiếu, vì các nhóm còn lại cũng bị cấm.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 33",
+    "quote": "Người lái xe mô tô hai bánh, xe mô tô ba bánh, xe gắn máy không được thực hiện các hành vi sau đây: a) Đi xe dàn hàng ngang; b) Đi xe vào phần đường dành cho người đi bộ và phương tiện khác; c) Sử dụng ô, thiết bị âm thanh, trừ thiết bị trợ thính; d) Buông cả hai tay"
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 33",
+    "quote": "đ) Sử dụng xe để kéo, đẩy xe khác, vật khác, dẫn dắt vật nuôi, mang, vác và chở vật cồng kềnh; chở người đứng trên xe, giá đèo hàng hoặc ngồi trên tay lái; xếp hàng hóa trên xe quá giới hạn quy định; e) Ngồi về một bên điều khiển xe; đứng, nằm trên xe điều khiển xe; thay người lái xe khi xe đang chạy"
+   }
+  ]
+ },
+ {
+  "number": 71,
+  "why": "Cả hai nhóm đều bị cấm. Dàn hàng ngang và đi vào phần đường của người đi bộ, phương tiện khác gây cản trở; dùng ô làm xe mất ổn định, dùng thiết bị âm thanh làm người lái khó nghe còi. Chỉ thiết bị trợ thính được loại trừ.",
+  "trap": "Cụm \"trừ thiết bị trợ thính\" không làm câu đó sai: đây đúng là ngoại lệ mà luật cho phép.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 33",
+    "quote": "Người lái xe mô tô hai bánh, xe mô tô ba bánh, xe gắn máy không được thực hiện các hành vi sau đây: a) Đi xe dàn hàng ngang; b) Đi xe vào phần đường dành cho người đi bộ và phương tiện khác; c) Sử dụng ô, thiết bị âm thanh, trừ thiết bị trợ thính"
+   }
+  ]
+ },
+ {
+  "number": 72,
+  "why": "Câu hỏi tìm hành vi bị cấm. Đi dàn hàng ngang và đi vào phần đường dành cho người đi bộ đều bị cấm đối với xe mô tô, xe gắn máy.",
+  "trap": "Đi đúng làn đường và chấp hành hiệu lệnh, đèn tín hiệu là việc phải làm, không phải việc bị cấm. Vì vậy câu gộp cả hai cũng sai.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 33",
+    "quote": "Người lái xe mô tô hai bánh, xe mô tô ba bánh, xe gắn máy không được thực hiện các hành vi sau đây: a) Đi xe dàn hàng ngang; b) Đi xe vào phần đường dành cho người đi bộ và phương tiện khác"
+   }
+  ]
+ },
+ {
+  "number": 73,
+  "why": "Người ngồi trên xe mô tô, xe gắn máy bị cấm dùng ô, không có ngoại lệ khi trời mưa. Ô cản gió làm xe mất thăng bằng và che tầm nhìn của người khác.",
+  "trap": "Không có áo mưa hay ngồi phía sau đều không phải lý do được miễn. Lệnh cấm áp dụng cho cả người lái và người được chở.",
+  "realDriving": "Khi trời mưa, giữ khoảng cách rộng hơn với xe máy vì họ có thể loạng choạng do gió hoặc áo mưa.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 33",
+    "quote": "Người được chở trên xe mô tô hai bánh, xe mô tô ba bánh, xe gắn máy khi tham gia giao thông đường bộ không được thực hiện các hành vi sau đây: a) Mang, vác vật cồng kềnh; b) Sử dụng ô"
+   }
+  ]
+ },
+ {
+  "number": 74,
+  "why": "Người được chở trên xe mô tô không được bám, kéo hoặc đẩy phương tiện khác, và xe đạp cũng là phương tiện. Kéo nhau như vậy khiến cả hai xe dễ mất thăng bằng.",
+  "trap": "Đội mũ bảo hiểm hay đi trên đường vắng không làm hành vi này được phép.",
+  "realDriving": "Thấy xe máy kéo hoặc đẩy xe khác, hãy giảm tốc và giữ khoảng cách, chỉ vượt khi còn đủ khoảng trống bên cạnh.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 33",
+    "quote": "Người được chở trên xe mô tô hai bánh, xe mô tô ba bánh, xe gắn máy khi tham gia giao thông đường bộ không được thực hiện các hành vi sau đây: a) Mang, vác vật cồng kềnh; b) Sử dụng ô; c) Bám, kéo hoặc đẩy các phương tiện khác"
+   }
+  ]
+ },
+ {
+  "number": 75,
+  "why": "Theo đáp án chính thức, xử phạt cả người điều khiển và người được chở. Cách nhớ: người ngồi sau có nghĩa vụ đội mũ và cài quai, còn người lái chịu trách nhiệm vì chở người không đội mũ đúng cách.",
+  "trap": "Phạt một người không làm người kia được miễn, nên các câu chỉ phạt người lái hoặc chỉ phạt người ngồi sau đều sai.",
+  "basis": "unverified",
+  "issue": "Quy định xử phạt nằm trong nghị định xử phạt vi phạm hành chính về giao thông đường bộ, không có trong bốn nguồn. Điều 33 Luật TTATGT chỉ xác nhận nghĩa vụ đội mũ của cả hai người, không nêu ai bị phạt và không nêu các ngoại lệ trong đề (cấp cứu, trẻ dưới 06 tuổi, áp giải). Cần đối chiếu nghị định hiện hành."
+ },
+ {
+  "number": 76,
+  "why": "Người lái xe mô tô luôn phải đội mũ bảo hiểm đạt quy chuẩn và cài quai đúng cách, không tùy thời tiết hay quãng đường. Ô, thiết bị âm thanh và việc cầm điện thoại sử dụng khi đang chạy cũng bị cấm; chỉ thiết bị trợ thính được loại trừ.",
+  "trap": "Cụm \"nhưng phải bảo đảm an toàn\" nghe hợp lý, nhưng luật không cho dùng ô hay thiết bị âm thanh kèm điều kiện đó.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 33",
+    "quote": "Người lái xe, người được chở trên xe mô tô hai bánh, xe mô tô ba bánh, xe gắn máy phải đội mũ bảo hiểm theo đúng quy chuẩn kỹ thuật quốc gia và cài quai đúng quy cách. 3. Người lái xe mô tô hai bánh, xe mô tô ba bánh, xe gắn máy không được thực hiện các hành vi sau đây: a) Đi xe dàn hàng ngang; b) Đi xe vào phần đường dành cho người đi bộ và phương tiện khác; c) Sử dụng ô, thiết bị âm thanh, trừ thiết bị trợ thính"
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 9",
+    "quote": "Dùng tay cầm và sử dụng điện thoại hoặc thiết bị điện tử khác khi điều khiển phương tiện tham gia giao thông đang di chuyển trên đường bộ"
+   }
+  ],
+  "issue": "Đáp án nói chung \"không sử dụng điện thoại di động\", còn khoản 6 Điều 9 chỉ cấm dùng tay cầm và sử dụng điện thoại khi xe đang di chuyển. Không làm thay đổi đáp án."
+ },
+ {
+  "number": 85,
+  "why": "Lùi xe cần đủ ba việc: quan sát hai bên và phía sau, có tín hiệu lùi, chỉ lùi khi bảo đảm an toàn. Chỉ câu có đủ cả ba là đúng.",
+  "trap": "Lùi chậm và nhìn phía sau vẫn thiếu quan sát hai bên và tín hiệu. Lùi nhanh thì sai vì không kịp phanh khi có người xuất hiện.",
+  "realDriving": "Đạp phanh rồi mới vào số R, nhìn gương hai bên, camera và phía sau, sau đó nhả phanh từ từ để xe lùi chậm.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 16",
+    "quote": "Khi lùi xe, người điều khiển phương tiện tham gia giao thông đường bộ phải quan sát hai bên và phía sau xe, có tín hiệu lùi và chỉ lùi xe khi bảo đảm an toàn"
+   }
+  ]
+ },
+ {
+  "number": 86,
+  "why": "Nơi tầm nhìn bị che khuất là một trong những nơi cấm lùi xe. Người lái không thấy được người hoặc xe đang tới nên không thể biết việc lùi có an toàn hay không.",
+  "trap": "Lùi thật chậm hay bấm còi không làm mất chỗ khuất, nên không biến nơi cấm lùi thành nơi được lùi.",
+  "realDriving": "Đi tiếp tới chỗ thoáng, nhìn rõ các phía rồi mới tìm cách quay lại.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 16",
+    "quote": "Không được lùi xe ở đường một chiều, khu vực cấm dừng, trên phần đường dành cho người đi bộ qua đường, nơi đường bộ giao nhau, đường bộ giao nhau cùng mức với đường sắt, nơi tầm nhìn bị che khuất"
+   }
+  ]
+ },
+ {
+  "number": 87,
+  "why": "Đường không chia riêng hai chiều thì hai xe dùng chung mặt đường. Cả hai phải giảm tốc độ và đi về bên phải theo chiều của mình để tạo khoảng trống ở giữa.",
+  "trap": "Câu \"tăng tốc độ\" cũng có phần đi về bên phải nên dễ nhầm, nhưng tăng tốc khi hai xe đến gần nhau là sai. Dừng hẳn một xe không phải yêu cầu chung cho mọi trường hợp.",
+  "realDriving": "Nhả ga, rà phanh, cho xe sang phải và để ý người đi bộ, xe đạp ở mép đường.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 17",
+    "quote": "Trên đường không phân chia thành hai chiều xe chạy riêng biệt, hai xe đi ngược chiều tránh nhau, người điều khiển phương tiện tham gia giao thông đường bộ phải giảm tốc độ và cho xe đi về bên phải theo chiều xe chạy của mình"
+   }
+  ]
+ },
+ {
+  "number": 88,
+  "why": "Cả ba đều là trường hợp phải nhường khi tránh nhau. Xe nhường là xe gần chỗ tránh hơn trên đường hẹp, xe đang xuống dốc, hoặc xe có chướng ngại vật ở phía mình.",
+  "trap": "Dễ nhớ ngược ở dốc: xe xuống nhường xe lên. Ở chỗ có chướng ngại vật, xe bị vướng phải nhường xe không bị vướng.",
+  "realDriving": "Có xe đỗ chắn phía bạn, hãy dừng phía sau nó, chờ xe ngược chiều qua hết rồi mới lách ra.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 17",
+    "quote": "Các trường hợp nhường đường khi tránh nhau bao gồm: a) Nơi đường hẹp chỉ đủ cho một xe chạy và có chỗ tránh xe thì xe nào ở gần chỗ tránh hơn phải vào vị trí tránh, nhường đường cho xe đi ngược chiều; b) Xe xuống dốc phải nhường đường cho xe lên dốc; c) Xe có chướng ngại vật phía trước phải nhường đường cho xe không có chướng ngại vật phía trước"
+   }
+  ]
+ },
+ {
+  "number": 89,
+  "why": "Xe xuống dốc phải nhường đường cho xe lên dốc. Xe đang lên nếu phải dừng sẽ khó khởi hành lại và dễ bị trôi về sau.",
+  "trap": "Nghĩa vụ nhường có sẵn, không phụ thuộc xe lên dốc có nháy đèn hay không.",
+  "realDriving": "Xuống dốc dài, chuyển sang số thấp để động cơ hãm bớt xe; gặp xe lên ở chỗ hẹp thì dừng sớm, nép bên phải.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 17",
+    "quote": "Xe xuống dốc phải nhường đường cho xe lên dốc"
+   }
+  ]
+ },
+ {
+  "number": 90,
+  "why": "Tầm nhìn bị hạn chế thì phải quan sát, giảm tốc độ hoặc dừng lại, vì có thể có xe ngược chiều hay vật cản sau khúc cua. Đường cong như vậy cũng là nơi cấm vượt xe.",
+  "trap": "Hai câu còn lại đều có việc vượt xe, mà vượt ở đường cong khuất tầm nhìn bị cấm, dù vượt bên trái hay bên phải.",
+  "realDriving": "Giảm tốc trước khi vào cua, giữ xe trong làn của mình và chỉ tăng ga nhẹ khi đã thấy rõ lối ra.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 12",
+    "quote": "Người điều khiển phương tiện tham gia giao thông đường bộ phải quan sát, giảm tốc độ hoặc dừng lại để bảo đảm an toàn trong các trường hợp sau đây: a) Tại nơi có vạch kẻ đường hoặc báo hiệu khác dành cho người đi bộ hoặc tại nơi mà người đi bộ, xe lăn của người khuyết tật đang qua đường; b) Có báo hiệu cảnh báo nguy hiểm hoặc có chướng ngại vật trên đường; c) Chuyển hướng xe chạy hoặc tầm nhìn bị hạn chế"
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 14",
+    "quote": "Không được vượt xe trong trường hợp sau đây: a) Khi không bảo đảm các điều kiện quy định tại khoản 3 Điều này; b) Trên cầu hẹp có một làn đường; c) Đường cong có tầm nhìn bị hạn chế"
+   }
+  ]
+ },
+ {
+  "number": 91,
+  "why": "Xe từ đường không ưu tiên hoặc đường nhánh phải nhường mọi xe trên đường ưu tiên hoặc đường chính, bất kể xe đó tới từ bên trái hay bên phải.",
+  "trap": "Nhường xe bên phải là quy tắc cho nơi không phân biệt đường ưu tiên và không có vòng xuyến. Ở đây loại đường quyết định, không phải bên trái hay bên phải.",
+  "realDriving": "Từ đường nhánh ra, giảm tốc hoặc dừng ở mép giao, nhìn cả hai phía và chỉ ra khi có khoảng trống đủ rộng.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 22",
+    "quote": "Tại nơi đường giao nhau giữa đường không ưu tiên với đường ưu tiên hoặc giữa đường nhánh với đường chính thì xe đi từ đường không ưu tiên hoặc đường nhánh phải nhường đường cho xe đi trên đường ưu tiên hoặc đường chính từ bất kỳ hướng nào tới"
+   }
+  ]
+ },
+ {
+  "number": 92,
+  "why": "Có báo hiệu đi theo vòng xuyến thì nhường xe đến từ bên trái. Xe trong vòng chạy ngược chiều kim đồng hồ nên sẽ tới từ phía bên trái của xe sắp vào.",
+  "trap": "Nhường bên phải là quy tắc của nơi giao nhau không có báo hiệu vòng xuyến. Cách nhớ: có vòng thì nhường trái, không vòng thì nhường phải.",
+  "realDriving": "Giảm tốc trước vòng xuyến, nhìn sang trái, chờ khoảng trống rồi mới vào.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 22",
+    "quote": "Tại nơi đường giao nhau có báo hiệu đi theo vòng xuyến, phải nhường đường cho xe đi đến từ bên trái"
+   }
+  ]
+ },
+ {
+  "number": 93,
+  "why": "Không có báo hiệu vòng xuyến thì nhường xe đến từ bên phải. Đây là quy tắc chung khi đề không nêu thêm đường ưu tiên, đèn hay xe ưu tiên.",
+  "trap": "Nhường bên trái chỉ áp dụng khi có báo hiệu vòng xuyến. Bật tín hiệu xin đường trước không tạo ra quyền đi trước.",
+  "realDriving": "Đến ngã tư không đèn, giảm tốc và đặt chân lên phanh, nhìn kỹ bên phải nhưng vẫn kiểm tra bên trái.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 22",
+    "quote": "Tại nơi đường giao nhau không có báo hiệu đi theo vòng xuyến, phải nhường đường cho xe đi đến từ bên phải"
+   }
+  ]
+ },
+ {
+  "number": 97,
+  "why": "Xe Cảnh sát giao thông không phát tín hiệu ưu tiên thì không được coi là xe ưu tiên đang làm nhiệm vụ. Vì vậy áp dụng quy tắc vượt như với xe thường: được vượt khi đủ điều kiện an toàn.",
+  "trap": "\"Không được vượt\" chỉ đúng khi xe đang phát tín hiệu ưu tiên. Còn phần đường dành cho người đi bộ qua đường là nơi cấm vượt mọi xe.",
+  "realDriving": "Vượt như với xe thường: xi nhan, kiểm tra gương và điểm mù, giữ đúng tốc độ cho phép.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 27",
+    "quote": "Xe ưu tiên quy định tại các điểm a, b, c và d khoản 2 Điều này phải có tín hiệu ưu tiên theo quy định của pháp luật"
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 14",
+    "quote": "Xe xin vượt chỉ được vượt khi không có chướng ngại vật phía trước, không có xe chạy ngược chiều trong đoạn đường định vượt, xe chạy trước không có tín hiệu vượt xe khác, đã có tín hiệu rẽ phải và tránh về bên phải"
+   }
+  ]
+ },
+ {
+  "number": 98,
+  "why": "Xe cứu thương đang phát tín hiệu ưu tiên là xe ưu tiên, mà gặp xe ưu tiên thì không được vượt. Người lái còn phải giảm tốc độ, đi sát lề phải hoặc dừng lại để nhường đường.",
+  "trap": "\"Được vượt khi bảo đảm an toàn\" chỉ đúng với xe không phát tín hiệu ưu tiên. Điểm quyết định trong đề là cụm \"đang phát tín hiệu ưu tiên\".",
+  "realDriving": "Nghe còi hoặc thấy đèn ưu tiên, giảm tốc êm và dạt phải; không bám theo xe cứu thương để đi nhanh.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 14",
+    "quote": "Không được vượt xe trong trường hợp sau đây: a) Khi không bảo đảm các điều kiện quy định tại khoản 3 Điều này; b) Trên cầu hẹp có một làn đường; c) Đường cong có tầm nhìn bị hạn chế; d) Trên đường hai chiều tại khu vực đỉnh dốc có tầm nhìn bị hạn chế; đ) Nơi đường giao nhau, đường bộ giao nhau cùng mức với đường sắt; e) Khi điều kiện thời tiết hoặc đường không bảo đảm an toàn cho việc vượt; g) Khi gặp xe ưu tiên"
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 27",
+    "quote": "Khi có tín hiệu của xe ưu tiên, người và phương tiện tham gia giao thông đường bộ phải giảm tốc độ, đi sát lề đường bên phải hoặc dừng lại để nhường đường"
+   }
+  ]
+ },
+ {
+  "number": 102,
+  "why": "Mỗi dấu hiệu được nêu đều có nghĩa là phải dừng: hiệu lệnh của người gác chắn, đèn đỏ nhấp nháy, chuông kêu, chắn đang chuyển động hoặc đã đóng. Chỉ cần một dấu hiệu là dừng bên phải đường, trước vạch dừng xe.",
+  "trap": "Không đợi chắn đóng hẳn mới dừng: chắn đang dịch chuyển cũng đã là lệnh dừng.",
+  "realDriving": "Dừng trước vạch, giữ phanh hoặc về P. Chỉ đi qua khi phía bên kia đường ray còn đủ chỗ cho cả xe.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 24",
+    "quote": "Khi có hiệu lệnh của nhân viên gác chắn, đèn đỏ sáng nhấp nháy, chuông kêu, chắn đường bộ đang dịch chuyển hoặc đã đóng, người tham gia giao thông đường bộ phải dừng lại về bên phải đường của mình, trước vạch dừng xe"
+   }
+  ]
+ },
+ {
+  "number": 107,
+  "why": "Tất cả tình huống được nêu đều thuộc danh sách phải quan sát, giảm tốc độ hoặc dừng lại. Điểm chung là có thể xuất hiện nguy hiểm bất ngờ: vật cản, chỗ khuất, đường hẹp, vật nuôi hoặc hành khách lên xuống.",
+  "trap": "Điểm dừng có khách lên xuống dễ bị bỏ sót, nhưng cũng bắt buộc phải giảm tốc vì người có thể bước ra từ đầu hoặc đuôi xe.",
+  "realDriving": "Gặp xe buýt đang đón khách, nhả ga, đặt chân lên phanh và chừa khoảng trống bên cạnh.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 12",
+    "quote": "Người điều khiển phương tiện tham gia giao thông đường bộ phải quan sát, giảm tốc độ hoặc dừng lại để bảo đảm an toàn trong các trường hợp sau đây: a) Tại nơi có vạch kẻ đường hoặc báo hiệu khác dành cho người đi bộ hoặc tại nơi mà người đi bộ, xe lăn của người khuyết tật đang qua đường; b) Có báo hiệu cảnh báo nguy hiểm hoặc có chướng ngại vật trên đường; c) Chuyển hướng xe chạy hoặc tầm nhìn bị hạn chế"
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 12",
+    "quote": "g) Có vật nuôi đi trên đường hoặc chăn thả ở ven đường; h) Tránh xe đi ngược chiều hoặc khi cho xe đi phía sau vượt; khi có tín hiệu xin đường, tín hiệu khẩn cấp của xe đi cùng chiều phía trước; i) Điểm dừng xe, đỗ xe trên đường bộ có khách đang lên, xuống xe"
+   }
+  ]
+ },
+ {
+  "number": 117,
+  "why": "Cả ba là các phần của cùng một quy trình: có tín hiệu và nhường xe đang chạy trên cao tốc, quan sát phía sau đủ khoảng cách rồi nhập vào làn sát bên phải, chạy trên làn tăng tốc trước nếu có.",
+  "trap": "Bật tín hiệu không cho bạn quyền đi trước. Xe đang chạy trên cao tốc vẫn được nhường.",
+  "realDriving": "Trên làn tăng tốc, bật xi nhan trái, đạp ga đều để gần bằng tốc độ dòng xe, nhìn gương và điểm mù rồi nhập làn.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 25",
+    "quote": "Trước khi nhập vào làn đường của đường cao tốc phải có tín hiệu xin vào và phải nhường đường cho xe đang chạy trên đường, quan sát xe phía sau bảo đảm khoảng cách an toàn mới cho xe nhập vào làn đường sát bên phải, nếu có làn đường tăng tốc thì phải cho xe chạy trên làn đường đó trước khi nhập vào làn đường của đường cao tốc"
+   }
+  ]
+ },
+ {
+  "number": 144,
+  "why": "Xe máy chuyên dùng, xe gắn máy và các loại xe tương tự có một mức tối đa chung là 40 km/h trên đường bộ, trừ đường cao tốc. Mức này không tăng khi đi trên đường đôi hay ra ngoài khu đông dân cư.",
+  "trap": "50 và 60 km/h là mức chung của xe cơ giới khác trong khu đông dân cư. Xe gắn máy khác xe mô tô, đừng áp dụng nhầm.",
+  "realDriving": "Gặp xe gắn máy hoặc máy công trình chạy chậm, giảm tốc sớm và chờ đủ điều kiện mới vượt.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "tocdo",
+    "article": "Điều 7",
+    "quote": "Xe máy chuyên dùng, xe gắn máy và các loại xe tương tự khi tham gia giao thông, tốc độ khai thác tối đa là 40 km/h"
+   }
+  ]
+ },
+ {
+  "number": 145,
+  "why": "Trong khu đông dân cư, đường đôi hoặc đường một chiều có từ hai làn xe cơ giới trở lên có mức tối đa 60 km/h. Đường đôi có dải phân cách giữa, nên hai chiều tách riêng. Xe mô tô và ô tô chở người đều thuộc mức chung này.",
+  "trap": "50 km/h là mức của đường hai chiều hoặc đường một chiều chỉ có một làn xe cơ giới. Hãy nhìn loại đường trước, không nhìn số chỗ của xe.",
+  "realDriving": "Vào khu đông dân cư, tìm dải phân cách giữa và biển tốc độ; có biển ghi mức thấp hơn thì chạy theo biển.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "tocdo",
+    "article": "Điều 6",
+    "quote": "Bảng 1 Tốc độ khai thác tối đa (km/h) Loại xe cơ giới đường bộ Đường đôi; đường một chiều có từ hai làn xe cơ giới trở lên Đường hai chiều; đường một chiều có một làn xe cơ giới Các loại xe cơ giới, trừ các xe được quy định tại Điều 7 và Điều 8 Thông tư này 60 50"
+   }
+  ]
+ },
+ {
+  "number": 146,
+  "why": "Trong khu đông dân cư, đường hai chiều không có dải phân cách giữa, hoặc đường một chiều chỉ có một làn xe cơ giới, có mức tối đa 50 km/h. Xe mô tô và ô tô chở người cùng áp dụng mức này.",
+  "trap": "60 km/h chỉ dành cho đường đôi hoặc đường một chiều có từ hai làn xe cơ giới trở lên.",
+  "realDriving": "Khi đường trong phố hết dải phân cách giữa, nhả ga để xuống dưới 50 km/h rồi mới tìm biển tốc độ tiếp theo.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "tocdo",
+    "article": "Điều 6",
+    "quote": "Bảng 1 Tốc độ khai thác tối đa (km/h) Loại xe cơ giới đường bộ Đường đôi; đường một chiều có từ hai làn xe cơ giới trở lên Đường hai chiều; đường một chiều có một làn xe cơ giới Các loại xe cơ giới, trừ các xe được quy định tại Điều 7 và Điều 8 Thông tư này 60 50"
+   }
+  ]
+ },
+ {
+  "number": 147,
+  "why": "Trong khu đông dân cư, ô tô tải và ô tô chở người, dù trên 28 chỗ, đều theo mức chung của xe cơ giới. Trên đường hai chiều hoặc đường một chiều có một làn xe cơ giới, mức đó là 50 km/h.",
+  "trap": "Xe gắn máy và xe máy chuyên dùng có mức riêng, tối đa 40 km/h, nên câu gộp cả hai nhóm cũng sai.",
+  "realDriving": "Đi sau xe gắn máy trong phố, chấp nhận chạy chậm và giữ khoảng cách, đừng bám sát để ép họ nhường.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "tocdo",
+    "article": "Điều 6",
+    "quote": "Bảng 1 Tốc độ khai thác tối đa (km/h) Loại xe cơ giới đường bộ Đường đôi; đường một chiều có từ hai làn xe cơ giới trở lên Đường hai chiều; đường một chiều có một làn xe cơ giới Các loại xe cơ giới, trừ các xe được quy định tại Điều 7 và Điều 8 Thông tư này 60 50"
+   },
+   {
+    "docId": "tocdo",
+    "article": "Điều 7",
+    "quote": "Xe máy chuyên dùng, xe gắn máy và các loại xe tương tự khi tham gia giao thông, tốc độ khai thác tối đa là 40 km/h"
+   }
+  ]
+ },
+ {
+  "number": 148,
+  "why": "Trong khu đông dân cư, đường đôi hoặc đường một chiều có từ hai làn xe cơ giới trở lên có mức chung 60 km/h. Ô tô tải và ô tô chở người trên 28 chỗ cũng theo mức này, vì bảng trong khu đông dân cư không chia theo cỡ xe.",
+  "trap": "Xe gắn máy và xe máy chuyên dùng vẫn chỉ được tối đa 40 km/h dù đường rộng, nên câu gộp cả hai nhóm sai.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "tocdo",
+    "article": "Điều 6",
+    "quote": "Bảng 1 Tốc độ khai thác tối đa (km/h) Loại xe cơ giới đường bộ Đường đôi; đường một chiều có từ hai làn xe cơ giới trở lên Đường hai chiều; đường một chiều có một làn xe cơ giới Các loại xe cơ giới, trừ các xe được quy định tại Điều 7 và Điều 8 Thông tư này 60 50"
+   },
+   {
+    "docId": "tocdo",
+    "article": "Điều 7",
+    "quote": "Xe máy chuyên dùng, xe gắn máy và các loại xe tương tự khi tham gia giao thông, tốc độ khai thác tối đa là 40 km/h"
+   }
+  ]
+ },
+ {
+  "number": 149,
+  "why": "Ngoài khu đông dân cư, nhóm xe nhẹ có mức cao nhất: ô tô chở người đến 28 chỗ (trừ xe buýt) và ô tô tải có trọng tải không quá 3,5 tấn. Trên đường đôi hoặc đường một chiều từ hai làn xe cơ giới trở lên, mức này là 90 km/h.",
+  "trap": "Đổi \"đến 28 chỗ\" thành \"trên 28 chỗ\", hoặc \"không lớn hơn 3,5 tấn\" thành \"trên 3,5 tấn\", là xuống nhóm 80 km/h. Xe buýt và xe mô tô thuộc nhóm 70 km/h.",
+  "realDriving": "Xe con chạy tối đa 90 km/h khi có dải phân cách giữa; hết dải phân cách, sang đường hai chiều, giảm ngay xuống không quá 80.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "tocdo",
+    "article": "Điều 6",
+    "quote": "Bảng 2 Tốc độ khai thác tối đa (km/h) Loại xe cơ giới đường bộ Đường đôi; đường một chiều có từ hai làn xe cơ giới trở lên Đường hai chiều; đường một chiều có một làn xe cơ giới"
+   },
+   {
+    "docId": "tocdo",
+    "article": "Điều 6",
+    "quote": "Xe ô tô chở người đến 28 chỗ không kể chỗ của người lái xe (trừ xe buýt); ô tô tải có trọng tải không lớn hơn 3,5 tấn 90 80"
+   }
+  ]
+ },
+ {
+  "number": 150,
+  "why": "Ô tô chở người trên 28 chỗ (trừ xe buýt) và ô tô tải có trọng tải trên 3,5 tấn (trừ xi téc) thuộc nhóm thứ hai: tối đa 80 km/h trên đường đôi hoặc đường một chiều từ hai làn xe cơ giới trở lên, ngoài khu đông dân cư.",
+  "trap": "Ô tô đến 28 chỗ và xe tải nhẹ có mức 90 km/h ở loại đường này; mức 80 km/h của chúng là trên đường hai chiều. Chú ý chữ \"trên\" và \"đến\".",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "tocdo",
+    "article": "Điều 6",
+    "quote": "Bảng 2 Tốc độ khai thác tối đa (km/h) Loại xe cơ giới đường bộ Đường đôi; đường một chiều có từ hai làn xe cơ giới trở lên Đường hai chiều; đường một chiều có một làn xe cơ giới"
+   },
+   {
+    "docId": "tocdo",
+    "article": "Điều 6",
+    "quote": "Xe ô tô chở người trên 28 chỗ không kể chỗ người lái xe (trừ xe buýt); ô tô tải có trọng tải trên 3,5 tấn (trừ ô tô xi téc) 80 70"
+   }
+  ]
+ },
+ {
+  "number": 151,
+  "why": "Xe buýt, ô tô đầu kéo kéo sơ mi rơ moóc, xe mô tô và ô tô chuyên dùng thuộc nhóm thứ ba: tối đa 70 km/h trên đường đôi hoặc đường một chiều từ hai làn xe cơ giới trở lên, ngoài khu đông dân cư. Cách nhớ bốn nhóm trên loại đường này: 90, 80, 70, 60 km/h, mỗi nhóm giảm 10.",
+  "trap": "Xe buýt không đi cùng nhóm ô tô chở người 80 hay 90 km/h. Đầu kéo kéo sơ mi rơ moóc xi téc và xe trộn bê tông bị loại khỏi nhóm này, chỉ được 60 km/h.",
+  "realDriving": "Khi bạn chạy 90 km/h ngoài khu dân cư, xe máy và xe buýt phía trước chậm hơn nhiều; hãy giảm ga từ xa.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "tocdo",
+    "article": "Điều 6",
+    "quote": "Bảng 2 Tốc độ khai thác tối đa (km/h) Loại xe cơ giới đường bộ Đường đôi; đường một chiều có từ hai làn xe cơ giới trở lên Đường hai chiều; đường một chiều có một làn xe cơ giới"
+   },
+   {
+    "docId": "tocdo",
+    "article": "Điều 6",
+    "quote": "Xe buýt; ô tô đầu kéo kéo sơ mi rơ moóc (trừ ô tô đầu kéo kéo sơ mi rơ moóc xi téc); xe mô tô; ô tô chuyên dùng (trừ ô tô trộn vữa, ô tô trộn bê tông lưu động) 70 60"
+   }
+  ]
+ },
+ {
+  "number": 152,
+  "why": "Nhóm xe kéo rơ moóc, kéo xe khác, xe trộn vữa, trộn bê tông và xe xi téc có mức thấp nhất trong bảng: 60 km/h trên đường đôi hoặc đường một chiều từ hai làn xe cơ giới trở lên, ngoài khu đông dân cư. Các xe này khó phanh và dễ mất ổn định hơn.",
+  "trap": "Dễ nhầm với đầu kéo kéo sơ mi rơ moóc thường, được 70 km/h. Từ khóa của nhóm 60 km/h là \"xi téc\", \"trộn\" và \"kéo rơ moóc\".",
+  "realDriving": "Giữ khoảng cách xa hơn khi đi sau xe bồn hoặc xe trộn bê tông, vì chúng che tầm nhìn và chạy chậm hơn bạn.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "tocdo",
+    "article": "Điều 6",
+    "quote": "Bảng 2 Tốc độ khai thác tối đa (km/h) Loại xe cơ giới đường bộ Đường đôi; đường một chiều có từ hai làn xe cơ giới trở lên Đường hai chiều; đường một chiều có một làn xe cơ giới"
+   },
+   {
+    "docId": "tocdo",
+    "article": "Điều 6",
+    "quote": "Ô tô kéo rơ moóc; ô tô kéo xe khác; ô tô trộn vữa, ô tô trộn bê tông lưu động, ô tô xi téc, ô tô đầu kéo kéo sơ mi rơ moóc xi téc, ô tô kéo theo rơ moóc xi téc) 60 50"
+   }
+  ]
+ }
+]

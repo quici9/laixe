@@ -1,0 +1,475 @@
+[
+ {
+  "number": 1,
+  "why": "Dấu hiệu nhận ra là cụm \"cho phương tiện giao thông đường bộ đi lại\": nói chung cho mọi loại xe, không riêng loại nào. Đó là định nghĩa của phần đường xe chạy.",
+  "trap": "Phần đường xe cơ giới chỉ dành cho một nhóm xe nên hẹp hơn câu hỏi. Còn lề đường không phải là phần dành cho xe đi lại.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 2",
+    "quote": "Phần đường xe chạy là phần của đường bộ được sử dụng cho phương tiện giao thông đường bộ đi lại."
+   }
+  ]
+ },
+ {
+  "number": 2,
+  "why": "Làn đường có đủ ba dấu hiệu: là một phần của phần đường xe chạy, chia theo chiều dọc, và đủ chiều rộng cho xe chạy an toàn.",
+  "trap": "Câu chỉ ghi \"sử dụng cho xe chạy\" gần giống nhưng thiếu điều kiện đủ chiều rộng để chạy an toàn. Hãy tìm cụm \"đủ chiều rộng\".",
+  "realDriving": "Giữ xe ở giữa làn: nhìn xa về phía trước và liếc hai gương để so khoảng cách tới vạch hai bên.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 2",
+    "quote": "Làn đường là một phần của phần đường xe chạy được chia theo chiều dọc của đường, có đủ chiều rộng cho xe chạy an toàn."
+   }
+  ]
+ },
+ {
+  "number": 3,
+  "why": "Khổ giới hạn là khoảng trống tính theo cả chiều rộng và chiều cao, để xe cùng hàng hóa xếp trên xe đi qua an toàn. Câu đúng phải có đủ hai chiều này.",
+  "trap": "Hai câu còn lại mỗi câu chỉ nói một chiều: hoặc chỉ chiều rộng, hoặc chỉ chiều cao.",
+  "realDriving": "Khi chở đồ trên nóc, hãy đo lại chiều cao cả xe trước khi vào hầm gửi xe hoặc qua thanh giới hạn chiều cao.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "duongbo",
+    "article": "Điều 27",
+    "quote": "Khổ giới hạn của đường bộ là khoảng trống có kích thước giới hạn về chiều rộng, chiều cao của đường bộ để các xe, bao gồm cả hàng hóa xếp trên xe đi qua được an toàn"
+   }
+  ]
+ },
+ {
+  "number": 4,
+  "why": "Dải phân cách có hai công dụng: tách hai chiều xe chạy, hoặc tách các loại xe (cơ giới, thô sơ, nhiều loại khác nhau) trên cùng một chiều. Câu đúng nêu đủ cả hai.",
+  "trap": "Dải phân cách không chỉ có trên cao tốc, và cũng không dùng để tách phần đường xe chạy với hành lang an toàn.",
+  "realDriving": "Khi rẽ vào đường có dải phân cách giữa, nhìn kỹ đầu dải và biển báo để vào đúng phía bên phải, tránh đi ngược chiều.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "duongbo",
+    "article": "Điều 24",
+    "quote": "Dải phân cách được lắp đặt để phân chia phần đường xe chạy thành hai chiều riêng biệt hoặc để phân chia phần đường dành cho xe cơ giới và xe thô sơ hoặc của nhiều loại xe khác nhau trên cùng một chiều đường"
+   }
+  ]
+ },
+ {
+  "number": 6,
+  "why": "\"Người điều khiển phương tiện\" là người trực tiếp điều khiển xe, gồm ba nhóm: xe cơ giới, xe thô sơ và xe máy chuyên dùng.",
+  "trap": "Người được giao hướng dẫn giao thông là người điều khiển giao thông, không phải người điều khiển phương tiện. Vì vậy không chọn \"Cả hai ý trên\".",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 2",
+    "quote": "người điều khiển xe cơ giới (sau đây gọi là người lái xe), người điều khiển xe thô sơ, người điều khiển xe máy chuyên dùng."
+   }
+  ]
+ },
+ {
+  "number": 7,
+  "why": "Luật chỉ gọi người điều khiển xe cơ giới là \"người lái xe\". Với hai nhóm kia, luật vẫn dùng cụm \"người điều khiển xe thô sơ\" và \"người điều khiển xe máy chuyên dùng\".",
+  "trap": "Cả ba nhóm đều là người điều khiển phương tiện, nên dễ nhầm. Riêng tên gọi \"người lái xe\" chỉ gắn với xe cơ giới.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 2",
+    "quote": "người điều khiển xe cơ giới (sau đây gọi là người lái xe)"
+   }
+  ]
+ },
+ {
+  "number": 8,
+  "why": "Xe cơ giới gồm ô tô, rơ moóc và sơ mi rơ moóc do ô tô kéo, xe bốn bánh có gắn động cơ, mô tô, xe gắn máy và xe tương tự. Trong nhóm này không có xe đạp.",
+  "trap": "Nhóm còn lại bắt đầu đúng bằng ô tô nhưng lẫn xe đạp, xe đạp máy, xe đạp điện (xe thô sơ) và máy kéo (xe máy chuyên dùng).",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 34",
+    "quote": "Xe cơ giới bao gồm: a) Xe ô tô gồm: xe có từ bốn bánh trở lên chạy bằng động cơ, được thiết kế, sản xuất để hoạt động trên đường bộ"
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 34",
+    "quote": "Xe thô sơ bao gồm: a) Xe đạp là xe có ít nhất hai bánh và vận hành do sức người thông qua bàn đạp hoặc tay quay; b) Xe đạp máy, gồm cả xe đạp điện, là xe đạp có trợ lực từ động cơ"
+   }
+  ]
+ },
+ {
+  "number": 9,
+  "why": "Xe thô sơ gồm xe đạp, xe đạp máy (kể cả xe đạp điện), xích lô, xe lăn cho người khuyết tật, xe vật nuôi kéo và xe tương tự. Xe đạp điện chỉ có động cơ trợ lực nên vẫn thuộc nhóm này.",
+  "trap": "Nhóm có \"xe gắn máy\" cũng mở đầu bằng xe đạp nhưng sai: xe gắn máy là xe cơ giới, còn xe máy chuyên dùng là một nhóm riêng.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 34",
+    "quote": "Xe thô sơ bao gồm: a) Xe đạp là xe có ít nhất hai bánh và vận hành do sức người thông qua bàn đạp hoặc tay quay; b) Xe đạp máy, gồm cả xe đạp điện, là xe đạp có trợ lực từ động cơ"
+   }
+  ]
+ },
+ {
+  "number": 10,
+  "why": "Phương tiện giao thông đường bộ là tên chung cho cả xe cơ giới, xe thô sơ, xe máy chuyên dùng và các loại xe tương tự. Hai ý ghép lại mới đủ.",
+  "trap": "Chọn riêng một ý là thiếu: ý đầu chỉ có xe cơ giới, ý sau lại không có xe cơ giới.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 2",
+    "quote": "Phương tiện giao thông đường bộ là các loại xe, bao gồm: phương tiện giao thông cơ giới đường bộ (sau đây gọi là xe cơ giới), phương tiện giao thông thô sơ đường bộ (sau đây gọi là xe thô sơ), xe máy chuyên dùng và các loại xe tương tự."
+   }
+  ]
+ },
+ {
+  "number": 11,
+  "why": "Người tham gia giao thông không chỉ là người cầm lái. Người ngồi trên xe, người dẫn dắt vật nuôi và người đi bộ trên đường đều được tính, nên phải gộp cả hai ý.",
+  "trap": "Dễ bỏ sót người dẫn dắt vật nuôi và người đi bộ vì họ không đi xe.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 2",
+    "quote": "Người tham gia giao thông đường bộ bao gồm: người điều khiển, người được chở trên phương tiện tham gia giao thông đường bộ; người điều khiển, dẫn dắt vật nuôi trên đường bộ; người đi bộ trên đường bộ."
+   }
+  ]
+ },
+ {
+  "number": 12,
+  "why": "Người điều khiển phương tiện gồm đủ ba nhóm: xe cơ giới, xe thô sơ và xe máy chuyên dùng. Mỗi ý chỉ nêu một phần nên phải gộp lại.",
+  "trap": "Chỉ chọn xe cơ giới và xe thô sơ là bỏ sót xe máy chuyên dùng, ví dụ xe máy thi công hoặc máy kéo.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 2",
+    "quote": "người điều khiển xe cơ giới (sau đây gọi là người lái xe), người điều khiển xe thô sơ, người điều khiển xe máy chuyên dùng."
+   }
+  ]
+ },
+ {
+  "number": 13,
+  "why": "Người điều khiển giao thông là người chỉ huy dòng xe: Cảnh sát giao thông và người được giao nhiệm vụ hướng dẫn giao thông.",
+  "trap": "Đừng lẫn \"điều khiển giao thông\" với \"điều khiển phương tiện\": người điều khiển phương tiện là người đang điều khiển xe.",
+  "realDriving": "Đến ngã tư có người điều khiển giao thông, hãy nhìn hiệu lệnh của họ trước rồi mới nhìn đèn.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 2",
+    "quote": "Cảnh sát giao thông và người được giao nhiệm vụ hướng dẫn giao thông trên đường bộ"
+   }
+  ]
+ },
+ {
+  "number": 14,
+  "why": "Dừng xe là đứng yên tạm thời, chỉ đủ thời gian cho việc cần làm như lên xuống xe, xếp dỡ hàng. Khi dừng không được tắt máy và không rời vị trí lái, trừ các trường hợp luật cho phép.",
+  "trap": "Hễ thấy \"không giới hạn thời gian\" thì đó là dấu hiệu của đỗ xe, không phải dừng xe.",
+  "realDriving": "Dừng đón người bằng xe số tự động: giữ chân phanh, kéo phanh đỗ và về P trước khi mở khóa cửa.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 18",
+    "quote": "Dừng xe là trạng thái đứng yên tạm thời của xe trong một khoảng thời gian cần thiết đủ để cho người lên xe, xuống xe, xếp dỡ hàng hóa, kiểm tra kỹ thuật xe hoặc hoạt động khác. Khi dừng xe không được tắt máy và không được rời khỏi vị trí lái"
+   }
+  ]
+ },
+ {
+  "number": 15,
+  "why": "Đỗ xe là đứng yên không giới hạn thời gian. Chỉ được rời xe khi đã dùng phanh đỗ hoặc biện pháp an toàn khác; đỗ trên dốc còn phải đánh lái về phía lề và chèn bánh.",
+  "trap": "Câu \"có giới hạn thời gian\", chỉ đủ cho người lên xuống hoặc xếp dỡ hàng là mô tả dừng xe.",
+  "realDriving": "Đỗ xe số tự động trên dốc: giữ chân phanh, kéo phanh đỗ rồi về P, đánh lái về phía lề và chèn bánh.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 18",
+    "quote": "Đỗ xe là trạng thái đứng yên của xe không giới hạn thời gian. Khi đỗ xe, người điều khiển phương tiện tham gia giao thông đường bộ chỉ được rời khỏi xe khi đã sử dụng phanh đỗ xe hoặc thực hiện biện pháp an toàn khác."
+   }
+  ]
+ },
+ {
+  "number": 16,
+  "why": "Dấu hiệu của đường cao tốc: có dải phân cách tách hai chiều, không giao cùng mức với đường khác, chỉ cho xe ra vào ở những điểm nhất định và có hàng rào bảo vệ.",
+  "trap": "Đường nối Thủ đô Hà Nội với trung tâm hành chính cấp tỉnh là định nghĩa quốc lộ, tức phân loại theo cấp quản lý.",
+  "realDriving": "Lỡ qua lối ra trên cao tốc thì đi tiếp đến lối ra sau, tuyệt đối không lùi hoặc quay đầu.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "duongbo",
+    "article": "Điều 44",
+    "quote": "có dải phân cách phân chia hai chiều xe chạy riêng biệt, không giao nhau cùng mức với một hoặc các đường khác, chỉ cho xe ra, vào ở những điểm nhất định, có hàng rào bảo vệ"
+   }
+  ]
+ },
+ {
+  "number": 18,
+  "why": "Phân loại theo chức năng có đủ đường chính, đường nhánh, đường gom, đường bên, đường công cộng, đường nội bộ, đường riêng cho người đi bộ, xe đạp và đường khác. Câu đúng phải có cả \"đường bên\" lẫn \"đường nội bộ\".",
+  "trap": "Ba câu gần như giống hệt nhau: một câu thiếu \"đường bên\", một câu thiếu \"đường nội bộ\". Chỉ cần dò hai cụm này.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "duongbo",
+    "article": "Điều 9",
+    "quote": "Đường bên là đường được xây dựng bên cạnh các đoạn đường chính để ngăn cách giao thông khu vực hai bên đường với đường chính."
+   },
+   {
+    "docId": "duongbo",
+    "article": "Điều 9",
+    "quote": "Đường nội bộ là đường trong phạm vi khu chung cư, đô thị, công nghiệp, kinh tế, thương mại - dịch vụ, các cơ quan, tổ chức, đơn vị khác"
+   }
+  ]
+ },
+ {
+  "number": 29,
+  "why": "Cải tạo trái phép, chỉnh sai đồng hồ quãng đường đã chạy và đục sửa trái phép số khung, số động cơ đều nằm trong danh sách hành vi bị nghiêm cấm.",
+  "trap": "Cải tạo xe khác thành xe chở người thì bị cấm, nhưng trường hợp phục vụ quốc phòng, an ninh được trừ ra. Cụm này làm câu kia thành sai.",
+  "realDriving": "Mua xe cũ: so số khung, số máy với giấy tờ và đối chiếu số km trên đồng hồ với lịch sử bảo dưỡng.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 9",
+    "quote": "Cải tạo trái phép; cố ý can thiệp làm sai lệch chỉ số trên đồng hồ báo quãng đường đã chạy của xe ô tô; cắt, hàn, tẩy xóa, đục sửa, đóng lại trái phép số khung, số động cơ của xe cơ giới, xe máy chuyên dùng."
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 9",
+    "quote": "Cải tạo xe ô tô loại khác thành xe ô tô chở người, trừ cải tạo thành xe ô tô chở người phục vụ mục đích quốc phòng, an ninh."
+   }
+  ]
+ },
+ {
+  "number": 31,
+  "why": "Sản xuất, sử dụng, mua, bán trái phép biển số xe là hành vi bị nghiêm cấm. Đã là \"trái phép\" thì không có trường hợp nào được miễn.",
+  "trap": "\"Tuỳ trường hợp\" nghe hợp lý nhưng sai, vì điều cấm này không kèm ngoại lệ.",
+  "realDriving": "Trước khi đi, lau sạch biển số trước và sau; không gắn khung hay tấm che làm khuất chữ số.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 9",
+    "quote": "Sản xuất, sử dụng, mua, bán trái phép biển số xe"
+   }
+  ]
+ },
+ {
+  "number": 104,
+  "why": "Xe được kéo đã mất phanh thì không tự giảm tốc được. Thanh nối cứng giữ khoảng cách cố định, để xe sau không lao vào xe trước khi xe trước phanh.",
+  "trap": "Dây cáp dài bao nhiêu cũng chỉ kéo được chứ không cản được xe sau dồn tới. Đừng để các con số mét đánh lạc hướng.",
+  "realDriving": "Xe số tự động bị hỏng: đọc sách hướng dẫn của xe trước khi cho kéo; an toàn nhất là gọi xe cứu hộ có sàn chở.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 29",
+    "quote": "trường hợp hệ thống hãm của xe được kéo không còn hiệu lực thì xe kéo nhau phải nối bằng thanh nối cứng"
+   }
+  ]
+ },
+ {
+  "number": 105,
+  "why": "Luật đặt ra hai yêu cầu: chỉ kéo rơ moóc, sơ mi rơ moóc phù hợp với thiết kế của xe, và việc kết nối phải chắc chắn, an toàn.",
+  "trap": "Các câu về tổng trọng lượng tương đương hay lắp phanh phụ nghe có vẻ kỹ thuật, nhưng quy tắc về xe kéo rơ moóc không nêu như vậy.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 29",
+    "quote": "Xe kéo rơ moóc, xe ô tô đầu kéo chỉ được kéo rơ moóc, sơ mi rơ moóc phù hợp với thiết kế của xe; việc kết nối xe kéo với rơ moóc, xe ô tô đầu kéo với sơ mi rơ moóc phải bảo đảm chắc chắn, an toàn."
+   }
+  ]
+ },
+ {
+  "number": 106,
+  "why": "Xe được kéo phải có người điều khiển và lái còn hiệu lực; nối chắc chắn, mất phanh thì dùng thanh nối cứng; trước xe kéo và sau xe được kéo phải có biển báo hiệu và đèn vàng nhấp nháy.",
+  "trap": "Ý \"được kéo theo nhiều xe\" sai: một ô tô chỉ được kéo một xe, trừ xe chở hàng siêu trường, siêu trọng. Do đó \"Cả hai ý trên\" cũng sai.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 29",
+    "quote": "Xe được kéo phải có người điều khiển và hệ thống lái của xe đó phải còn hiệu lực"
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 29",
+    "quote": "Một xe ô tô chỉ được kéo theo một xe ô tô hoặc xe máy chuyên dùng khác khi xe được kéo không tự chạy được"
+   }
+  ]
+ },
+ {
+  "number": 118,
+  "why": "Xe tải trên 3.500 kg đến 7.500 kg thuộc hạng C1. Hạng C1 cấp cho người đủ 18 tuổi trở lên, cùng mức tuổi với hạng B.",
+  "trap": "16 tuổi chỉ là mức tuổi để điều khiển xe gắn máy, không phải để được cấp giấy phép lái ô tô.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 59",
+    "quote": "Người đủ 18 tuổi trở lên được cấp giấy phép lái xe hạng A1, A, B1, B, C1"
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 57",
+    "quote": "Hạng C1 cấp cho người lái xe ô tô tải và ô tô chuyên dùng có khối lượng toàn bộ theo thiết kế trên 3.500 kg đến 7.500 kg"
+   }
+  ]
+ },
+ {
+  "number": 119,
+  "why": "Mô tô hai bánh đến 125 cm³ thuộc hạng A1; ô tô chở người đến 8 chỗ và ô tô tải đến 3.500 kg thuộc hạng B. Cả hai hạng đều cần đủ 18 tuổi trở lên.",
+  "trap": "16 tuổi chỉ đủ để điều khiển xe gắn máy, chưa đủ để đi mô tô 125 cm³.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 59",
+    "quote": "Người đủ 18 tuổi trở lên được cấp giấy phép lái xe hạng A1, A, B1, B, C1"
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 57",
+    "quote": "Hạng B cấp cho người lái xe ô tô chở người đến 08 chỗ (không kể chỗ của người lái xe); xe ô tô tải và ô tô chuyên dùng có khối lượng toàn bộ theo thiết kế đến 3.500 kg"
+   }
+  ]
+ },
+ {
+  "number": 120,
+  "why": "Xe chở người trên 29 chỗ và xe giường nằm thuộc hạng D, cần đủ 27 tuổi trở lên. Trong các mức tuổi tối thiểu, đây là mức cao nhất.",
+  "trap": "24 tuổi là mức của hạng D1 và D2, tức xe chở người đến 29 chỗ. Thấy \"trên 29 chỗ\" hoặc \"giường nằm\" thì chọn 27.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 59",
+    "quote": "Người đủ 27 tuổi trở lên được cấp giấy phép lái xe hạng D, D1E, D2E, DE"
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 57",
+    "quote": "Hạng D cấp cho người lái xe ô tô chở người (kể cả xe buýt) trên 29 chỗ (không kể chỗ của người lái xe); xe ô tô chở người giường nằm"
+   }
+  ]
+ },
+ {
+  "number": 121,
+  "why": "Với xe chở người trên 29 chỗ và xe giường nằm, luật giới hạn tuổi tối đa: nam đủ 57 tuổi, nữ đủ 55 tuổi.",
+  "trap": "Số 55 có ở mọi câu nên dễ nhầm: 55 là mức của nữ, còn nam là 57.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 59",
+    "quote": "Tuổi tối đa của người lái xe ô tô chở người (kể cả xe buýt) trên 29 chỗ (không kể chỗ của người lái xe), xe ô tô chở người giường nằm là đủ 57 tuổi đối với nam, đủ 55 tuổi đối với nữ."
+   }
+  ]
+ },
+ {
+  "number": 122,
+  "why": "Xe chở người trên 16 chỗ đến 29 chỗ thuộc hạng D2, cần đủ 24 tuổi trở lên.",
+  "trap": "Các mức tuổi tối thiểu trong luật là 16, 18, 21, 24 và 27. Không có mức 22 hay 23 nên loại được ngay hai câu đó.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 59",
+    "quote": "Người đủ 24 tuổi trở lên được cấp giấy phép lái xe hạng D1, D2, C1E, CE"
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 57",
+    "quote": "Hạng D2 cấp cho người lái xe ô tô chở người (kể cả xe buýt) trên 16 chỗ (không kể chỗ của người lái xe) đến 29 chỗ (không kể chỗ của người lái xe)"
+   }
+  ]
+ },
+ {
+  "number": 123,
+  "why": "Từ đủ 16 tuổi được điều khiển xe gắn máy. Mô tô hai bánh đến 125 cm³ (hạng A1) và ô tô hạng B đều cần giấy phép lái xe, mà phải đủ 18 tuổi mới được cấp.",
+  "trap": "Đừng lẫn xe gắn máy với xe mô tô. Xe gắn máy có vận tốc thiết kế không quá 50 km/h, còn xe 125 cm³ đã là mô tô.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 59",
+    "quote": "Người đủ 16 tuổi trở lên được điều khiển xe gắn máy"
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 59",
+    "quote": "Người đủ 18 tuổi trở lên được cấp giấy phép lái xe hạng A1, A, B1, B, C1"
+   }
+  ]
+ },
+ {
+  "number": 124,
+  "why": "Câu hỏi tìm xe KHÔNG được phép lái. Xe mô tô ba bánh thuộc hạng B1, còn hạng A1 chỉ dành cho mô tô hai bánh đến 125 cm³ hoặc đến 11 kW.",
+  "trap": "Đọc sót chữ \"không\" sẽ chọn nhầm mô tô hai bánh 125 cm³, là loại xe mà hạng A1 được lái.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 57",
+    "quote": "Hạng B1 cấp cho người lái xe mô tô ba bánh và các loại xe quy định cho giấy phép lái xe hạng A1"
+   }
+  ],
+  "issue": "Luật có trường hợp riêng: người khuyết tật lái mô tô ba bánh dùng cho người khuyết tật được cấp hạng A1 (Điều 57 khoản 2). Câu hỏi nói theo quy tắc chung nên đáp án vẫn phù hợp."
+ },
+ {
+  "number": 125,
+  "why": "Hạng A1 theo luật mới dành cho mô tô hai bánh có dung tích đến 125 cm³ hoặc động cơ điện đến 11 kW. Mô tô ba bánh thuộc hạng B1.",
+  "trap": "Mô tô ba bánh cần hạng B1, nên cũng không chọn \"Cả hai ý trên\".",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 57",
+    "quote": "Hạng A1 cấp cho người lái xe mô tô hai bánh có dung tích xi-lanh đến 125 cm³ hoặc có công suất động cơ điện đến 11 kW"
+   }
+  ]
+ },
+ {
+  "number": 126,
+  "why": "Hạng A dành cho mô tô hai bánh trên 125 cm³ hoặc trên 11 kW, đồng thời bao gồm luôn các xe của hạng A1. Vì vậy được lái cả hai nhóm xe.",
+  "trap": "Chỉ chọn xe trên 125 cm³ là quên rằng hạng A bao gồm cả xe của hạng A1.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 57",
+    "quote": "Hạng A cấp cho người lái xe mô tô hai bánh có dung tích xi-lanh trên 125 cm³ hoặc có công suất động cơ điện trên 11 kW và các loại xe quy định cho giấy phép lái xe hạng A1"
+   }
+  ]
+ },
+ {
+  "number": 127,
+  "why": "Hạng B lái được cả hai loại: ô tô chở người đến 8 chỗ không kể ghế lái, và ô tô tải, ô tô chuyên dùng có khối lượng toàn bộ theo thiết kế đến 3.500 kg.",
+  "trap": "Nhiều người nghĩ hạng B chỉ lái xe con. Hạng này gồm cả xe tải nhẹ đến 3.500 kg.",
+  "realDriving": "Trước khi mượn hoặc thuê xe, xem giấy tờ xe để biết số chỗ và khối lượng toàn bộ có hợp với hạng B không.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 57",
+    "quote": "Hạng B cấp cho người lái xe ô tô chở người đến 08 chỗ (không kể chỗ của người lái xe); xe ô tô tải và ô tô chuyên dùng có khối lượng toàn bộ theo thiết kế đến 3.500 kg"
+   }
+  ]
+ },
+ {
+  "number": 128,
+  "why": "Hạng C1 là hạng xe tải ở giữa: trên 3.500 kg đến 7.500 kg, được kéo thêm rơ moóc đến 750 kg.",
+  "trap": "Hai câu chỉ khác nhau ở khối lượng. Xe tải trên 7.500 kg thuộc hạng C, vượt quá hạng C1.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 57",
+    "quote": "Hạng C1 cấp cho người lái xe ô tô tải và ô tô chuyên dùng có khối lượng toàn bộ theo thiết kế trên 3.500 kg đến 7.500 kg; các loại xe ô tô tải quy định cho giấy phép lái xe hạng C1 kéo rơ moóc có khối lượng toàn bộ theo thiết kế đến 750 kg"
+   }
+  ]
+ }
+]

@@ -1,0 +1,162 @@
+[
+ {
+  "number": 390,
+  "verdict": "ok",
+  "reason": "Biển 2 có mũi tên đỏ đi lên là P.132, khớp nghĩa vụ nhường đường ở B.32."
+ },
+ {
+  "number": 391,
+  "verdict": "ok",
+  "reason": "Biển 3 có mũi tên trắng đi lên là I.406; lời khuyên chờ xe đã vào đoạn hẹp khớp E.6."
+ },
+ {
+  "number": 392,
+  "verdict": "ok",
+  "reason": "Biển 2 có khối phân cách ở trên là W.235, Biển 3 có khối ở dưới là W.236, khớp C.35 và C.36."
+ },
+ {
+  "number": 393,
+  "verdict": "ok",
+  "reason": "Biển 3 có khối phân cách ở trên là W.235, Biển 1 là W.204, khớp C.35 và C.4."
+ },
+ {
+  "number": 394,
+  "verdict": "ok",
+  "reason": "Biển 3 có khối phân cách ở dưới là W.236, khớp C.36."
+ },
+ {
+  "number": 395,
+  "verdict": "ok",
+  "reason": "Biển 1 có hai mũi tên ngang là W.234, đặt trên đường một chiều theo C.34."
+ },
+ {
+  "number": 396,
+  "verdict": "ok",
+  "reason": "Biển 2 có hai mũi tên đứng, không có dải phân cách là W.204, khớp C.4."
+ },
+ {
+  "number": 397,
+  "verdict": "ok",
+  "reason": "Biển 2 có hai mũi tên ngang là W.234, Biển 1 mũi tên đứng là W.204, khớp C.34."
+ },
+ {
+  "number": 398,
+  "verdict": "ok",
+  "reason": "Biển 2 tránh hai bên là W.246a, Biển 3 tránh sang trái là W.246b, Biển 1 là W.236, khớp C.46 và C.36."
+ },
+ {
+  "number": 399,
+  "verdict": "ok",
+  "reason": "Biển 2 có ô ca rô và số 2 km là I.448, khớp E.51; Biển 1 là chỉ dẫn đường tránh."
+ },
+ {
+  "number": 400,
+  "verdict": "ok",
+  "reason": "Biển 2 vẽ vòm hầm là W.240, Biển 1 là W.218, Biển 3 là W.237, khớp C.40."
+ },
+ {
+  "number": 401,
+  "verdict": "ok",
+  "reason": "Biển 2 có hai nét thắt lại là W.212, Biển 1 là W.213, khớp C.12 và C.13."
+ },
+ {
+  "number": 402,
+  "verdict": "ok",
+  "reason": "Biển 3 có nhịp cầu nâng lên là W.214, khớp C.14 kể cả việc xe phải dừng chờ."
+ },
+ {
+  "number": 403,
+  "verdict": "ok",
+  "reason": "Biển 1 vẽ xe nhìn ngang chúi xuống nước là W.215a, khớp C.15."
+ },
+ {
+  "number": 404,
+  "verdict": "ok",
+  "reason": "Biển 3 có nước bên trái là W.215c, Biển 2 có nước bên phải là W.215b, khớp C.15."
+ },
+ {
+  "number": 405,
+  "verdict": "ok",
+  "reason": "Biển 2 có nước bên phải, xe nhìn thẳng là W.215b, khớp C.15."
+ },
+ {
+  "number": 406,
+  "verdict": "ok",
+  "reason": "Biển 2 có vệt bánh ngoằn ngoèo là W.222a, khớp C.22; mô tả hai biển còn lại đúng."
+ },
+ {
+  "number": 407,
+  "verdict": "ok",
+  "reason": "Biển 2 có bánh xe lệch xuống lề là W.222b, Biển 1 có nước bên phải là W.215b, khớp C.22 và C.15."
+ },
+ {
+  "number": 408,
+  "verdict": "ok",
+  "reason": "Biển 1 vẽ người xúc đất là W.227, khớp C.27; Biển 2 là đá lở, Biển 3 là sỏi đá bắn lên."
+ },
+ {
+  "number": 409,
+  "verdict": "ok",
+  "reason": "Biển 2 vẽ hai xe đâm nhau là W.244, khớp C.44; mô tả hai biển còn lại đúng."
+ },
+ {
+  "number": 410,
+  "verdict": "ok",
+  "reason": "Biển 2 vẽ ba xe nối nhau là W.241, khớp C.41; Biển 3 là W.244."
+ },
+ {
+  "number": 411,
+  "verdict": "ok",
+  "reason": "Biển 2 vẽ hai trẻ em là W.225, trích dẫn C.25 nêu đúng nghĩa vụ đi chậm."
+ },
+ {
+  "number": 412,
+  "verdict": "ok",
+  "reason": "Biển 2 chữ nhật nền xanh có hai người đi bộ là I.423c, khớp E.23b."
+ },
+ {
+  "number": 413,
+  "verdict": "ok",
+  "reason": "Biển 2 là W.225, khớp C.25; Biển 1 là người đi bộ, Biển 3 là người đi xe đạp."
+ },
+ {
+  "number": 414,
+  "verdict": "ok",
+  "reason": "Biển 1 vẽ ống gió là W.232, khớp C.32; Biển 2 là chỗ ngoặt có nguy cơ lật xe."
+ },
+ {
+  "number": 415,
+  "verdict": "ok",
+  "reason": "Biển 1 có mặt dốc thấp dần sang phải là W.219; dùng số thấp khi xuống dốc là lời khuyên đúng."
+ },
+ {
+  "number": 416,
+  "verdict": "ok",
+  "reason": "Biển 2 có mặt dốc cao dần sang phải là W.220, khớp C.20."
+ },
+ {
+  "number": 417,
+  "verdict": "ok",
+  "reason": "Mũi tên chỉ trái, xe nghiêng phải là W.201c; C.1a nêu đúng hướng vòng và hướng lật."
+ },
+ {
+  "number": 418,
+  "verdict": "ok",
+  "reason": "Hình ô tô trên phà là W.217, khớp C.17."
+ },
+ {
+  "number": 419,
+  "verdict": "ok",
+  "reason": "Hai mô nhô là W.221a, khớp C.21 về đường lồi lõm, ổ gà."
+ },
+ {
+  "number": 420,
+  "verdict": "ok",
+  "reason": "Một mô nhô là W.221b, khớp C.21 về gồ giảm tốc."
+ },
+ {
+  "number": 421,
+  "verdict": "ok",
+  "reason": "Hai đường gấp khúc và dấu chấm than là W.228d, trích dẫn C.28 trùng nội dung đáp án."
+ }
+]

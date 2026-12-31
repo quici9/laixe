@@ -1,0 +1,1556 @@
+[
+ {
+  "id": "nguoi-dieu-khien",
+  "title": "Người lái xe, điều khiển xe, điều khiển giao thông",
+  "difference": "\"Người lái xe\" chỉ là người điều khiển xe cơ giới. \"Người điều khiển phương tiện\" rộng hơn: cả xe cơ giới, xe thô sơ và xe máy chuyên dùng. \"Người tham gia giao thông\" rộng nhất: thêm người được chở, đi bộ, dẫn vật nuôi. \"Người điều khiển giao thông\" là Cảnh sát giao thông và người được giao hướng dẫn.",
+  "members": [
+   {
+    "number": 6,
+    "label": "Người điều khiển phương tiện: hiểu thế nào"
+   },
+   {
+    "number": 7,
+    "label": "Người lái xe"
+   },
+   {
+    "number": 11,
+    "label": "Người tham gia giao thông"
+   },
+   {
+    "number": 12,
+    "label": "Người điều khiển phương tiện: gồm những ai"
+   },
+   {
+    "number": 13,
+    "label": "Người điều khiển giao thông"
+   }
+  ]
+ },
+ {
+  "id": "dinh-nghia-dung-do",
+  "title": "Định nghĩa dừng xe và đỗ xe",
+  "difference": "Dừng xe là đứng yên tạm thời, chỉ đủ thời gian cho người lên xuống, xếp dỡ hàng, kiểm tra xe; không được tắt máy và chỉ được rời vị trí lái để làm các việc đó. Đỗ xe là đứng yên không giới hạn thời gian; muốn rời xe phải cài phanh đỗ hoặc có biện pháp an toàn khác.",
+  "members": [
+   {
+    "number": 14,
+    "label": "Dừng xe: có giới hạn thời gian"
+   },
+   {
+    "number": 15,
+    "label": "Đỗ xe: không giới hạn thời gian"
+   }
+  ]
+ },
+ {
+  "id": "bien-cam-dung-do",
+  "title": "Biển cấm dừng và đỗ, biển chỉ cấm đỗ",
+  "difference": "Nền xanh hai gạch chéo đỏ: cấm cả dừng và đỗ. Một gạch chéo: chỉ cấm đỗ, vẫn được dừng. Rồi đọc biển phụ: hình xe tải thì chỉ cấm xe tải; mũi tên ngang chỉ bên bị cấm; mũi tên dọc hai đầu là cấm cả trước lẫn sau biển.",
+  "members": [
+   {
+    "number": 354,
+    "label": "Hai gạch chéo, mũi tên sang phải: ý nghĩa của biển"
+   },
+   {
+    "number": 355,
+    "label": "Hai gạch chéo, mũi tên sang phải: bên phải có được đỗ, dừng"
+   },
+   {
+    "number": 505,
+    "label": "Hai gạch chéo, biển phụ hình xe tải"
+   },
+   {
+    "number": 508,
+    "label": "Hai gạch chéo, mũi tên dọc hai đầu: xe tải và mô tô đang đỗ"
+   },
+   {
+    "number": 557,
+    "label": "Một gạch chéo: dừng bên phải (có biển) hay bên trái đường"
+   },
+   {
+    "number": 558,
+    "label": "Hai gạch chéo: dừng trước hoặc sau biển"
+   }
+  ]
+ },
+ {
+  "id": "cam-do-ngay-chan-le",
+  "title": "Cấm đỗ ngày chẵn, ngày lẻ",
+  "difference": "Một vạch trắng: cấm đỗ ngày lẻ. Hai vạch trắng: cấm đỗ ngày chẵn. Không có vạch: cấm đỗ mọi ngày, nên câu hỏi ngày chẵn hay ngày lẻ đều phải tính cả biển này.",
+  "members": [
+   {
+    "number": 327,
+    "label": "Các biển cấm đỗ vào ngày chẵn"
+   },
+   {
+    "number": 328,
+    "label": "Các biển cấm đỗ vào ngày lẻ"
+   }
+  ]
+ },
+ {
+  "id": "do-tuoi-lai-xe",
+  "title": "Tuổi được lái từng loại xe",
+  "difference": "Đủ 16 tuổi: xe gắn máy. Đủ 18: hạng A1, A, B1, B, C1. Đủ 21: hạng C, BE. Đủ 24: hạng D1, D2 (xe khách trên 8 đến 29 chỗ). Đủ 27: hạng D (trên 29 chỗ, giường nằm). Tuổi tối đa lái xe trên 29 chỗ, giường nằm: nam đủ 57, nữ đủ 55.",
+  "members": [
+   {
+    "number": 118,
+    "label": "Tải trên 3.500 đến 7.500 kg (hạng C1)"
+   },
+   {
+    "number": 119,
+    "label": "Mô tô đến 125 cm³, ô tô đến 8 chỗ (hạng A1, B)"
+   },
+   {
+    "number": 120,
+    "label": "Khách trên 29 chỗ, giường nằm (hạng D): tuổi tối thiểu"
+   },
+   {
+    "number": 121,
+    "label": "Khách trên 29 chỗ, giường nằm: tuổi tối đa"
+   },
+   {
+    "number": 122,
+    "label": "Khách trên 16 đến 29 chỗ (hạng D2)"
+   },
+   {
+    "number": 123,
+    "label": "Từ đủ 16 đến dưới 18 tuổi được lái xe gì"
+   }
+  ]
+ },
+ {
+  "id": "hang-a1-a",
+  "title": "Giấy phép lái xe hạng A1 và hạng A",
+  "difference": "Mốc là 125 cm³ hoặc 11 kW. A1: mô tô hai bánh đến mốc này. A: mô tô hai bánh trên mốc này và cả các xe của A1. Mô tô ba bánh không thuộc A1 hay A mà thuộc hạng B1.",
+  "members": [
+   {
+    "number": 124,
+    "label": "Hạng A1: loại xe không được lái"
+   },
+   {
+    "number": 125,
+    "label": "Hạng A1: loại xe được lái"
+   },
+   {
+    "number": 126,
+    "label": "Hạng A: loại xe được lái"
+   }
+  ]
+ },
+ {
+  "id": "hang-b-c1-c",
+  "title": "Hạng B, C1, C: mốc khối lượng xe tải",
+  "difference": "Khối lượng toàn bộ theo thiết kế của xe tải: B đến 3.500 kg; C1 trên 3.500 đến 7.500 kg; C trên 7.500 kg. Hạng trên lái được xe của hạng dưới, không có chiều ngược lại: C lái được xe của C1, còn C1 không lái được xe của C.",
+  "members": [
+   {
+    "number": 127,
+    "label": "Hạng B: tải đến 3.500 kg, chở người đến 8 chỗ"
+   },
+   {
+    "number": 128,
+    "label": "Hạng C1: tải trên 3.500 đến 7.500 kg"
+   },
+   {
+    "number": 129,
+    "label": "Hạng C: tải trên 7.500 kg và xe của hạng C1"
+   }
+  ]
+ },
+ {
+  "id": "hang-d1-d2-d",
+  "title": "Hạng D1, D2, D: mốc số chỗ",
+  "difference": "Số chỗ không kể chỗ người lái: D1 trên 8 đến 16 chỗ; D2 trên 16 đến 29 chỗ; D trên 29 chỗ và xe giường nằm. Hạng trên lái được xe của hạng dưới: D2 gồm cả xe của D1, D gồm cả xe của D1 và D2.",
+  "members": [
+   {
+    "number": 130,
+    "label": "Hạng D1: trên 8 đến 16 chỗ"
+   },
+   {
+    "number": 131,
+    "label": "Hạng D2: trên 16 đến 29 chỗ và xe của hạng D1"
+   },
+   {
+    "number": 132,
+    "label": "Hạng D: trên 29 chỗ, giường nằm và xe của hạng D2"
+   }
+  ]
+ },
+ {
+  "id": "hang-be-ce-de",
+  "title": "Hạng BE, CE, DE: kéo rơ moóc trên 750 kg",
+  "difference": "Chữ E nghĩa là kéo rơ moóc trên 750 kg; chữ đứng trước cho biết xe kéo thuộc hạng nào. BE kéo bằng xe hạng B; CE bằng xe hạng C, thêm đầu kéo kéo sơ mi rơ moóc; DE bằng xe hạng D, thêm xe khách nối toa.",
+  "members": [
+   {
+    "number": 133,
+    "label": "Hạng BE: xe hạng B kéo rơ moóc"
+   },
+   {
+    "number": 134,
+    "label": "Hạng CE: xe hạng C kéo rơ moóc, đầu kéo sơ mi rơ moóc"
+   },
+   {
+    "number": 135,
+    "label": "Hạng DE: xe hạng D kéo rơ moóc, xe khách nối toa"
+   }
+  ]
+ },
+ {
+  "id": "phuc-hoi-diem",
+  "title": "Phục hồi điểm giấy phép lái xe",
+  "difference": "Còn điểm: tự được phục hồi đủ 12 điểm nếu 12 tháng liền không bị trừ thêm. Hết sạch điểm: phải chờ ít nhất 06 tháng và kiểm tra kiến thức pháp luật đạt yêu cầu mới được phục hồi.",
+  "members": [
+   {
+    "number": 140,
+    "label": "Chưa bị trừ hết điểm"
+   },
+   {
+    "number": 141,
+    "label": "Đã bị trừ hết điểm"
+   }
+  ]
+ },
+ {
+  "id": "nien-han-xe",
+  "title": "Niên hạn xe tải và xe chở người",
+  "difference": "Xe ô tô tải: 25 năm. Xe ô tô chở người trên 8 chỗ, không kể chỗ người lái: 20 năm. Cả hai đều tính từ năm sản xuất. Mẹo nhớ: chở hàng được dùng lâu hơn chở người.",
+  "members": [
+   {
+    "number": 277,
+    "label": "Niên hạn xe ô tô tải"
+   },
+   {
+    "number": 278,
+    "label": "Niên hạn xe ô tô chở người trên 8 chỗ"
+   }
+  ]
+ },
+ {
+  "id": "den-bao-phanh-lop-lai",
+  "title": "Đèn báo phanh, ABS, lốp, tay lái",
+  "difference": "Nhìn hình nằm quanh ký hiệu. Dấu chấm than trong vòng tròn: phanh đỗ. Chữ ABS trong vòng tròn: chống bó cứng phanh. Dấu chấm than trong hình lốp hở phía trên, đáy có gai: áp suất lốp. Vô lăng cạnh dấu chấm than: hệ thống lái.",
+  "members": [
+   {
+    "number": 227,
+    "label": "Dấu chấm than trong vòng tròn, chữ BRAKE"
+   },
+   {
+    "number": 288,
+    "label": "Dấu chấm than trong hình lốp hở phía trên"
+   },
+   {
+    "number": 289,
+    "label": "Chữ ABS trong vòng tròn"
+   },
+   {
+    "number": 295,
+    "label": "Vô lăng cạnh dấu chấm than"
+   }
+  ]
+ },
+ {
+  "id": "den-bao-dau-nuoc-may",
+  "title": "Đèn báo dầu, nước, động cơ, nhiên liệu",
+  "difference": "Bình có vòi nhỏ giọt: áp suất dầu thấp. Nhiệt kế cắm trong sóng nước: nước làm mát quá nóng. Khối động cơ màu vàng: cần kiểm tra động cơ. Cột bơm xăng: sắp hết nhiên liệu.",
+  "members": [
+   {
+    "number": 228,
+    "label": "Bình dầu có giọt nhỏ"
+   },
+   {
+    "number": 231,
+    "label": "Cột bơm xăng"
+   },
+   {
+    "number": 286,
+    "label": "Nhiệt kế trên sóng nước"
+   },
+   {
+    "number": 287,
+    "label": "Khối động cơ màu vàng"
+   }
+  ]
+ },
+ {
+  "id": "coi-den-theo-gio",
+  "title": "Dùng còi hay đèn theo giờ",
+  "difference": "Trong khu đông dân cư từ 22 giờ đến 05 giờ: không dùng còi, muốn vượt chỉ báo bằng đèn. Ngoài khung giờ đó: báo vượt bằng đèn hoặc còi. Còi chỉ dùng cho hai việc: báo tình huống mất an toàn và báo chuẩn bị vượt.",
+  "members": [
+   {
+    "number": 48,
+    "label": "Tín hiệu xin vượt nói chung"
+   },
+   {
+    "number": 49,
+    "label": "Khung giờ được dùng còi trong khu đông dân cư"
+   },
+   {
+    "number": 50,
+    "label": "Các trường hợp được dùng còi"
+   },
+   {
+    "number": 80,
+    "label": "Xin vượt từ 22 giờ đến 05 giờ trong khu đông dân cư"
+   }
+  ]
+ },
+ {
+  "id": "xe-sau-xin-vuot",
+  "title": "Khi xe sau xin vượt: báo rẽ phải hay rẽ trái",
+  "difference": "Đủ an toàn cho vượt: giảm tốc độ, bật tín hiệu rẽ phải, đi sát bên phải. Không đủ an toàn: bật tín hiệu rẽ trái để báo chưa được vượt. Cả hai trường hợp đều không tăng tốc độ.",
+  "members": [
+   {
+    "number": 45,
+    "label": "Đủ điều kiện: khi nào phải bật rẽ phải, đi sát phải"
+   },
+   {
+    "number": 81,
+    "label": "Đủ điều kiện: phải làm gì cho xe sau vượt"
+   },
+   {
+    "number": 82,
+    "label": "Không đủ điều kiện: báo chưa được vượt"
+   },
+   {
+    "number": 110,
+    "label": "Đủ điều kiện: xe mô tô cho xe sau vượt"
+   }
+  ]
+ },
+ {
+  "id": "hieu-lenh-csgt",
+  "title": "Hiệu lệnh tay của Cảnh sát giao thông",
+  "difference": "Tay giơ thẳng đứng: tất cả các hướng dừng; theo đáp án đề thi, xe đã ở trong nơi giao nhau được đi tiếp. Tay dang ngang: phía trước và phía sau cảnh sát phải dừng, bên phải và bên trái cảnh sát được đi.",
+  "members": [
+   {
+    "number": 36,
+    "label": "Hai tay dang ngang: ai dừng, ai đi"
+   },
+   {
+    "number": 37,
+    "label": "Tay giơ thẳng đứng: ai dừng, ai đi"
+   },
+   {
+    "number": 528,
+    "label": "Tay giơ thẳng đứng: các xe ở ngã tư"
+   },
+   {
+    "number": 529,
+    "label": "Hai tay dang ngang: xe nào được đi"
+   }
+  ]
+ },
+ {
+  "id": "vong-xuyen",
+  "title": "Nhường bên trái hay nhường bên phải",
+  "difference": "Có báo hiệu vòng xuyến (biển tròn xanh, ba mũi tên nối vòng): nhường xe đến từ bên trái. Không có báo hiệu đó: nhường xe đến từ bên phải, kể cả khi giữa đường có đảo tròn.",
+  "members": [
+   {
+    "number": 92,
+    "label": "Có báo hiệu đi theo vòng xuyến"
+   },
+   {
+    "number": 93,
+    "label": "Không có báo hiệu đi theo vòng xuyến"
+   },
+   {
+    "number": 491,
+    "label": "Hình có biển vòng xuyến"
+   },
+   {
+    "number": 504,
+    "label": "Hình có đảo tròn nhưng không có biển vòng xuyến"
+   }
+  ]
+ },
+ {
+  "id": "duong-ngang-duong-sat",
+  "title": "Qua đường sắt: có và không có tín hiệu",
+  "difference": "Có hiệu lệnh gác chắn, đèn đỏ nháy, chuông kêu hoặc chắn đang dịch chuyển: dừng trước vạch dừng xe và chờ. Không có gì báo: vẫn phải dừng trước vạch, nhìn hai phía, không có tàu mới đi. Mốc dừng là vạch, bên phải đường, không phải mép ray.",
+  "members": [
+   {
+    "number": 99,
+    "label": "Không có người gác, chắn, chuông, đèn"
+   },
+   {
+    "number": 100,
+    "label": "Có hiệu lệnh hoặc tín hiệu: dừng ở đâu"
+   },
+   {
+    "number": 102,
+    "label": "Những báo hiệu buộc phải dừng"
+   },
+   {
+    "number": 235,
+    "label": "Không có rào chắn: xử lý thế nào"
+   },
+   {
+    "number": 236,
+    "label": "Không có rào chắn: thao tác nêu ra có đúng không"
+   },
+   {
+    "number": 592,
+    "label": "Đèn đỏ, tàu đang tới: xe nào dừng đúng"
+   },
+   {
+    "number": 596,
+    "label": "Rào chắn đang dịch chuyển"
+   }
+  ]
+ },
+ {
+  "id": "toc-do-khu-dan-cu",
+  "title": "Tốc độ trong khu dân cư và loại xe có mức riêng",
+  "difference": "Ô tô con, xe khách, xe tải, mô tô như nhau, chỉ xem loại đường: đường đôi hoặc một chiều từ hai làn là 60 km/h; hai chiều hoặc một chiều một làn là 50. Có mức riêng ở mọi loại đường: xe gắn máy, xe máy chuyên dùng 40; xe bốn bánh có gắn động cơ chở hàng 50, chở người 30.",
+  "members": [
+   {
+    "number": 145,
+    "label": "Đường đôi hoặc từ hai làn: mô tô, ô tô đến 28 chỗ"
+   },
+   {
+    "number": 146,
+    "label": "Hai chiều hoặc một làn: mô tô, ô tô đến 28 chỗ"
+   },
+   {
+    "number": 147,
+    "label": "Hai chiều hoặc một làn: loại xe được chạy 50 km/h"
+   },
+   {
+    "number": 148,
+    "label": "Đường đôi hoặc từ hai làn: loại xe được chạy 60 km/h"
+   },
+   {
+    "number": 144,
+    "label": "Xe gắn máy, xe máy chuyên dùng: mức riêng, không theo loại đường"
+   },
+   {
+    "number": 157,
+    "label": "Xe bốn bánh có gắn động cơ: loại chở hàng và loại chở người"
+   }
+  ]
+ },
+ {
+  "id": "toc-do-ngoai-duong-doi",
+  "title": "Ngoài khu dân cư, đường đôi: 90, 80, 70, 60",
+  "difference": "Đường đôi hoặc một chiều từ hai làn. 90: ô tô đến 28 chỗ, tải đến 3,5 tấn. 80: ô tô trên 28 chỗ, tải trên 3,5 tấn. 70: xe buýt, mô tô, đầu kéo, xe chuyên dùng. 60: xe kéo rơ moóc, kéo xe khác, trộn bê tông, xi téc.",
+  "members": [
+   {
+    "number": 149,
+    "label": "Loại xe được chạy 90 km/h"
+   },
+   {
+    "number": 150,
+    "label": "Loại xe được chạy 80 km/h"
+   },
+   {
+    "number": 151,
+    "label": "Loại xe được chạy 70 km/h"
+   },
+   {
+    "number": 152,
+    "label": "Loại xe được chạy 60 km/h"
+   }
+  ]
+ },
+ {
+  "id": "toc-do-ngoai-hai-chieu",
+  "title": "Ngoài khu dân cư, hai chiều: 80, 70, 60, 50",
+  "difference": "Đường hai chiều hoặc một chiều một làn: mỗi nhóm xe thấp hơn đường đôi 10 km/h. 80: ô tô đến 28 chỗ, tải đến 3,5 tấn. 70: ô tô trên 28 chỗ, tải trên 3,5 tấn. 60: xe buýt, mô tô, đầu kéo, xe chuyên dùng. 50: xe kéo rơ moóc, kéo xe khác, trộn bê tông, xi téc.",
+  "members": [
+   {
+    "number": 153,
+    "label": "Loại xe được chạy 80 km/h"
+   },
+   {
+    "number": 154,
+    "label": "Loại xe được chạy 70 km/h"
+   },
+   {
+    "number": 155,
+    "label": "Loại xe được chạy 60 km/h"
+   },
+   {
+    "number": 156,
+    "label": "Loại xe được chạy 50 km/h"
+   }
+  ]
+ },
+ {
+  "id": "khoang-cach-an-toan",
+  "title": "Khoảng cách an toàn theo tốc độ",
+  "difference": "Đúng 60 km/h: 35 m. Trên 60 đến 80: 55 m. Trên 80 đến 100: 70 m. Trên 100 đến 120: 100 m. Dưới 60 km/h không có số cố định: tự giữ khoảng cách phù hợp. Hãy nhìn con số tốc độ lớn nhất trong câu hỏi.",
+  "members": [
+   {
+    "number": 158,
+    "label": "Trên 80 đến 100 km/h"
+   },
+   {
+    "number": 159,
+    "label": "Trên 100 đến 120 km/h"
+   },
+   {
+    "number": 160,
+    "label": "Trên 60 đến 80 km/h"
+   },
+   {
+    "number": 161,
+    "label": "Đúng 60 km/h"
+   },
+   {
+    "number": 162,
+    "label": "Dưới 60 km/h"
+   }
+  ]
+ },
+ {
+  "id": "tranh-xe-nguoc-chieu",
+  "title": "Tránh xe ngược chiều: ai phải nhường",
+  "difference": "Trên dốc: xe xuống nhường xe lên. Có chướng ngại vật: xe có vật cản ở phía mình phải nhường. Đường hẹp chỉ đủ một xe: xe ở gần chỗ tránh hơn vào đó để nhường.",
+  "members": [
+   {
+    "number": 88,
+    "label": "Ba quy tắc nhường khi tránh nhau"
+   },
+   {
+    "number": 89,
+    "label": "Đang xuống dốc gặp xe lên dốc"
+   },
+   {
+    "number": 541,
+    "label": "Hình trên dốc: xe lên và xe xuống"
+   },
+   {
+    "number": 576,
+    "label": "Hình có xe đỗ chắn phần đường của bạn"
+   }
+  ]
+ },
+ {
+  "id": "cam-quay-dau-cam-lui",
+  "title": "Nơi cấm quay đầu và nơi cấm lùi xe",
+  "difference": "Cấm cả hai: vạch người đi bộ qua đường, chỗ giao đường sắt, đường một chiều, hầm đường bộ, đường cao tốc. Chỉ danh sách quay đầu có: cầu, đường hẹp, đường dốc. Chỉ danh sách lùi xe có: khu vực cấm dừng, nơi đường bộ giao nhau.",
+  "members": [
+   {
+    "number": 54,
+    "label": "Nơi cấm quay đầu: trên cầu, đường hẹp, đường dốc"
+   },
+   {
+    "number": 55,
+    "label": "Cấm quay đầu: phân biệt với đường quốc lộ, chỗ gần vạch đi bộ"
+   },
+   {
+    "number": 58,
+    "label": "Nơi cấm lùi xe"
+   }
+  ]
+ },
+ {
+  "id": "bien-cam-oto-tai-moto",
+  "title": "Biển cấm ô tô, cấm xe tải, cấm xe máy",
+  "difference": "Đầu ô tô nhìn thẳng: cấm mọi ô tô, kể cả xe tải, và cả mô tô ba bánh; trừ mô tô hai bánh, xe gắn máy. Người đi mô tô: cấm mô tô hai bánh và ba bánh, không cấm xe gắn máy. Hình xe tải: cấm ô tô tải, không cấm mô tô.",
+  "members": [
+   {
+    "number": 301,
+    "label": "Biển cấm xe cơ giới trừ xe máy hai bánh"
+   },
+   {
+    "number": 302,
+    "label": "Các biển cấm ô tô tải"
+   },
+   {
+    "number": 304,
+    "label": "Xe mô tô ba bánh chở hàng"
+   },
+   {
+    "number": 305,
+    "label": "Xe gắn máy được đi vào"
+   },
+   {
+    "number": 306,
+    "label": "Biển cấm xe mô tô hai bánh"
+   },
+   {
+    "number": 307,
+    "label": "Xe mô tô hai bánh được đi vào"
+   },
+   {
+    "number": 507,
+    "label": "Hình ngã tư: hướng đi của xe gắn máy"
+   },
+   {
+    "number": 539,
+    "label": "Hình ngã tư: hướng đi của xe mô tô"
+   }
+  ]
+ },
+ {
+  "id": "cam-keo-mooc-may-keo",
+  "title": "Cấm xe kéo rơ moóc, máy kéo, xe tải",
+  "difference": "Hai thùng nối nhau: chỉ cấm xe đang kéo rơ moóc. Hình máy kéo: chỉ cấm máy kéo. Hình một xe tải: cấm ô tô tải và cả máy kéo. Đầu ô tô nhìn thẳng: cấm mọi ô tô, gồm cả xe tải. Xe có kéo rơ moóc thì xét cả biển cấm loại xe đó lẫn biển hai thùng nối nhau.",
+  "members": [
+   {
+    "number": 303,
+    "label": "Máy kéo chạy một mình, có biển cấm xe tải bên cạnh"
+   },
+   {
+    "number": 340,
+    "label": "Máy kéo có kéo theo rơ moóc"
+   },
+   {
+    "number": 341,
+    "label": "Ô tô tải gặp biển cấm kéo rơ moóc"
+   },
+   {
+    "number": 342,
+    "label": "Ô tô tải không kéo rơ moóc, có biển đầu ô tô bên cạnh"
+   },
+   {
+    "number": 343,
+    "label": "Máy kéo gặp ba biển đặt cạnh nhau"
+   }
+  ]
+ },
+ {
+  "id": "huong-xe-tai-duoc-di",
+  "title": "Xe tải được đi những hướng nào",
+  "difference": "Biển cấm chỉ chặn hướng phải chạy qua chỗ đặt biển; quay đầu hoặc rẽ trước khi tới biển vẫn được. Có mũi tên ở biển phụ thì cấm hướng mũi tên chỉ. Biển hình ô tô, hình xe tải và biển cấm đi ngược chiều đều cấm xe tải; hình máy kéo thì không.",
+  "members": [
+   {
+    "number": 522,
+    "label": "Biển cấm xe tải, biển phụ mũi tên sang phải"
+   },
+   {
+    "number": 523,
+    "label": "Biển cấm ô tô đặt trên dải phân cách của đường cắt ngang"
+   },
+   {
+    "number": 524,
+    "label": "Biển cấm xe tải ở đầu đường phía trước"
+   },
+   {
+    "number": 535,
+    "label": "Biển cấm đi ngược chiều ở đầu đường phía trước"
+   },
+   {
+    "number": 537,
+    "label": "Biển cấm rẽ trái và biển cấm máy kéo"
+   }
+  ]
+ },
+ {
+  "id": "duong-cam-nguoc-chieu-stop",
+  "title": "Đường cấm, cấm ngược chiều, STOP",
+  "difference": "Viền đỏ, ruột trắng trống: cấm xe đi cả hai chiều. Nền đỏ, vạch trắng ngang: cấm đi vào theo chiều đặt biển. Hai biển này trừ xe ưu tiên. Bát giác đỏ chữ STOP: mọi xe, kể cả xe ưu tiên, phải dừng rồi mới được đi tiếp.",
+  "members": [
+   {
+    "number": 325,
+    "label": "Biển cấm đi ngược chiều"
+   },
+   {
+    "number": 326,
+    "label": "Các biển không cho xe đi vào"
+   },
+   {
+    "number": 329,
+    "label": "Biển buộc cả xe ưu tiên phải dừng"
+   },
+   {
+    "number": 330,
+    "label": "Biển cấm mọi xe cả hai chiều, trừ xe ưu tiên"
+   }
+  ]
+ },
+ {
+  "id": "bien-cam-vuot",
+  "title": "Cấm vượt và cấm xe tải vượt",
+  "difference": "Nhìn xe màu đỏ. Xe con đỏ: cấm mọi xe cơ giới vượt nhau, kể cả xe tải. Xe tải đỏ: chỉ cấm ô tô tải vượt, xe con và xe khách vẫn được vượt. Viền xanh, các gạch chéo đen: hết cấm vượt.",
+  "members": [
+   {
+    "number": 308,
+    "label": "Biển cho phép xe con vượt (ba biển)"
+   },
+   {
+    "number": 309,
+    "label": "Biển không cho xe con vượt"
+   },
+   {
+    "number": 310,
+    "label": "Biển cấm xe tải vượt (ba biển)"
+   },
+   {
+    "number": 311,
+    "label": "Biển cấm xe tải vượt (hai biển)"
+   },
+   {
+    "number": 312,
+    "label": "Biển cho phép xe con vượt (hai biển)"
+   },
+   {
+    "number": 513,
+    "label": "Hình: xe con và xe khách vượt xe tải"
+   }
+  ]
+ },
+ {
+  "id": "re-trai-quay-dau",
+  "title": "Cấm rẽ trái và cấm quay đầu",
+  "difference": "Hai lệnh cấm riêng. Mũi tên quẹo ngang bị gạch: cấm rẽ trái, vẫn được quay đầu. Mũi tên chữ U bị gạch: cấm quay đầu, vẫn được rẽ trái. Biển vuông xanh vẽ mũi tên vòng lại là chỉ chỗ quay xe, không cấm hướng nào.",
+  "members": [
+   {
+    "number": 313,
+    "label": "Biển cấm quay đầu"
+   },
+   {
+    "number": 314,
+    "label": "Biển cấm rẽ trái"
+   },
+   {
+    "number": 315,
+    "label": "Biển nào vẫn được rẽ trái: có biển cấm quay đầu"
+   },
+   {
+    "number": 322,
+    "label": "Biển nào vẫn được rẽ trái: có biển khu vực quay xe"
+   },
+   {
+    "number": 323,
+    "label": "Biển nào không cấm quay đầu"
+   },
+   {
+    "number": 324,
+    "label": "Được quay đầu nhưng không được rẽ trái"
+   },
+   {
+    "number": 512,
+    "label": "Hình ngã tư có biển cấm rẽ trái: hướng bị cấm"
+   },
+   {
+    "number": 550,
+    "label": "Hình có biển cấm rẽ trái: quay đầu được không"
+   }
+  ]
+ },
+ {
+  "id": "cam-re-co-hinh-oto",
+  "title": "Cấm rẽ, quay đầu có hoặc không vẽ ô tô",
+  "difference": "Có hình ô tô trên biển: chỉ cấm ô tô. Không có hình xe: cấm mọi loại xe. Sau đó đếm mũi tên: chỉ một mũi tên chữ U là chỉ cấm quay đầu; thêm mũi tên ngang sang bên nào là cấm rẽ cả bên đó.",
+  "members": [
+   {
+    "number": 316,
+    "label": "Các biển cấm ô tô rẽ trái"
+   },
+   {
+    "number": 317,
+    "label": "Các biển cấm mọi phương tiện rẽ phải"
+   },
+   {
+    "number": 318,
+    "label": "Các biển cấm mọi phương tiện rẽ trái"
+   },
+   {
+    "number": 319,
+    "label": "Biển chỉ cấm ô tô quay đầu"
+   },
+   {
+    "number": 320,
+    "label": "Biển cấm ô tô rẽ trái và quay đầu"
+   }
+  ]
+ },
+ {
+  "id": "di-thang-mot-chieu",
+  "title": "Chỉ được đi thẳng và đường một chiều",
+  "difference": "Cùng nền xanh, mũi tên trắng chỉ thẳng; phân biệt bằng hình dạng biển. Tròn: hiệu lệnh, xe chỉ được đi thẳng. Vuông: chỉ dẫn đường một chiều.",
+  "members": [
+   {
+    "number": 433,
+    "label": "Biển hướng đi thẳng phải theo"
+   },
+   {
+    "number": 434,
+    "label": "Biển đường một chiều"
+   }
+  ]
+ },
+ {
+  "id": "huong-di-phai-theo",
+  "title": "Biển tròn xanh: hướng đi phải theo",
+  "difference": "Chỉ được đi hướng có mũi tên; không có mũi tên thẳng thì phải rẽ, không có mũi tên sang phải thì không được rẽ phải. Biển đặt trước ngã tư có mũi tên thẳng và trái thì được quay đầu; biển chỉ có mũi tên thẳng thì không.",
+  "members": [
+   {
+    "number": 440,
+    "label": "Biển đặt trước ngã tư cho phép quay đầu"
+   },
+   {
+    "number": 441,
+    "label": "Biển không cho rẽ phải"
+   },
+   {
+    "number": 442,
+    "label": "Biển không cho đi thẳng"
+   },
+   {
+    "number": 514,
+    "label": "Hình: biển có mũi tên thẳng và trái"
+   },
+   {
+    "number": 526,
+    "label": "Hình: xe quay đầu khi biển chỉ cho đi thẳng"
+   }
+  ]
+ },
+ {
+  "id": "bien-han-che-kich-thuoc",
+  "title": "Hạn chế cao, ngang, dài, tải trọng",
+  "difference": "Hai tam giác đen trên và dưới số: chiều cao. Hai tam giác hai bên số: chiều ngang. Số kèm \"t\" có hình trục bánh: tải trọng trục. Số \"t\" không có hình: tải trọng toàn bộ xe. Hình xe kéo moóc và số mét: chiều dài. Xe ưu tiên cũng phải theo.",
+  "members": [
+   {
+    "number": 336,
+    "label": "Xe ưu tiên vượt quá số ghi trên biển"
+   },
+   {
+    "number": 337,
+    "label": "Biển hạn chế chiều cao"
+   },
+   {
+    "number": 338,
+    "label": "Biển 7t có hình trục bánh xe"
+   },
+   {
+    "number": 339,
+    "label": "Biển 10t không có hình trục"
+   },
+   {
+    "number": 356,
+    "label": "Biển 14 m có hình xe kéo moóc"
+   },
+   {
+    "number": 359,
+    "label": "Biển 3,2 m có tam giác hai bên"
+   }
+  ]
+ },
+ {
+  "id": "bien-phu-so-met",
+  "title": "Biển phụ ghi số mét",
+  "difference": "Số nằm giữa hai mũi tên đứng: chiều dài đoạn đường phải theo lệnh, tính từ chỗ đặt biển. Chỉ có số, không có mũi tên: khoảng cách còn lại mới tới chỗ bắt đầu.",
+  "members": [
+   {
+    "number": 347,
+    "label": "500m giữa hai mũi tên: ý nghĩa của biển phụ"
+   },
+   {
+    "number": 348,
+    "label": "500m giữa hai mũi tên: có được bấm còi"
+   },
+   {
+    "number": 352,
+    "label": "Biển báo chiều dài đoạn phải giữ cự ly"
+   },
+   {
+    "number": 353,
+    "label": "Biển báo khoảng cách đến nơi phải giữ cự ly"
+   }
+  ]
+ },
+ {
+  "id": "bien-phu-xe-mui-ten",
+  "title": "Biển phụ dưới biển cấm: hình xe, mũi tên",
+  "difference": "Biển phụ nêu cái BỊ cấm, không phải cái được phép. Hình xe: chỉ loại xe đó bị cấm, xe khác vẫn đi được. Mũi tên ngang hai đầu: cấm hướng trái và hướng phải, không cấm đi thẳng.",
+  "members": [
+   {
+    "number": 344,
+    "label": "Mũi tên hai đầu: mô tô ba bánh rẽ trái, rẽ phải"
+   },
+   {
+    "number": 345,
+    "label": "Mũi tên hai đầu: có áp dụng cho mô tô chở hàng"
+   },
+   {
+    "number": 346,
+    "label": "Mũi tên hai đầu: cấm hướng nào"
+   },
+   {
+    "number": 349,
+    "label": "Hình xe: mô tô hai bánh được đi vào"
+   },
+   {
+    "number": 350,
+    "label": "Hình xe: mô tô hai bánh không được đi vào"
+   },
+   {
+    "number": 351,
+    "label": "Hình xe: ý nghĩa chung của ba biển"
+   }
+  ]
+ },
+ {
+  "id": "toc-do-toi-da-toi-thieu",
+  "title": "Biển tốc độ tối đa và tối thiểu",
+  "difference": "Viền đỏ, nền trắng, số đen: tốc độ tối đa. Nền xanh, số trắng: tốc độ tối thiểu. Viền đỏ, nền đen, có chữ ĐÊM: tốc độ tối đa, chỉ trong khung giờ ghi trên biển.",
+  "members": [
+   {
+    "number": 335,
+    "label": "Biển nền đen, chữ ĐÊM, số 70"
+   },
+   {
+    "number": 360,
+    "label": "Biển tốc độ tối đa về ban đêm"
+   },
+   {
+    "number": 362,
+    "label": "Biển hạn chế không vượt quá trị số ghi"
+   },
+   {
+    "number": 364,
+    "label": "Biển viền đỏ số 50"
+   },
+   {
+    "number": 366,
+    "label": "Biển nền xanh số 60"
+   }
+  ]
+ },
+ {
+  "id": "bien-het-lenh",
+  "title": "Biển hết tốc độ, hết cấm vượt, hết mọi lệnh cấm",
+  "difference": "Nền trắng, gạch chéo đen: hết cấm. Có số là hết tốc độ tối đa, có hai xe là hết cấm vượt, để trống là hết mọi lệnh cấm nên thay được cả hai biển kia. Nền xanh, số trắng, một gạch đỏ: hết tốc độ tối thiểu.",
+  "members": [
+   {
+    "number": 435,
+    "label": "Biển có tên hết tốc độ tối đa"
+   },
+   {
+    "number": 436,
+    "label": "Các biển làm tốc độ tối đa hết tác dụng"
+   },
+   {
+    "number": 437,
+    "label": "Biển hết tốc độ tối thiểu"
+   },
+   {
+    "number": 438,
+    "label": "Các biển báo hết cấm vượt"
+   },
+   {
+    "number": 439,
+    "label": "Biển hết mọi lệnh cấm"
+   }
+  ]
+ },
+ {
+  "id": "bat-dau-het-doan",
+  "title": "Biển bắt đầu và biển hết đoạn đường",
+  "difference": "Cùng hình vẽ: có gạch chéo đỏ là hết, không có gạch là bắt đầu. Rồi xem hình và nền: đường cao tốc nền xanh lá cây; đường dành cho ô tô nền xanh lam hình ô tô, thêm hình mô tô là cho cả ô tô và mô tô; khu đông dân cư nền xanh lam hình nhà.",
+  "members": [
+   {
+    "number": 361,
+    "label": "Bắt đầu khu đông dân cư"
+   },
+   {
+    "number": 363,
+    "label": "Kết thúc đường cao tốc: nền xanh lá có gạch đỏ"
+   },
+   {
+    "number": 428,
+    "label": "Bắt đầu đường dành cho ô tô"
+   },
+   {
+    "number": 429,
+    "label": "Hết đường dành cho ô tô"
+   },
+   {
+    "number": 430,
+    "label": "Đường chỉ cho ô tô và mô tô"
+   },
+   {
+    "number": 464,
+    "label": "Kết thúc đường cao tốc: biển có chữ KẾT THÚC"
+   }
+  ]
+ },
+ {
+  "id": "duong-oto-oto-con",
+  "title": "Đường cho ô tô và đường cho ô tô con",
+  "difference": "Ô tô vẽ nhìn từ phía trước: đường cho mọi loại ô tô, xe tải và xe khách được vào. Ô tô con vẽ nhìn ngang: chỉ ô tô con được vào.",
+  "members": [
+   {
+    "number": 462,
+    "label": "Xe vẽ nhìn từ phía trước: xe tải, xe khách"
+   },
+   {
+    "number": 463,
+    "label": "Xe con vẽ nhìn ngang: xe tải, xe khách"
+   }
+  ]
+ },
+ {
+  "id": "bien-duong-sat",
+  "title": "Biển báo giao nhau với đường sắt",
+  "difference": "Tam giác vẽ hàng rào: có rào chắn. Tam giác vẽ đầu tàu: không có rào chắn; vẽ xe điện thì không phải tàu hỏa. Hình chữ X: đường sắt cắt vuông góc, dùng nơi không có rào chắn. Bảng trắng có vạch đỏ chéo: đường sắt cắt không vuông góc.",
+  "members": [
+   {
+    "number": 371,
+    "label": "Đường sắt có rào chắn"
+   },
+   {
+    "number": 373,
+    "label": "Các biển nói về đường sắt: hàng rào, chữ X"
+   },
+   {
+    "number": 374,
+    "label": "Đường sắt không có rào chắn"
+   },
+   {
+    "number": 375,
+    "label": "Sắp đến chỗ giao với đường sắt: đầu tàu hay xe điện"
+   },
+   {
+    "number": 377,
+    "label": "Hai biển chữ X"
+   },
+   {
+    "number": 378,
+    "label": "Biển nơi đường sắt giao vuông góc"
+   },
+   {
+    "number": 379,
+    "label": "Ba bảng trắng có vạch đỏ chéo"
+   }
+  ]
+ },
+ {
+  "id": "bien-duong-uu-tien",
+  "title": "Biển đường ưu tiên và không ưu tiên",
+  "difference": "Tam giác chúc đỉnh xuống: sắp gặp đường ưu tiên, mình phải nhường. Nét đứng đậm, nét ngang mảnh: mình đang ở đường ưu tiên. Dấu cộng hai nét đậm bằng nhau: hai đường cùng cấp. Hình thoi vàng: đường ưu tiên; thêm vạch đen chéo là hết ưu tiên.",
+  "members": [
+   {
+    "number": 380,
+    "label": "Hết đoạn đường ưu tiên"
+   },
+   {
+    "number": 381,
+    "label": "Các biển cho mình quyền đi trước"
+   },
+   {
+    "number": 382,
+    "label": "Giao với đường không ưu tiên: có hình thoi bên cạnh"
+   },
+   {
+    "number": 383,
+    "label": "Giao với đường ưu tiên: có hình thoi bên cạnh"
+   },
+   {
+    "number": 386,
+    "label": "Giao với đường ưu tiên: có dấu cộng bên cạnh"
+   },
+   {
+    "number": 387,
+    "label": "Đường giao nhau cùng cấp"
+   },
+   {
+    "number": 388,
+    "label": "Giao với đường không ưu tiên: có dấu cộng bên cạnh"
+   }
+  ]
+ },
+ {
+  "id": "duong-hep-ai-nhuong",
+  "title": "Hai mũi tên ngược chiều: ai qua đường hẹp trước",
+  "difference": "Tròn viền đỏ: mình phải nhường xe ngược chiều. Vuông nền xanh: mình được đi trước. Tam giác vàng hai mũi tên đen: chỉ báo đường hai chiều. Mũi tên chỉ lên là hướng của mình: màu đỏ thì nhường, màu trắng thì được đi trước.",
+  "members": [
+   {
+    "number": 389,
+    "label": "Biển đường hai chiều"
+   },
+   {
+    "number": 390,
+    "label": "Biển phải nhường qua đường hẹp"
+   },
+   {
+    "number": 391,
+    "label": "Biển được ưu tiên qua đường hẹp"
+   },
+   {
+    "number": 516,
+    "label": "Hình cầu hẹp: xe khách và xe tải"
+   },
+   {
+    "number": 586,
+    "label": "Hình hầm hẹp: biển ở phía bạn"
+   }
+  ]
+ },
+ {
+  "id": "hai-chieu-duong-doi",
+  "title": "Đường hai chiều, đường đôi, giao nhau",
+  "difference": "Hai mũi tên đứng, không có khối đen: đường hai chiều. Hai mũi tên nằm ngang: sắp cắt qua đường hai chiều. Khối đen phía trên hai mũi tên ngược chiều: bắt đầu đường đôi; khối đen phía dưới: kết thúc đường đôi.",
+  "members": [
+   {
+    "number": 392,
+    "label": "Đường đôi: phân biệt với kết thúc đường đôi"
+   },
+   {
+    "number": 393,
+    "label": "Đường đôi: phân biệt với đường hai chiều"
+   },
+   {
+    "number": 394,
+    "label": "Kết thúc đường đôi"
+   },
+   {
+    "number": 395,
+    "label": "Giao với đường hai chiều: phân biệt với dấu cộng"
+   },
+   {
+    "number": 396,
+    "label": "Đường hai chiều"
+   },
+   {
+    "number": 397,
+    "label": "Giao với đường hai chiều: mũi tên ngang hay đứng"
+   }
+  ]
+ },
+ {
+  "id": "doc-len-xuong",
+  "title": "Dốc lên và dốc xuống",
+  "difference": "Nhìn mặt dốc đen từ trái sang phải: thấp dần là dốc xuống, cao dần là dốc lên. Số phần trăm chỉ là độ dốc, không cho biết lên hay xuống.",
+  "members": [
+   {
+    "number": 415,
+    "label": "Biển dốc xuống nguy hiểm"
+   },
+   {
+    "number": 416,
+    "label": "Biển dốc lên nguy hiểm"
+   }
+  ]
+ },
+ {
+  "id": "o-ga-go-giam-toc",
+  "title": "Đường lồi lõm và gồ giảm tốc",
+  "difference": "Đếm số mô nhô: hai mô liền nhau là đường lồi lõm, ổ gà; một mô duy nhất là gồ giảm tốc.",
+  "members": [
+   {
+    "number": 419,
+    "label": "Biển có hai mô nhô"
+   },
+   {
+    "number": 420,
+    "label": "Biển có một mô nhô"
+   }
+  ]
+ },
+ {
+  "id": "ke-vuc-sau",
+  "title": "Kè, vực sâu: phía trước, bên trái, bên phải",
+  "difference": "Xe vẽ nhìn ngang, chúi đầu xuống nước: vực ở phía trước. Xe vẽ nhìn thẳng, nghiêng một bên: vực ở bên có sóng nước, nước bên trái hình là vực bên trái, nước bên phải hình là vực bên phải.",
+  "members": [
+   {
+    "number": 403,
+    "label": "Vực phía trước: xe chúi đầu"
+   },
+   {
+    "number": 404,
+    "label": "Vực bên trái: nước ở bên trái hình"
+   },
+   {
+    "number": 405,
+    "label": "Vực bên phải: nước ở bên phải hình"
+   }
+  ]
+ },
+ {
+  "id": "nguoi-di-bo-tre-em",
+  "title": "Biển người đi bộ và biển trẻ em",
+  "difference": "Tam giác vàng, một người trên vạch: chỗ người đi bộ sang đường, xe phải nhường. Tam giác vàng, hai em nhỏ: đoạn thường có trẻ em. Tròn xanh, một người trắng: đường dành cho người đi bộ, ô tô không được vào. Chữ nhật xanh, hai người đen trên ô trắng: bắt đầu đường đi bộ.",
+  "members": [
+   {
+    "number": 367,
+    "label": "Xe phải nhường người đi bộ sang đường"
+   },
+   {
+    "number": 368,
+    "label": "Đường dành cho người đi bộ, xe không được vào"
+   },
+   {
+    "number": 411,
+    "label": "Trẻ em: đề phòng xuất hiện bất ngờ"
+   },
+   {
+    "number": 412,
+    "label": "Điểm bắt đầu đường đi bộ"
+   },
+   {
+    "number": 413,
+    "label": "Trẻ em: có biển người đi bộ và xe đạp bên cạnh"
+   }
+  ]
+ },
+ {
+  "id": "cau-vuot-ham-chui-di-bo",
+  "title": "Cầu vượt và hầm chui cho người đi bộ",
+  "difference": "Xem người quay mặt về phía nào: về phía bậc cao dần, tức đang đi lên, là cầu vượt; về phía bậc thấp dần, tức đang đi xuống, là hầm chui.",
+  "members": [
+   {
+    "number": 450,
+    "label": "Cầu vượt qua đường cho người đi bộ"
+   },
+   {
+    "number": 451,
+    "label": "Hầm chui qua đường cho người đi bộ"
+   }
+  ]
+ },
+ {
+  "id": "cau-vuot-lien-thong",
+  "title": "Cầu vượt liên thông và cầu vượt cắt qua",
+  "difference": "Cùng nền xanh, cùng vẽ đường cắt nhau; phân biệt bằng hình dạng. Chữ nhật có ghi tên đường, nơi đến: cầu vượt liên thông. Tròn, chỉ có mũi tên, không có chữ: tuyến đường cầu vượt cắt qua, chỉ cách đi thẳng hoặc rẽ.",
+  "members": [
+   {
+    "number": 457,
+    "label": "Tìm các biển cầu vượt liên thông"
+   },
+   {
+    "number": 458,
+    "label": "Ý nghĩa của biển chữ nhật có tên đường"
+   },
+   {
+    "number": 459,
+    "label": "Tìm các biển tuyến đường cầu vượt cắt qua"
+   }
+  ]
+ },
+ {
+  "id": "bien-soc-vang-den",
+  "title": "Biển sọc vàng đen: đi bên nào",
+  "difference": "Nhiều vạch chéo là có chướng ngại vật: vạch dốc xuống bên nào thì đi bên đó, gấp hình mái nhà thì đi cả hai bên. Một mũi nhọn đen lớn là sắp vào đường cong nguy hiểm, rẽ theo mũi nhọn.",
+  "members": [
+   {
+    "number": 470,
+    "label": "Chướng ngại vật: đi bên trái"
+   },
+   {
+    "number": 471,
+    "label": "Chướng ngại vật: đi bên phải"
+   },
+   {
+    "number": 472,
+    "label": "Chướng ngại vật: đi cả hai bên"
+   },
+   {
+    "number": 473,
+    "label": "Các biển báo đường cong nguy hiểm"
+   },
+   {
+    "number": 474,
+    "label": "Đi cả hai hướng: mái nhà hay mũi nhọn"
+   },
+   {
+    "number": 475,
+    "label": "Một mũi nhọn lớn: ý nghĩa"
+   }
+  ]
+ },
+ {
+  "id": "vach-vang-trang",
+  "title": "Vạch vàng, vạch trắng, nét liền, nét đứt",
+  "difference": "Màu cho biết chia cái gì: vàng chia hai chiều xe chạy, trắng chia các làn cùng chiều. Nét cho biết có được qua không: đứt được cắt qua, liền không được đè lên. Xét hai điều này riêng, đừng gộp.",
+  "members": [
+   {
+    "number": 477,
+    "label": "Vạch chia các làn cùng chiều"
+   },
+   {
+    "number": 478,
+    "label": "Vạch chia hai chiều, không được đè lên"
+   },
+   {
+    "number": 479,
+    "label": "Vạch chia hai chiều (vạch tim đường)"
+   },
+   {
+    "number": 480,
+    "label": "Ba vạch màu vàng: tác dụng"
+   },
+   {
+    "number": 481,
+    "label": "Hai vạch màu trắng: tác dụng"
+   },
+   {
+    "number": 482,
+    "label": "Vạch được phép đè lên"
+   }
+  ]
+ },
+ {
+  "id": "cat-qua-vach-tim-duong",
+  "title": "Vượt, quay đầu qua vạch vàng giữa đường",
+  "difference": "Xét nét vàng nằm sát làn của xe đang đi. Sát mình là nét đứt: được cắt qua khi đủ an toàn. Sát mình là nét liền: không được đè lên hay lấn sang, kể cả khi nét bên kia là nét đứt.",
+  "members": [
+   {
+    "number": 527,
+    "label": "Vạch đơn liền nét: xe con quay đầu"
+   },
+   {
+    "number": 531,
+    "label": "Vạch đôi một liền một đứt: hai xe vượt ngược chiều nhau"
+   },
+   {
+    "number": 599,
+    "label": "Vạch đôi một liền một đứt: xe vàng vượt"
+   }
+  ]
+ },
+ {
+  "id": "den-mui-ten-thang-do",
+  "title": "Đèn đi thẳng đỏ, đèn rẽ trái và phải xanh",
+  "difference": "Mọi xe đi thẳng đều vượt đèn đỏ. Xe rẽ được đèn xanh cho phép nhưng chỉ đúng khi đứng ở làn dành cho hướng rẽ đó: rẽ trái từ làn sát dải phân cách, rẽ phải từ làn ngoài cùng.",
+  "members": [
+   {
+    "number": 486,
+    "label": "Xe nào chấp hành đúng"
+   },
+   {
+    "number": 503,
+    "label": "Xe nào vi phạm: xe tải, mô tô rẽ sai làn"
+   },
+   {
+    "number": 561,
+    "label": "Xe nào vi phạm: xe khách đi thẳng, xe tải rẽ trái"
+   },
+   {
+    "number": 562,
+    "label": "Xe nào vi phạm: ba xe cùng đi thẳng"
+   }
+  ]
+ },
+ {
+  "id": "den-mui-ten-tung-lan",
+  "title": "Đèn mũi tên cho từng làn, xe ở cả hai phía",
+  "difference": "Mỗi xe phải đạt hai điều: đứng đúng làn của hướng mình đi, và đèn mũi tên của hướng đó xanh. Giàn đèn phía đối diện nhìn từ mặt sau nên trái phải bị đảo: đèn ở trên làn nào là của làn đó.",
+  "members": [
+   {
+    "number": 500,
+    "label": "Trái đỏ, thẳng và phải xanh: xe nào đi đúng"
+   },
+   {
+    "number": 538,
+    "label": "Trái đỏ, thẳng và phải xanh: xe nào chấp hành đúng"
+   },
+   {
+    "number": 553,
+    "label": "Chỉ rẽ trái xanh: xe nào phải dừng"
+   },
+   {
+    "number": 560,
+    "label": "Trái đỏ, thẳng và phải xanh: xe nào vi phạm"
+   },
+   {
+    "number": 563,
+    "label": "Chỉ đi thẳng xanh: xe nào vi phạm"
+   },
+   {
+    "number": 565,
+    "label": "Chỉ rẽ trái xanh: xe nào chấp hành đúng"
+   }
+  ]
+ },
+ {
+  "id": "mui-ten-xanh-re-phai",
+  "title": "Mũi tên xanh rẽ phải ở đèn phụ",
+  "difference": "Mũi tên xanh rẽ phải chỉ cho xe rẽ phải ngay tại đèn. Xe ở làn đi thẳng và rẽ trái phải theo đèn chính: xanh thì đi, đỏ thì dừng trước vạch dừng, không chuyển sang làn phải qua vạch liền.",
+  "members": [
+   {
+    "number": 502,
+    "label": "Đèn chính đỏ: xe tải được đi hướng nào"
+   },
+   {
+    "number": 570,
+    "label": "Đèn chính xanh: xe bạn ở làn thẳng và trái"
+   },
+   {
+    "number": 571,
+    "label": "Đèn chính đỏ: xe bạn ở làn thẳng và trái"
+   }
+  ]
+ },
+ {
+  "id": "thu-tu-xe-uu-tien",
+  "title": "Thứ tự khi có xe ưu tiên",
+  "difference": "Xe ưu tiên đi trước, bất kể biển và hướng: chữa cháy, rồi quân sự và công an cùng bậc, rồi cứu thương. Cùng bậc, cùng loại đường thì xe bên phải đi trước. Hết xe ưu tiên mới xét đường ưu tiên, sau đó đến bên phải và hướng rẽ.",
+  "members": [
+   {
+    "number": 488,
+    "label": "Xe công an, rồi xe trên và ngoài đường ưu tiên"
+   },
+   {
+    "number": 489,
+    "label": "Xe công an, đường ưu tiên rẽ ngoặt"
+   },
+   {
+    "number": 494,
+    "label": "Xe chữa cháy và xe cứu thương"
+   },
+   {
+    "number": 495,
+    "label": "Xe cứu thương và mô tô ở đường ưu tiên"
+   },
+   {
+    "number": 498,
+    "label": "Xe chữa cháy và xe công an"
+   },
+   {
+    "number": 501,
+    "label": "Xe quân sự và xe công an"
+   },
+   {
+    "number": 536,
+    "label": "Xe công an ở đường không ưu tiên"
+   },
+   {
+    "number": 540,
+    "label": "Xe quân sự, xe công an, rồi xe thường"
+   }
+  ]
+ },
+ {
+  "id": "duong-uu-tien-ai-truoc",
+  "title": "Có biển đường ưu tiên: xe nào đi trước",
+  "difference": "Xe ở đường ưu tiên đi trước, không xét bên phải với xe ở đường có tam giác chúc xuống. Hai xe cùng loại đường mới xét tiếp: đối diện nhau thì xe rẽ trái nhường, vuông góc thì nhường xe bên phải.",
+  "members": [
+   {
+    "number": 487,
+    "label": "Bốn xe, hai đường: thứ tự đi"
+   },
+   {
+    "number": 496,
+    "label": "Xe đi cuối cùng: hai xe cùng ở đường không ưu tiên"
+   },
+   {
+    "number": 497,
+    "label": "Cả hai xe đều gặp tam giác chúc xuống"
+   },
+   {
+    "number": 506,
+    "label": "Một xe ở đường ưu tiên, hai xe thì không"
+   },
+   {
+    "number": 549,
+    "label": "Bạn gặp tam giác chúc xuống"
+   },
+   {
+    "number": 551,
+    "label": "Bạn ở đường ưu tiên: xe con rẽ phải, xe tải rẽ trái từ đường nhánh"
+   },
+   {
+    "number": 575,
+    "label": "Xe tải ở đường không ưu tiên"
+   },
+   {
+    "number": 588,
+    "label": "Bạn ở đường ưu tiên và rẽ trái"
+   }
+  ]
+ },
+ {
+  "id": "uu-tien-re-ngoat",
+  "title": "Đường ưu tiên rẽ ngoặt theo biển phụ",
+  "difference": "Nét đậm trên biển phụ là đường ưu tiên, có thể rẽ ngoặt chứ không chạy thẳng. Xe đi theo nét đậm đi trước, dù đang rẽ trái hay ở bên trái. Các xe ngoài nét đậm thì xét bên phải với nhau.",
+  "members": [
+   {
+    "number": 525,
+    "label": "Mô tô rẽ theo đường ưu tiên, xe con đi thẳng"
+   },
+   {
+    "number": 567,
+    "label": "Bạn ngoài đường ưu tiên: thứ tự ba xe"
+   },
+   {
+    "number": 584,
+    "label": "Bạn rẽ trái theo đường ưu tiên: thứ tự ba xe"
+   },
+   {
+    "number": 585,
+    "label": "Xe con bên trái rẽ theo đường ưu tiên"
+   }
+  ]
+ },
+ {
+  "id": "stop-hay-nhuong-duong",
+  "title": "Biển STOP và biển tam giác chúc xuống",
+  "difference": "STOP: bắt buộc dừng hẳn trước vạch, khi an toàn mới đi. Tam giác chúc xuống: phải nhường xe trên đường ưu tiên, nhưng đường trống thì giảm tốc độ rồi đi, không buộc dừng.",
+  "members": [
+   {
+    "number": 492,
+    "label": "Mô tô gặp biển STOP, xe con thì không"
+   },
+   {
+    "number": 574,
+    "label": "Bạn gặp biển STOP và rẽ trái"
+   },
+   {
+    "number": 582,
+    "label": "Bạn gặp tam giác chúc xuống, đường trống"
+   }
+  ]
+ },
+ {
+  "id": "khong-bien-ben-phai",
+  "title": "Không có đường ưu tiên: xét bên phải",
+  "difference": "Tìm xe có bên phải trống: xe đó đi trước, rồi lần lượt đến xe kế tiếp. Riêng xe rẽ trái phải nhường xe đi ngược chiều dù bên phải của nó trống. Hai xe có đường đi không cắt nhau thì đi cùng lúc được. Kích thước và loại xe không làm đổi thứ tự.",
+  "members": [
+   {
+    "number": 490,
+    "label": "Mô tô, xe con, xe tải"
+   },
+   {
+    "number": 520,
+    "label": "Mô tô và xe đạp, hai xe con"
+   },
+   {
+    "number": 533,
+    "label": "Ngã ba: xe khách đi thẳng, xe con rẽ trái"
+   },
+   {
+    "number": 534,
+    "label": "Ngã ba: xe khách và xe tải đều rẽ phải"
+   },
+   {
+    "number": 568,
+    "label": "Bạn đi thẳng, mô tô ngược chiều rẽ trái"
+   },
+   {
+    "number": 583,
+    "label": "Bạn rẽ trái: mô tô bên phải, xe đạp đối diện"
+   },
+   {
+    "number": 589,
+    "label": "Bạn rẽ trái: xe con bên phải, xe tải đối diện"
+   },
+   {
+    "number": 593,
+    "label": "Bạn, xe tải, xe đạp"
+   }
+  ]
+ },
+ {
+  "id": "den-xanh-re-trai",
+  "title": "Đèn xanh nhưng rẽ trái: vẫn phải nhường",
+  "difference": "Đèn xanh cho phép đi nhưng không cho xe rẽ trái cắt đầu xe ngược chiều. Xe rẽ trái phải nhường xe ngược chiều, dù xe đó đi thẳng hay rẽ phải vào cùng một nhánh, và nhường cả xe đang qua dở nơi giao nhau. Tìm xe nào rẽ trái: xe đó đi sau.",
+  "members": [
+   {
+    "number": 517,
+    "label": "Xe con rẽ trái, mô tô ngược chiều rẽ phải"
+   },
+   {
+    "number": 547,
+    "label": "Bạn rẽ trái: xe buýt ngược chiều, xe tải đang cắt ngang"
+   },
+   {
+    "number": 591,
+    "label": "Bạn rẽ trái, xe tải ngược chiều"
+   }
+  ]
+ }
+]

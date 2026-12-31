@@ -13,10 +13,42 @@ export type Question = {
   examOnly: boolean;
   shuffle: boolean;
   sourcePage: number;
+  explanation?: Explanation;
+  confusionGroup?: string;
   lawNote?: { status: 'conflict' | 'incomplete'; provision: string; note: string };
 };
 
-export type Pack = { id: string; title: string; topicOrder: Topic[]; questions: Question[] };
+export type Explanation = {
+  why: string;
+  /** Why the most tempting wrong answer is wrong. */
+  trap?: string;
+  /** Advice, not law. */
+  realDriving?: string;
+  basis: 'law' | 'technical' | 'unverified';
+  /** Quotes are checked word for word against the source text when the pack is built. */
+  citations: { docId: string; article: string; quote: string }[];
+  status: 'verified' | 'needs_review';
+  /** What exactly could not be confirmed. */
+  caveat?: string;
+};
+
+/** Questions people mix up, with the one thing that tells them apart. */
+export type ConfusionGroup = {
+  id: string;
+  title: string;
+  difference: string;
+  status: 'verified' | 'needs_review';
+  members: { questionId: string; label: string }[];
+};
+
+export type Pack = {
+  id: string;
+  title: string;
+  topicOrder: Topic[];
+  documents: Record<string, { title: string; version: string }>;
+  groups: ConfusionGroup[];
+  questions: Question[];
+};
 
 export type Confidence = 'sure' | 'guess';
 

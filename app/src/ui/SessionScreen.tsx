@@ -1,13 +1,13 @@
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { db } from '../core/db';
 import { advance, isOver, record, shuffled, type Session } from '../core/session';
-import type { Confidence, Question, Review } from '../core/types';
+import type { Confidence, Pack, Question, Review } from '../core/types';
 import { QuestionView } from './QuestionView';
 
 type Props = {
   initial: Session;
   byId: Map<string, Question>;
-  packId: string;
+  pack: Pack;
   deviceId: string;
   onExit: () => void;
 };
@@ -19,7 +19,7 @@ const MAX_SECONDS_PER_QUESTION = 120;
 /** Buttons change under the finger; a double tap must not answer the next question. */
 const SETTLE_MS = 400;
 
-export function SessionScreen({ initial, byId, packId, deviceId, onExit }: Props) {
+export function SessionScreen({ initial, byId, pack, deviceId, onExit }: Props) {
   const [session, setSession] = useState(initial);
   const [answer, setAnswer] = useState<Answer | null>(null);
   const [saveFailed, setSaveFailed] = useState(false);
@@ -77,7 +77,7 @@ export function SessionScreen({ initial, byId, packId, deviceId, onExit }: Props
     if (!question || answer || settling) return;
     const correct = chosen === question.correct;
     const review: Review = {
-      id: crypto.randomUUID(), questionId: question.id, packId, at: new Date().toISOString(),
+      id: crypto.randomUUID(), questionId: question.id, packId: pack.id, at: new Date().toISOString(),
       chosen, correct, confidence: null, ms: Math.round(spent.current * 1000), mode: 'daily', deviceId,
     };
     const recorded = record({ ...session, elapsed: session.elapsed + spent.current }, correct);
@@ -86,7 +86,7 @@ export function SessionScreen({ initial, byId, packId, deviceId, onExit }: Props
       () => (correct ? db.holdReview(review, advance(recorded)) : db.saveReview(review, advance(recorded))),
       () => setAnswer({ review, session: { ...recorded, elapsed: recorded.elapsed - base } }),
     );
-  }, [answer, deviceId, packId, question, save, session, settling]);
+  }, [answer, deviceId, pack.id, question, save, session, settling]);
 
   const next = useCallback((confidence: Confidence | null) => {
     if (!answer || settling) return;
@@ -108,8 +108,8 @@ export function SessionScreen({ initial, byId, packId, deviceId, onExit }: Props
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if (e.repeat || e.metaKey || e.ctrlKey || e.altKey || document.querySelector('dialog[open]')) return;
-      // Enter on a focused button must do what that button says.
-      if (e.key === 'Enter' && (e.target as Element).closest('button')) return;
+      // Enter on a focused control must do what that control says.
+      if (e.key === 'Enter' && (e.target as Element).closest('button, summary')) return;
       if (!answer) {
         if (e.key === '0') choose(null);
         const option = options[Number(e.key) - 1];
@@ -147,6 +147,7 @@ export function SessionScreen({ initial, byId, packId, deviceId, onExit }: Props
       <QuestionView
         key={`${question.id}:${turn}`}
         question={question}
+        pack={pack}
         options={options}
         repeated={(session.retried[question.id] ?? 0) > 0}
         result={answer ? { chosen: answer.review.chosen, correct: answer.review.correct } : null}

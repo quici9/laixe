@@ -1,0 +1,230 @@
+[
+ {
+  "number": 524,
+  "answer": 2,
+  "reason": "Biển P.106a \"Cấm xe ô tô tải\" đặt ở đầu nhánh đường hướng 2, nên xe tải được đi các hướng 1, 3, 4, trừ hướng 2.",
+  "sure": true
+ },
+ {
+  "number": 525,
+  "answer": 1,
+  "reason": "Xe mô tô đi trên đường có biển đường ưu tiên, xe con ở nhánh có biển tam giác ngược (nhường đường), nên xe con phải nhường xe mô tô.",
+  "sure": true
+ },
+ {
+  "number": 526,
+  "answer": 2,
+  "reason": "Trước nơi giao nhau có biển hiệu lệnh R.301a chỉ được đi thẳng, xe con lại quay đầu nên vi phạm.",
+  "sure": true
+ },
+ {
+  "number": 527,
+  "answer": 3,
+  "reason": "Xe con quay đầu cắt qua vạch vàng liền ở tim đường nên vi phạm, còn xe khách và xe mô tô vẫn đi trong phần đường bên phải của mình.",
+  "sure": true
+ },
+ {
+  "number": 528,
+  "answer": 3,
+  "reason": "Cảnh sát giao thông giơ tay phải thẳng đứng nên xe ở tất cả các hướng phải dừng lại, trừ xe tải đã ở trong ngã tư được đi tiếp.",
+  "sure": true
+ },
+ {
+  "number": 529,
+  "answer": 3,
+  "reason": "Cảnh sát giao thông dang ngang hai tay theo trục đường của xe mô tô và xe tải, nên hai xe ở bên phải và bên trái này được đi, còn xe con ở phía trước phải dừng.",
+  "sure": true
+ },
+ {
+  "number": 530,
+  "answer": 1,
+  "reason": "Xe tải đang rẽ trái nên xe con được vượt về bên phải để đi thẳng theo khoản 2 Điều 14.",
+  "sure": true
+ },
+ {
+  "number": 531,
+  "answer": 3,
+  "reason": "Tim đường là vạch đôi một liền một đứt: vạch đứt nằm phía xe con nên xe con được đè vạch để vượt, vạch liền nằm phía xe tải nên xe tải vượt là sai.",
+  "sure": true
+ },
+ {
+  "number": 532,
+  "answer": 2,
+  "reason": "Xe chữa cháy đi làm nhiệm vụ là xe ưu tiên được đi vào đường ngược chiều, còn xe tải quay đầu tại nơi có biển cấm quay đầu nên vi phạm.",
+  "sure": true
+ },
+ {
+  "number": 533,
+  "answer": 3,
+  "reason": "Tại ngã ba đồng cấp (biển đường giao nhau), xe khách có xe tải ở bên phải nên nhường xe tải, còn xe con rẽ trái phải nhường xe khách đi ngược chiều.",
+  "sure": true
+ },
+ {
+  "number": 534,
+  "answer": 1,
+  "reason": "Xe khách và xe tải cùng rẽ phải, không cắt nhau nên đi trước, xe con rẽ trái phải nhường xe khách đi ngược chiều nên đi sau cùng.",
+  "sure": true
+ },
+ {
+  "number": 535,
+  "answer": 3,
+  "reason": "Biển P.102 \"Cấm đi ngược chiều\" đặt ở đầu nhánh hướng 4 nên xe tải được đi các hướng trừ hướng 4.",
+  "sure": true
+ },
+ {
+  "number": 536,
+  "answer": 1,
+  "reason": "Xe công an làm nhiệm vụ khẩn cấp đi trước, tiếp theo trên đường ưu tiên xe con đi thẳng trước xe tải rẽ trái, xe khách ở đường không ưu tiên đi cuối.",
+  "sure": true
+ },
+ {
+  "number": 537,
+  "answer": 4,
+  "reason": "Biển P.123a \"Cấm rẽ trái\" chỉ cấm hướng 2 và không cấm quay đầu, biển cấm máy kéo ở hướng 4 không áp dụng cho ô tô tải, nên được đi hướng 1, 3 và 4.",
+  "sure": true
+ },
+ {
+  "number": 538,
+  "answer": 1,
+  "reason": "Đèn mũi tên rẽ phải phía trên đang đỏ mà xe tải vẫn rẽ phải nên có xe tải vi phạm, còn xe khách và xe mô tô dừng chờ đúng làn, nên chọn xe khách, xe mô tô.",
+  "sure": false
+ },
+ {
+  "number": 539,
+  "answer": 3,
+  "reason": "Hướng 2 có biển P.104 \"Cấm xe máy\", hướng 3 chỉ có biển cấm xe ô tô không áp dụng cho mô tô hai bánh, nên mô tô được đi hướng 1 và 3.",
+  "sure": true
+ },
+ {
+  "number": 540,
+  "answer": 2,
+  "reason": "Hai xe ưu tiên đi trước xe con và xe mô tô; giữa hai xe này, xe quân sự xếp trước xe công an và ở trên đường ưu tiên, bên phải xe công an nên đi trước.",
+  "sure": true
+ },
+ {
+  "number": 541,
+  "answer": 1,
+  "reason": "Biển báo dốc lên phía xe B cho thấy xe B đang lên dốc, xe A xuống dốc nên xe A phải nhường đường.",
+  "sure": true
+ },
+ {
+  "number": 542,
+  "answer": 2,
+  "reason": "Xe con có đèn xanh nhưng quay đầu ngay trên phần đường dành cho người đi bộ qua đường nên vi phạm khoản 4 Điều 15.",
+  "sure": true
+ },
+ {
+  "number": 543,
+  "answer": 1,
+  "reason": "Biển phân làn dành hai làn trái cho ô tô, hai làn phải cho xe máy; xe mô tô C đi ở làn ô tô và xe con E đi ở làn xe máy nên vi phạm.",
+  "sure": true
+ },
+ {
+  "number": 544,
+  "answer": 2,
+  "reason": "Biển W.207 báo giao nhau với đường không ưu tiên bên trái, xe của bạn đi trên đường ưu tiên nên đi thẳng, không phải nhường xe con.",
+  "sure": true
+ },
+ {
+  "number": 545,
+  "answer": 2,
+  "reason": "Hướng 4 bị biển cấm rẽ phải, hướng 3 đi vào đường có biển cấm đi ngược chiều, nên chỉ được đi hướng 1 (quay đầu) và hướng 2 (đi thẳng).",
+  "sure": true
+ },
+ {
+  "number": 546,
+  "answer": 2,
+  "reason": "Xe A đi thẳng trong làn của mình, xe B chuyển sang làn của xe A nên xe B phải nhường đường và bảo đảm an toàn khi chuyển làn.",
+  "sure": true
+ },
+ {
+  "number": 547,
+  "answer": 3,
+  "reason": "Đèn xanh nhưng xe của bạn rẽ trái phải nhường xe buýt đi ngược chiều, đồng thời nhường xe tải từ bên phải đang đi vào nơi giao nhau.",
+  "sure": true
+ },
+ {
+  "number": 548,
+  "answer": 3,
+  "reason": "Biển phân làn dành làn thứ ba cho xe máy, làn ngoài cùng bên phải cho ô tô; xe con E đi vào làn xe máy và xe mô tô D đi vào làn ô tô nên vi phạm.",
+  "sure": true
+ },
+ {
+  "number": 549,
+  "answer": 2,
+  "reason": "Phía xe của bạn có biển W.208 \"Giao nhau với đường ưu tiên\" nên phải nhường xe tải đi trên đường ưu tiên.",
+  "sure": true
+ },
+ {
+  "number": 550,
+  "answer": 2,
+  "reason": "Biển P.123a chỉ cấm rẽ trái, không cấm quay đầu; hướng A quay đầu tại vạch người đi bộ qua đường, còn hướng B cắt qua vạch vàng đứt trước vạch đó nên đúng.",
+  "sure": false
+ },
+ {
+  "number": 551,
+  "answer": 3,
+  "reason": "Xe của bạn đi trên đường ưu tiên và xe con rẽ phải không cắt hướng nhau nên cùng đi, xe tải rẽ trái phải nhường cả hai nên đi sau.",
+  "sure": true
+ },
+ {
+  "number": 552,
+  "answer": 2,
+  "reason": "Xe tải đang chạy phía trước cùng làn, xe xin vượt phải báo hiệu bằng đèn hoặc còi và chỉ tăng tốc vượt khi đủ điều kiện an toàn.",
+  "sure": true
+ },
+ {
+  "number": 553,
+  "answer": 3,
+  "reason": "Phía dưới, đèn đi thẳng và rẽ phải đỏ nên xe tải và xe con phải dừng, xe khách được rẽ trái; phía trên, xe con ở làn đi thẳng cũng gặp đèn đỏ.",
+  "sure": false
+ },
+ {
+  "number": 554,
+  "answer": 2,
+  "reason": "Xe con B đi đè lên vạch vàng liền ở tim đường và xe tải D đi vào làn dành cho xe buýt là vi phạm, các xe A, C, E, G đi đúng làn.",
+  "sure": true
+ },
+ {
+  "number": 555,
+  "answer": 2,
+  "reason": "Xe tải đang ở sát nơi đường giao nhau và vạch tim đường là vạch vàng liền, không có tín hiệu rẽ trái, nên cấm vượt.",
+  "sure": true
+ },
+ {
+  "number": 556,
+  "answer": 2,
+  "reason": "Xe mô tô đang ở ngay vạch người đi bộ và nơi đường giao nhau, có biển giao nhau với đường ưu tiên, nên không được vượt.",
+  "sure": true
+ },
+ {
+  "number": 557,
+  "answer": 3,
+  "reason": "Biển P.131a chỉ cấm đỗ, không cấm dừng, nên được dừng ở B và C sát lề phải; vị trí A ở bên trái, ngược chiều đi nên không được dừng.",
+  "sure": true
+ },
+ {
+  "number": 558,
+  "answer": 1,
+  "reason": "Biển P.130 cấm dừng và đỗ có hiệu lực từ vị trí đặt biển, vị trí A ở trước biển nên được dừng, vị trí B ở sau biển nên không được dừng.",
+  "sure": true
+ },
+ {
+  "number": 559,
+  "answer": 2,
+  "reason": "Biển R.301a chỉ cho phép đi thẳng mà xe ô tô con bật đèn báo rẽ trái nên vi phạm, xe mô tô không báo rẽ.",
+  "sure": true
+ },
+ {
+  "number": 560,
+  "answer": 2,
+  "reason": "Xe tải phía dưới rẽ trái khi đèn mũi tên rẽ trái đang đỏ và lại ở làn giữa nên vi phạm, xe con rẽ phải hoặc đi thẳng đúng đèn xanh.",
+  "sure": true
+ },
+ {
+  "number": 561,
+  "answer": 3,
+  "reason": "Xe khách đi thẳng khi đèn mũi tên đi thẳng đỏ, xe tải rẽ trái từ làn giữa dành cho đi thẳng nên đều vi phạm; xe con rẽ phải theo đèn xanh là đúng.",
+  "sure": true
+ }
+]

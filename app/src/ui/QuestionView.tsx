@@ -1,10 +1,12 @@
 import { useEffect, useRef, useState } from 'react';
 import { db } from '../core/db';
-import type { Confidence, Question } from '../core/types';
+import type { Confidence, Pack, Question } from '../core/types';
+import { ExplanationView } from './ExplanationView';
 import { packUrl } from './platform';
 
 type Props = {
   question: Question;
+  pack: Pack;
   options: Question['options'];
   repeated: boolean;
   result: { chosen: number | null; correct: boolean } | null;
@@ -14,7 +16,7 @@ type Props = {
   onNext: (confidence: Confidence | null) => void;
 };
 
-export function QuestionView({ question, options, repeated, result, saveFailed, settling, onChoose, onNext }: Props) {
+export function QuestionView({ question, pack, options, repeated, result, saveFailed, settling, onChoose, onNext }: Props) {
   const zoom = useRef<HTMLDialogElement>(null);
   const report = useRef<HTMLDialogElement>(null);
   const heading = useRef<HTMLHeadingElement>(null);
@@ -30,14 +32,16 @@ export function QuestionView({ question, options, repeated, result, saveFailed, 
 
   // Move focus with the content, so keyboard and screen-reader users are never left behind.
   const answered = result !== null;
+  const missed = result?.correct === false;
   useEffect(() => {
     if (!answered) {
       heading.current?.focus({ preventScroll: true });
       return;
     }
     verdict.current?.focus({ preventScroll: true });
-    correct.current?.scrollIntoView({ block: question.lawNote ? 'start' : 'nearest' });
-  }, [answered, question.lawNote]);
+    // After a miss the reason matters most: put the right option on top, the explanation below it.
+    correct.current?.scrollIntoView({ block: missed || question.lawNote ? 'start' : 'nearest' });
+  }, [answered, missed, question.lawNote]);
   const answerText = question.options.find((o) => o.key === question.correct)?.text;
 
   return (
@@ -82,7 +86,13 @@ export function QuestionView({ question, options, repeated, result, saveFailed, 
                 <p className="hint">{question.lawNote.provision}</p>
               </aside>
             )}
-            <p className="hint">Câu này chưa có phần giải thích.</p>
+            {missed && image && (
+              // The figure above has scrolled away, and the explanation talks about it.
+              <button className="figure again" onClick={() => zoom.current?.showModal()} aria-label="Xem lại hình">
+                <img src={image} alt="" />
+              </button>
+            )}
+            <ExplanationView question={question} pack={pack} />
           </div>
         )}
         <button className="quiet report" onClick={() => report.current?.showModal()}>Báo lỗi câu này</button>

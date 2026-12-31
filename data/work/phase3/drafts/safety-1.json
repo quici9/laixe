@@ -1,0 +1,440 @@
+[
+ {
+  "number": 17,
+  "why": "Thiết bị này giữ trẻ ở tư thế ngồi hoặc nằm và hạn chế cơ thể trẻ di chuyển, để giảm chấn thương khi va chạm hoặc khi xe giảm tốc độ đột ngột.",
+  "trap": "Câu còn lại sai ở hai chỗ: \"tư thế đứng\" và \"lưu thông bình thường\". Thiết bị được thiết kế cho lúc va chạm hoặc giảm tốc đột ngột, không phải cho trẻ đứng.",
+  "realDriving": "Chọn ghế trẻ em hợp với chiều cao, cân nặng của trẻ và lắc thử xem ghế đã được giữ chặt chưa trước khi chạy.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 2",
+    "quote": "Thiết bị an toàn cho trẻ em là thiết bị có đủ khả năng bảo đảm an toàn cho trẻ em ở tư thế ngồi hoặc nằm trên xe ô tô, được thiết kế để giảm nguy cơ chấn thương cho người dùng trong trường hợp xảy ra va chạm hoặc xe ô tô giảm tốc độ đột ngột, bằng cách hạn chế sự di chuyển của cơ thể trẻ em."
+   }
+  ]
+ },
+ {
+  "number": 19,
+  "why": "Rải vật sắc nhọn, đổ chất gây trơn trượt làm xe nổ lốp, trượt ngã, nên nằm trong danh sách hành vi bị nghiêm cấm.",
+  "trap": "Đi xe đạp trên quốc lộ không bị cấm chung. Xe đạp là xe thô sơ, luật cấm đi trên đường cao tốc, không phải mọi quốc lộ. Vì vậy \"Cả hai ý trên\" cũng sai.",
+  "realDriving": "Thấy vệt dầu hoặc vật sắc trên đường: nhả ga sớm, giữ vững vô lăng, tránh phanh gấp và đánh lái gấp.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 9",
+    "quote": "rải vật sắc nhọn, đổ chất gây trơn trượt trên đường bộ"
+   }
+  ]
+ },
+ {
+  "number": 20,
+  "why": "Xe tham gia giao thông phải bảo đảm an toàn kỹ thuật và bảo vệ môi trường. Xe không có chứng nhận kiểm định thì chưa chứng minh được điều đó; xe hết niên hạn thì bị thu hồi đăng ký, biển số nên cũng không đủ điều kiện chạy.",
+  "trap": "Chỉ chọn một trong hai là thiếu: kiểm định và niên hạn là hai điều kiện riêng, vi phạm điều nào cũng bị cấm.",
+  "realDriving": "Đặt lịch nhắc trên điện thoại trước ngày hết hạn đăng kiểm của xe vài tuần.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 9",
+    "quote": "Đưa xe cơ giới, xe máy chuyên dùng không bảo đảm quy định của pháp luật về an toàn kỹ thuật và bảo vệ môi trường, phương tiện khác không đủ điều kiện theo quy định của pháp luật để tham gia giao thông đường bộ."
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 39",
+    "quote": "Xe cơ giới hết niên hạn sử dụng, hư hỏng không sử dụng được;"
+   }
+  ],
+  "issue": "Điều 9 không nêu đích danh \"hết niên hạn sử dụng\". Kết luận cho xe hết niên hạn được suy từ Điều 9 khoản 8 và việc thu hồi đăng ký, biển số tại Điều 39 khoản 6."
+ },
+ {
+  "number": 21,
+  "why": "Đua xe chỉ hợp pháp khi cơ quan có thẩm quyền cấp phép. Không có giấy phép thì là tổ chức đua xe trái phép, một hành vi bị nghiêm cấm.",
+  "trap": "Đường vắng hay được người dân ủng hộ đều không thay được giấy phép.",
+  "basis": "unverified",
+  "issue": "Điều 9 khoản 5 Luật Trật tự, an toàn giao thông đường bộ chỉ cấm đua xe trái phép. Bốn văn bản nguồn không có quy định về việc cấp phép tổ chức đua xe, cần bổ sung căn cứ."
+ },
+ {
+  "number": 22,
+  "why": "Đua xe trái phép là hành vi bị nghiêm cấm. Mức xử lý phụ thuộc mức độ vi phạm: có thể bị xử lý hành chính, trường hợp nghiêm trọng có thể bị xử lý hình sự.",
+  "trap": "\"Chỉ bị nhắc nhở\" sai vì vi phạm phải bị xử lý theo pháp luật, không dừng ở lời nhắc.",
+  "realDriving": "Gặp nhóm xe đang đua: không đua theo, giảm tốc độ, giữ làn và tạo khoảng cách với họ.",
+  "basis": "unverified",
+  "issue": "Bốn văn bản nguồn cấm đua xe trái phép nhưng không có chế tài. Cần đối chiếu nghị định xử phạt vi phạm hành chính về giao thông và Bộ luật Hình sự."
+ },
+ {
+  "number": 23,
+  "why": "Lái ô tô khi trong cơ thể có chất ma túy bị nghiêm cấm. Theo đáp án chính thức, người vi phạm vừa bị phạt tiền vừa bị tước giấy phép lái xe, nên phải chọn câu gồm cả hai.",
+  "trap": "Chọn riêng phạt tiền hoặc riêng tước giấy phép lái xe là thiếu, vì hai hình thức được áp dụng cùng nhau.",
+  "basis": "unverified",
+  "issue": "Điều 9 khoản 3 Luật Trật tự, an toàn giao thông đường bộ chỉ nêu điều cấm. Hình thức xử phạt nằm trong nghị định xử phạt, không có trong bốn văn bản nguồn."
+ },
+ {
+  "number": 24,
+  "why": "Luật cấm lái xe khi trong máu hoặc hơi thở có nồng độ cồn và không đặt mức tối thiểu được phép. Chỉ cần có nồng độ cồn là vi phạm.",
+  "trap": "\"Mức nhẹ\" nghe hợp lý nhưng sai: điều cấm không chừa ngưỡng nào.",
+  "realDriving": "Đã uống rượu, bia thì để xe lại và gọi taxi hoặc nhờ người không uống lái. Sáng hôm sau vẫn có thể còn nồng độ cồn.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 9",
+    "quote": "Điều khiển phương tiện tham gia giao thông đường bộ mà trong máu hoặc hơi thở có nồng độ cồn."
+   }
+  ]
+ },
+ {
+  "number": 25,
+  "why": "Lái ô tô khi có nồng độ cồn thì bị phạt tiền và tùy mức vi phạm còn có thể bị tước giấy phép lái xe. Hai ý đều đúng nên chọn câu gồm cả hai.",
+  "trap": "Chữ \"có thể\" không làm ý về tước giấy phép lái xe thành sai: hình thức này phụ thuộc mức vi phạm.",
+  "realDriving": "Trước buổi tiệc có rượu, bia, hãy tính sẵn cách về mà không phải tự lái.",
+  "basis": "unverified",
+  "issue": "Điều 9 khoản 2 Luật Trật tự, an toàn giao thông đường bộ chỉ nêu điều cấm. Hình thức xử phạt theo nồng độ cồn nằm trong nghị định xử phạt, không có trong bốn văn bản nguồn."
+ },
+ {
+  "number": 26,
+  "why": "Điều cấm nhắm vào người điều khiển phương tiện, vì họ trực tiếp kiểm soát xe. Nó áp dụng cho cả ô tô, mô tô, xe gắn máy và xe đạp.",
+  "trap": "Người được chở không điều khiển xe nên không thuộc điều cấm này. Vì vậy \"Cả hai ý trên\" sai.",
+  "realDriving": "Khi đi chung xe, chốt trước ai là người lái và người đó không uống giọt nào.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 9",
+    "quote": "Điều khiển phương tiện tham gia giao thông đường bộ mà trong máu hoặc hơi thở có nồng độ cồn."
+   }
+  ],
+  "issue": "Câu hỏi dẫn Luật Phòng, chống tác hại của rượu, bia, văn bản này không có trong bộ nguồn. Trích dẫn dùng quy định tương đương của Luật Trật tự, an toàn giao thông đường bộ."
+ },
+ {
+  "number": 27,
+  "why": "Người lái phải đủ tuổi, có giấy phép lái xe phù hợp và giấy phép còn điểm. Thiếu một điều kiện là không đủ điều kiện lái, nên giao xe cho cả ba nhóm người này đều bị cấm.",
+  "trap": "Dễ bỏ sót người đã bị trừ hết 12 điểm. Họ vẫn có giấy phép lái xe, nhưng không được lái xe theo giấy phép đó cho đến khi phục hồi điểm.",
+  "realDriving": "Trước khi cho mượn xe, hỏi rõ hạng giấy phép lái xe, thời hạn và số điểm còn lại của người mượn.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 9",
+    "quote": "Giao xe cơ giới, xe máy chuyên dùng cho người không đủ điều kiện theo quy định của pháp luật để điều khiển xe tham gia giao thông đường bộ."
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 56",
+    "quote": "Người lái xe tham gia giao thông đường bộ phải đủ tuổi, sức khỏe theo quy định của pháp luật; có giấy phép lái xe đang còn điểm, còn hiệu lực phù hợp với loại xe đang điều khiển do cơ quan có thẩm quyền cấp"
+   }
+  ]
+ },
+ {
+  "number": 28,
+  "why": "Cả hai đều có trong danh sách hành vi bị nghiêm cấm: lạng lách, đánh võng, rú ga liên tục gây nguy hiểm cho người khác; chống đối hoặc không chấp hành người thi hành công vụ cản trở việc bảo đảm an toàn giao thông.",
+  "realDriving": "Khi được Cảnh sát giao thông ra hiệu dừng xe: bật xi nhan, giảm tốc độ và tấp vào đúng chỗ được chỉ.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 9",
+    "quote": "điều khiển phương tiện tham gia giao thông đường bộ lạng lách, đánh võng, rú ga liên tục."
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 9",
+    "quote": "Xúc phạm, đe dọa, cản trở, chống đối hoặc không chấp hành hiệu lệnh, hướng dẫn, yêu cầu kiểm tra, kiểm soát của người thi hành công vụ về bảo đảm trật tự, an toàn giao thông đường bộ."
+   }
+  ]
+ },
+ {
+  "number": 30,
+  "why": "Cả hai đều bị nghiêm cấm: thiết bị âm thanh, ánh sáng gây mất trật tự, an toàn làm người khác giật mình hoặc chói mắt; cản trở hay ném vật thể vào người, xe đang chạy có thể gây tai nạn ngay.",
+  "realDriving": "Không tự lắp thêm đèn quá sáng hoặc còi quá to. Giữ đèn, còi theo thiết kế của xe.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 9",
+    "quote": "Lắp đặt, sử dụng thiết bị âm thanh, ánh sáng trên xe cơ giới, xe máy chuyên dùng gây mất trật tự, an toàn giao thông đường bộ."
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 9",
+    "quote": "Cản trở người, phương tiện tham gia giao thông trên đường bộ; ném gạch, đất, đá, cát hoặc vật thể khác vào người, phương tiện đang tham gia giao thông trên đường bộ."
+   }
+  ]
+ },
+ {
+  "number": 32,
+  "why": "Lạng lách, đánh võng, rú ga liên tục bị nghiêm cấm vì hướng đi của xe khó đoán, dễ gây va chạm.",
+  "trap": "Đổi tốc độ nhiều lần không bị cấm, vì người lái phải chỉnh tốc độ theo tình huống. Luật cũng không cấm lái xe sau 23 giờ.",
+  "realDriving": "Khi đường đông, giữ một làn ổn định. Chỉ chuyển làn khi thật cần, có xi nhan và đã nhìn gương.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 9",
+    "quote": "điều khiển phương tiện tham gia giao thông đường bộ lạng lách, đánh võng, rú ga liên tục."
+   }
+  ]
+ },
+ {
+  "number": 34,
+  "why": "Ở nơi có người đi bộ hoặc xe lăn qua đường, người lái phải làm đủ: quan sát, giảm tốc độ hoặc dừng lại. Câu đúng có cả \"quan sát\" và \"dừng lại\".",
+  "trap": "Câu \"giảm tốc độ và nhường đường\" nghe đúng nhưng thiếu việc quan sát và khả năng phải dừng lại, nên chưa đủ theo luật.",
+  "realDriving": "Thấy vạch qua đường phía trước: nhả ga, đặt chân lên bàn đạp phanh, nhìn cả hai bên lề.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 12",
+    "quote": "phải quan sát, giảm tốc độ hoặc dừng lại để bảo đảm an toàn trong các trường hợp sau đây: a) Tại nơi có vạch kẻ đường hoặc báo hiệu khác dành cho người đi bộ hoặc tại nơi mà người đi bộ, xe lăn của người khuyết tật đang qua đường;"
+   }
+  ]
+ },
+ {
+  "number": 35,
+  "why": "Cả ba nhóm đều là nơi hoặc lúc nguy hiểm: đường hẹp, vòng, dốc; cầu, cống hẹp, đường ngầm, hầm; thời tiết xấu, mặt đường trơn hoặc có vật rơi vãi. Luật yêu cầu quan sát, giảm tốc độ hoặc dừng lại ở tất cả các trường hợp này.",
+  "realDriving": "Xuống dốc dài, chuyển sang số thấp (L hoặc chế độ số tay) để động cơ hãm xe, tránh rà phanh liên tục.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 12",
+    "quote": "đường hẹp, đường vòng, đường quanh co, đường đèo, dốc; đ) Nơi cầu, cống hẹp, đập tràn, đường ngầm, hầm chui, hầm đường bộ;"
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 12",
+    "quote": "Điều kiện trời mưa, gió, sương, khói, bụi, mặt đường trơn trượt, lầy lội, có nhiều đất đá, vật liệu rơi vãi ảnh hưởng đến an toàn giao thông đường bộ;"
+   }
+  ],
+  "issue": "Đề bài bị lặp chữ: \"phải phải quan sát\"."
+ },
+ {
+  "number": 41,
+  "why": "Tốc độ tối đa là giá trị lớn nhất được phép chạy, và người lái phải chấp hành. Quy định này không có ngoại lệ cho đường vắng hay ban đêm.",
+  "trap": "Đường vắng hoặc ban đêm không làm tăng giới hạn. Ban đêm tầm nhìn kém hơn nên càng cần chạy chậm.",
+  "realDriving": "Dùng cảnh báo tốc độ hoặc bộ giới hạn tốc độ của xe nếu có, và liếc đồng hồ mỗi khi qua biển tốc độ.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 12",
+    "quote": "Người lái xe, người điều khiển xe máy chuyên dùng phải chấp hành quy định về tốc độ, khoảng cách an toàn tối thiểu với xe phía trước cùng làn đường hoặc phần đường."
+   },
+   {
+    "docId": "tocdo",
+    "article": "Điều 3",
+    "quote": "Tốc độ khai thác tối đa là giá trị tốc độ lớn nhất cho phép phương tiện tham gia giao thông trên đường bộ"
+   }
+  ]
+ },
+ {
+  "number": 42,
+  "why": "Trẻ dưới 10 tuổi và cao dưới 1,35 mét không được ngồi cùng hàng ghế với người lái, trừ xe chỉ có một hàng ghế. Người lái còn phải dùng và hướng dẫn dùng thiết bị an toàn phù hợp cho trẻ.",
+  "trap": "Câu còn lại cũng nhắc đến thiết bị an toàn nhưng cho trẻ ngồi cùng hàng ghế với người lái, đúng điều luật cấm.",
+  "realDriving": "Lắp ghế trẻ em ở hàng ghế sau, cài chặt trẻ trước khi chuyển cần số khỏi P.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 10",
+    "quote": "Khi chở trẻ em dưới 10 tuổi và chiều cao dưới 1,35 mét trên xe ô tô, người lái xe không được cho trẻ em ngồi cùng hàng ghế, trừ xe ô tô chỉ có một hàng ghế;"
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 10",
+    "quote": "người lái xe phải sử dụng, hướng dẫn sử dụng thiết bị an toàn phù hợp cho trẻ em, trừ xe ô tô kinh doanh vận tải hành khách."
+   }
+  ],
+  "issue": "Đáp án vẫn đúng nhất nhưng thiếu ngoại lệ trong luật hiện hành: xe ô tô kinh doanh vận tải hành khách không bắt buộc dùng thiết bị an toàn cho trẻ em."
+ },
+ {
+  "number": 47,
+  "why": "Cầu hẹp có một làn đường không đủ chỗ cho hai xe đi song song. Đường cong bị hạn chế tầm nhìn thì không thấy xe ngược chiều. Luật cấm vượt ở cả hai nơi.",
+  "trap": "Đường vắng hay có việc gấp không phải là ngoại lệ. Thấy vắng có thể chỉ vì xe ngược chiều đang bị khuất.",
+  "realDriving": "Đi sau xe chậm ở đường cong: giữ khoảng cách và chờ đến đoạn thẳng, thoáng, được phép vượt.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 14",
+    "quote": "Không được vượt xe trong trường hợp sau đây: a) Khi không bảo đảm các điều kiện quy định tại khoản 3 Điều này; b) Trên cầu hẹp có một làn đường; c) Đường cong có tầm nhìn bị hạn chế;"
+   }
+  ]
+ },
+ {
+  "number": 48,
+  "why": "Xe xin vượt phải báo cho xe trước bằng cách nháy đèn chiếu sáng phía trước hoặc bấm còi. Tín hiệu ngắn, rõ là đủ để xe trước nhận biết.",
+  "trap": "Bấm còi liên tục sai ở chữ \"liên tục\": luật không cho dùng còi liên tục. Rú ga liên tục là hành vi bị cấm.",
+  "realDriving": "Muốn vượt: nháy đèn pha ngắn, chờ xe trước tránh sang phải, bật xi nhan trái rồi mới vượt.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 14",
+    "quote": "Xe xin vượt phải có báo hiệu nhấp nháy bằng đèn chiếu sáng phía trước hoặc còi"
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 21",
+    "quote": "Không sử dụng còi liên tục;"
+   }
+  ]
+ },
+ {
+  "number": 52,
+  "why": "Dùng tay cầm và sử dụng điện thoại khi xe đang di chuyển bị nghiêm cấm, vì người lái mất tập trung và rời tay khỏi vô lăng.",
+  "trap": "Câu về chở người trên thùng xe nêu trường hợp được phép: làm nhiệm vụ cứu nạn, cứu hộ, phòng, chống thiên tai hoặc nhiệm vụ khẩn cấp. Đó không phải hành vi bị cấm.",
+  "realDriving": "Đặt bản đồ và kết nối điện thoại với xe trước khi chạy. Cần nhắn tin thì tìm chỗ được phép đỗ, về số P.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 9",
+    "quote": "Dùng tay cầm và sử dụng điện thoại hoặc thiết bị điện tử khác khi điều khiển phương tiện tham gia giao thông đang di chuyển trên đường bộ."
+   }
+  ]
+ },
+ {
+  "number": 53,
+  "why": "Cầu hẹp có một làn đường, nơi đường giao nhau, nơi giao cùng mức với đường sắt và khi gặp xe ưu tiên đều nằm trong danh sách cấm vượt.",
+  "trap": "Cầu có từ 02 làn xe trở lên không phải cầu hẹp một làn. Vạch nét đứt cho phép xe đè qua khi an toàn. Hai nơi này không bị cấm vượt chỉ vì đặc điểm đó.",
+  "realDriving": "Gần nơi giao nhau hoặc đường sắt, bỏ ý định vượt, nhả ga và giữ khoảng cách với xe trước.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 14",
+    "quote": "b) Trên cầu hẹp có một làn đường; c) Đường cong có tầm nhìn bị hạn chế; d) Trên đường hai chiều tại khu vực đỉnh dốc có tầm nhìn bị hạn chế; đ) Nơi đường giao nhau, đường bộ giao nhau cùng mức với đường sắt; e) Khi điều kiện thời tiết hoặc đường không bảo đảm an toàn cho việc vượt; g) Khi gặp xe ưu tiên;"
+   }
+  ]
+ },
+ {
+  "number": 55,
+  "why": "Các nơi trong câu đúng đều thuộc danh sách cấm quay đầu: phần đường dành cho người đi bộ qua đường, cầu, đầu cầu, cao tốc, nơi giao cùng mức với đường sắt, đường hẹp, đường dốc.",
+  "trap": "Luật cấm quay đầu ngay trên phần đường dành cho người đi bộ, không cấm phía trước hay phía sau nó. Quốc lộ cũng không bị cấm chung. Vì vậy \"Cả hai ý trên\" sai.",
+  "realDriving": "Lỡ đường thì đi tiếp đến chỗ có biển cho phép quay đầu hoặc nơi rộng, thoáng, đừng quay đầu vội.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 15",
+    "quote": "Không được quay đầu xe ở phần đường dành cho người đi bộ qua đường, trên cầu, đầu cầu, gầm cầu vượt, ngầm, tại nơi đường bộ giao nhau cùng mức với đường sắt, đường hẹp, đường dốc, đoạn đường cong tầm nhìn bị che khuất, trên đường cao tốc"
+   }
+  ]
+ },
+ {
+  "number": 58,
+  "why": "Cả ba nhóm đều bị cấm lùi xe. Điểm chung là xe khác không ngờ có xe đi lùi, hoặc người lái không nhìn đủ phía sau.",
+  "trap": "Dễ bỏ sót đường một chiều: lùi xe ở đó cũng bị cấm, dù chỉ một đoạn ngắn.",
+  "realDriving": "Lỡ lối ra trên cao tốc thì không lùi. Đi tiếp đến lối ra kế tiếp.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 16",
+    "quote": "Không được lùi xe ở đường một chiều, khu vực cấm dừng, trên phần đường dành cho người đi bộ qua đường, nơi đường bộ giao nhau, đường bộ giao nhau cùng mức với đường sắt, nơi tầm nhìn bị che khuất, trong hầm đường bộ, trên đường cao tốc."
+   }
+  ]
+ },
+ {
+  "number": 63,
+  "why": "Luật cấm người lái mô tô, xe gắn máy dùng xe để kéo, đẩy xe khác hoặc vật khác. Xe hai, ba bánh dễ mất thăng bằng khi kéo, đẩy.",
+  "trap": "Luật không có ngoại lệ theo khối lượng hay theo tình huống, nên \"nhỏ hơn phương tiện của mình\" và \"tùy trường hợp\" đều sai.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 33",
+    "quote": "Sử dụng xe để kéo, đẩy xe khác, vật khác"
+   }
+  ]
+ },
+ {
+  "number": 64,
+  "why": "Buông cả hai tay, đứng hoặc nằm khi điều khiển xe, quệt chân chống xuống đường khi xe đang chạy đều bị cấm vì làm mất kiểm soát xe hoặc gây nguy hiểm.",
+  "trap": "Chở tối đa hai người khi đưa người bệnh đi cấp cứu, áp giải người vi phạm, chở trẻ em dưới 12 tuổi, người già yếu hoặc người khuyết tật là trường hợp được phép.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 33",
+    "quote": "Buông cả hai tay; đi xe bằng một bánh đối với xe mô tô, xe gắn máy hai bánh"
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 33",
+    "quote": "đứng, nằm trên xe điều khiển xe; thay người lái xe khi xe đang chạy; quay người về phía sau để điều khiển xe hoặc bịt mắt điều khiển xe; sử dụng chân chống hoặc vật khác quệt xuống đường khi xe đang chạy;"
+   }
+  ]
+ },
+ {
+  "number": 65,
+  "why": "Buông cả hai tay, dùng xe kéo, đẩy xe khác hoặc vật khác, quệt chân chống xuống đường khi xe đang chạy đều là hành vi người lái mô tô, xe gắn máy không được làm.",
+  "trap": "Các câu còn lại nêu việc bình thường hoặc bắt buộc: chở người, hàng đúng quy định, chạm chân khi khởi hành, đội mũ bảo hiểm. Không có quy định cấm chở người dưới 16 tuổi ngồi sau.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 33",
+    "quote": "Buông cả hai tay; đi xe bằng một bánh đối với xe mô tô, xe gắn máy hai bánh; đi xe bằng hai bánh đối với xe mô tô, xe gắn máy ba bánh; đ) Sử dụng xe để kéo, đẩy xe khác, vật khác"
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 33",
+    "quote": "sử dụng chân chống hoặc vật khác quệt xuống đường khi xe đang chạy;"
+   }
+  ]
+ },
+ {
+  "number": 66,
+  "why": "Với người được chở, luật cấm mang, vác vật cồng kềnh và cấm bám, kéo hoặc đẩy phương tiện khác. Câu đúng là câu gộp hai hành vi này.",
+  "trap": "Cầm điện thoại là điều cấm đối với người đang điều khiển phương tiện. Luật không liệt kê hành vi này cho người được chở.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 33",
+    "quote": "không được thực hiện các hành vi sau đây: a) Mang, vác vật cồng kềnh; b) Sử dụng ô; c) Bám, kéo hoặc đẩy các phương tiện khác;"
+   }
+  ]
+ },
+ {
+  "number": 67,
+  "why": "Người được chở trên mô tô, xe gắn máy không được bám, kéo hoặc đẩy phương tiện khác, vì hai xe dễ va vào nhau và mất thăng bằng.",
+  "trap": "Xe bị hỏng không phải là ngoại lệ, dù là xe của mình hay xe của người khác.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 33",
+    "quote": "Bám, kéo hoặc đẩy các phương tiện khác;"
+   }
+  ]
+ },
+ {
+  "number": 68,
+  "why": "Cả người lái và người được chở đều phải đội mũ bảo hiểm đúng quy chuẩn và cài quai đúng quy cách. Mũ không cài quai dễ văng ra khi va chạm.",
+  "trap": "Hai câu còn lại bỏ bớt nghĩa vụ: một câu miễn cho người được chở, một câu miễn cài quai. Luật không miễn điều nào trong hai điều này.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 33",
+    "quote": "Người lái xe, người được chở trên xe mô tô hai bánh, xe mô tô ba bánh, xe gắn máy phải đội mũ bảo hiểm theo đúng quy chuẩn kỹ thuật quốc gia và cài quai đúng quy cách."
+   }
+  ]
+ },
+ {
+  "number": 69,
+  "why": "Bình thường chỉ được chở một người. Được chở tối đa hai người khi chở người bệnh đi cấp cứu, áp giải người vi phạm pháp luật, chở trẻ em dưới 12 tuổi, người già yếu hoặc người khuyết tật.",
+  "trap": "Người đã uống rượu, bia hoặc có chất ma túy trong cơ thể không thuộc các trường hợp ngoại lệ này. Vì vậy \"Cả hai ý trên\" sai.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 33",
+    "quote": "Người lái xe mô tô hai bánh, xe gắn máy chỉ được chở một người, trừ những trường hợp sau thì được chở tối đa hai người: a) Chở người bệnh đi cấp cứu; b) Áp giải người có hành vi vi phạm pháp luật; c) Trẻ em dưới 12 tuổi; d) Người già yếu hoặc người khuyết tật."
+   }
+  ]
+ }
+]

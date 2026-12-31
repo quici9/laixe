@@ -1,0 +1,135 @@
+[
+ {
+  "number": 77,
+  "verdict": "ok",
+  "reason": "Đối chiếu khoản 3 Điều 23: thứ tự xuống phà và lên bến đều đúng."
+ },
+ {
+  "number": 94,
+  "verdict": "ok",
+  "reason": "Đối chiếu khoản 1, 3, 5 Điều 27: danh sách xe ưu tiên và yêu cầu có tín hiệu đều đúng."
+ },
+ {
+  "number": 95,
+  "verdict": "ok",
+  "reason": "Đối chiếu khoản 4 Điều 27: đủ ba quyền và đúng là không áp dụng cho đoàn xe tang."
+ },
+ {
+  "number": 96,
+  "verdict": "ok",
+  "reason": "Đối chiếu khoản 5 Điều 27: trích dẫn nêu đúng cách nhường đường."
+ },
+ {
+  "number": 112,
+  "verdict": "ok",
+  "reason": "Đối chiếu khoản 4 Điều 27: trên cao tốc chỉ được đi ngược chiều ở làn dừng xe khẩn cấp."
+ },
+ {
+  "number": 487,
+  "verdict": "ok",
+  "reason": "Đã xem hình: xe tải và mô tô ở đường W.207, xe khách và xe con ở đường W.208; hướng rẽ và thứ tự đúng."
+ },
+ {
+  "number": 488,
+  "verdict": "ok",
+  "reason": "Đã xem hình: biển, hướng đi và thứ tự bốn xe đều khớp với lời giải."
+ },
+ {
+  "number": 489,
+  "verdict": "ok",
+  "reason": "Đã phóng to biển phụ: nét đậm nối nhánh xe công an với nhánh xe tải; xe khách ở bên phải xe con."
+ },
+ {
+  "number": 490,
+  "verdict": "ok",
+  "reason": "Đã xem hình: không biển, không đèn; xét bên phải ra đúng thứ tự."
+ },
+ {
+  "number": 491,
+  "verdict": "ok",
+  "reason": "Đã xem hình: có R.303, xe tải trong vòng tới từ bên trái xe con; khoản 3 Điều 22 đúng."
+ },
+ {
+  "number": 492,
+  "verdict": "ok",
+  "reason": "Đã xem hình: STOP chỉ ở phía mô tô; mục D.1 hỗ trợ đáp án."
+ },
+ {
+  "number": 493,
+  "verdict": "unverified",
+  "reason": "Hình đúng như mô tả nhưng bốn văn bản không có quy tắc xe đã vào nơi giao nhau được đi trước xe ưu tiên; đã ghi rõ đây là cách xét khi ôn thi.",
+  "replacement": {
+   "number": 493,
+   "why": "Xe con (A) đã qua vạch đi bộ, vào trong nơi giao nhau. Theo cách xét thứ tự khi ôn thi, xe đã vào nơi giao nhau được đi trước, nên xe con (A) đi đầu. Hai xe còn lại vẫn ở ngoài vạch: xe cứu thương làm nhiệm vụ cấp cứu là xe ưu tiên nên đi trước xe con (B).",
+   "trap": "Dễ xếp xe cứu thương đi đầu mà không nhìn vị trí xe. Xe con (A) đã vượt qua vạch dừng và vạch đi bộ, còn xe cứu thương vẫn ở ngoài.",
+   "realDriving": "Đã ở giữa giao lộ mà nghe còi cấp cứu thì quan sát, đi tiếp khi an toàn để trống đường, tránh dừng chắn lối xe cứu thương.",
+   "basis": "unverified",
+   "issue": "Quy tắc \"xe đã vào nơi giao nhau được đi trước\" không có trong bốn văn bản nguồn. Khoản 2 Điều 27 Luật TTATGTĐB ghi xe ưu tiên được đi trước xe khác khi qua đường giao nhau và không nêu ngoại lệ này; văn bản chỉ trực tiếp ủng hộ phần xe cứu thương đi trước xe con (B). Cần kiểm tra nguồn cho phần xe con (A) đi đầu."
+  }
+ },
+ {
+  "number": 494,
+  "verdict": "ok",
+  "reason": "Đã xem hình và khoản 2 Điều 27: xe chữa cháy đứng trên xe cứu thương."
+ },
+ {
+  "number": 495,
+  "verdict": "ok",
+  "reason": "Đã phóng to biển: mô tô có I.401, xe cứu thương có W.208; quyền xe ưu tiên quyết định."
+ },
+ {
+  "number": 496,
+  "verdict": "ok",
+  "reason": "Đã xem hình: xe con ở đường ưu tiên, xe tải rẽ phải, xe khách rẽ trái nên đi cuối."
+ },
+ {
+  "number": 497,
+  "verdict": "ok",
+  "reason": "Đã phóng to: cả hai xe có W.208, xe tải ở bên phải xe con."
+ },
+ {
+  "number": 498,
+  "verdict": "ok",
+  "reason": "Đã xem hình và khoản 2 Điều 27: xe chữa cháy đứng trên xe công an dù có W.208."
+ },
+ {
+  "number": 501,
+  "verdict": "ok",
+  "reason": "Đã xem hình: hai xe cùng bậc, cùng có I.401, xe quân sự ở bên phải xe công an."
+ },
+ {
+  "number": 504,
+  "verdict": "ok",
+  "reason": "Đã xem hình: có đảo tròn, không có biển vòng xuyến; xét bên phải ra đúng thứ tự."
+ },
+ {
+  "number": 506,
+  "verdict": "ok",
+  "reason": "Đã xem hình: xe con (B) có W.207, hai nhánh kia có W.208."
+ },
+ {
+  "number": 516,
+  "verdict": "ok",
+  "reason": "Đã xem hình: P.132 phía xe khách, I.406 phía xe tải; hai trích dẫn đúng."
+ },
+ {
+  "number": 517,
+  "verdict": "ok",
+  "reason": "Đã xem hình: hai xe ngược chiều cùng đèn xanh, xe con rẽ trái, mô tô rẽ phải."
+ },
+ {
+  "number": 520,
+  "verdict": "ok",
+  "reason": "Đã xem hình: xét bên phải ra mô tô và xe đạp, xe con (A), xe con (B)."
+ },
+ {
+  "number": 525,
+  "verdict": "ok",
+  "reason": "Đã phóng to biển phụ: đường ưu tiên rẽ ngoặt theo hướng mô tô; xe con ở phía W.208."
+ },
+ {
+  "number": 533,
+  "verdict": "ok",
+  "reason": "Đã xem hình: W.205, xe tải bên phải xe khách, xe con rẽ trái ngược chiều xe khách."
+ }
+]

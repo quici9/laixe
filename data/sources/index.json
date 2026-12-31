@@ -1,0 +1,115 @@
+{
+  "ttatgt": {
+    "title": "Luật Trật tự, an toàn giao thông đường bộ 36/2024/QH15",
+    "version": "Văn bản hợp nhất 55/VBHN-VPQH ngày 23/3/2026, gồm sửa đổi của Luật 118/2025/QH15",
+    "checkedAt": "2026-12-31",
+    "footnoteBelow": 12.5,
+    "startAt": "Điều 1. Phạm vi",
+    "files": [
+      {
+        "name": "vbhn55.pdf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf",
+        "sha256": "9a20c8e616d444e3abe63c765a225d0797b7079c9a18e5fe7da0fc4f46847dac"
+      }
+    ]
+  },
+  "duongbo": {
+    "title": "Luật Đường bộ 35/2024/QH15",
+    "version": "Văn bản hợp nhất 144/2026/VBHN-LQ-VPQH ngày 23/9/2026, gồm sửa đổi có hiệu lực từ 01/3/2027",
+    "checkedAt": "2026-12-31",
+    "footnoteBelow": 12.5,
+    "startAt": "Điều 1. Phạm vi",
+    "files": [
+      {
+        "name": "vbhn144.pdf",
+        "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/9/25/470557-1790320662_v1_1790330367_signed.pdf",
+        "sha256": "810c0857c1e7eabd8daeb0fa2d4b27b375c658ae61af2ad0e7bf5ccda8268508"
+      }
+    ]
+  },
+  "tocdo": {
+    "title": "Thông tư 38/2024/TT-BGTVT về tốc độ và khoảng cách an toàn",
+    "version": "Văn bản hợp nhất 74/2026/VBHN-TT-BXD",
+    "checkedAt": "2026-12-31",
+    "footnoteBelow": 11.5,
+    "startAt": "Điều 1. Phạm vi",
+    "files": [
+      {
+        "name": "vbhn74.pdf",
+        "url": "https://mt.gov.vn/Images/FileVanBan/BXD_74-2026-VBHN-TT-BXD_15092026.pdf",
+        "sha256": "f7858cfeb5131bcfba247d0e64897265e225db1cc22a2ef55e59bb65870c0221"
+      }
+    ]
+  },
+  "qcvn41": {
+    "title": "QCVN 41:2024/BGTVT về báo hiệu đường bộ",
+    "version": "Ban hành kèm Thông tư 51/2024/TT-BGTVT, bản đăng Công báo",
+    "checkedAt": "2026-12-31",
+    "footnoteBelow": 9,
+    "startAt": "Điều 1. Phạm vi",
+    "files": [
+      {
+        "name": "qg-1.pdf",
+        "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43387/53148-1-20241359-136051-2024-tt-bgtvt.pdf",
+        "sha256": "0964e7bbfed0fb80733ec769e13415c532812cfca1be817e2c588f0cdac33070"
+      },
+      {
+        "name": "qg-2.pdf",
+        "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43387/53152-1-20241361-136251-2024-tt-bgtvt.pdf",
+        "sha256": "075d30abc3368ec4635800e2aeba4352711689b9a14b687b9ab0def7761c7a13"
+      },
+      {
+        "name": "qg-3.pdf",
+        "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43387/53155-1-20241363-136451-2024-tt-bgtvt.pdf",
+        "sha256": "1a11c6fff98980035c2160128b07db41f0d4534ba143eeea1aa7253f82c2372b"
+      }
+    ]
+  },
+  "nd168": {
+    "title": "Nghị định 168/2024/NĐ-CP về xử phạt giao thông đường bộ",
+    "version": "Bản gốc đăng Công báo. Các đoạn trích đã đối chiếu, không bị Nghị định 238/2026/NĐ-CP sửa đổi",
+    "checkedAt": "2026-12-31",
+    "footnoteBelow": 12.5,
+    "startAt": "Điều 1. Phạm vi",
+    "files": [
+      {
+        "name": "nd168-1.pdf",
+        "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/12/43733/54010-1-202575-76168-2024-nd-cp.pdf",
+        "sha256": "d771ae0ac2c72f03ea5d5e97f5dd463dde73d2a6be8cb0187660873f5232664d"
+      },
+      {
+        "name": "nd168-2.pdf",
+        "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/12/43733/54013-1-202577-78168-2024-nd-cp.pdf",
+        "sha256": "1d6debc31b4babd0a043a50d3732be1618734122ef00a6610c5483faad473496"
+      }
+    ]
+  },
+  "nd238": {
+    "title": "Nghị định 238/2026/NĐ-CP sửa đổi Nghị định 168/2024/NĐ-CP",
+    "version": "Hiệu lực từ 15/8/2026",
+    "checkedAt": "2026-12-31",
+    "footnoteBelow": 9,
+    "startAt": "Điều 1. Sửa đổi",
+    "files": [
+      {
+        "name": "cb238.pdf",
+        "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/7/13/469913-1783914973_v1_1783915444_signed.pdf",
+        "sha256": "e0a45c4b1fbb1ef3f2cb98031ebb20a27428802b50f02648cfccc4096ee89f2b"
+      }
+    ]
+  },
+  "nd89": {
+    "title": "Nghị định 89/2026/NĐ-CP về kiểm định và niên hạn xe cơ giới",
+    "version": "Hiệu lực từ 01/7/2026",
+    "checkedAt": "2026-12-31",
+    "footnoteBelow": 9,
+    "startAt": "Điều 1. Phạm vi",
+    "files": [
+      {
+        "name": "cb89.pdf",
+        "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/4/13/469237-1776072287_v1_1776073652_signed.pdf",
+        "sha256": "21bf8bcda2bc5dffcd0db2a1112f54cdd663d3c7cabb988a68d0ce45873cc79a"
+      }
+    ]
+  }
+}

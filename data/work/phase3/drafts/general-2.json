@@ -1,0 +1,439 @@
+[
+ {
+  "number": 129,
+  "why": "Hạng C dành cho xe tải và ô tô chuyên dùng trên 7.500 kg, đồng thời bao gồm cả các loại xe của hạng B và hạng C1. Nhóm xe trên 3.500 kg đến 7.500 kg chính là hạng C1, nên người có hạng C lái được cả hai nhóm.",
+  "trap": "Chỉ chọn nhóm trên 7.500 kg là thiếu: giấy phép hạng C lái được cả xe của hạng C1.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 57",
+    "quote": "Hạng C cấp cho người lái xe ô tô tải và ô tô chuyên dùng có khối lượng toàn bộ theo thiết kế trên 7.500 kg; các loại xe ô tô tải quy định cho giấy phép lái xe hạng C kéo rơ moóc có khối lượng toàn bộ theo thiết kế đến 750 kg; các loại xe quy định cho giấy phép lái xe hạng B và hạng C1"
+   }
+  ]
+ },
+ {
+  "number": 130,
+  "why": "Hạng D1 là hạng chở người trên 08 chỗ đến 16 chỗ, không kể chỗ của người lái xe. Mốc trên cùng cần nhớ là 16 chỗ.",
+  "trap": "Xe trên 16 chỗ đến 29 chỗ thuộc hạng D2. Hạng D2 lái được xe của hạng D1, nhưng hạng D1 không lái được xe của hạng D2.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 57",
+    "quote": "Hạng D1 cấp cho người lái xe ô tô chở người trên 08 chỗ (không kể chỗ của người lái xe) đến 16 chỗ (không kể chỗ của người lái xe)"
+   }
+  ]
+ },
+ {
+  "number": 131,
+  "why": "Hạng D2 dành cho xe chở người trên 16 chỗ đến 29 chỗ, đồng thời lái được các loại xe của hạng B, C1, C và D1. Nhóm trên 08 chỗ đến 16 chỗ chính là hạng D1, nên cả hai nhóm đều đúng.",
+  "trap": "Chỉ chọn nhóm trên 16 chỗ đến 29 chỗ là thiếu, vì hạng D2 bao gồm cả xe của hạng D1.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 57",
+    "quote": "Hạng D2 cấp cho người lái xe ô tô chở người (kể cả xe buýt) trên 16 chỗ (không kể chỗ của người lái xe) đến 29 chỗ (không kể chỗ của người lái xe); các loại xe ô tô chở người quy định cho giấy phép lái xe hạng D2 kéo rơ moóc có khối lượng toàn bộ theo thiết kế đến 750 kg; các loại xe quy định cho giấy phép lái xe các hạng B, C1, C, D1"
+   }
+  ]
+ },
+ {
+  "number": 132,
+  "why": "Hạng D dành cho xe chở người trên 29 chỗ và xe giường nằm, đồng thời lái được các loại xe của hạng B, C1, C, D1 và D2. Xe trên 16 chỗ đến 29 chỗ là xe của hạng D2, nên hai nhóm xe chở người này đều đúng.",
+  "trap": "Xe đầu kéo kéo sơ mi rơ moóc và xe hạng C kéo rơ moóc trên 750 kg cần hạng CE. Hạng D chỉ bao gồm hạng C, không bao gồm hạng CE.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 57",
+    "quote": "Hạng D cấp cho người lái xe ô tô chở người (kể cả xe buýt) trên 29 chỗ (không kể chỗ của người lái xe); xe ô tô chở người giường nằm; các loại xe ô tô chở người quy định cho giấy phép lái xe hạng D kéo rơ moóc có khối lượng toàn bộ theo thiết kế đến 750 kg; các loại xe quy định cho giấy phép lái xe các hạng B, C1, C, D1, D2"
+   }
+  ]
+ },
+ {
+  "number": 133,
+  "why": "Chữ \"E\" là phần kéo rơ moóc trên 750 kg. Hạng BE là xe của hạng B cộng với rơ moóc có khối lượng toàn bộ theo thiết kế trên 750 kg.",
+  "trap": "Hai câu còn lại nói về xe chở nhiều người: trên 29 chỗ hoặc giường nằm là hạng D, trên 16 chỗ đến 29 chỗ là hạng D2.",
+  "realDriving": "Trước khi kéo rơ moóc bằng xe con, hãy xem khối lượng toàn bộ theo thiết kế của rơ moóc: giấy phép hạng B chỉ dùng cho loại đến 750 kg.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 57",
+    "quote": "Hạng BE cấp cho người lái các loại xe ô tô quy định cho giấy phép lái xe hạng B kéo rơ moóc có khối lượng toàn bộ theo thiết kế trên 750 kg"
+   }
+  ]
+ },
+ {
+  "number": 134,
+  "why": "Hạng CE là xe của hạng C kéo rơ moóc trên 750 kg, cộng thêm xe đầu kéo kéo sơ mi rơ moóc. Hãy ghép chữ cái: \"C\" là loại xe kéo, \"E\" là rơ moóc nặng.",
+  "trap": "Xe hạng D1 kéo rơ moóc trên 750 kg thuộc hạng D1E, không phải CE. Vì vậy \"Cả hai ý trên\" cũng sai.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 57",
+    "quote": "Hạng CE cấp cho người lái các loại xe ô tô quy định cho giấy phép lái xe hạng C kéo rơ moóc có khối lượng toàn bộ theo thiết kế trên 750 kg; xe ô tô đầu kéo kéo sơ mi rơ moóc"
+   }
+  ]
+ },
+ {
+  "number": 135,
+  "why": "Hạng DE là xe của hạng D kéo rơ moóc trên 750 kg, cộng thêm xe ô tô chở khách nối toa. Dấu hiệu nhận ra là \"hạng D\" và \"nối toa\".",
+  "trap": "Xe hạng C kéo rơ moóc trên 750 kg và xe đầu kéo kéo sơ mi rơ moóc thuộc hạng CE, nên \"Cả hai ý trên\" cũng sai.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 57",
+    "quote": "Hạng DE cấp cho người lái các loại xe ô tô quy định cho giấy phép lái xe hạng D kéo rơ moóc có khối lượng toàn bộ theo thiết kế trên 750 kg; xe ô tô chở khách nối toa"
+   }
+  ]
+ },
+ {
+  "number": 136,
+  "why": "Người tập lái phải có đủ ba thứ: xe tập lái, tuyến đường tập lái và giáo viên dạy lái bảo trợ tay lái.",
+  "trap": "Luật giao việc mang giấy tờ cho giáo viên dạy lái, không giao cho người tập. Vì vậy câu \"Phải mang theo giấy phép xe tập lái\" và câu \"Cả hai ý trên\" đều sai.",
+  "realDriving": "Không tập lái ngoài đường bằng xe gia đình với người thân ngồi cạnh. Hãy tập với giáo viên, trên xe tập lái.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 56",
+    "quote": "Người tập lái xe ô tô, người dự sát hạch lái xe ô tô khi tham gia giao thông đường bộ phải thực hành trên xe tập lái, xe sát hạch trên tuyến đường tập lái, tuyến đường sát hạch, có giáo viên dạy lái hoặc sát hạch viên bảo trợ tay lái"
+   }
+  ]
+ },
+ {
+  "number": 137,
+  "why": "Điều kiện gắn với người lái: đủ tuổi, đủ sức khỏe, có giấy phép lái xe còn điểm, còn hiệu lực và đúng loại xe đang lái.",
+  "trap": "Người lái không cần đứng tên trong đăng ký xe. Luật yêu cầu mang theo chứng nhận đăng ký xe, không yêu cầu xe phải là của mình.",
+  "realDriving": "Khi mượn xe, hãy hỏi lấy đủ đăng ký, đăng kiểm và bảo hiểm của xe trước khi chạy.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 56",
+    "quote": "Người lái xe tham gia giao thông đường bộ phải đủ tuổi, sức khỏe theo quy định của pháp luật; có giấy phép lái xe đang còn điểm, còn hiệu lực phù hợp với loại xe đang điều khiển do cơ quan có thẩm quyền cấp"
+   }
+  ]
+ },
+ {
+  "number": 138,
+  "why": "Người lái phải mang đủ bốn loại: đăng ký xe, giấy phép lái xe, chứng nhận kiểm định và bảo hiểm bắt buộc. Xe đang thế chấp thì dùng bản sao đăng ký có chứng thực kèm bản gốc giấy xác nhận của ngân hàng. Giấy tờ đã tích hợp vào tài khoản định danh điện tử thì có thể xuất trình qua tài khoản đó.",
+  "trap": "Mỗi câu chỉ nêu một phần. Chọn riêng một câu sẽ thiếu giấy tờ hoặc thiếu cách xuất trình điện tử, nên phải chọn \"Cả ba ý trên\".",
+  "realDriving": "Mở ứng dụng định danh, kiểm tra từng loại giấy tờ đã hiện đủ chưa. Loại nào chưa có thì mang bản giấy.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 56",
+    "quote": "b) Giấy phép lái xe phù hợp với loại xe đang điều khiển;\nc) Chứng nhận kiểm định an toàn kỹ thuật và bảo vệ môi trường đối với xe cơ giới theo quy định của pháp luật;\nd) Chứng nhận bảo hiểm bắt buộc trách nhiệm dân sự của chủ xe cơ giới."
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 56",
+    "quote": "Trường hợp giấy tờ quy định tại khoản 1 và khoản 2 Điều này đã được tích hợp vào tài khoản định danh điện tử thì việc xuất trình, kiểm tra có thể thực hiện thông qua tài khoản định danh điện tử."
+   }
+  ]
+ },
+ {
+  "number": 139,
+  "why": "Cả ba đều là trường hợp bị thu hồi: người lái không còn đủ sức khỏe, giấy phép được cấp sai quy định, và giấy phép bị tạm giữ quá hạn mà người vi phạm không đến nhận, không có lý do chính đáng.",
+  "trap": "Trường hợp không đến nhận lại giấy phép dễ bị bỏ sót vì trông như thủ tục nhỏ, nhưng luật vẫn xếp vào diện thu hồi.",
+  "realDriving": "Nếu bị tạm giữ giấy phép, hãy ghi ngày hẹn vào điện thoại và đến nhận đúng hạn.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 62",
+    "quote": "Người được cấp giấy phép lái xe không đủ điều kiện sức khỏe theo kết luận của cơ sở khám bệnh, chữa bệnh đối với từng hạng giấy phép lái xe;\nb) Giấy phép lái xe cấp sai quy định"
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 62",
+    "quote": "Giấy phép lái xe đã quá thời hạn tạm giữ hoặc hết thời hiệu thi hành quyết định xử phạt vi phạm hành chính theo quy định của pháp luật về xử lý vi phạm hành chính nếu người vi phạm không đến nhận mà không có lý do chính đáng"
+   }
+  ]
+ },
+ {
+  "number": 140,
+  "why": "Khi còn điểm, chỉ cần 12 tháng liền không bị trừ điểm, tính từ lần bị trừ gần nhất, là giấy phép được phục hồi đủ 12 điểm.",
+  "trap": "Đừng nhầm với trường hợp đã bị trừ hết điểm: khi đó phải chờ ít nhất 06 tháng và kiểm tra kiến thức pháp luật đạt yêu cầu.",
+  "realDriving": "Sau mỗi lần bị trừ điểm, ghi lại ngày bị trừ để biết mốc 12 tháng. Bị trừ thêm lần nữa thì tính lại từ đầu.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 58",
+    "quote": "Giấy phép lái xe chưa bị trừ hết điểm và không bị trừ điểm trong thời hạn 12 tháng từ ngày bị trừ điểm gần nhất thì được phục hồi đủ 12 điểm"
+   }
+  ]
+ },
+ {
+  "number": 141,
+  "why": "Đã hết điểm thì phải qua hai bước: chờ ít nhất 06 tháng kể từ ngày bị trừ hết điểm, rồi kiểm tra kiến thức pháp luật đạt yêu cầu. Khi đó giấy phép được phục hồi đủ 12 điểm.",
+  "trap": "Mốc 12 tháng không bị trừ điểm chỉ dùng cho giấy phép còn điểm. Đã hết điểm thì chờ bao lâu cũng không tự phục hồi, phải kiểm tra.",
+  "realDriving": "Khi giấy phép đã hết điểm, hãy dừng lái hẳn và nhờ người khác lái cho đến khi được phục hồi điểm.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 58",
+    "quote": "Sau thời hạn ít nhất là 06 tháng kể từ ngày bị trừ hết điểm, người có giấy phép lái xe được tham gia kiểm tra nội dung kiến thức pháp luật về trật tự, an toàn giao thông đường bộ theo quy định tại khoản 7 Điều 61 của Luật này do lực lượng Cảnh sát giao thông tổ chức, có kết quả đạt yêu cầu thì được phục hồi đủ 12 điểm"
+   }
+  ]
+ },
+ {
+  "number": 142,
+  "why": "Trách nhiệm đi theo tên trên giấy đăng ký. Khi đăng ký và biển số chưa được thu hồi thì người đứng tên vẫn chịu trách nhiệm của chủ xe, dù xe đã giao cho người khác.",
+  "trap": "Bán, tặng hoặc đổi xe chưa đủ để hết trách nhiệm. Phải làm xong thủ tục thu hồi đăng ký, biển số.",
+  "realDriving": "Khi bán xe, hãy tự làm thủ tục thu hồi đăng ký, biển số ngay, đừng chỉ giao xe và giấy tờ cho người mua.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 43",
+    "quote": "Tổ chức, cá nhân đứng tên trong giấy chứng nhận đăng ký xe tiếp tục chịu trách nhiệm của chủ xe khi chưa thực hiện thu hồi chứng nhận đăng ký xe, biển số xe"
+   }
+  ]
+ },
+ {
+  "number": 143,
+  "why": "Xe ô tô kinh doanh vận tải, dù chở hàng hay chở khách, đều phải lắp thiết bị giám sát hành trình. Xe đầu kéo và xe cứu thương cũng phải lắp. Vì vậy cả hai câu đều đúng.",
+  "trap": "Chỉ chọn \"Xe ô tô kinh doanh vận tải\" là thiếu: xe đầu kéo và xe cứu thương được luật nêu riêng.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 35",
+    "quote": "Xe ô tô kinh doanh vận tải hàng hóa, xe ô tô kinh doanh vận tải hành khách dưới 08 chỗ (không kể chỗ của người lái xe), xe ô tô đầu kéo, xe cứu thương, xe vận tải nội bộ phải lắp thiết bị giám sát hành trình"
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 35",
+    "quote": "Xe ô tô kinh doanh vận tải hành khách từ 08 chỗ trở lên (không kể chỗ của người lái xe) phải lắp thiết bị giám sát hành trình"
+   }
+  ],
+  "issue": "Đáp án vẫn đúng nhất nhưng chưa đủ: Điều 35 khoản 2 hiện hành còn nêu xe vận tải nội bộ."
+ },
+ {
+  "number": 164,
+  "why": "Xe đưa đón trẻ em mầm non, học sinh được ưu tiên về tổ chức giao thông: phân luồng, điều tiết, bố trí nơi dừng, đỗ ở khu vực trường học và các điểm trên lộ trình.",
+  "trap": "Xe dẫn đường không có trong các ưu tiên mà luật nêu cho loại xe này, nên \"Cả hai ý trên\" cũng sai.",
+  "realDriving": "Gần trường học, thấy xe đưa đón đang dừng thì giảm tốc độ và chờ: trẻ có thể bất ngờ băng qua từ trước hoặc sau xe.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 46",
+    "quote": "Xe đưa đón trẻ em mầm non, học sinh được ưu tiên trong tổ chức phân luồng, điều tiết giao thông, bố trí nơi dừng xe, đỗ xe tại khu vực trường học và tại các điểm trên lộ trình đưa đón trẻ em mầm non, học sinh"
+   }
+  ]
+ },
+ {
+  "number": 168,
+  "why": "Điểm quyết định là \"đón, trả hành khách đúng nơi quy định\". Dừng đúng nơi giúp khách lên xuống an toàn và không cản trở xe khác.",
+  "trap": "Hai câu gần như giống hệt nhau, chỉ khác phần đầu. \"Theo yêu cầu của hành khách\" là sai: khách muốn xuống ở đâu cũng không thay được nơi quy định.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 45",
+    "quote": "Đón, trả hành khách đúng nơi quy định; hướng dẫn sử dụng trang thiết bị an toàn trên xe; có biện pháp giữ gìn vệ sinh trong xe"
+   }
+  ]
+ },
+ {
+  "number": 169,
+  "why": "Cả ba đều nằm trong hành vi bị nghiêm cấm về vận chuyển: hàng cấm lưu hành, hàng hóa nguy hiểm và động vật hoang dã khi chở trái phép hoặc không thực hiện đầy đủ quy định.",
+  "trap": "Đừng bỏ sót động vật hoang dã: luật xếp chung với hàng cấm và hàng nguy hiểm.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 9",
+    "quote": "Vận chuyển hàng hóa cấm lưu hành, vận chuyển trái phép hoặc không thực hiện đầy đủ các quy định của pháp luật về vận chuyển hàng hóa nguy hiểm, động vật hoang dã"
+   }
+  ],
+  "issue": "Câu \"Vận chuyển động vật hoang dã\" trong đề ghi như cấm hoàn toàn. Điều 9 khoản 14 cấm vận chuyển trái phép hoặc không thực hiện đầy đủ quy định về vận chuyển động vật hoang dã. Đáp án vẫn phù hợp."
+ },
+ {
+  "number": 170,
+  "why": "Luật cấm các hành vi ép buộc và gian dối với hành khách: đe dọa, xúc phạm, tranh giành, lôi kéo, ép dùng dịch vụ, hoặc chuyển tải, xuống khách để trốn tránh bị phát hiện chở quá tải, quá số người.",
+  "trap": "Cạnh tranh để tăng lợi nhuận và giảm giá để thu hút khách là việc kinh doanh bình thường, không nằm trong hành vi bị cấm này. Vì vậy \"Cả ba ý trên\" sai.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 9",
+    "quote": "Đe dọa, xúc phạm, tranh giành, lôi kéo hành khách; đe doạ, cưỡng ép hành khách sử dụng dịch vụ ngoài ý muốn; chuyển tải, xuống khách hoặc các hành vi khác nhằm trốn tránh phát hiện xe chở quá tải, quá số người theo quy định của pháp luật"
+   }
+  ]
+ },
+ {
+  "number": 171,
+  "why": "Người lái xe ô tô kinh doanh vận tải không được lái liên tục quá 4 giờ, trừ trường hợp bất khả kháng hoặc trở ngại khách quan. Lái lâu làm mệt mỏi, buồn ngủ và phản ứng chậm.",
+  "trap": "Sức khỏe tốt không phải lý do để lái lâu hơn. Mốc 4 giờ áp dụng chung, không tùy cảm nhận của từng người.",
+  "realDriving": "Đi xa bằng xe gia đình cũng nên nghỉ trước mốc 4 giờ. Thấy buồn ngủ thì vào nơi đỗ an toàn nghỉ ngay.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 64",
+    "quote": "Thời gian lái xe liên tục của người lái xe không quá 04 giờ, trừ trường hợp bất khả kháng hoặc trở ngại khách quan"
+   }
+  ]
+ },
+ {
+  "number": 172,
+  "why": "Đề thi lấy mốc không quá 10 giờ làm việc trong một ngày cho người lái xe ô tô kinh doanh vận tải. Khi thi hãy chọn 10 giờ. Luật hiện hành không còn ghi con số này mà dẫn sang Bộ luật Lao động.",
+  "trap": "Dễ nhầm với mốc 4 giờ: đó là thời gian lái liên tục, còn câu này hỏi thời gian làm việc cả ngày. Hãy đọc kỹ chữ \"liên tục\" và \"trong một ngày\".",
+  "basis": "unverified",
+  "issue": "Đáp án mâu thuẫn với luật hiện hành: Điều 64 khoản 1 ghi \"Thời gian làm việc của người lái xe trong một ngày, một tuần thực hiện theo quy định của Bộ luật Lao động\", không còn mốc 10 giờ. Bộ luật Lao động không có trong bốn văn bản nguồn nên chưa đối chiếu được số giờ. Cần theo dõi xem bộ đề có được sửa không."
+ },
+ {
+  "number": 173,
+  "why": "Trước khi khởi hành có hai việc: kiểm tra các điều kiện an toàn của xe, và hướng dẫn hành khách về an toàn giao thông cùng cách thoát hiểm khi có sự cố.",
+  "trap": "Luật chỉ yêu cầu kiểm tra việc sắp xếp, chằng buộc hành lý cho an toàn, không giao cho lái xe, nhân viên phục vụ việc kiểm tra nhân thân hành khách.",
+  "realDriving": "Trước khi chạy, đi một vòng quanh xe xem lốp, đèn, kính và nhắc mọi người thắt dây an toàn.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 45",
+    "quote": "Trước khi cho xe khởi hành phải kiểm tra các điều kiện bảo đảm an toàn của xe, hướng dẫn cho hành khách về an toàn giao thông đường bộ và thoát hiểm khi gặp sự cố"
+   }
+  ]
+ },
+ {
+  "number": 174,
+  "why": "Cả ba câu đều là yêu cầu bắt buộc: xe đủ điều kiện lưu hành và có thiết bị giám sát; có thiết bị ghi hình trẻ, chống bỏ quên trẻ, niên hạn không quá 20 năm, màu sơn riêng; có dây đai hoặc ghế phù hợp với lứa tuổi.",
+  "trap": "Chọn riêng một câu là thiếu. Xe chở trẻ phải đáp ứng cả yêu cầu chung của xe kinh doanh vận tải lẫn yêu cầu riêng cho trẻ.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 46",
+    "quote": "Bảo đảm các điều kiện quy định tại khoản 1 và khoản 2 Điều 35 của Luật này; có thiết bị ghi nhận hình ảnh trẻ em mầm non, học sinh và thiết bị có chức năng cảnh báo, chống bỏ quên trẻ em trên xe; có niên hạn sử dụng không quá 20 năm; có màu sơn theo quy định của Chính phủ"
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 46",
+    "quote": "Xe ô tô chở trẻ em mầm non hoặc học sinh tiểu học phải có dây đai an toàn phù hợp với lứa tuổi hoặc sử dụng xe có ghế ngồi phù hợp với lứa tuổi theo quy định của pháp luật"
+   }
+  ],
+  "issue": "Hai điểm khác biệt nhỏ, không đổi đáp án: (a) Điều 46 khoản 1 điểm b chỉ yêu cầu dây đai, ghế theo lứa tuổi với xe chở trẻ mầm non hoặc học sinh tiểu học, đề ghi chung; (b) Điều 35 khoản 2 còn yêu cầu xe từ 08 chỗ lắp thiết bị ghi hình khoang chở khách, theo Điều 88 có hiệu lực từ 01/01/2029."
+ },
+ {
+  "number": 175,
+  "why": "Chở động vật sống phải đáp ứng cả ba mặt: người lái đủ giấy tờ, xe có kết cấu phù hợp với loại động vật, và giữ an toàn giao thông, phòng dịch, vệ sinh môi trường trong suốt chuyến đi.",
+  "trap": "Chỉ chọn yêu cầu về kết cấu xe là thiếu: giấy tờ và phòng dịch cũng bắt buộc.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 50",
+    "quote": "a) Người lái xe phải mang đủ giấy tờ theo quy định của pháp luật;\nb) Phương tiện vận chuyển phải có kết cấu phù hợp với loại động vật chuyên chở;\nc) Trong quá trình vận chuyển phải chấp hành các quy định của pháp luật về trật tự, an toàn giao thông đường bộ, vệ sinh dịch tễ, phòng dịch và bảo đảm vệ sinh môi trường."
+   }
+  ]
+ },
+ {
+  "number": 176,
+  "why": "Hàng nguy hiểm phải có giấy phép vận chuyển. Ngoài ra, khi cần thiết, đơn vị vận chuyển phải bố trí người áp tải. Chi tiết quyết định là cụm \"trong trường hợp cần thiết\".",
+  "trap": "Câu \"không phải bố trí người áp tải\" sai vì bỏ hẳn yêu cầu này. Giấy phép vận chuyển không thay cho người áp tải khi cần có.",
+  "realDriving": "Thấy xe dán biểu trưng hàng nguy hiểm, hãy giữ khoảng cách xa hơn bình thường và không bám sát phía sau.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 51",
+    "quote": "Việc vận chuyển hàng hoá nguy hiểm phải có giấy phép vận chuyển; trong trường hợp cần thiết, đơn vị vận chuyển hàng hoá nguy hiểm phải bố trí người áp tải để bảo đảm trật tự, an toàn giao thông đường bộ"
+   }
+  ]
+ },
+ {
+  "number": 177,
+  "why": "Cả ba câu đều là yêu cầu khi lưu hành: theo pháp luật Việt Nam, trừ khi điều ước quốc tế quy định khác; đi đúng phạm vi, tuyến đường, thời gian được cấp phép. Riêng ô tô có tay lái bên phải còn phải đi theo đoàn và có người, phương tiện hỗ trợ.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 55",
+    "quote": "Chấp hành quy định của pháp luật về trật tự, an toàn giao thông đường bộ của Việt Nam. Trường hợp điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên có quy định khác thì áp dụng theo điều ước quốc tế đó"
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 55",
+    "quote": "Tham gia giao thông đúng trong phạm vi, tuyến đường, thời gian đã được cơ quan có thẩm quyền của Việt Nam cấp phép;\nc) Xe ô tô của người nước ngoài đăng ký tại nước ngoài có tay lái ở bên phải phải đi theo đoàn và có người, phương tiện hỗ trợ, hướng dẫn giao thông"
+   }
+  ]
+ },
+ {
+  "number": 178,
+  "why": "Trước khi đi phải kiểm tra xe và giấy tờ; khi chở phải xếp hàng an toàn, không quá số người, quá khối lượng, quá khổ. Hai câu nêu hai phần của cùng một quy định nên đều đúng.",
+  "trap": "Chỉ chọn một câu là thiếu: xe tốt mà chở quá tải vẫn nguy hiểm, và ngược lại.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 47",
+    "quote": "a) Kiểm tra điều kiện bảo đảm an toàn của xe trước khi tham gia giao thông đường bộ;\nb) Khi vận chuyển hàng hóa, người lái xe phải mang đủ giấy tờ theo quy định của pháp luật;\nc) Kiểm tra việc sắp xếp hàng hóa bảo đảm an toàn; không chở quá số người, chở hành lý, hàng hoá vượt quá khối lượng cho phép hoặc vượt quá khổ giới hạn của xe"
+   }
+  ],
+  "issue": "Đề ghi \"mang đủ giấy tờ\" chung cho cả chở người và chở hàng. Điều 47 khoản 1 điểm b nêu yêu cầu này khi vận chuyển hàng hóa. Không đổi đáp án."
+ },
+ {
+  "number": 179,
+  "why": "Hai việc luôn bắt buộc là chạy đúng tốc độ trong giấy phép và có báo hiệu kích thước của hàng. Người, phương tiện hỗ trợ chỉ bắt buộc \"trường hợp cần thiết\".",
+  "trap": "Câu còn lại sai hai chỗ: bỏ mất báo hiệu kích thước của hàng, và biến người, phương tiện hỗ trợ thành yêu cầu cho mọi chuyến.",
+  "realDriving": "Gặp xe chở hàng quá khổ, hãy giữ khoảng cách, làm theo hướng dẫn của xe hỗ trợ và không cố lách qua chỗ hẹp.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 53",
+    "quote": "Xe vận chuyển hàng siêu trường, siêu trọng phải chạy với tốc độ quy định trong giấy phép và phải có báo hiệu kích thước của hàng; trường hợp cần thiết, phải có người, phương tiện hỗ trợ theo quy định tại điểm đ khoản 4 Điều 52 của Luật này khi vận chuyển hàng siêu trường, siêu trọng trên đường bộ."
+   }
+  ]
+ },
+ {
+  "number": 180,
+  "why": "Xe cứu hộ phải đáp ứng cả hai nhóm yêu cầu: dấu hiệu nhận diện cùng thiết bị giám sát, ghi hình người lái; và đúng khối lượng chuyên chở ghi trên chứng nhận kiểm định.",
+  "trap": "Chỉ chọn một câu là thiếu. Làm nhiệm vụ cứu hộ không có nghĩa là được chở quá khối lượng cho phép.",
+  "realDriving": "Khi gọi cứu hộ, nói rõ xe của bạn là số tự động và yêu cầu xe sàn chở cả xe, để tránh kéo lê bánh dẫn động làm hỏng hộp số.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 54",
+    "quote": "Xe cứu hộ giao thông đường bộ phải có dấu hiệu nhận diện, niêm yết thông tin trên xe, gắn thiết bị giám sát hành trình và thiết bị ghi nhận hình ảnh người lái xe"
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 54",
+    "quote": "Xe cứu hộ giao thông đường bộ phải tuân thủ quy định của pháp luật về khối lượng hàng hóa chuyên chở của xe cứu hộ và khối lượng của xe được cứu hộ ghi trên Chứng nhận kiểm định an toàn kỹ thuật và bảo vệ môi trường"
+   }
+  ]
+ },
+ {
+  "number": 181,
+  "why": "Đạo đức nghề nghiệp mang lại uy tín: khách hàng, xã hội tôn trọng, đồng nghiệp quý mến, doanh nghiệp tin dùng và kinh doanh hiệu quả hơn.",
+  "trap": "Không có chuyện cộng điểm vào giấy phép lái xe để thưởng. Điểm giấy phép chỉ bị trừ khi vi phạm và được phục hồi khi đủ điều kiện. Vì vậy \"Cả hai ý trên\" cũng sai.",
+  "basis": "technical"
+ },
+ {
+  "number": 182,
+  "why": "Văn hóa giao thông là tự giác tuân thủ pháp luật, kể cả khi không có người giám sát, đồng thời biết nhường nhịn và giúp đỡ người khác.",
+  "trap": "Bấm còi, nháy đèn liên tục dễ bị nhầm là cẩn thận. Thực ra việc đó gây ồn, gây chói và làm người khác căng thẳng.",
+  "realDriving": "Khi có xe muốn nhập làn trước mặt, hãy nhả ga sớm để tạo khoảng trống, thay vì tăng tốc chặn lại.",
+  "basis": "technical"
+ },
+ {
+  "number": 183,
+  "why": "Rèn luyện đạo đức nghề nghiệp gồm cả hai mặt: giữ gìn xe, tiết kiệm, sống lành mạnh; và chấp hành pháp luật, có trách nhiệm với khách hàng, đồng nghiệp, doanh nghiệp. Hai câu bổ sung cho nhau nên đều đúng.",
+  "trap": "Chỉ chọn câu về chấp hành pháp luật và khách hàng là thiếu: bảo dưỡng xe và tu dưỡng bản thân cũng là một phần của đạo đức nghề nghiệp.",
+  "basis": "technical"
+ }
+]

@@ -1,0 +1,176 @@
+[
+ {
+  "number": 358,
+  "verdict": "ok",
+  "reason": "Hình xe khách bị gạch chéo là P.107a; B.7a nói rõ biển không cấm xe buýt."
+ },
+ {
+  "number": 359,
+  "verdict": "ok",
+  "reason": "Hai tam giác đen ở hai bên số 3,2 m, đúng P.118; B.18 tính cả hàng hóa."
+ },
+ {
+  "number": 360,
+  "verdict": "ok",
+  "reason": "Biển 1 có chữ ĐÊM, nền đen, khung giờ, đúng P.127a; B.27a xác nhận chỉ có hiệu lực trong thời gian ghi trên biển."
+ },
+ {
+  "number": 361,
+  "verdict": "ok",
+  "reason": "Biển 1 không gạch chéo là R.420, Biển 2 gạch chéo đỏ là R.421, khớp D.17."
+ },
+ {
+  "number": 362,
+  "verdict": "ok",
+  "reason": "Biển 2 viền đỏ là P.127, Biển 1 nền xanh là R.306, khớp B.27 và D.6."
+ },
+ {
+  "number": 363,
+  "verdict": "ok",
+  "reason": "Biển 2 nền xanh lá gạch chéo đỏ là IE.453c; Biển 1 là I.402 và Biển 3 là R.404a, đúng như phần giải thích mô tả."
+ },
+ {
+  "number": 364,
+  "verdict": "ok",
+  "reason": "Biển viền đỏ số 50 là P.127, trích dẫn B.27 nêu đúng tốc độ tối đa của xe cơ giới."
+ },
+ {
+  "number": 365,
+  "verdict": "ok",
+  "reason": "Biển 2 là biển bắt đầu cao tốc loại phân làn theo mục 47.3, Biển 1 là W.238; khác biệt về cách bố trí số đã được ghi trong issue."
+ },
+ {
+  "number": 366,
+  "verdict": "ok",
+  "reason": "Biển tròn nền xanh số 60 là R.306; điều kiện giao thông thuận lợi, an toàn đúng theo D.6."
+ },
+ {
+  "number": 367,
+  "verdict": "ok",
+  "reason": "Biển 1 là W.224 và C.24 yêu cầu giảm tốc, nhường người đi bộ; mô tả Biển 2, Biển 3 đúng."
+ },
+ {
+  "number": 368,
+  "verdict": "ok",
+  "reason": "Biển 3 là R.305; D.5 cấm xe đi vào, các ngoại lệ đã được ghi trong issue."
+ },
+ {
+  "number": 369,
+  "verdict": "ok",
+  "reason": "Biển 1 có xe đạp và xe súc vật kéo là R.304, khớp D.4; mô tả Biển 2, Biển 3 đúng."
+ },
+ {
+  "number": 370,
+  "verdict": "ok",
+  "reason": "Ba hình là W.210, W.208, W.209, đều là biển cảnh báo nơi giao nhau theo Điều 28."
+ },
+ {
+  "number": 371,
+  "verdict": "ok",
+  "reason": "Biển 1 hình hàng rào là W.210, khớp C.10; phân biệt đúng với W.211 vẽ đầu tàu."
+ },
+ {
+  "number": 372,
+  "verdict": "ok",
+  "reason": "Biển 3 có đèn ba màu là W.209, khớp C.9 kể cả trường hợp khó quan sát đèn."
+ },
+ {
+  "number": 373,
+  "verdict": "ok",
+  "reason": "Biển 1 là W.210, Biển 3 là W.242a, Biển 2 là W.234; đã đối chiếu C.10, C.42 và C.34."
+ },
+ {
+  "number": 374,
+  "verdict": "ok",
+  "reason": "Biển 2 là W.211 và Biển 3 là W.242a bổ sung cho W.211, khớp C.11 và C.42."
+ },
+ {
+  "number": 375,
+  "verdict": "ok",
+  "reason": "Biển 1 vẽ đầu tàu là W.211, Biển 3 vẽ xe điện; việc không có biển này trong nguồn đã được ghi trong issue."
+ },
+ {
+  "number": 376,
+  "verdict": "ok",
+  "reason": "Biển 2 là W.218, Biển 1 là W.237, Biển 3 là W.240, khớp C.18, C.37 và C.40."
+ },
+ {
+  "number": 377,
+  "verdict": "ok",
+  "reason": "Hai biển là W.242a và W.242b; số cặp ray và việc bổ sung cho W.211 khớp C.42."
+ },
+ {
+  "number": 378,
+  "verdict": "ok",
+  "reason": "Biển 1 và Biển 2 là W.242a, W.242b, Biển 3 một vạch là W.243a, khớp C.42 và C.43."
+ },
+ {
+  "number": 379,
+  "verdict": "ok",
+  "reason": "Ba bảng một, hai, ba vạch là W.243a, b, c; các khoảng cách 50, 100, 150 m khớp C.43."
+ },
+ {
+  "number": 380,
+  "verdict": "ok",
+  "reason": "Biển 3 hình thoi bị gạch chéo đen là I.402, khớp E.2."
+ },
+ {
+  "number": 381,
+  "verdict": "ok",
+  "reason": "Biển 1 là W.207 và Biển 3 là I.401, cả hai trích dẫn đều nêu quyền ưu tiên qua nơi giao nhau."
+ },
+ {
+  "number": 382,
+  "verdict": "ok",
+  "reason": "Biển 1 có nét đứng đậm, nét ngang mảnh là W.207, khớp C.7."
+ },
+ {
+  "number": 383,
+  "verdict": "ok",
+  "reason": "Biển 2 tam giác quay đỉnh xuống là W.208, khớp C.8."
+ },
+ {
+  "number": 384,
+  "verdict": "ok",
+  "reason": "Biển 1 hẹp hai bên, Biển 2 hẹp bên trái là W.203; Biển 3 là W.201b, khớp C.3 và C.1."
+ },
+ {
+  "number": 385,
+  "verdict": "fix",
+  "reason": "Phần bẫy gọi sai Biển 1 là W.246a; hình có hai mũi tên ngược chiều và khối phân cách ở dưới nên là W.236 \"Kết thúc đường đôi\".",
+  "replacement": {
+   "number": 385,
+   "why": "Biển 2 và Biển 3 là W.203 \"Đường bị thu hẹp\": một vạch thẳng, một vạch thắt vào là phía bị hẹp (Biển 2 bên trái, Biển 3 bên phải). Tại đó phải chú ý xe ngược chiều, và xe ở phía bị hẹp phải nhường.",
+   "trap": "Biển 1 có hai mũi tên ngược chiều và khối dải phân cách ở phía dưới: đó là W.236 \"Kết thúc đường đôi\", báo sắp hết dải phân cách cứng chứ không báo đường bị hẹp.",
+   "realDriving": "Nếu phía mình bị hẹp, dừng trước chỗ thắt cho xe ngược chiều qua hết rồi mới đi.",
+   "basis": "law",
+   "citations": [
+    {
+     "docId": "qcvn41",
+     "article": "C.3",
+     "quote": "Ở tất cả những vị trí đường bị hẹp, người tham gia giao thông phải chú ý quan sát giao thông ngược chiều. Xe đi ở chiều đường bị thu hẹp phải nhường đường cho xe đi ngược chiều."
+    }
+   ]
+  }
+ },
+ {
+  "number": 386,
+  "verdict": "ok",
+  "reason": "Biển 3 là W.208, Biển 2 là W.207, nghĩa và trích dẫn khớp C.8."
+ },
+ {
+  "number": 387,
+  "verdict": "ok",
+  "reason": "Biển 1 có hai nét bằng nhau là W.205, C.5 nêu đúng các tuyến đường cùng cấp."
+ },
+ {
+  "number": 388,
+  "verdict": "ok",
+  "reason": "Biển 2 là W.207, Biển 1 là W.205, Biển 3 là W.208, khớp C.7."
+ },
+ {
+  "number": 389,
+  "verdict": "ok",
+  "reason": "Biển 1 là W.204, Biển 2 là P.132, Biển 3 là I.406; trích dẫn C.4 phù hợp."
+ }
+]

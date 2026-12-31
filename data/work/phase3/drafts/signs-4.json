@@ -1,0 +1,445 @@
+[
+ {
+  "number": 390,
+  "why": "Biển 2 là P.132 \"Nhường đường cho xe cơ giới đi ngược chiều qua đường hẹp\". Biển tròn viền đỏ; mũi tên đỏ đi lên là hướng của bạn, đỏ nghĩa là phải nhường cho hướng mũi tên đen đi xuống.",
+  "trap": "Biển 3 cũng có hai mũi tên đỏ và trắng nhưng nền xanh, hình vuông: đó là I.406, bạn được ưu tiên đi trước. Biển 1 hình tam giác chỉ báo đường hai chiều.",
+  "realDriving": "Thấy xe ngược chiều đang tới thì dừng trước đoạn hẹp, chừa đủ chỗ cho xe đó đi ra.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.32",
+    "quote": "phải nhường đường cho các loại xe cơ giới đang đi theo hướng ngược lại qua các đoạn đường hẹp hoặc cầu hẹp"
+   }
+  ]
+ },
+ {
+  "number": 391,
+  "why": "Biển 3 là I.406 \"Được ưu tiên qua đường hẹp\". Biển vuông nền xanh; mũi tên trắng đi lên là hướng của bạn, được đi trước, còn mũi tên đỏ là hướng ngược lại phải nhường.",
+  "trap": "Biển 2 mang nghĩa ngược lại: biển tròn viền đỏ P.132, mũi tên đỏ nằm ở hướng của bạn nên bạn phải nhường.",
+  "realDriving": "Dù có biển ưu tiên, nếu xe ngược chiều đã vào đoạn hẹp thì vẫn dừng chờ xe đó ra hết.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "E.6",
+    "quote": "Để chỉ dẫn cho người tham gia giao thông cơ giới biết mình được quyền ưu tiên đi trước trên đoạn đường hẹp"
+   }
+  ]
+ },
+ {
+  "number": 392,
+  "why": "Biển 2 là W.235 \"Đường đôi\". Khối đen tượng trưng dải phân cách nằm ở phía trên, tức là phía trước bạn: sắp vào đoạn đường có dải phân cách cứng tách hai chiều.",
+  "trap": "Biển 3 có khối đen nằm ở phía dưới, tức là dải phân cách ở lại phía sau: đó là W.236 \"Kết thúc đường đôi\".",
+  "realDriving": "Giữ xe đi về bên phải đầu dải phân cách, nhất là ban đêm khi khó nhìn thấy nó.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "C.35",
+    "quote": "Để báo trước sắp đến đoạn đường có chiều đi và chiều về phân biệt bằng dải phân cách cứng, đặt biển số W.235 \"Đường đôi\""
+   }
+  ]
+ },
+ {
+  "number": 393,
+  "why": "Biển 3 là W.235 \"Đường đôi\". Dấu hiệu nhận ra là khối đen tượng trưng dải phân cách ở phía trên, hai mũi tên ngược chiều đi ở hai bên khối đó.",
+  "trap": "Biển 1 cũng có hai mũi tên ngược chiều nhưng không có khối phân cách ở giữa: đó là W.204 \"Đường hai chiều\", hai chiều đi chung một đường.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "C.35",
+    "quote": "Để báo trước sắp đến đoạn đường có chiều đi và chiều về phân biệt bằng dải phân cách cứng, đặt biển số W.235 \"Đường đôi\""
+   }
+  ]
+ },
+ {
+  "number": 394,
+  "why": "Biển 3 là W.236 \"Kết thúc đường đôi\". Khối đen tượng trưng dải phân cách nằm ở phía dưới, hai mũi tên phía trên không còn gì ngăn: sắp hết dải phân cách cứng.",
+  "trap": "Biển 2 có khối đen ở phía trên, nghĩa là dải phân cách còn ở phía trước: đó là W.235 \"Đường đôi\", báo bắt đầu.",
+  "realDriving": "Chuẩn bị gặp xe ngược chiều: giảm tốc và đi sát về phần đường bên phải.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "C.36",
+    "quote": "Để báo trước sắp kết thúc đoạn đường có chiều đi và chiều về phân biệt bằng dải phân cách cứng, đặt biển số W.236 \"Kết thúc đường đôi\""
+   }
+  ]
+ },
+ {
+  "number": 395,
+  "why": "Biển 1 là W.234 \"Giao nhau với đường hai chiều\". Hai mũi tên nằm ngang, ngược chiều nhau, thể hiện con đường cắt ngang phía trước có xe chạy cả hai chiều. Biển đặt trên đường một chiều.",
+  "trap": "Biển 3 hình dấu cộng cũng báo nơi giao nhau nhưng là W.205, báo các đường cùng cấp giao nhau, không nói đường cắt ngang có hai chiều.",
+  "realDriving": "Đến nơi giao, quan sát cả bên trái lẫn bên phải trước khi đi vào.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "C.34",
+    "quote": "Trên đường một chiều, để báo trước sắp đến vị trí giao nhau với đường hai chiều, đặt biển số W.234"
+   }
+  ]
+ },
+ {
+  "number": 396,
+  "why": "Biển 2 là W.204 \"Đường hai chiều\". Hai mũi tên thẳng đứng, ngược chiều nhau và không có dải phân cách ở giữa: phía trước hai chiều xe đi chung một đường.",
+  "trap": "Biển 3 cũng có hai mũi tên ngược chiều nhưng có thêm khối dải phân cách ở dưới: đó là W.236 \"Kết thúc đường đôi\".",
+  "realDriving": "Đi sát về bên phải và chỉ vượt khi thấy rõ chiều ngược lại không có xe.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "C.4",
+    "quote": "đoạn đường có chiều xe đi và về đi chung thì đặt biển số W.204 \"Đường hai chiều\""
+   }
+  ]
+ },
+ {
+  "number": 397,
+  "why": "Biển 2 là W.234 \"Giao nhau với đường hai chiều\". Hai mũi tên nằm ngang cho biết đường hai chiều cắt ngang trước mặt bạn.",
+  "trap": "Biển 1 có hai mũi tên thẳng đứng: đó là W.204 \"Đường hai chiều\", chính con đường bạn đi có hai chiều. Mũi tên đứng là đường mình đi, mũi tên ngang là đường cắt ngang.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "C.34",
+    "quote": "Trên đường một chiều, để báo trước sắp đến vị trí giao nhau với đường hai chiều, đặt biển số W.234"
+   }
+  ]
+ },
+ {
+  "number": 398,
+  "why": "Biển 2 và Biển 3 đều là W.246 \"Chú ý chướng ngại vật\": khối đen ở phía trên là vật cản, mũi tên chỉ lối tránh. Biển 2 (W.246a) cho vòng tránh ra hai bên, Biển 3 (W.246b) vòng tránh sang bên trái.",
+  "trap": "Biển 1 cũng có khối đen nhưng nằm ở dưới, hai mũi tên ngược chiều nhau: đó là W.236 \"Kết thúc đường đôi\", không phải vật cản.",
+  "realDriving": "Giảm tốc sớm, bật xi nhan rồi đi theo hướng mũi tên trên biển.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "C.46",
+    "quote": "đặt biển số W.246a \"Chú ý chướng ngại vật - Vòng tránh ra hai bên\", biển số W.246b \"Chú ý chướng ngại vật - Vòng tránh sang bên trái\""
+   }
+  ]
+ },
+ {
+  "number": 399,
+  "why": "Biển 2 là I.448 \"Làn đường cứu nạn hay làn thoát xe khẩn cấp\". Nhận ra nhờ ô kẻ ca rô đỏ trắng ở cuối nhánh đường và khoảng cách ghi trên biển, ở đây là 2 km.",
+  "trap": "Biển 1 cũng ghi khoảng cách nhưng nền vàng, có hình biển cấm và lối vòng: đó là chỉ dẫn đường tránh khi đường chính bị cấm.",
+  "realDriving": "Khi đổ đèo, nhớ vị trí làn cứu nạn; nếu mất phanh thì giữ chắc vô lăng và lái vào làn đó.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "E.51",
+    "quote": "nhằm chỉ dẫn cho người tham gia giao thông biết vị trí và khoảng cách có làn cứu nạn"
+   }
+  ]
+ },
+ {
+  "number": 400,
+  "why": "Biển 2 là W.240 \"Đường hầm\". Hình vẽ là vòm hầm nhìn từ cửa vào, bên trong thấy mặt đường chạy sâu vào trong.",
+  "trap": "Biển 1 dễ nhầm vì cũng có lối đi hình vòm, nhưng đó là W.218 \"Cửa chui\", báo cổng chắn ngang đường. Biển 3 là W.237 \"Cầu vồng\".",
+  "realDriving": "Trước khi vào hầm, bật đèn chiếu gần, bỏ kính râm và giữ khoảng cách với xe trước.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "C.40",
+    "quote": "Để nhắc lái xe chú ý chuẩn bị đi vào hầm đường bộ, đặt biển số W.240 \"Đường hầm\""
+   }
+  ]
+ },
+ {
+  "number": 401,
+  "why": "Biển 2 là W.212 \"Cầu hẹp\". Hai nét đen hai bên thắt lại ở giữa, thể hiện lối đi trên cầu bị bóp hẹp.",
+  "trap": "Biển 1 cũng là biển về cầu nhưng là W.213 \"Cầu tạm\", báo cầu làm để dùng tạm thời.",
+  "realDriving": "Đi chậm khi đến đầu cầu; thấy xe ngược chiều đã lên cầu thì dừng chờ.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "C.12",
+    "quote": "Để báo trước sắp đến cầu hẹp là loại cầu có chiều rộng phần xe chạy nhỏ hơn hoặc bằng 4,50 m, đặt biển số W.212 \"Cầu hẹp\""
+   }
+  ]
+ },
+ {
+  "number": 402,
+  "why": "Biển 3 là W.214 \"Cầu quay - cầu cất\". Hình vẽ có nhịp cầu nhấc lên khỏi mặt nước: cầu mở cho tàu thuyền qua, lúc đó đường bộ bị cắt và xe phải dừng chờ.",
+  "trap": "Biển 1 và Biển 2 cũng báo về cầu nhưng không có nhịp nâng lên: Biển 1 là \"Cầu tạm\", Biển 2 là \"Cầu hẹp\".",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "C.14",
+    "quote": "cầu quay, cầu cất là loại cầu trong từng thời gian có cắt giao thông đường bộ bằng cách quay hoặc nâng nhịp thông thuyền để cho tàu thuyền qua lại"
+   }
+  ]
+ },
+ {
+  "number": 403,
+  "why": "Biển 1 là W.215a \"Kè, vực sâu phía trước\". Chiếc xe được vẽ nhìn ngang và đang chúi đầu xuống nước, tức là nguy hiểm nằm ngay trước mũi xe.",
+  "trap": "Biển 2 và Biển 3 vẽ xe nhìn thẳng, nghiêng sang một bên: vực nằm bên phải hoặc bên trái đường, không phải phía trước.",
+  "realDriving": "Giảm tốc sớm, vì đường có thể ngoặt gấp ngay trước mép vực.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "C.15",
+    "quote": "biển số W.215a \"Kè, vực sâu phía trước\" hoặc biển số W.215b \"Kè, vực sâu bên đường phía bên phải\" hoặc biển số W.215c \"Kè, vực sâu bên đường phía bên trái\""
+   }
+  ]
+ },
+ {
+  "number": 404,
+  "why": "Biển 3 là W.215c \"Kè, vực sâu bên đường phía bên trái\". Xe vẽ nhìn thẳng, phần sóng nước nằm bên trái hình: nước ở bên nào thì vực ở bên đó.",
+  "trap": "Biển 2 gần giống hệt nhưng sóng nước nằm bên phải, nên là vực bên phải. Biển 1 vẽ xe chúi đầu, là vực ở phía trước.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "C.15",
+    "quote": "biển số W.215a \"Kè, vực sâu phía trước\" hoặc biển số W.215b \"Kè, vực sâu bên đường phía bên phải\" hoặc biển số W.215c \"Kè, vực sâu bên đường phía bên trái\""
+   }
+  ]
+ },
+ {
+  "number": 405,
+  "why": "Biển 2 là W.215b \"Kè, vực sâu bên đường phía bên phải\". Xe vẽ nhìn thẳng và nghiêng về phía sóng nước nằm bên phải hình: nước ở bên nào thì vực ở bên đó.",
+  "trap": "Biển 1 cũng có nước ở bên phải hình, nhưng xe vẽ nhìn ngang và chúi đầu xuống: đó là vực ở phía trước. Biển 3 có nước bên trái, là vực bên trái.",
+  "realDriving": "Giảm tốc và giữ xe trong làn, đừng lấn ra sát mép đường bên phải.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "C.15",
+    "quote": "biển số W.215a \"Kè, vực sâu phía trước\" hoặc biển số W.215b \"Kè, vực sâu bên đường phía bên phải\" hoặc biển số W.215c \"Kè, vực sâu bên đường phía bên trái\""
+   }
+  ]
+ },
+ {
+  "number": 406,
+  "why": "Biển 2 là W.222a \"Đường trơn\". Hình vẽ chiếc xe với hai vệt bánh ngoằn ngoèo phía dưới, thể hiện xe bị trượt.",
+  "trap": "Biển 1 vẽ xe tải nghiêng dưới mũi tên cong: đó là chỗ ngoặt có nguy cơ lật xe. Biển 3 vẽ xe trên phà, là \"Bến phà\".",
+  "realDriving": "Giảm tốc trước khi vào đoạn trơn, đạp phanh và đánh lái nhẹ, giữ khoảng cách xa hơn.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "C.22",
+    "quote": "Để báo trước sắp tới đoạn đường có thể xảy ra trơn trượt đặc biệt là khi thời tiết xấu, mưa phùn, đặt biển số W.222a báo hiệu \"Đường trơn\""
+   }
+  ]
+ },
+ {
+  "number": 407,
+  "why": "Biển 2 là W.222b \"Lề đường nguy hiểm\". Hình vẽ xe có bánh lệch ra khỏi mặt đường, đất đá văng lên: lề đường không ổn định.",
+  "trap": "Biển 1 cũng vẽ xe nghiêng ra mép đường nhưng bên dưới là sóng nước: đó là W.215b, báo kè, vực sâu bên phải.",
+  "realDriving": "Giữ bánh xe trên mặt đường, tránh tấp vào lề ở đoạn này.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "C.22",
+    "quote": "Để báo những nơi lề đường không ổn định, khi xe đi vào dễ gây văng đất đá hoặc bánh xe quay tại chỗ, đặt biển số W.222b \"Lề đường nguy hiểm\""
+   }
+  ]
+ },
+ {
+  "number": 408,
+  "why": "Biển 1 là W.227 \"Công trường\". Hình người đang xúc đất báo phía trước có người và máy móc thi công trên mặt đường.",
+  "trap": "Biển 2 và Biển 3 có đất đá nhưng không có người làm việc: Biển 2 là \"Đá lở\", Biển 3 là \"Sỏi đá bắn lên\".",
+  "realDriving": "Giảm tốc, chú ý công nhân và làn đường bị thu hẹp.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "C.27",
+    "quote": "Để báo trước gần tới đoạn đường đang tiến hành thi công sửa chữa, cải tạo, nâng cấp có người và máy móc đang làm việc trên mặt đường"
+   }
+  ]
+ },
+ {
+  "number": 409,
+  "why": "Biển 2 là W.244 \"Đoạn đường hay xảy ra tai nạn\". Hình hai xe đâm nhau kèm dấu chấm than.",
+  "trap": "Biển 3 vẽ xe tải nghiêng nên dễ tưởng là tai nạn, nhưng biển đó báo chỗ ngoặt có nguy cơ lật xe. Biển 1 vẽ các xe nối đuôi, là \"Ùn tắc giao thông\".",
+  "realDriving": "Giảm tốc, giữ khoảng cách rộng hơn và không vượt trong đoạn này.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "C.44",
+    "quote": "Dùng để cảnh báo nguy hiểm đoạn đường phía trước thường xảy ra tai nạn để lái xe cần đặc biệt chú ý"
+   }
+  ]
+ },
+ {
+  "number": 410,
+  "why": "Biển 2 là W.241 \"Ùn tắc giao thông\". Hình ba xe nối đuôi sát nhau, thể hiện dòng xe bị dồn lại.",
+  "trap": "Biển 3 cũng vẽ nhiều xe nhưng là hai xe đâm nhau kèm dấu chấm than: đó là \"Đoạn đường hay xảy ra tai nạn\".",
+  "realDriving": "Giảm tốc sớm và nhìn xa, đề phòng xe phía trước dừng đột ngột.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "C.41",
+    "quote": "Để báo đoạn đường hay xảy ra ùn tắc giao thông, đặt biển số W.241 \"Ùn tắc giao thông\""
+   }
+  ]
+ },
+ {
+  "number": 411,
+  "why": "Biển 2 là W.225 \"Trẻ em\". Hình hai em nhỏ đang chạy, thường gặp gần trường học, vườn trẻ. Trẻ có thể lao ra bất ngờ nên phải đi chậm và thận trọng.",
+  "trap": "Biển 1 chỉ có một người đi trên vạch qua đường: đó là W.224 \"Đường người đi bộ cắt ngang\", báo chỗ người đi bộ sang đường nói chung.",
+  "realDriving": "Đặt sẵn chân ở bàn đạp phanh, để ý khoảng khuất giữa các xe đỗ ven đường.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "C.25",
+    "quote": "Gặp biển này, người tham gia giao thông phải đi chậm và thận trọng đề phòng khả năng xuất hiện và di chuyển bất ngờ của trẻ em trên mặt đường"
+   }
+  ]
+ },
+ {
+  "number": 412,
+  "why": "Biển 2 là I.423c \"Điểm bắt đầu đường đi bộ\". Đây là biển chỉ dẫn hình chữ nhật nền xanh, có hình hai người đi bộ.",
+  "trap": "Biển 1 cũng có người đi bộ nhưng là biển tam giác cảnh báo W.224, báo chỗ người đi bộ cắt ngang đường, không phải đường dành riêng cho họ.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "E.23b",
+    "quote": "Để chỉ dẫn cho người đi bộ và người lái xe biết nơi bắt đầu đoạn đường dành cho người đi bộ, đặt biển số I.423c \"Điểm bắt đầu đường đi bộ\""
+   }
+  ]
+ },
+ {
+  "number": 413,
+  "why": "Biển 2 là W.225 \"Trẻ em\". Hình hai em nhỏ đang chạy báo gần tới đoạn đường thường có trẻ em qua lại, như gần trường học.",
+  "trap": "Biển 1 và Biển 3 cũng báo có người cắt ngang, nhưng Biển 1 là người đi bộ nói chung, Biển 3 là người đi xe đạp.",
+  "realDriving": "Đi chậm từ trước cổng trường, nhất là vào giờ đến lớp và tan học.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "C.25",
+    "quote": "Để báo trước là gần đến đoạn đường thường có trẻ em đi ngang qua hoặc tụ tập trên đường như ở vườn trẻ, trường học, câu lạc bộ, đặt biển số W.225 \"Trẻ em\""
+   }
+  ]
+ },
+ {
+  "number": 414,
+  "why": "Biển 1 là W.232 \"Gió ngang\". Hình ống vải đo gió bị thổi căng trên cột. Gặp biển này phải chỉnh tốc độ cho hợp, đề phòng gió mạnh làm lật xe.",
+  "trap": "Biển 2 cũng báo nguy cơ lật xe nhưng nguyên nhân là chỗ ngoặt nguy hiểm, thể hiện bằng mũi tên cong, không phải do gió.",
+  "realDriving": "Giảm tốc, giữ vô lăng bằng hai tay, nhất là khi lên cầu cao hoặc vừa vượt qua xe tải lớn.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "C.32",
+    "quote": "Người tham gia giao thông cần phải điều chỉnh tốc độ xe chạy cho thích hợp, đề phòng gió thổi mạnh gây lật xe"
+   }
+  ]
+ },
+ {
+  "number": 415,
+  "why": "Biển 1 là W.219 \"Dốc xuống nguy hiểm\". Nhìn hình từ trái sang phải, mặt dốc màu đen thấp dần, tức là đường đi xuống. Số 10% là độ dốc.",
+  "trap": "Biển 2 có mặt dốc cao dần từ trái sang phải nên là dốc lên. Hãy phân biệt bằng hướng dốc, đừng dựa vào con số phần trăm.",
+  "realDriving": "Xe số tự động nên chuyển về số thấp (L hoặc chế độ số tay) để động cơ hãm xe, tránh rà phanh liên tục.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "C.19",
+    "quote": "Để báo trước sắp tới đoạn đường xuống dốc nguy hiểm, đặt biển số W.219 \"Dốc xuống nguy hiểm\""
+   }
+  ]
+ },
+ {
+  "number": 416,
+  "why": "Biển 2 là W.220 \"Dốc lên nguy hiểm\". Nhìn hình từ trái sang phải, mặt dốc màu đen cao dần, tức là đường đi lên. Số 9% là độ dốc.",
+  "trap": "Biển 1 có mặt dốc thấp dần từ trái sang phải nên là dốc xuống.",
+  "realDriving": "Giữ ga đều khi lên dốc; nếu phải dừng thì dùng phanh tay hoặc giữ phanh tự động để xe không trôi lùi.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "C.20",
+    "quote": "Để báo trước sắp tới đoạn đường lên dốc nguy hiểm, đặt biển số W.220 \"Dốc lên nguy hiểm\""
+   }
+  ]
+ },
+ {
+  "number": 417,
+  "why": "Đây là biển W.201c. Mũi tên cong chỉ sang trái là hướng đường vòng, còn xe tải nghiêng sang phải là phía dễ lật. Khi vòng trái, xe bị lực ly tâm kéo ra ngoài, tức là sang phải.",
+  "trap": "Hướng lật luôn ngược với hướng vòng. Vòng sang phải và lật bên trái là biển W.201d, có hình vẽ đối xứng với biển này.",
+  "realDriving": "Giảm tốc xong trước khi vào cua, không đợi vào giữa cua mới phanh gấp.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "C.1a",
+    "quote": "Biển số W.201c chỗ ngoặt nguy hiểm có nguy cơ lật xe bên phải khi đường cong vòng sang trái"
+   }
+  ]
+ },
+ {
+  "number": 418,
+  "why": "Đây là biển W.217 \"Bến phà\". Hình ô tô nằm trên chiếc phà, bên dưới là sóng nước.",
+  "trap": "Đừng thấy nước mà nghĩ là đường trơn: biển \"Đường trơn\" vẽ xe với vệt bánh ngoằn ngoèo, còn biển \"Gió ngang\" vẽ ống vải đo gió.",
+  "realDriving": "Giảm tốc, xếp hàng và làm theo hướng dẫn của nhân viên bến phà.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "C.17",
+    "quote": "Để báo trước sắp đến bến phà, phải đặt biển số W.217 \"Bến phà\""
+   }
+  ]
+ },
+ {
+  "number": 419,
+  "why": "Đây là biển W.221a \"Đường lồi lõm\". Hình có hai mô nhô liền nhau, giữa là chỗ trũng, thể hiện mặt đường gập ghềnh, có ổ gà.",
+  "trap": "Biển báo gồ giảm tốc (W.221b) chỉ có một mô nhô duy nhất. Hai mô là lồi lõm, một mô là gồ giảm tốc.",
+  "realDriving": "Giảm tốc trước khi tới ổ gà, tránh đánh lái gấp sang làn bên cạnh để né.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "C.21",
+    "quote": "Biển số W.221a \"Đường lồi lõm\" đặt trong trường hợp đường đang tốt, xe chạy nhanh lại đột ngột chuyển sang những đoạn lồi lõm, gập ghềnh, ổ gà, lượn sóng"
+   }
+  ]
+ },
+ {
+  "number": 420,
+  "why": "Đây là biển W.221b \"Đường có gồ giảm tốc\". Hình chỉ có một mô nhô duy nhất trên mặt đường, nhắc xe đi chậm trước khi qua gồ.",
+  "trap": "Biển báo ổ gà, lồi lõm (W.221a) có hai mô nhô liền nhau. Một mô là gồ giảm tốc, hai mô là lồi lõm.",
+  "realDriving": "Phanh nhẹ trước gồ, nhả phanh khi bánh xe đi qua cho xe đỡ xóc.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "C.21",
+    "quote": "Biển số W.221b báo hiệu đoạn \"Đường có gồ giảm tốc\" để cảnh báo xe đi chậm trước khi qua những điểm có gồ giảm tốc phía trước"
+   }
+  ]
+ },
+ {
+  "number": 421,
+  "why": "Đây là biển W.228d \"Nền đường yếu\". Hình có hai đường gấp khúc thể hiện nền đường lún, không ổn định, kèm dấu chấm than. Chạy nhanh qua đây có thể nguy hiểm.",
+  "trap": "Biển \"Đá lở\" vẽ đất đá rơi từ sườn dốc, biển \"Sỏi đá bắn lên\" vẽ sỏi văng cạnh bánh xe. Hình này không có viên đá nào.",
+  "realDriving": "Giảm tốc và đi đều, tránh phanh gấp trên đoạn đường lún.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "C.28",
+    "quote": "Để cảnh báo những đoạn nền đường yếu, đoạn đường đang theo dõi lún mà việc vận hành xe ở tốc độ cao có thể gây nguy hiểm, đặt biển số W.228d \"Nền đường yếu\""
+   }
+  ]
+ }
+]

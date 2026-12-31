@@ -119,6 +119,7 @@ export function DataScreen({ minutes: initialMinutes, lastBackupAt, packTitle, o
       </section>
 
       <section className="hint">
+        <p>Phần giải thích do AI soạn. Trích dẫn được máy so khớp từng chữ với văn bản luật, nhưng lời giải thích vẫn có thể sai: gặp chỗ đáng ngờ, bấm “Báo lỗi câu này”.</p>
         <p>{packTitle}. Chưa có công bố chính thức về bộ câu hỏi dùng từ 01/3/2027, nên nội dung thi có thể thay đổi.</p>
       </section>
     </main>

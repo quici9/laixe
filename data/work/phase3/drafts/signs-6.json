@@ -1,0 +1,473 @@
+[
+ {
+  "number": 454,
+  "why": "Biển I.436 \"Trạm cảnh sát giao thông\": nền xanh, ô trắng ghi CSGT. Biển chỉ nơi đặt trạm, kèm yêu cầu giảm tốc độ đến mức an toàn và không vượt khi đi qua.",
+  "trap": "Biển không bắt mọi xe dừng lại ở trạm. Nhưng cũng không được giữ tốc độ như bình thường, vì qua khu vực này phải giảm tốc độ.",
+  "realDriving": "Thấy biển thì nhả ga, rà phanh nhẹ, giữ nguyên làn và chỉ vượt xe khác sau khi đã qua hẳn khu vực trạm.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "E.39",
+    "quote": "Các phương tiện phải giảm tốc độ đến mức an toàn và không được vượt khi đi qua khu vực này."
+   }
+  ]
+ },
+ {
+  "number": 455,
+  "why": "Biển R.303 \"Nơi giao nhau chạy theo vòng xuyến\": hình tròn nền xanh, ba mũi tên trắng nối nhau thành vòng. Đây là biển hiệu lệnh nên phải chấp hành: muốn chuyển hướng thì phải chạy vòng theo đảo an toàn theo chiều mũi tên.",
+  "realDriving": "Muốn rẽ trái hoặc quay đầu, hãy đi vòng qua đảo rồi mới ra; không cắt ngang phía trước đảo dù đường vắng.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "D.3",
+    "quote": "Biển có hiệu lực bắt buộc các loại xe muốn chuyển hướng phải chạy vòng theo đảo an toàn theo hướng mũi tên."
+   }
+  ]
+ },
+ {
+  "number": 456,
+  "why": "Biển 2 là biển I.419 \"Chỉ dẫn địa giới\". Dấu hiệu nhận biết: chữ \"ĐỊA PHẬN\" kèm tên địa phương và lý trình (Km 215+700), tức vị trí ranh giới hành chính.",
+  "trap": "Biển 1 cũng có tên tỉnh, nhưng đi với mũi tên và số km: nó chỉ hướng và khoảng cách đến nơi đó, không báo ranh giới. Biển 3 chỉ ghi tên một địa danh.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "E.19",
+    "quote": "Để chỉ dẫn địa giới hành chính giữa các thành phố, tỉnh, huyện, đặt biển số I.419(a,b) \"Chỉ dẫn địa giới\"."
+   }
+  ],
+  "issue": "Câu hỏi và mục E.19 vẫn nhắc cấp \"huyện\", hình vẫn ghi \"Hà Nam\"; cần rà lại theo thay đổi đơn vị hành chính năm 2025 (ngoài bốn văn bản nguồn). Không ảnh hưởng đáp án."
+ },
+ {
+  "number": 457,
+  "why": "Biển \"Cầu vượt liên thông\" (I.447) là biển chỉ dẫn hình chữ nhật nền xanh, vẽ sơ đồ nút giao kèm tên đường và nơi đến. Biển 1 và Biển 3 đều có dạng này, chỉ khác sơ đồ nhánh vì vẽ theo từng nút giao.",
+  "trap": "Biển 2 cũng vẽ cầu vượt nhưng hình tròn và không có tên đường: đó là biển hiệu lệnh R.308 \"Tuyến đường cầu vượt cắt qua\".",
+  "realDriving": "Đọc tên đường trên sơ đồ từ xa để chọn làn sớm. Nếu lỡ lối rẽ thì đi tiếp đến chỗ quay đầu phù hợp, không lùi xe.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "E.50",
+    "quote": "Biển đặt tại vị trí trước khi vào cầu vượt có tổ chức giao thông liên thông giữa các tuyến."
+   }
+  ]
+ },
+ {
+  "number": 458,
+  "why": "Biển 1 là biển I.447 \"Cầu vượt liên thông\": hình chữ nhật nền xanh, có sơ đồ các nhánh nối và tên đường (Quốc lộ 1, Hà Nội, Quốc lộ 6). Biển báo phía trước là cầu vượt có tổ chức giao thông liên thông giữa các tuyến.",
+  "trap": "Đi thẳng hoặc rẽ trái là nội dung của Biển 2, đi thẳng hoặc rẽ phải là của Biển 3. Hai biển đó hình tròn, thuộc loại R.308 \"Tuyến đường cầu vượt cắt qua\".",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "E.50",
+    "quote": "Biển đặt tại vị trí trước khi vào cầu vượt có tổ chức giao thông liên thông giữa các tuyến."
+   }
+  ]
+ },
+ {
+  "number": 459,
+  "why": "Biển 1 và Biển 2 là biển R.308 \"Tuyến đường cầu vượt cắt qua\": hình tròn nền xanh, mũi tên đi thẳng cắt qua một tuyến khác và có nhánh rẽ. Biển 1 chỉ cách đi thẳng hoặc rẽ trái, Biển 2 chỉ cách đi thẳng hoặc rẽ phải.",
+  "trap": "Biển 3 vẽ hình cây cầu nhưng là biển cảnh báo tam giác W.237 \"Cầu vồng\": báo công trình có độ vồng lớn làm hạn chế tầm nhìn, không phải có tuyến cầu vượt cắt qua.",
+  "realDriving": "Ở kiểu nút như Biển 1, muốn rẽ trái phải đi thẳng qua chỗ cắt nhau rồi vòng theo nhánh bên phải, nên chuyển dần sang phải từ sớm.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "D.8",
+    "quote": "Biểu thị phía trước có cầu vượt, xe có thể đi thẳng hoặc theo chỉ dẫn trên hình vẽ để rẽ trái (hay rẽ phải)"
+   }
+  ]
+ },
+ {
+  "number": 460,
+  "why": "Biển I.448 \"Làn đường cứu nạn hay làn thoát xe khẩn cấp\". Nhánh thẳng dẫn vào ô ca rô đỏ trắng là làn cứu nạn, còn đường chính cong sang trái. Dòng \"300 m\" là khoảng cách đến làn đó.",
+  "trap": "Dễ nhầm là đường cụt vì nhánh thẳng kết thúc ở ô ca rô. Nhưng đường chính vẫn đi tiếp theo nhánh cong; nhánh có ô ca rô chỉ dành cho xe gặp sự cố.",
+  "realDriving": "Khi đổ đèo, hãy nhớ vị trí làn cứu nạn. Nếu mất phanh, về số thấp (L hoặc chế độ số tay), bật đèn cảnh báo và lái thẳng vào làn đó.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "E.51",
+    "quote": "nhằm chỉ dẫn cho người tham gia giao thông biết vị trí và khoảng cách có làn cứu nạn"
+   }
+  ]
+ },
+ {
+  "number": 461,
+  "why": "Biển R.412 dành mỗi làn cho một loại xe: xe khách, xe con, xe tải, xe máy. Nhưng khi đến gần nơi đường bộ giao nhau, xe được chuyển làn để đi theo hành trình mong muốn, miễn là chuyển làn đúng quy định.",
+  "trap": "Đúng là bình thường phải đi trong làn dành cho xe mình. Câu hỏi lại nói rõ \"khi đến gần nơi đường bộ giao nhau\", là trường hợp được chuyển làn.",
+  "realDriving": "Bật xi nhan, nhìn gương và điểm mù rồi chuyển từng làn một; làm sớm, đừng chờ sát nút giao mới tạt sang.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "D.14",
+    "quote": "Khi đến gần nơi đường bộ giao nhau, xe được phép chuyển làn để đi theo hành trình mong muốn. Việc chuyển làn phải thực hiện theo đúng các quy định."
+   }
+  ]
+ },
+ {
+  "number": 462,
+  "why": "Biển R.403a \"Đường dành cho xe ô tô\": hình chiếc ô tô nhìn từ phía trước, dùng cho các loại ô tô nói chung. Xe tải và xe khách đều là ô tô nên được đi vào.",
+  "trap": "Dễ nhầm với biển R.403d chỉ dành cho ô tô con. Cách nhớ: xe nhìn từ phía trước là mọi loại ô tô, xe con nhìn ngang là chỉ ô tô con.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "D.11",
+    "quote": "Để báo hiệu bắt đầu đường dành cho các loại ô tô đi lại, đặt biển số R.403a \"Đường dành cho xe ô tô\"."
+   }
+  ]
+ },
+ {
+  "number": 463,
+  "why": "Biển R.403d \"Đường dành cho xe ô tô con\": hình chiếc xe con nhìn ngang. Ngoài loại xe quy định trên biển, các phương tiện khác không được đi vào, nên xe tải và xe khách bị loại trừ.",
+  "trap": "Dễ nhầm với biển R.403a dành cho mọi loại ô tô, có hình xe nhìn từ phía trước. Ở đây là xe con nhìn ngang nên chỉ ô tô con được đi.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "D.11",
+    "quote": "Để báo hiệu bắt đầu đường dành cho xe ô tô con, đặt biển số R.403d \"Đường dành cho xe ô tô con\"."
+   },
+   {
+    "docId": "qcvn41",
+    "article": "D.11",
+    "quote": "Ngoài các loại phương tiện quy định trên biển được đi lại, các loại phương tiện giao thông khác không được phép đi vào đoạn đường có đặt các biển số"
+   }
+  ]
+ },
+ {
+  "number": 464,
+  "why": "Biển 2 là biển IE.453b chỉ dẫn điểm kết thúc đường cao tốc: nền xanh lá cây, có tên và ký hiệu cao tốc (CT.01), biểu tượng cao tốc bị gạch chéo đỏ và chữ \"KẾT THÚC\".",
+  "trap": "Biển 3 cũng có gạch chéo đỏ nhưng là hình ô tô: biển R.404a \"Hết đoạn đường dành cho xe ô tô\". Biển 1 là I.402 \"Hết đoạn đường ưu tiên\".",
+  "realDriving": "Ra khỏi cao tốc, hãy nhìn đồng hồ tốc độ và giảm dần, vì đi nhanh lâu dễ cảm thấy xe chậm hơn thực tế; để ý xe máy và người đi bộ.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "Điều 47",
+    "quote": "Biển số IE.453b chỉ dẫn điểm kết thúc đường cao tốc"
+   }
+  ]
+ },
+ {
+  "number": 465,
+  "why": "Biển IE.467b báo trước sắp đến chỗ nhập làn: hình một nhánh có mũi tên vàng nhập vào đường chính. Ô dưới ghi \"250 m\" là khoảng cách từ biển đến vị trí nhập làn.",
+  "trap": "Nói \"sắp đến vị trí nhập làn xe\" thì đúng nhưng thiếu: biển ghi rõ cách 250 m. Trên biển cũng không có chi tiết nào nói về trạm thu phí.",
+  "realDriving": "Đang ở làn sát nhánh nhập, hãy quan sát xe từ nhánh vào, giữ khoảng cách và sớm chuyển sang làn bên trái nếu an toàn.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "Điều 47",
+    "quote": "Để chỉ dẫn cho người điều kiển phương tiện giao thông biết trước sắp đến vị trí nhập làn xe (Biển số IE.467b)."
+   }
+  ]
+ },
+ {
+  "number": 466,
+  "why": "Cả hai đều là biển IE.467 về nhập làn, cùng hình nhánh đường có mũi tên vàng nhập vào đường chính và chữ \"NHẬP LÀN\". Biển 1 (IE.467a) chỉ ngay vị trí nhập làn, Biển 2 (IE.467b) báo trước còn 250 m.",
+  "trap": "Đừng loại biển nào vì dòng \"250 m\". Dòng này chỉ thêm khoảng cách, không làm đổi nội dung nhập làn.",
+  "realDriving": "Khi đi từ nhánh vào, bật xi nhan, tăng tốc trên làn tăng tốc cho gần bằng dòng xe chính rồi mới nhập vào khoảng trống.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "Điều 47",
+    "quote": "Biển số IE.467a chỉ dẫn vị trí nhập làn xe tại các vị trí nút giao thông có lưu lượng xe lớn. Để chỉ dẫn cho người điều kiển phương tiện giao thông biết trước sắp đến vị trí nhập làn xe (Biển số IE.467b)."
+   }
+  ]
+ },
+ {
+  "number": 467,
+  "why": "Biển IE.452 chỉ dẫn bắt đầu đường cao tốc. Nửa trên ghi tên và ký hiệu cao tốc (TP. HCM - Trung Lương, CT.01). Nửa dưới ghi tốc độ: vòng viền đỏ 100 là tối đa, vòng xanh 60 là tối thiểu. Vì vậy cả hai nội dung này đều đúng.",
+  "trap": "Biển không ghi địa giới hay chiều dài đường cao tốc. Số 100 và 60 là tốc độ, không phải số km.",
+  "realDriving": "Vào cao tốc, tăng tốc dứt khoát trên làn tăng tốc để không chạy dưới tốc độ tối thiểu, rồi mới nhập vào làn chính.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "Điều 47",
+    "quote": "Biển số IE.452 chỉ dẫn bắt đầu đường cao tốc (Hình 9a). Biển này được thể hiện trên nền xanh lá cây, chữ màu trắng, bao gồm các thông tin về tên và ký hiệu đường cao tốc, giá trị hạn chế tốc độ tối đa và tốc độ tối thiểu."
+   }
+  ]
+ },
+ {
+  "number": 468,
+  "why": "Biển IE.456a báo khoảng cách đến trạm dừng nghỉ cùng các dịch vụ ở đó. Từ trái sang: cột bơm là xăng dầu, thìa dĩa là ăn uống, chữ \"i\" là nơi cung cấp thông tin, cờ lê là sửa chữa xe.",
+  "trap": "Các câu trả lời chỉ khác nhau ở biểu tượng thứ ba. Chữ \"i\" là thông tin, không phải nhà nghỉ hay cấp cứu.",
+  "realDriving": "Đi cao tốc đường dài, thấy biển này thì kiểm tra mức xăng và độ tỉnh táo để quyết định vào trạm, tránh phải dừng giữa đường.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "Điều 47",
+    "quote": "trong đó có ba dịch vụ chính sau: xăng dầu - ăn uống - nơi cung cấp thông tin. Dịch vụ thứ tư được lựa chọn trong số dịch vụ có trong trạm dừng nghỉ, như: điện thoại; nhà nghỉ; trạm sửa chữa"
+   }
+  ]
+ },
+ {
+  "number": 469,
+  "why": "Biển IE.463a. \"TRẠM KTTT\" là trạm kiểm tra tải trọng xe. Ô dưới chỉ ghi \"750 m\", không có mũi tên, nên đây là biển báo khoảng cách đến trạm.",
+  "trap": "Biển chỉ hướng rẽ vào trạm là một biển khác (IE.463b). Còn nói chung chung là \"chỉ dẫn đến trạm\" thì thiếu khoảng cách 750 m ghi trên biển.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "Điều 47",
+    "quote": "biển số IE.463a chỉ dẫn khoảng cách đến Công trình kiểm soát tải trọng xe"
+   }
+  ],
+  "issue": "Câu hỏi và hình dùng tên \"trạm kiểm tra tải trọng xe\" (KTTT), còn QCVN 41 hiện hành gọi là \"Công trình kiểm soát tải trọng xe\". Chỉ khác tên gọi, không ảnh hưởng đáp án."
+ },
+ {
+  "number": 470,
+  "why": "Biển 1 là biển IE.468a, chỉ đi theo hướng bên trái để qua chướng ngại vật. Các vạch chéo vàng đen dốc xuống về bên trái. Mẹo: vạch dốc xuống phía nào thì đi về phía đó.",
+  "trap": "Biển 3 có vạch dốc xuống bên phải nên chỉ đi bên phải. Đừng nhìn đầu trên của vạch mà chọn ngược.",
+  "realDriving": "Giảm tốc từ xa, bật xi nhan rồi chuyển làn sớm về phía biển chỉ; không phanh gấp hay đánh lái sát chướng ngại vật.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "Điều 47",
+    "quote": "Biển số IE.468a chỉ dẫn đi theo hướng bên trái"
+   }
+  ]
+ },
+ {
+  "number": 471,
+  "why": "Biển 3 là biển IE.468c, chỉ đi theo hướng bên phải để qua chướng ngại vật. Các vạch chéo vàng đen dốc xuống về bên phải. Mẹo: vạch dốc xuống phía nào thì đi về phía đó.",
+  "trap": "Biển 1 có đầu trên của vạch hướng sang phải nên dễ chọn nhầm. Phải nhìn phía vạch dốc xuống: Biển 1 dốc xuống bên trái, tức là đi bên trái.",
+  "realDriving": "Giảm tốc từ xa, bật xi nhan rồi chuyển làn sớm về phía biển chỉ; không phanh gấp hay đánh lái sát chướng ngại vật.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "Điều 47",
+    "quote": "Biển số IE.468c chỉ dẫn đi theo hướng bên phải"
+   }
+  ]
+ },
+ {
+  "number": 472,
+  "why": "Biển 2 là biển IE.468b, cho đi được cả hai hướng để qua chướng ngại vật. Các vạch gấp hình mái nhà, dốc xuống cả bên trái lẫn bên phải nên đi bên nào cũng được.",
+  "trap": "Biển 1 và Biển 3 chỉ có vạch dốc về một phía nên mỗi biển chỉ cho đi một bên: Biển 1 bên trái, Biển 3 bên phải.",
+  "realDriving": "Chọn bên sớm theo làn đang đi, bật xi nhan và giữ dứt khoát; do dự ngay trước mũi chướng ngại vật rất dễ đâm thẳng vào.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "Điều 47",
+    "quote": "Biển số IE.468b chỉ dẫn đi được cả hai hướng"
+   }
+  ]
+ },
+ {
+  "number": 473,
+  "why": "Biển 1 và Biển 3 là biển IE.469 (tiêu phản quang) chỉ hướng rẽ khi sắp vào đường cong nguy hiểm. Mỗi biển có một mũi nhọn đen lớn trên nền vàng: Biển 1 chỉ cong sang phải, Biển 3 chỉ cong sang trái.",
+  "trap": "Biển 2 có nhiều vạch gấp hình mái nhà, là biển IE.468b báo chướng ngại vật phía trước, đi được cả hai bên. Nó không báo đường cong.",
+  "realDriving": "Giảm tốc xong trước khi vào cua, giữ ga đều trong cua và nhìn xa theo hướng mũi nhọn; tránh phanh mạnh khi đang đánh lái.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "Điều 47",
+    "quote": "chỉ dẫn hướng rẽ để nhắc người điều khiển phương tiện chuẩn bị đổi hướng đi khi sắp vào đường cong nguy hiểm, có bán kính cong nhỏ"
+   }
+  ]
+ },
+ {
+  "number": 474,
+  "why": "Biển 2 là biển IE.468b báo chướng ngại vật phía trước. Các vạch gấp hình mái nhà dốc xuống cả hai bên, nghĩa là đi được cả hai hướng.",
+  "trap": "Biển 1 là biển IE.469 chỉ hướng rẽ ở đường cong nguy hiểm. Mũi nhọn chỉ sang phải nên chỉ có một hướng.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "Điều 47",
+    "quote": "Biển số IE.468b chỉ dẫn đi được cả hai hướng"
+   }
+  ]
+ },
+ {
+  "number": 475,
+  "why": "Biển IE.469 (tiêu phản quang) chỉ hướng rẽ: một mũi nhọn đen lớn trên nền vàng, ở đây chỉ sang phải. Biển nhắc chuẩn bị đổi hướng vì sắp vào đường cong nguy hiểm, bán kính cong nhỏ.",
+  "trap": "Biển báo chướng ngại vật phía trước (IE.468) cũng màu vàng đen, nhưng là tấm có nhiều đường xiên song song hoặc gấp hình mái nhà, không phải một mũi nhọn lớn.",
+  "realDriving": "Thấy mũi nhọn chỉ sang phải thì giảm tốc trước khi vào cua, giữ đúng làn và nhìn theo hướng cong.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "Điều 47",
+    "quote": "chỉ dẫn hướng rẽ để nhắc người điều khiển phương tiện chuẩn bị đổi hướng đi khi sắp vào đường cong nguy hiểm, có bán kính cong nhỏ"
+   }
+  ]
+ },
+ {
+  "number": 476,
+  "why": "Vạch 9.3, mũi tên trên mặt đường, chỉ hướng xe phải đi. Vạch 3 có một mũi tên thẳng và một nhánh sang phải nên xe đi thẳng hoặc rẽ phải.",
+  "trap": "Vạch 1 chỉ có hướng rẽ phải, không cho đi thẳng. Vạch 2 có nhánh sang trái nên là đi thẳng và rẽ trái.",
+  "realDriving": "Nhìn mũi tên trên mặt đường từ xa để vào đúng làn. Lỡ vào làn sai thì đi theo mũi tên rồi tìm đường vòng lại.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "Vạch 9.3",
+    "quote": "Vạch mũi tên chỉ hướng trên mặt đường được sử dụng để chỉ hướng xe phải đi."
+   }
+  ]
+ },
+ {
+  "number": 477,
+  "why": "Nhìn màu: vạch trắng ở giữa các làn chia làn cùng chiều, vạch vàng chia hai chiều ngược nhau. Vạch 1 (trắng, đứt nét, vạch 2.1) và Vạch 2 (trắng, liền nét, vạch 2.2) đều chia các làn cùng chiều.",
+  "trap": "Đừng bỏ Vạch 2 vì nó liền nét. Liền hay đứt chỉ cho biết có được đè, chuyển làn hay không; Vạch 3 màu vàng mới là vạch chia hai chiều.",
+  "realDriving": "Trước khi chuyển làn hãy liếc vạch bên cạnh: trắng đứt thì xi nhan rồi chuyển, trắng liền thì giữ làn.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "Vạch 2.1",
+    "quote": "dùng để phân chia các làn xe cùng chiều. Trong trường hợp này, xe được phép thực hiện việc chuyển làn đường qua vạch 2.1."
+   },
+   {
+    "docId": "qcvn41",
+    "article": "Vạch 2.2",
+    "quote": "dùng để phân chia các làn xe cùng chiều trong trường hợp không cho phép xe chuyển làn hoặc sử dụng làn khác; xe không được lấn làn, không được đè lên vạch."
+   }
+  ]
+ },
+ {
+  "number": 478,
+  "why": "Cần đủ hai dấu hiệu: màu vàng là chia hai chiều xe chạy, nét liền là không được đè. Chỉ Vạch 2 vừa vàng vừa liền nét, đó là vạch 1.2.",
+  "trap": "Vạch 3 cũng liền nét và cũng không được đè, nhưng màu trắng nên chia các làn cùng chiều, không phải vạch tim đường.",
+  "realDriving": "Gặp vạch vàng liền thì không vượt bằng cách lấn sang làn ngược chiều, dù xe trước chạy chậm; giữ khoảng cách và chờ đoạn vạch đứt.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "Vạch 1.2",
+    "quote": "dùng để phân chia hai chiều xe chạy ngược chiều; xe không được lấn làn, không được đè lên vạch."
+   }
+  ]
+ },
+ {
+  "number": 479,
+  "why": "Vạch tim đường chia hai chiều xe chạy có màu vàng. Vạch 1 (vàng, đứt nét, vạch 1.1) và Vạch 3 (vàng, liền nét, vạch 1.2) đều là vạch tim đường, chỉ khác ở chỗ có được đè, cắt qua hay không.",
+  "trap": "Vạch 2 cùng kiểu đứt nét với Vạch 1 nhưng màu trắng, nên chỉ chia các làn cùng chiều.",
+  "realDriving": "Bên kia vạch vàng là xe ngược chiều. Chỉ sang đó để vượt khi vạch đứt, thấy rõ phía trước trống và đủ chỗ quay về.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "Vạch 1.1",
+    "quote": "dùng để phân chia hai chiều xe chạy ngược chiều nhau. Xe được phép cắt qua để sử dụng làn ngược chiều từ cả hai phía."
+   },
+   {
+    "docId": "qcvn41",
+    "article": "Vạch 1.2",
+    "quote": "dùng để phân chia hai chiều xe chạy ngược chiều; xe không được lấn làn, không được đè lên vạch."
+   }
+  ]
+ },
+ {
+  "number": 480,
+  "why": "Cả ba vạch đều màu vàng nên đều chia hai chiều xe chạy ngược chiều: vạch đơn đứt nét (1.1), vạch đơn liền nét (1.2) và vạch đôi liền nét (1.3).",
+  "trap": "Vạch chia các làn cùng chiều có màu trắng. Kiểu đứt, liền hay đôi chỉ cho biết có được đè, cắt qua vạch hay không.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "Vạch 1.1",
+    "quote": "dùng để phân chia hai chiều xe chạy ngược chiều nhau. Xe được phép cắt qua để sử dụng làn ngược chiều từ cả hai phía."
+   },
+   {
+    "docId": "qcvn41",
+    "article": "Vạch 1.3",
+    "quote": "Dùng để phân chia hai chiều xe chạy ngược chiều, xe không được lấn làn, không được đè lên vạch."
+   }
+  ]
+ },
+ {
+  "number": 481,
+  "why": "Cả hai vạch đều màu trắng nên chia các làn xe chạy cùng chiều. Vạch 1 đứt nét (vạch 2.1) cho phép chuyển làn, Vạch 2 liền nét (vạch 2.2) không cho đè hay chuyển làn.",
+  "trap": "Vạch chia hai chiều ngược nhau có màu vàng. Đừng thấy nét liền mà cho là vạch tim đường.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "Vạch 2.1",
+    "quote": "dùng để phân chia các làn xe cùng chiều. Trong trường hợp này, xe được phép thực hiện việc chuyển làn đường qua vạch 2.1."
+   },
+   {
+    "docId": "qcvn41",
+    "article": "Vạch 2.2",
+    "quote": "dùng để phân chia các làn xe cùng chiều trong trường hợp không cho phép xe chuyển làn hoặc sử dụng làn khác; xe không được lấn làn, không được đè lên vạch."
+   }
+  ]
+ },
+ {
+  "number": 482,
+  "why": "Nét đứt thì được đè, cắt qua; nét liền thì không. Vạch 1 (vàng, đứt nét, vạch 1.1) cho cắt qua để sử dụng làn ngược chiều, Vạch 3 (trắng, đứt nét, vạch 2.1) cho chuyển làn cùng chiều. Vạch 2 trắng liền nét thì không được đè.",
+  "trap": "Đừng bỏ Vạch 1 vì nó màu vàng. Màu vàng chỉ cho biết bên kia là chiều ngược lại; nét đứt vẫn cho xe cắt qua.",
+  "realDriving": "Được đè vạch không có nghĩa là an toàn: xi nhan, nhìn gương và điểm mù trước, qua vạch dứt khoát, không chạy lâu trên vạch.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "Vạch 1.1",
+    "quote": "dùng để phân chia hai chiều xe chạy ngược chiều nhau. Xe được phép cắt qua để sử dụng làn ngược chiều từ cả hai phía."
+   },
+   {
+    "docId": "qcvn41",
+    "article": "Vạch 2.1",
+    "quote": "dùng để phân chia các làn xe cùng chiều. Trong trường hợp này, xe được phép thực hiện việc chuyển làn đường qua vạch 2.1."
+   }
+  ]
+ },
+ {
+  "number": 483,
+  "why": "Vạch 7.8, vạch xác định khoảng cách xe trên đường: từng cặp mũi nhọn trắng lặp lại trên mỗi làn, trong hình các cụm cách nhau 50 m. Lái xe dựa vào đó để ước lượng và giãn cự ly với xe phía trước.",
+  "trap": "Dễ nhầm với mũi tên chỉ được đi thẳng. Mũi tên chỉ hướng có thân và đầu mũi tên; ở đây chỉ là các mũi nhọn không thân, xếp thành cặp cách đều.",
+  "realDriving": "Trên cao tốc, đếm số cụm vạch giữa xe mình và xe trước để ước lượng khoảng cách; thấy gần quá thì nhả ga cho giãn ra.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "Vạch 7.8",
+    "quote": "Vạch 7.8 là vạch dùng để xác định khoảng cách trên đường, giúp cho lái xe biết cần phải giãn cách cự ly để đảm bảo an toàn với xe chạy phía trước."
+   }
+  ]
+ },
+ {
+  "number": 484,
+  "why": "Vạch 7.6: các hình thoi trắng trên làn xe, vẽ trước vạch đi bộ qua đường. Hình thoi báo sắp đến chỗ người đi bộ qua đường để lái xe chuẩn bị nhường.",
+  "trap": "Dễ nhầm với vạch xác định khoảng cách giữa các xe (vạch 7.8). Vạch đó là các cặp mũi nhọn, không phải hình thoi.",
+  "realDriving": "Thấy hình thoi thì nhả ga, đặt chân lên bàn phanh và quan sát hai bên đường; có người sắp qua thì dừng hẳn trước vạch.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "Vạch 7.6",
+    "quote": "Vạch 7.6 sử dụng để báo hiệu sắp đến chỗ có bố trí vạch đi bộ qua đường"
+   }
+  ]
+ },
+ {
+  "number": 485,
+  "why": "Vạch 9.2: nét vàng liền, gãy khúc hình chữ M nhiều đỉnh. Vạch này quy định chỗ dừng của xe chở khách công cộng như xe buýt, xe tắc xi.",
+  "trap": "Vạch không cho mọi xe được dừng. Xe khác phương tiện vận tải hành khách công cộng không được dừng, đỗ trong phạm vi vạch.",
+  "realDriving": "Không tấp vào vạch chữ M để đón người hay nghe điện thoại, dù chỉ một lát; đi quá thêm một đoạn rồi tìm chỗ được dừng.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "Vạch 9.2",
+    "quote": "Sử dụng vạch 9.2 quy định vị trí dừng xe của các phương tiện vận tải hành khách công cộng trên đường như xe buýt, xe tắc xi... Các loại phương tiện khác và người đi bộ không được dừng, đỗ trong phạm vi kẻ vạch"
+   }
+  ]
+ }
+]

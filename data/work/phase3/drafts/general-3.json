@@ -1,0 +1,334 @@
+[
+ {
+  "number": 184,
+  "why": "Người lái xe khách vừa phục vụ hành khách vừa chịu trách nhiệm trên đường. Vì vậy cần cả hai mặt: ứng xử lịch sự, giúp người yếu thế trên xe; và tự rèn luyện, sống lành mạnh, tôn trọng người cùng đi đường, giữ môi trường.",
+  "trap": "Mỗi câu riêng chỉ nói một mặt: một câu về cách đối xử với hành khách, một câu về rèn luyện bản thân. Chọn một câu là thiếu.",
+  "basis": "technical"
+ },
+ {
+  "number": 185,
+  "why": "Văn hóa giao thông có hai phần đi cùng nhau: hiểu và chấp hành pháp luật với ý thức trách nhiệm; đồng thời tôn trọng, nhường nhịn, giúp đỡ người khác trên đường.",
+  "trap": "Chỉ chấp hành luật mà không nhường nhịn, hoặc chỉ lịch sự mà không chấp hành luật, đều chưa đủ. Hai câu bổ sung cho nhau.",
+  "realDriving": "Khi có xe xin nhập làn phía trước, nhả ga sớm để tạo khoảng trống thay vì tăng tốc chặn lại.",
+  "basis": "technical"
+ },
+ {
+  "number": 186,
+  "why": "Chạy chậm thì nước ít bắn lên, không tạt vào người đi mô tô ở làn bên cạnh. Xe cũng bám đường tốt hơn và người lái dễ xử lý nếu dưới nước có ổ gà.",
+  "trap": "Lách sang làn mô tô nghe như cách tránh nước, nhưng làn đó đang đông người nên dễ va chạm. Chạy nhanh thì nước bắn mạnh và xe dễ trượt.",
+  "realDriving": "Nhả ga và phanh nhẹ trước khi tới vũng nước, giữ thẳng lái đi qua, sau đó rà phanh nhẹ để kiểm tra phanh.",
+  "basis": "technical"
+ },
+ {
+  "number": 187,
+  "why": "Các hành vi này trái quy tắc giao thông: phải đi đúng làn, chấp hành đèn và biển báo. Vì vậy chúng vừa thiếu văn hóa, vừa vi phạm pháp luật.",
+  "trap": "Câu chỉ nói \"thiếu văn hóa giao thông\" là chưa đủ, vì bỏ mất phần vi phạm pháp luật.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 10",
+    "quote": "Người tham gia giao thông đường bộ phải đi bên phải theo chiều đi của mình, đi đúng làn đường, phần đường quy định, chấp hành báo hiệu đường bộ và các quy tắc giao thông đường bộ khác."
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 9",
+    "quote": "Hành vi khác vi phạm quy tắc giao thông đường bộ quy định tại Chương II của Luật này."
+   }
+  ]
+ },
+ {
+  "number": 188,
+  "why": "Máu phun thành tia, mạnh lên theo nhịp mạch đập là dấu hiệu đứt động mạch. Áp lực máu rất lớn nên đề thi chọn cầm máu không trực tiếp: ép chặn động mạch ở đoạn giữa vết thương và tim để giảm máu chảy tới.",
+  "trap": "Cầm máu trực tiếp là ép ngay lên vết thương, đề thi coi là cách cho vết chảy máu thông thường. Hãy nhớ dấu hiệu \"phun thành tia\" đi với \"chặn động mạch\".",
+  "realDriving": "Gọi 115 ngay. Mang găng hoặc lót túi ni lông trước khi chạm vào máu, và giữ lực ép liên tục tới khi có nhân viên y tế.",
+  "basis": "technical",
+  "issue": "Hướng dẫn sơ cứu hiện nay thường ưu tiên ép trực tiếp thật chặt lên vết thương trước, kể cả khi chảy máu động mạch, rồi mới dùng garô nếu không cầm được. Đáp án đề thi là chặn động mạch; cần người duyệt cân nhắc có thêm lưu ý thực tế hay không."
+ },
+ {
+  "number": 189,
+  "why": "Người có văn hóa giao thông phải hiểu và chấp hành luật, có trách nhiệm với cộng đồng, tôn trọng và nhường nhịn người khác. Câu còn lại nêu hành vi vi phạm: vượt quá tốc độ, đi sai làn.",
+  "realDriving": "Đặt cảnh báo tốc độ trên xe hoặc điện thoại trước khi chạy để không vô tình vượt tốc độ.",
+  "basis": "technical"
+ },
+ {
+  "number": 190,
+  "why": "Người có văn hóa giao thông chấp hành mọi loại báo hiệu: người điều khiển giao thông, đèn, biển, vạch kẻ đường. Họ cũng nhường và giúp đỡ người đi bộ, người già, trẻ em, người khuyết tật.",
+  "trap": "Chọn làn theo chỗ vắng xe là sai, phải đi đúng làn quy định. Người đi mô tô, xe gắn máy phải đội mũ bảo hiểm ở mọi nơi, không chờ có biển báo.",
+  "realDriving": "Khi tới gần vạch qua đường, nhả ga và đặt chân sẵn lên phanh; thấy người đang sang đường thì dừng hẳn cho họ qua.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 10",
+    "quote": "Người tham gia giao thông đường bộ phải đi bên phải theo chiều đi của mình, đi đúng làn đường, phần đường quy định, chấp hành báo hiệu đường bộ và các quy tắc giao thông đường bộ khác."
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 30",
+    "quote": "Mọi người có trách nhiệm giúp đỡ trẻ em dưới 07 tuổi, phụ nữ mang thai, người già yếu, người khuyết tật, người mất năng lực hành vi dân sự khi đi qua đường."
+   }
+  ]
+ },
+ {
+  "number": 191,
+  "why": "Câu đúng gồm đủ hai nghĩa vụ của người lái mô tô: đi bên phải, đúng phần đường, làn đường; và đội mũ bảo hiểm đạt chuẩn, cài quai đúng cách.",
+  "trap": "Luật bắt buộc đội mũ khi đi mô tô, không chỉ ở nơi có biển báo. Đi vào làn vắng xe cũng sai nếu đó không phải làn dành cho mình.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 10",
+    "quote": "Người tham gia giao thông đường bộ phải đi bên phải theo chiều đi của mình, đi đúng làn đường, phần đường quy định, chấp hành báo hiệu đường bộ và các quy tắc giao thông đường bộ khác."
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 33",
+    "quote": "Người lái xe, người được chở trên xe mô tô hai bánh, xe mô tô ba bánh, xe gắn máy phải đội mũ bảo hiểm theo đúng quy chuẩn kỹ thuật quốc gia và cài quai đúng quy cách."
+   }
+  ]
+ },
+ {
+  "number": 192,
+  "why": "Câu đúng nêu toàn việc phù hợp với luật: đi bên phải, đúng làn, dừng đỗ đúng nơi quy định, đã uống rượu bia thì không lái xe. Luật cấm lái xe khi có nồng độ cồn, không chừa mức \"uống ít\".",
+  "trap": "Hai câu sai lấy sự thuận tiện làm lý do: dừng đỗ ở chỗ tiện hoặc theo ý khách, đi vào làn vắng, uống ít vẫn lái. Tiện không có nghĩa là được phép.",
+  "realDriving": "Nếu đã uống rượu bia, gọi taxi hoặc nhờ người chưa uống lái thay; để xe lại nơi trông giữ.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 10",
+    "quote": "Người tham gia giao thông đường bộ phải đi bên phải theo chiều đi của mình, đi đúng làn đường, phần đường quy định, chấp hành báo hiệu đường bộ và các quy tắc giao thông đường bộ khác."
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 9",
+    "quote": "Điều khiển phương tiện tham gia giao thông đường bộ mà trong máu hoặc hơi thở có nồng độ cồn."
+   }
+  ]
+ },
+ {
+  "number": 194,
+  "why": "Luật giao cho người gây tai nạn và người liên quan cả ba việc: dừng xe, giữ hiện trường, cứu người và báo tin; ở lại chờ Công an, trừ vài trường hợp đặc biệt; cung cấp thông tin trung thực cho cơ quan có thẩm quyền.",
+  "trap": "Mỗi câu chỉ là một phần trách nhiệm. Chọn riêng câu dừng xe, trợ giúp người bị nạn là thiếu việc ở lại hiện trường và cung cấp thông tin.",
+  "realDriving": "Dừng xe, về P, kéo phanh đỗ, bật đèn cảnh báo nguy hiểm, quan sát rồi mới xuống giúp người bị nạn.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 80",
+    "quote": "Dừng ngay phương tiện, cảnh báo nguy hiểm, giữ nguyên hiện trường, trợ giúp người bị nạn và báo tin cho cơ quan Công an, cơ sở khám bệnh, chữa bệnh hoặc Ủy ban nhân dân nơi gần nhất;"
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 80",
+    "quote": "Cung cấp thông tin xác định danh tính về bản thân, người liên quan đến vụ tai nạn giao thông đường bộ và thông tin liên quan của vụ tai nạn giao thông đường bộ cho cơ quan có thẩm quyền."
+   }
+  ]
+ },
+ {
+  "number": 195,
+  "why": "Người có mặt tại nơi xảy ra tai nạn, dù không gây ra, vẫn có trách nhiệm: cứu giúp người bị nạn, báo tin, bảo vệ hiện trường và tài sản, cung cấp thông tin khi được yêu cầu.",
+  "trap": "Chụp ảnh rồi nhanh chóng rời đi là bỏ mặc người bị nạn. Có hình ảnh cũng không thay được việc cứu giúp và báo tin.",
+  "realDriving": "Đỗ xe ở chỗ an toàn, bật đèn cảnh báo nguy hiểm, gọi 115 và nói rõ vị trí, số người bị thương.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 80",
+    "quote": "Giúp đỡ, cứu chữa kịp thời người bị nạn;"
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 80",
+    "quote": "Báo tin ngay cho cơ quan Công an, cơ sở khám bệnh, chữa bệnh hoặc Ủy ban nhân dân nơi gần nhất;"
+   }
+  ]
+ },
+ {
+  "number": 196,
+  "why": "Phải khai thông đường thở trước thì hơi thổi vào mới tới được phổi. Vì vậy trình tự là: đặt nạn nhân nằm ngửa, làm thông đường thở, rồi mới hô hấp nhân tạo.",
+  "trap": "Câu chỉ nói \"thực hiện hô hấp nhân tạo\" thiếu bước khai thông đường thở. Nếu lưỡi hoặc dị vật đang bịt họng thì thổi ngạt không có tác dụng.",
+  "realDriving": "Gọi 115 và bật loa ngoài để làm theo hướng dẫn của nhân viên y tế trong khi sơ cứu.",
+  "basis": "technical",
+  "issue": "Hướng dẫn hồi sức hiện nay yêu cầu ép tim ngoài lồng ngực khi nạn nhân không phản ứng và không thở bình thường; câu hỏi chỉ nhắc hô hấp nhân tạo. Đáp án vẫn đúng trong hai câu cho sẵn."
+ },
+ {
+  "number": 199,
+  "why": "Gặp tai nạn phải dừng lại giúp người bị nạn và báo cho cơ quan chức năng. Trách nhiệm này áp dụng với mọi người có mặt, không phụ thuộc quen biết hay ai có lỗi.",
+  "trap": "Ba câu còn lại đều bỏ mặc nạn nhân: bỏ chạy, chỉ đứng nhìn, hoặc chỉ giúp người thân.",
+  "realDriving": "Dừng xe cách hiện trường một khoảng an toàn, bật đèn cảnh báo nguy hiểm, gọi 115 rồi mới lại gần nạn nhân.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 80",
+    "quote": "Giúp đỡ, cứu chữa kịp thời người bị nạn;"
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 80",
+    "quote": "Báo tin ngay cho cơ quan Công an, cơ sở khám bệnh, chữa bệnh hoặc Ủy ban nhân dân nơi gần nhất;"
+   }
+  ]
+ },
+ {
+  "number": 200,
+  "why": "Khi ùn tắc vẫn phải đi bên phải, đúng phần đường và theo báo hiệu. Giữ trống phần đường ngược chiều thì xe phía kia mới thoát được và chỗ tắc mới gỡ được.",
+  "trap": "Lấn làn ngược chiều hoặc chạy lên vỉa hè có vẻ nhanh hơn, nhưng là đi sai phần đường và làm chỗ tắc bị khóa cứng.",
+  "realDriving": "Khi tắc đường, giữ khoảng cách với xe trước, không lấn sang trái và không dừng giữa ngã tư.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 10",
+    "quote": "Người tham gia giao thông đường bộ phải đi bên phải theo chiều đi của mình, đi đúng làn đường, phần đường quy định, chấp hành báo hiệu đường bộ và các quy tắc giao thông đường bộ khác."
+   }
+  ]
+ },
+ {
+  "number": 201,
+  "why": "Câu hỏi tìm hành vi thiếu văn hóa. Bấm còi liên tục, đi trên vỉa hè, lấn sang trái để vượt đều gây rối thêm chỗ tắc và trái quy tắc giao thông.",
+  "trap": "Dễ chọn nhầm vì đọc lướt: đề hỏi hành vi \"thiếu văn hóa\", còn câu tuân thủ hướng dẫn, đi đúng làn là hành vi đúng.",
+  "realDriving": "Khi phải đứng lâu trong dòng xe tắc, giữ phanh chắc chắn, bật giữ phanh tự động nếu xe có, và không bấm còi thúc giục.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 21",
+    "quote": "Không sử dụng còi liên tục; không sử dụng còi có âm lượng không đúng quy định;"
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 10",
+    "quote": "Người tham gia giao thông đường bộ phải đi bên phải theo chiều đi của mình, đi đúng làn đường, phần đường quy định, chấp hành báo hiệu đường bộ và các quy tắc giao thông đường bộ khác."
+   }
+  ]
+ },
+ {
+  "number": 202,
+  "why": "Cháy xe thường cần nguồn nhiệt hoặc chập điện gặp chất dễ cháy. Ba câu chặn các nguyên nhân đó: không độ thêm đồ điện sai thiết kế và bảo dưỡng đều; tránh nguồn lửa, xăng dầu trôi nổi; không để chất dễ cháy trong xe, sạc xe điện an toàn.",
+  "trap": "Mỗi câu chỉ phòng một nhóm nguyên nhân, và cả ba đều đúng. Chọn riêng một câu là thiếu.",
+  "realDriving": "Không để bật lửa, bình xịt, pin dự phòng trong xe đỗ ngoài nắng. Ngửi thấy mùi khét hoặc mùi xăng thì dừng xe kiểm tra.",
+  "basis": "technical"
+ },
+ {
+  "number": 203,
+  "why": "Cần làm cả hai: ngắt điện, gọi người giúp và gọi 114; đồng thời chọn cách dập lửa theo tình trạng nhiên liệu. Khi xăng dầu đã trào ra, phải dùng bình chữa cháy, cát hoặc vật phủ nhúng nước để ngăn không khí.",
+  "trap": "Điểm dễ nhầm là dùng nước. Xăng dầu nhẹ hơn nước, nổi lên và chảy lan, nên dội nước khi nhiên liệu đã trào ra có thể làm đám cháy lan rộng.",
+  "realDriving": "Để bình chữa cháy ở chỗ với tới được. Nếu lửa lớn hoặc cháy lan nhanh, đưa mọi người ra xa rồi gọi 114, đừng cố dập.",
+  "basis": "technical",
+  "issue": "Câu hỏi cho phép dùng nước khi nhiên liệu chưa trào ra. Thực tế cần thận trọng với cháy do điện, đặc biệt là xe điện và xe hybrid; người duyệt cân nhắc có thêm lưu ý hay không."
+ },
+ {
+  "number": 204,
+  "why": "Từ khóa là \"trước tiên\". Việc đầu tiên là đưa xe vào lề, xa người và chất dễ cháy, rồi tắt khóa điện. Làm vậy vừa bảo vệ người xung quanh, vừa ngắt nguồn điện có thể nuôi đám cháy. Hô hoán, gọi cứu hộ là việc tiếp theo.",
+  "trap": "\"Cả ba ý trên\" sai vì đề hỏi việc đầu tiên. Ngoài ra, khi nhiên liệu đã trào ra thì không dùng nước, vì xăng dầu nổi trên nước và làm lửa lan rộng.",
+  "realDriving": "Tấp vào lề, về P, kéo phanh đỗ, tắt máy, cho mọi người xuống và đứng xa xe. Không mở toang nắp ca-pô khi đang có khói lửa.",
+  "basis": "technical"
+ },
+ {
+  "number": 205,
+  "why": "Sơ cứu bỏng gồm đủ các bước: gọi 115 và giữ an toàn cho mình; tách nạn nhân khỏi nguồn nhiệt, làm mát vết bỏng bằng nước sạch không quá lạnh; bù nước nếu còn tỉnh, giữ ấm và đưa đi cơ sở y tế.",
+  "trap": "Ba câu là ba giai đoạn nối tiếp nhau, không loại trừ nhau. Chọn riêng câu làm mát vết bỏng là thiếu gọi cấp cứu và chăm sóc sau đó.",
+  "realDriving": "Làm mát bằng nước sạch, không chườm đá, không bôi kem đánh răng hay nước mắm. Quần áo đã dính vào da thì không bóc ra.",
+  "basis": "technical",
+  "issue": "Theo hướng dẫn sơ cứu thông thường, chỉ cho uống nước khi nạn nhân tỉnh hẳn, nuốt được và không nôn; người bỏng nặng nên để nhân viên y tế quyết định. Câu hỏi nói đơn giản hơn."
+ },
+ {
+  "number": 227,
+  "why": "Đèn có chữ BRAKE và dấu chấm than trong vòng tròn, hai bên có hai cung như má phanh. Đây là đèn hệ thống phanh, sáng khi phanh đỗ đang được kéo.",
+  "trap": "Đừng nhầm với đèn nhiệt độ nước làm mát (hình nhiệt kế trên sóng nước) và đèn cửa mở (hình xe có cánh cửa bung ra).",
+  "realDriving": "Nhả phanh đỗ trước khi chạy. Nếu đã nhả mà đèn vẫn sáng, dừng xe an toàn và kiểm tra dầu phanh, không chạy tiếp.",
+  "basis": "technical",
+  "issue": "Trên nhiều xe, đèn này cũng sáng khi thiếu dầu phanh hoặc hệ thống phanh có lỗi. Trong các câu cho sẵn không có nội dung đó nên đáp án vẫn duy nhất."
+ },
+ {
+  "number": 228,
+  "why": "Hình bình tra dầu có vòi và giọt dầu nhỏ xuống là đèn áp suất dầu bôi trơn động cơ. Đèn sáng khi máy đang nổ nghĩa là áp suất dầu thấp, các chi tiết máy có thể không được bôi trơn đủ.",
+  "trap": "Dễ nhầm với \"Thiếu dầu phanh\" vì cùng có chữ dầu. Đèn phanh là vòng tròn có dấu chấm than, không phải hình bình dầu nhỏ giọt.",
+  "realDriving": "Tấp vào lề an toàn và tắt máy ngay, kiểm tra mức dầu bằng que thăm. Đèn còn sáng thì gọi cứu hộ, không cố chạy.",
+  "basis": "technical"
+ },
+ {
+  "number": 229,
+  "why": "Hình chiếc xe nhìn từ trên xuống với hai cánh cửa bung ra hai bên báo có cửa chưa đóng hoặc đóng chưa chặt.",
+  "trap": "Lỗi nạp ắc quy có hình bình ắc quy với dấu cộng, trừ. Đèn dầu bôi trơn có hình bình dầu nhỏ giọt. Hình này không có dấu hiệu nào như vậy.",
+  "realDriving": "Dừng ở chỗ an toàn, về P, đóng lại từng cửa và cốp cho tới khi đèn tắt rồi mới chạy.",
+  "basis": "technical"
+ },
+ {
+  "number": 230,
+  "why": "Hình người ngồi có dải dây chéo qua ngực và dây ngang bụng là đèn nhắc cài dây đai an toàn. Đèn báo người lái hoặc người ngồi ghế trước chưa cài dây.",
+  "trap": "Dễ nhầm với đèn túi khí. Đèn túi khí cũng có hình người ngồi nhưng có thêm một hình tròn lớn trước ngực; hình này chỉ có dây đai.",
+  "realDriving": "Cài dây và nhắc mọi người trên xe cài dây trước khi rời P. Túi nặng để trên ghế phụ cũng có thể làm đèn này sáng.",
+  "basis": "technical"
+ },
+ {
+  "number": 231,
+  "why": "Hình cột bơm xăng có vòi là đèn mức nhiên liệu. Đèn sáng nghĩa là nhiên liệu trong bình còn ít, cần đổ thêm sớm.",
+  "trap": "Đừng nhầm với đèn áp suất lốp: hình mặt cắt lốp có dấu chấm than ở giữa, không phải hình cột bơm.",
+  "realDriving": "Tìm trạm xăng gần nhất ngay khi đèn sáng, và đổ đầy trước khi vào cao tốc.",
+  "basis": "technical"
+ },
+ {
+  "number": 232,
+  "why": "Xăng sinh học có pha cồn sinh học, khí sinh học được tạo từ chất hữu cơ. Chúng thay một phần nhiên liệu hóa thạch nên giảm ô nhiễm so với xăng và dầu diesel thông thường.",
+  "trap": "Xăng và dầu diesel là nhiên liệu hóa thạch, khi cháy thải nhiều khí độc hại. Vì vậy câu gộp cả hai nhóm cũng sai.",
+  "realDriving": "Xem sách hướng dẫn hoặc nắp bình xăng để biết xe dùng được loại xăng sinh học nào trước khi đổ.",
+  "basis": "technical"
+ },
+ {
+  "number": 233,
+  "why": "Cả hai câu đều giảm hao nhiên liệu: xe bảo dưỡng tốt và lộ trình hợp lý giúp máy chạy hiệu quả, ít đi vòng; lốp đủ hơi giảm sức cản lăn, tốc độ phù hợp tránh tăng ga và phanh nhiều.",
+  "trap": "Mỗi câu chỉ nêu một nhóm biện pháp. Cả hai đều đúng nên chọn riêng một câu là thiếu.",
+  "realDriving": "Đạp ga nhẹ và đều, nhả ga sớm khi thấy đèn đỏ phía trước, kiểm tra áp suất lốp định kỳ khi lốp còn nguội.",
+  "basis": "technical"
+ },
+ {
+  "number": 259,
+  "why": "Gương chiếu hậu cho thấy phía sau ở cả bên trái và bên phải. Người lái nhìn gương trước khi chuyển hướng để biết có xe đang tới từ phía sau hay không.",
+  "trap": "Các câu chỉ nói bên trái hoặc chỉ nói bên phải đều thiếu một bên. Câu có chữ \"phía trước\" sai vì gương chiếu hậu dùng để nhìn phía sau.",
+  "realDriving": "Trên ô tô cũng vậy: nhìn gương, bật xi nhan, rồi quay đầu nhìn nhanh điểm mù trước khi rẽ hoặc chuyển làn.",
+  "basis": "technical"
+ },
+ {
+  "number": 264,
+  "why": "Phải lau sạch que rồi cắm lại, vì dầu văng bám trên que ở lần rút đầu làm vệt dầu không chính xác. Mức đúng nằm giữa vạch tối thiểu và tối đa.",
+  "trap": "Hai câu còn lại thiếu bước lau que và đòi mức dầu phải đúng vạch tối đa hoặc tối thiểu. Mức dầu chỉ cần nằm giữa hai vạch.",
+  "realDriving": "Đỗ xe chỗ bằng phẳng, tắt máy và chờ vài phút cho dầu chảy về đáy máy rồi mới rút que kiểm tra.",
+  "basis": "technical"
+ },
+ {
+  "number": 265,
+  "why": "Cả hai câu đều là yêu cầu an toàn cơ bản của ô tô: kính an toàn, phanh và lái có hiệu lực, tay lái bên trái, còi đúng chuẩn; đủ đèn, giảm thanh, giảm khói và kết cấu bền. Thiếu nhóm nào xe cũng không bảo đảm an toàn hoặc môi trường.",
+  "trap": "Mỗi câu liệt kê một nhóm bộ phận khác nhau của xe. Cả hai đều đúng nên chọn riêng một câu là thiếu.",
+  "realDriving": "Trước chuyến đi xa, thử phanh, còi, các loại đèn và nhìn kính lái xem có vết nứt không.",
+  "basis": "unverified",
+  "issue": "Luật Trật tự, an toàn giao thông đường bộ (Điều 35) chỉ yêu cầu chung là bảo đảm chất lượng an toàn kỹ thuật và bảo vệ môi trường. Danh sách chi tiết về kính, phanh, tay lái, còi, đèn, giảm thanh không có trong bốn văn bản nguồn; cần đối chiếu quy chuẩn kỹ thuật về xe cơ giới."
+ },
+ {
+  "number": 266,
+  "why": "Bộ phận giảm thanh làm giảm tiếng ồn của khí thải từ động cơ. Đây là bộ phận bắt buộc với cả mô tô và ô tô, vì xe chạy trên đường phải bảo đảm yêu cầu bảo vệ môi trường.",
+  "trap": "\"Tùy từng trường hợp\" nghe hợp lý nhưng sai: yêu cầu này không phụ thuộc loại đường hay thời điểm.",
+  "realDriving": "Nếu tiếng ống xả bỗng to hoặc rè, đưa xe đi kiểm tra vì ống xả hoặc bộ giảm thanh có thể bị thủng.",
+  "basis": "unverified",
+  "issue": "Luật Trật tự, an toàn giao thông đường bộ (Điều 35) chỉ yêu cầu chung là bảo đảm chất lượng an toàn kỹ thuật và bảo vệ môi trường. Quy định nêu rõ xe phải có đủ bộ phận giảm thanh không có trong bốn văn bản nguồn; cần đối chiếu quy chuẩn kỹ thuật về xe cơ giới."
+ },
+ {
+  "number": 267,
+  "why": "Mỗi loại đèn có việc riêng: đèn gần và xa để nhìn đường; đèn soi biển số để đọc được biển ban đêm; đèn báo hãm báo xe đang phanh; đèn tín hiệu báo hướng đi. Ô tô phải có đủ cả hai nhóm này.",
+  "trap": "Dàn đèn pha trên nóc không phải đèn bắt buộc và dễ làm chói mắt người khác. Chỉ chọn đèn gần và xa thì thiếu đèn soi biển số, báo hãm và tín hiệu.",
+  "realDriving": "Định kỳ bật từng đèn và đi một vòng quanh xe; nhờ người đứng sau xem đèn phanh khi bạn đạp phanh.",
+  "basis": "unverified",
+  "issue": "Luật Trật tự, an toàn giao thông đường bộ (Điều 35) chỉ yêu cầu chung là bảo đảm chất lượng an toàn kỹ thuật và bảo vệ môi trường. Danh sách đèn bắt buộc trên ô tô không có trong bốn văn bản nguồn (Điều 20 chỉ quy định cách sử dụng đèn); cần đối chiếu quy chuẩn kỹ thuật về xe cơ giới."
+ },
+ {
+  "number": 268,
+  "why": "Kính chắn gió phải là kính an toàn nhiều lớp: khi vỡ, lớp phim ở giữa giữ các mảnh lại, đỡ gây thương tích. Kính còn phải không rạn nứt và không làm méo hình để người lái nhìn đúng khoảng cách.",
+  "trap": "Câu nói \"loại kính trong suốt\" nghe đúng nhưng thiếu điều quan trọng nhất là kính an toàn. Kính thường cũng trong suốt nhưng vỡ thành mảnh sắc.",
+  "realDriving": "Thấy vết nứt hoặc vết đá bắn trên kính lái thì xử lý sớm, vì rung xóc và thay đổi nhiệt độ làm vết nứt lan rộng.",
+  "basis": "unverified",
+  "issue": "Luật Trật tự, an toàn giao thông đường bộ (Điều 35) chỉ yêu cầu chung là bảo đảm chất lượng an toàn kỹ thuật và bảo vệ môi trường. Yêu cầu cụ thể về kính chắn gió (kính an toàn, nhiều lớp, không méo hình) không có trong bốn văn bản nguồn; cần đối chiếu quy chuẩn kỹ thuật về xe cơ giới."
+ }
+]

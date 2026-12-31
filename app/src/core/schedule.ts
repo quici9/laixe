@@ -54,3 +54,7 @@ export function isDue(card: Card, now: Date): boolean {
 export function recall(card: Card, now: Date): number {
   return scheduler.get_retrievability(card, toLocalClock(now), false);
 }
+
+export function startOfDay(d: Date): Date {
+  return new Date(d.getFullYear(), d.getMonth(), d.getDate());
+}

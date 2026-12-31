@@ -1,0 +1,509 @@
+[
+ {
+  "number": 326,
+  "why": "Biển 1 (viền đỏ, nền trắng trống) là P.101 \"Đường cấm\": cấm xe đi cả hai hướng. Biển 2 (nền đỏ, vạch trắng ngang) là P.102 \"Cấm đi ngược chiều\": cấm xe đi vào theo chiều đặt biển. Cả hai đều không cho xe đi vào, chỉ trừ xe ưu tiên.",
+  "trap": "Biển 3 (nền xanh, một gạch chéo đỏ) là P.131a \"Cấm đỗ xe\": chỉ cấm đỗ, xe vẫn đi vào bình thường.",
+  "realDriving": "Thấy nền đỏ vạch trắng ngang ở đầu đường thì đừng rẽ vào, đi tiếp và tìm lối khác.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.1",
+    "quote": "Để báo đường cấm các loại phương tiện đi lại cả hai hướng, trừ các xe được ưu tiên theo quy định, đặt biển số P.101 \"Đường cấm\"."
+   },
+   {
+    "docId": "qcvn41",
+    "article": "B.2",
+    "quote": "Để báo đường cấm các loại xe (cơ giới và thô sơ) đi vào theo chiều đặt biển, trừ các xe được ưu tiên theo quy định, đặt biển số P.102 \"Cấm đi ngược chiều\"."
+   }
+  ]
+ },
+ {
+  "number": 327,
+  "why": "Biển 3 có hai vạch trắng là P.131c: cấm đỗ ngày chẵn. Biển 1 không có vạch là P.131a: cấm đỗ mọi ngày, nên ngày chẵn cũng bị cấm. Mẹo nhớ: một vạch là ngày lẻ, hai vạch là ngày chẵn.",
+  "trap": "Chỉ chọn Biển 3 là thiếu: Biển 1 không ghi ngày nên cấm đỗ cả ngày chẵn lẫn ngày lẻ.",
+  "realDriving": "Trước khi đỗ, đếm số vạch trắng trên biển rồi đối chiếu với ngày hôm nay; để xe qua đêm thì tính cả ngày hôm sau.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.31",
+    "quote": "Biển số P.131a có hiệu lực cấm các loại xe cơ giới đỗ ở phía đường có đặt biển."
+   },
+   {
+    "docId": "qcvn41",
+    "article": "B.31",
+    "quote": "Biển số P.131b có hiệu lực cấm các loại xe cơ giới đỗ ở phía đường có đặt biển vào những ngày lẻ và biển số P.131c vào những ngày chẵn."
+   }
+  ]
+ },
+ {
+  "number": 328,
+  "why": "Biển 2 có một vạch trắng là P.131b: cấm đỗ ngày lẻ. Biển 1 không có vạch là P.131a: cấm đỗ mọi ngày, nên ngày lẻ cũng bị cấm. Mẹo nhớ: một vạch là ngày lẻ, hai vạch là ngày chẵn.",
+  "trap": "Chỉ chọn Biển 2 là thiếu: Biển 1 không ghi ngày nên cấm đỗ cả ngày lẻ lẫn ngày chẵn.",
+  "realDriving": "Trước khi đỗ, đếm số vạch trắng trên biển rồi đối chiếu với ngày hôm nay; để xe qua đêm thì tính cả ngày hôm sau.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.31",
+    "quote": "Biển số P.131a có hiệu lực cấm các loại xe cơ giới đỗ ở phía đường có đặt biển."
+   },
+   {
+    "docId": "qcvn41",
+    "article": "B.31",
+    "quote": "Biển số P.131b có hiệu lực cấm các loại xe cơ giới đỗ ở phía đường có đặt biển vào những ngày lẻ và biển số P.131c vào những ngày chẵn."
+   }
+  ]
+ },
+ {
+  "number": 329,
+  "why": "Biển 2 hình bát giác đỏ có chữ STOP là R.122 \"Dừng lại\". Biển này buộc mọi xe phải dừng, kể cả xe ưu tiên.",
+  "trap": "Biển 1 (P.101 \"Đường cấm\") và Biển 3 (P.102 \"Cấm đi ngược chiều\") trông nghiêm khắc hơn nhưng đều có ngoại lệ cho xe ưu tiên.",
+  "realDriving": "Gặp biển STOP, đạp phanh cho xe đứng hẳn trước vạch, giữ chân phanh để xe không tự bò, quan sát hai phía rồi mới đi.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "D.1",
+    "quote": "Biển có hiệu lực buộc các loại xe cơ giới và thô sơ kể cả xe được ưu tiên theo quy định dừng lại trước biển hoặc trước vạch ngang đường"
+   }
+  ]
+ },
+ {
+  "number": 330,
+  "why": "Biển 1 (viền đỏ, nền trắng trống) là P.101 \"Đường cấm\": cấm các loại xe đi lại cả hai hướng, trừ xe ưu tiên. Nền trống nghĩa là không chỉ riêng loại xe nào, nên xe cơ giới và thô sơ đều bị cấm.",
+  "trap": "Biển 2 là R.122 \"Dừng lại\": xe phải dừng nhưng sau đó được đi tiếp khi an toàn, không phải cấm đường. Biển này cũng không miễn cho xe ưu tiên.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.1",
+    "quote": "Để báo đường cấm các loại phương tiện đi lại cả hai hướng, trừ các xe được ưu tiên theo quy định, đặt biển số P.101 \"Đường cấm\"."
+   }
+  ]
+ },
+ {
+  "number": 331,
+  "why": "Biển 3 là P.106c \"Cấm các xe chở hàng nguy hiểm\". Dấu hiệu nhận ra: hình xe nhìn từ phía sau, có thùng màu cam.",
+  "trap": "Biển 1 và Biển 2 vẽ xe tải màu đen nhìn ngang: P.106a cấm xe tải nói chung, P.106b (có số tấn) cấm xe tải có khối lượng chuyên chở lớn hơn số ghi trên biển.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.6",
+    "quote": "Để báo đường cấm các xe chở hàng nguy hiểm, đặt biển số P.106c."
+   }
+  ]
+ },
+ {
+  "number": 332,
+  "why": "Xe xích lô là xe ba bánh không có động cơ, chỉ bị cấm bởi Biển 3 (P.111d, vẽ hình xích lô đạp). Biển 1 và Biển 2 (P.111b, P.111c) chỉ cấm xe ba bánh có động cơ như xe lam, xích lô máy, nên xích lô đạp được đi vào.",
+  "trap": "Đừng lẫn \"xe xích lô\" (đạp chân) với \"xe xích lô máy\": loại có máy bị cấm ở Biển 1 và Biển 2.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.11",
+    "quote": "Để báo đường cấm xe ba bánh loại không có động cơ như xe xích lô, xe lôi đạp, v.v... đặt biển số P.111d \"Cấm xe ba bánh loại không có động cơ\"."
+   },
+   {
+    "docId": "qcvn41",
+    "article": "B.11",
+    "quote": "Để báo đường cấm xe ba bánh loại có động cơ như xe lam, xe xích lô máy, xe lôi máy, v.v... đặt biển số P.111b hoặc P.111c \"Cấm xe ba bánh loại có động cơ\"."
+   }
+  ]
+ },
+ {
+  "number": 333,
+  "why": "Xe lam và xích lô máy là xe ba bánh có động cơ, bị cấm bởi Biển 1 và Biển 2 (P.111b, P.111c). Biển 3 là P.111d, vẽ hình xích lô đạp, chỉ cấm xe ba bánh không có động cơ, nên xe lam và xích lô máy được đi vào.",
+  "trap": "Biển vẽ loại xe nào thì cấm nhóm xe đó. Câu hỏi về nơi \"được phép đi vào\" nên phải chọn biển không vẽ xe có động cơ.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.11",
+    "quote": "Để báo đường cấm xe ba bánh loại có động cơ như xe lam, xe xích lô máy, xe lôi máy, v.v... đặt biển số P.111b hoặc P.111c \"Cấm xe ba bánh loại có động cơ\"."
+   },
+   {
+    "docId": "qcvn41",
+    "article": "B.11",
+    "quote": "Để báo đường cấm xe ba bánh loại không có động cơ như xe xích lô, xe lôi đạp, v.v... đặt biển số P.111d \"Cấm xe ba bánh loại không có động cơ\"."
+   }
+  ]
+ },
+ {
+  "number": 334,
+  "why": "Hình ngựa kéo xe bị gạch chéo đỏ là biển P.114 \"Cấm xe vật nuôi kéo\". Biển cấm súc vật vận tải cả hàng hóa lẫn hành khách, dù kéo xe hay chở trên lưng.",
+  "trap": "Hai câu chỉ nói riêng hàng hóa hoặc riêng hành khách đều thiếu: biển cấm cả hai.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.14",
+    "quote": "Để báo đường cấm súc vật vận tải hàng hóa hoặc hành khách dù kéo xe hay chở trên lưng đi qua"
+   }
+  ]
+ },
+ {
+  "number": 335,
+  "why": "Đây là biển P.127a \"Tốc độ tối đa cho phép về ban đêm\": viền đỏ, nền đen, chữ \"ĐÊM\" và số 70. Trong khung giờ ghi trên biển (22:00 - 5:00), xe không được chạy quá 70 km/h.",
+  "trap": "Viền đỏ là dấu hiệu của biển cấm, tức là cấm vượt quá số ghi. Biển tốc độ tối thiểu là biển hiệu lệnh nền xanh.",
+  "realDriving": "Nhìn đồng hồ trước: ngoài khung giờ trên biển thì đừng chạy theo số 70, hãy theo giới hạn ban ngày của đoạn đường.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.27a",
+    "quote": "Khi cần quy định tốc độ tối đa về ban đêm cho các phương tiện, đặt biển số P.127a \"Tốc độ tối đa cho phép về ban đêm\"."
+   }
+  ]
+ },
+ {
+  "number": 336,
+  "why": "Ba biển này hạn chế chiều cao (P.117), tải trọng trục (P.116) và trọng tải toàn bộ xe (P.115). Đây là giới hạn chịu đựng của cầu, đường nên áp dụng cho cả xe ưu tiên: vượt trị số ghi trên biển thì không được đi qua.",
+  "trap": "Nhiều biển cấm có ngoại lệ cho xe ưu tiên nên dễ chọn \"Được phép\". Các biển giới hạn tải trọng và kích thước này thì không có ngoại lệ đó.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.15",
+    "quote": "Để báo đường cấm các xe (cơ giới và thô sơ) kể cả các xe được ưu tiên theo quy định, có trọng tải toàn bộ xe (trọng tải bản thân xe cộng với khối lượng người, hành lý và hàng hóa xếp trên xe) vượt quá trị số ghi trên biển đi qua"
+   },
+   {
+    "docId": "qcvn41",
+    "article": "B.17",
+    "quote": "Biển số P.117 có hiệu lực cấm các xe (cơ giới và thô sơ) có chiều cao vượt quá trị số ghi trên biển đi qua, kể cả các xe được ưu tiên theo quy định"
+   }
+  ]
+ },
+ {
+  "number": 337,
+  "why": "Biển 1 là P.117 \"Hạn chế chiều cao\": hai tam giác đen ở trên và dưới số 3,5 m chỉ khoảng cách theo chiều đứng. Chiều cao tính từ mặt đường đến điểm cao nhất của xe hoặc hàng.",
+  "trap": "Biển 2 và Biển 3 ghi chữ \"t\" (tấn) nên nói về tải trọng: Biển 2 có hình trục xe là tải trọng trục, Biển 3 là trọng tải toàn bộ xe.",
+  "realDriving": "Khi chở đồ hoặc xe đạp trên nóc, đo lại chiều cao và ghi nhớ trước khi vào hầm gửi xe hay gầm cầu thấp.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.17",
+    "quote": "Biển số P.117 có hiệu lực cấm các xe (cơ giới và thô sơ) có chiều cao vượt quá trị số ghi trên biển đi qua, kể cả các xe được ưu tiên theo quy định (chiều cao tính từ mặt đường, mặt cầu đến điểm cao nhất của xe hoặc hàng)."
+   }
+  ]
+ },
+ {
+  "number": 338,
+  "why": "Biển 2 là P.116 \"Hạn chế tải trọng trên trục xe\", nhận ra nhờ hình trục có hai bánh dưới số 7t. Xe có tải trọng trên một trục bất kỳ vượt quá 7 tấn bị cấm, nên xe từ 7 tấn trở xuống trên mỗi trục được đi qua.",
+  "trap": "Số trên biển viền đỏ là mức tối đa, không phải mức tối thiểu. Xe có trục nặng hơn 7 tấn chính là xe bị cấm.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.16",
+    "quote": "có trọng tải toàn bộ xe (cả xe và hàng) phân bổ trên một trục bất kỳ của xe (tải trọng trục xe) vượt quá trị số ghi trên biển đi qua, đặt biển số P.116"
+   }
+  ]
+ },
+ {
+  "number": 339,
+  "why": "Biển 3 là P.115 \"Hạn chế trọng tải toàn bộ xe\": chỉ có số 10t, không có hình trục. Trọng tải toàn bộ gồm xe cộng người, hành lý và hàng hóa; vượt quá 10 tấn thì không được đi qua.",
+  "trap": "Không phải chỉ tính riêng khối lượng hàng: phải cộng cả xe và người. Còn hạn chế tải trọng trục thì biển có thêm hình trục bánh xe như Biển 2.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.15",
+    "quote": "có trọng tải toàn bộ xe (trọng tải bản thân xe cộng với khối lượng người, hành lý và hàng hóa xếp trên xe) vượt quá trị số ghi trên biển đi qua"
+   }
+  ]
+ },
+ {
+  "number": 340,
+  "why": "Biển 1 là P.108 \"Cấm xe kéo rơ-moóc\": cấm mọi xe cơ giới kéo rơ moóc, kể cả máy kéo. Biển 2 là P.109 \"Cấm máy kéo\": cấm mọi máy kéo, có kéo rơ moóc hay không. Vì vậy máy kéo kéo rơ moóc bị cấm ở cả hai biển.",
+  "trap": "Biển 1 không vẽ hình máy kéo nên dễ bị bỏ sót, nhưng việc kéo theo rơ moóc đã đủ để bị cấm.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.8",
+    "quote": "Để báo đường cấm các loại xe cơ giới kéo theo rơ-moóc kể cả xe máy, máy kéo, ô tô khách kéo theo rơ-moóc đi lại"
+   },
+   {
+    "docId": "qcvn41",
+    "article": "B.9",
+    "quote": "Để báo đường cấm các loại máy kéo, kể cả máy kéo bánh hơi và bánh xích đi qua"
+   }
+  ]
+ },
+ {
+  "number": 341,
+  "why": "Biển 1 vẽ xe kéo theo rơ moóc, là P.108 \"Cấm xe kéo rơ-moóc\". Biển chỉ cấm xe cơ giới có kéo rơ moóc. Câu hỏi nói về xe tải không kèm rơ moóc nên xe được đi vào.",
+  "trap": "Biển cấm xe tải là Biển 3 (P.106a, hình một xe tải). Nếu xe tải có kéo rơ moóc thì Biển 1 mới cấm.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.8",
+    "quote": "Để báo đường cấm các loại xe cơ giới kéo theo rơ-moóc kể cả xe máy, máy kéo, ô tô khách kéo theo rơ-moóc đi lại"
+   }
+  ]
+ },
+ {
+  "number": 342,
+  "why": "Biển 1 (P.108) chỉ cấm xe kéo rơ moóc; Biển 2 (P.109) chỉ cấm máy kéo. Xe tải không kéo moóc không thuộc hai nhóm này nên hai biển đó không có hiệu lực với nó.",
+  "trap": "Biển 3 vẽ đầu xe con nhưng là P.103a \"Cấm xe ô tô\": cấm các loại ô tô, trong đó có xe tải, không chỉ xe con.",
+  "realDriving": "Thấy biển viền đỏ có hình đầu ô tô thì hiểu là xe con của bạn cũng bị cấm, tìm đường khác.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.8",
+    "quote": "Để báo đường cấm các loại xe cơ giới kéo theo rơ-moóc kể cả xe máy, máy kéo, ô tô khách kéo theo rơ-moóc đi lại"
+   },
+   {
+    "docId": "qcvn41",
+    "article": "B.9",
+    "quote": "Để báo đường cấm các loại máy kéo, kể cả máy kéo bánh hơi và bánh xích đi qua"
+   }
+  ]
+ },
+ {
+  "number": 343,
+  "why": "Biển 2 là P.109 \"Cấm máy kéo\". Biển 3 là P.106a \"Cấm xe ô tô tải\", nhưng có hiệu lực với cả máy kéo và xe máy chuyên dùng. Vì vậy hai biển này đều cấm máy kéo.",
+  "trap": "Biển 1 (P.108) chỉ cấm xe có kéo rơ moóc. Máy kéo chạy một mình không bị biển này cấm, nên chọn cả ba biển là sai.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.9",
+    "quote": "Để báo đường cấm các loại máy kéo, kể cả máy kéo bánh hơi và bánh xích đi qua"
+   },
+   {
+    "docId": "qcvn41",
+    "article": "B.6",
+    "quote": "Biển có hiệu lực cấm đối với cả máy kéo và các xe máy chuyên dùng đi vào đoạn đường đặt biển số P.106a."
+   }
+  ]
+ },
+ {
+  "number": 344,
+  "why": "Biển chính P.105 cấm ô tô và xe máy, tức là các loại xe cơ giới. Mô tô ba bánh chở hàng là xe cơ giới nên bị cấm. Biển phụ có mũi tên ngang hai đầu (S.503b) cho biết lệnh cấm áp dụng cho cả hướng trái và hướng phải.",
+  "trap": "Mũi tên hai đầu dễ bị hiểu là chỉ hướng được đi. Nằm dưới biển cấm, nó chỉ hướng bị cấm.",
+  "realDriving": "Gặp cụm biển này khi lái ô tô thì đừng rẽ trái hay rẽ phải ở đó, hãy đi thẳng nếu không có biển cấm khác.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.5",
+    "quote": "Để báo đường cấm các loại xe cơ giới và xe máy đi qua trừ các xe được ưu tiên theo quy định"
+   },
+   {
+    "docId": "qcvn41",
+    "article": "F.3",
+    "quote": "Biển số S.503b để chỉ đồng thời hai hướng tác dụng (trái và phải)."
+   }
+  ]
+ },
+ {
+  "number": 345,
+  "why": "Đây là biển P.105 \"Cấm xe ô tô và xe máy\", có hiệu lực với các loại xe cơ giới và xe máy. Xe mô tô gồm cả loại hai bánh và loại ba bánh, nên cả hai đều phải chấp hành.",
+  "trap": "Hình trên biển chỉ vẽ xe hai bánh, nhưng đó là ký hiệu chung; xe ba bánh chở hàng không được miễn.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.5",
+    "quote": "Để báo đường cấm các loại xe cơ giới và xe máy đi qua trừ các xe được ưu tiên theo quy định"
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 34",
+    "quote": "Xe mô tô gồm: xe có hai hoặc ba bánh chạy bằng động cơ, được thiết kế, sản xuất để hoạt động trên đường bộ, trừ xe gắn máy"
+   }
+  ]
+ },
+ {
+  "number": 346,
+  "why": "Biển chính P.105 cấm ô tô và xe máy, trừ xe ưu tiên. Biển phụ mũi tên ngang hai đầu (S.503b) chỉ hai hướng chịu lệnh cấm là bên trái và bên phải.",
+  "trap": "Biển không cấm đi thẳng: mũi tên nằm ngang chỉ sang trái và phải. Nó chỉ hướng bị cấm, không phải hướng được đi.",
+  "realDriving": "Đọc biển chính trước để biết cấm xe nào, rồi đọc biển phụ để biết cấm hướng nào.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.5",
+    "quote": "Để báo đường cấm các loại xe cơ giới và xe máy đi qua trừ các xe được ưu tiên theo quy định"
+   },
+   {
+    "docId": "qcvn41",
+    "article": "F.3",
+    "quote": "Biển số S.503b để chỉ đồng thời hai hướng tác dụng (trái và phải)."
+   }
+  ]
+ },
+ {
+  "number": 347,
+  "why": "Biển phụ có số 500m nằm giữa hai mũi tên đứng là S.501 \"Phạm vi tác dụng của biển\". Nó cho biết lệnh cấm bóp còi kéo dài 500 m kể từ nơi đặt biển.",
+  "trap": "Biển báo khoảng cách đến nơi bắt đầu cấm (S.502) chỉ ghi số mét, không có hai mũi tên đứng.",
+  "realDriving": "Trong đoạn này, giảm tốc và giữ khoảng cách rộng hơn để không cần dùng đến còi.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.28",
+    "quote": "Chiều dài có hiệu lực của biển cấm sử dụng còi được báo bằng biển số S.501 \"Phạm vi tác dụng của biển\" đặt dưới biển chính"
+   },
+   {
+    "docId": "qcvn41",
+    "article": "F.1",
+    "quote": "Biển số S.501 \"Phạm vi tác dụng của biển\" để thông báo chiều dài đoạn đường nguy hiểm hoặc cấm hoặc hiệu lệnh hoặc hạn chế bên dưới một số biển báo chính"
+   }
+  ]
+ },
+ {
+  "number": 348,
+  "why": "Biển chính P.128 cấm các loại xe sử dụng còi. Biển phụ S.501 có số 500m giữa hai mũi tên đứng báo đoạn cấm dài 500 m từ nơi đặt biển, nên trong đoạn đó không được bấm còi.",
+  "trap": "500m với hai mũi tên đứng là chiều dài đoạn cấm, không phải khoảng cách còn lại đến nơi cấm.",
+  "realDriving": "Trong đoạn này, giảm tốc và giữ khoảng cách rộng hơn để không cần dùng đến còi.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.28",
+    "quote": "Để báo cấm các loại xe sử dụng còi, đặt biển số P.128 \"Cấm sử dụng còi\"."
+   },
+   {
+    "docId": "qcvn41",
+    "article": "F.1",
+    "quote": "Biển số S.501 \"Phạm vi tác dụng của biển\" để thông báo chiều dài đoạn đường nguy hiểm hoặc cấm hoặc hiệu lệnh hoặc hạn chế bên dưới một số biển báo chính"
+   }
+  ]
+ },
+ {
+  "number": 349,
+  "why": "Biển \"Đường cấm\" có kèm biển phụ vẽ loại xe (S.505a) thì chỉ cấm loại xe được vẽ. Biển 1 vẽ ô tô, Biển 3 vẽ xe tải, nên mô tô hai bánh được đi vào cả hai.",
+  "trap": "Biển 2 vẽ đúng hình mô tô nên mô tô bị cấm. Hình trên biển phụ là xe bị cấm, không phải xe được phép.",
+  "realDriving": "Thấy biển \"Đường cấm\" có biển phụ, nhìn hình xe bên dưới: có hình ô tô thì không lái ô tô vào.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "F.5",
+    "quote": "Biển số S.505a được đặt bên dưới các biển báo cấm và biển hiệu lệnh hay biển chỉ dẫn để chỉ loại xe chịu hiệu lực của biển báo cấm, biển hiệu lệnh hay biển chỉ dẫn."
+   }
+  ]
+ },
+ {
+  "number": 350,
+  "why": "Biển 2 là \"Đường cấm\" (P.101) kèm biển phụ S.505a vẽ hình mô tô. Biển phụ này chỉ ra loại xe chịu lệnh cấm, nên mô tô hai bánh không được đi vào.",
+  "trap": "Biển 1 vẽ ô tô, Biển 3 vẽ xe tải: hai biển này không cấm mô tô hai bánh, dù biển chính phía trên giống hệt nhau.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "F.5",
+    "quote": "Biển số S.505a được đặt bên dưới các biển báo cấm và biển hiệu lệnh hay biển chỉ dẫn để chỉ loại xe chịu hiệu lực của biển báo cấm, biển hiệu lệnh hay biển chỉ dẫn."
+   }
+  ]
+ },
+ {
+  "number": 351,
+  "why": "Cả ba đều là biển \"Đường cấm\" (P.101) kèm biển phụ \"Loại xe\" (S.505a). Biển phụ chỉ ra loại xe chịu hiệu lực của biển chính, tức là loại xe vẽ bên dưới bị cấm đi vào.",
+  "trap": "Dễ hiểu ngược thành \"cấm hết, trừ loại xe được vẽ\". Biển S.505a nêu xe chịu lệnh cấm, không nêu xe được miễn.",
+  "realDriving": "Thấy hình ô tô dưới biển \"Đường cấm\" thì xe của bạn bị cấm, đừng lái vào.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "F.5",
+    "quote": "Biển số S.505a được đặt bên dưới các biển báo cấm và biển hiệu lệnh hay biển chỉ dẫn để chỉ loại xe chịu hiệu lực của biển báo cấm, biển hiệu lệnh hay biển chỉ dẫn."
+   }
+  ]
+ },
+ {
+  "number": 352,
+  "why": "Biển chính P.121 yêu cầu các ô tô đi cách nhau tối thiểu 8 m. Ở Biển 1, biển phụ có 800m giữa hai mũi tên đứng là S.501, báo chiều dài đoạn đường phải giữ cự ly đó.",
+  "trap": "Biển 2 chỉ ghi 200m, không có mũi tên: đó là S.502, báo còn 200 m nữa mới đến nơi phải giữ cự ly.",
+  "realDriving": "Suốt đoạn 800 m này, giữ xe trước cách hơn 8 m; nhanh hơn thì để xa hơn nữa.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.21",
+    "quote": "Chiều dài có hiệu lực của biển số P.121 được báo bằng biển số S.501 \"Phạm vi tác dụng của biển\" đặt dưới biển chính"
+   }
+  ]
+ },
+ {
+  "number": 353,
+  "why": "Ở Biển 2, biển phụ chỉ ghi 200m, không có mũi tên, là S.502 \"Khoảng cách đến đối tượng báo hiệu\". Nó báo còn 200 m tính từ nơi đặt biển mới đến chỗ phải giữ cự ly tối thiểu.",
+  "trap": "Biển 1 có hai mũi tên đứng cạnh số 800m là S.501: báo chiều dài đoạn đường phải giữ cự ly, không phải khoảng cách còn lại.",
+  "realDriving": "Dùng 200 m báo trước để nhả ga và giãn dần khoảng cách, tránh phanh gấp khi tới nơi.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "F.2",
+    "quote": "đặt biển số S.502 \"Khoảng cách đến đối tượng báo hiệu\" để thông báo khoảng cách thực tế từ vị trí đặt biển đến đối tượng báo hiệu ở phía trước."
+   }
+  ]
+ },
+ {
+  "number": 354,
+  "why": "Biển nền xanh có hai gạch chéo đỏ là P.130 \"Cấm dừng xe và đỗ xe\". Biển phụ mũi tên ngang chỉ sang phải (nhóm S.503) cho biết lệnh cấm áp dụng theo hướng bên phải.",
+  "trap": "Mũi tên chỉ hướng bị cấm, không phải hướng được phép dừng, đỗ. Hai gạch chéo là cấm cả dừng và đỗ; một gạch chéo chỉ cấm đỗ.",
+  "realDriving": "Cần đón, trả người thì đi qua hẳn đoạn có biển này rồi mới tìm chỗ dừng.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.30",
+    "quote": "Biển có hiệu lực cấm các loại xe cơ giới dừng và đỗ ở phía đường có đặt biển trừ các xe được ưu tiên theo quy định."
+   },
+   {
+    "docId": "qcvn41",
+    "article": "F.3",
+    "quote": "Các biển số S.503 (a, b, c) đặt bên dưới các biển báo cấm, biển hiệu lệnh để chỉ hướng tác dụng của biển là hướng vuông góc với chiều đi."
+   }
+  ]
+ },
+ {
+  "number": 355,
+  "why": "Biển chính có hai gạch chéo đỏ là P.130, cấm cả dừng xe và đỗ xe. Mũi tên ngang chỉ sang phải ở biển phụ cho biết hướng bên phải là hướng chịu lệnh cấm, nên không được dừng, đỗ ở hướng đó.",
+  "trap": "Mũi tên dưới biển cấm chỉ hướng bị cấm. Đừng đọc nó như mũi tên chỉ chỗ được dừng, đỗ.",
+  "realDriving": "Cần đón, trả người thì đi qua hẳn đoạn có biển này rồi mới tìm chỗ dừng.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.30",
+    "quote": "Biển có hiệu lực cấm các loại xe cơ giới dừng và đỗ ở phía đường có đặt biển trừ các xe được ưu tiên theo quy định."
+   },
+   {
+    "docId": "qcvn41",
+    "article": "F.3",
+    "quote": "Các biển số S.503 (a, b, c) đặt bên dưới các biển báo cấm, biển hiệu lệnh để chỉ hướng tác dụng của biển là hướng vuông góc với chiều đi."
+   }
+  ]
+ },
+ {
+  "number": 356,
+  "why": "Hình xe kéo moóc với số 14 m là biển P.120, hạn chế chiều dài xe cơ giới kéo theo rơ moóc hoặc sơ mi rơ moóc. Chiều dài tính cả xe, moóc và hàng; dài hơn 14 m thì không được đi vào.",
+  "trap": "Đừng nghĩ biển chỉ dành cho xe kéo rơ moóc: ô tô sơ mi rơ moóc cũng thuộc phạm vi của biển.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.20",
+    "quote": "Để báo đường cấm các loại xe cơ giới kéo theo moóc kể cả ô tô sơ-mi-rơ-moóc và các loại xe được ưu tiên kéo moóc theo quy định, có độ dài toàn bộ kể cả xe, moóc và hàng lớn hơn trị số ghi trên biển đi qua"
+   }
+  ]
+ },
+ {
+  "number": 357,
+  "why": "Câu này có hai điều kiện riêng. Tổng chiều dài nhỏ hơn 14 m nên xe không vượt giới hạn của biển P.120. Nhưng hàng nhô ra cả phía trước và phía sau, mỗi phía quá 10% chiều dài thân xe; bộ đề coi đó là xếp hàng quá giới hạn, nên xe vẫn không được đi vào.",
+  "trap": "Thấy tổng chiều dài nhỏ hơn số trên biển rồi chọn \"Được phép\" là mắc bẫy: đề đã cài thêm chi tiết hàng nhô quá 10% ở mỗi phía.",
+  "basis": "unverified",
+  "issue": "Đáp án dựa vào giới hạn hàng nhô quá 10% chiều dài xe, nhưng bốn văn bản nguồn không có quy định này; cần đối chiếu văn bản về xếp hàng hóa trên xe. Mục B.20 chỉ cấm khi tổng chiều dài lớn hơn trị số trên biển, nên riêng biển P.120 không dẫn đến đáp án. Ngoài ra hình là biển cho xe kéo moóc, còn câu hỏi chỉ nói \"xe ô tô chở hàng\"."
+ }
+]

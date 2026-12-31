@@ -1,0 +1,656 @@
+[
+ {
+  "number": 236,
+  "why": "Đường ngang không có rào chắn và người gác thì người lái phải tự kiểm tra tàu: dừng trước vạch dừng, nhìn cả hai phía, không có tàu tới mới qua. Thao tác trong câu hỏi làm đủ các bước đó.",
+  "trap": "Thấy tàu còn xa rồi tăng ga vượt là sai: rất khó ước lượng tốc độ của tàu, và tàu không thể dừng gấp để tránh xe.",
+  "realDriving": "Hạ kính, tắt nhạc để nghe còi tàu. Chỉ qua khi bên kia đường ray còn đủ chỗ cho cả xe.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 24",
+    "quote": "người tham gia giao thông đường bộ phải dừng lại về bên phải đường của mình, trước vạch dừng xe và quan sát hai phía, khi không có phương tiện giao thông đường sắt tới mới được đi qua"
+   }
+  ]
+ },
+ {
+  "number": 248,
+  "why": "Xe đang chạy trên cao tốc được đi trước. Xe nhập vào phải báo tín hiệu, nhường đường, chạy trên làn tăng tốc (nếu có) để đạt tốc độ phù hợp, đủ khoảng cách an toàn mới nhập làn.",
+  "trap": "Cách dùng làn tăng tốc rồi \"giảm tốc độ, từ từ\" nhập làn nghe có vẻ cẩn thận nhưng nguy hiểm: xe sau đang chạy nhanh dễ đâm vào. Cách chỉ nhìn xe phía trước thì bỏ sót xe phía sau.",
+  "realDriving": "Trên làn tăng tốc, đạp ga dứt khoát cho gần bằng tốc độ dòng xe, nhìn gương trái và liếc qua vai trái rồi mới nhập.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 25",
+    "quote": "phải nhường đường cho xe đang chạy trên đường, quan sát xe phía sau bảo đảm khoảng cách an toàn mới cho xe nhập vào làn đường sát bên phải, nếu có làn đường tăng tốc thì phải cho xe chạy trên làn đường đó trước khi nhập vào làn đường của đường cao tốc"
+   }
+  ]
+ },
+ {
+  "number": 249,
+  "why": "Muốn ra khỏi cao tốc phải nhìn biển chỉ dẫn từ sớm, chuyển dần sang làn sát bên phải, rồi đi vào làn giảm tốc (nếu có) trước khi ra.",
+  "trap": "Lỡ qua lối ra thì không được lùi lại, kể cả trên làn giảm tốc, vì cấm lùi xe trên đường cao tốc.",
+  "realDriving": "Lỡ lối ra thì cứ chạy tiếp đến lối ra sau. Vào hẳn làn giảm tốc rồi mới phanh giảm tốc.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 25",
+    "quote": "Khi chuẩn bị ra khỏi đường cao tốc phải quan sát biển báo hiệu chỉ dẫn, thực hiện chuyển dần sang làn đường sát bên phải, nếu có làn đường giảm tốc thì phải cho xe di chuyển trên làn đường đó trước khi ra khỏi đường cao tốc"
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 16",
+    "quote": "Không được lùi xe ở đường một chiều, khu vực cấm dừng, trên phần đường dành cho người đi bộ qua đường, nơi đường bộ giao nhau, đường bộ giao nhau cùng mức với đường sắt, nơi tầm nhìn bị che khuất, trong hầm đường bộ, trên đường cao tốc"
+   }
+  ]
+ },
+ {
+  "number": 250,
+  "why": "Làn dừng khẩn cấp chỉ dành cho trường hợp buộc phải dừng: xe hỏng, tai nạn hoặc tình huống bất khả kháng. Khi dừng ở đó phải bật đèn khẩn cấp.",
+  "trap": "Nghỉ ngơi, đi vệ sinh, chụp ảnh đều là việc có thể sắp xếp trước, không phải sự cố buộc phải dừng, nên phải vào trạm dừng nghỉ.",
+  "realDriving": "Xe hỏng: tấp vào làn khẩn cấp, bật đèn khẩn cấp, đưa mọi người ra ngoài hộ lan rồi gọi hỗ trợ.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 25",
+    "quote": "trường hợp gặp sự cố kỹ thuật hoặc bất khả kháng khác buộc phải dừng xe, đỗ xe thì được dừng xe, đỗ xe ở làn dừng khẩn cấp cùng chiều xe chạy và phải có báo hiệu bằng đèn khẩn cấp"
+   }
+  ]
+ },
+ {
+  "number": 251,
+  "why": "Cả ba nội dung là ba bước nối tiếp của một lần vượt: báo hiệu và tránh điểm mù; đủ an toàn thì vượt dứt khoát, không chạy song song; nhìn gương phải thấy đủ khoảng trống mới về làn. Bỏ bước nào cũng nguy hiểm.",
+  "realDriving": "Không nhìn thấy gương của xe kéo rơ moóc thì coi như tài xế không thấy bạn. Chỉ về làn khi đã thấy trọn đầu xe đó trong gương giữa.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 14",
+    "quote": "khi vượt xe phải có tín hiệu báo hướng chuyển, tín hiệu báo hướng chuyển được sử dụng, bảo đảm khoảng cách an toàn với xe phía trước và phía sau trong suốt quá trình vượt xe"
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 14",
+    "quote": "Xe xin vượt chỉ được vượt khi không có chướng ngại vật phía trước, không có xe chạy ngược chiều trong đoạn đường định vượt, xe chạy trước không có tín hiệu vượt xe khác, đã có tín hiệu rẽ phải và tránh về bên phải"
+   }
+  ],
+  "issue": "Trên đường đôi, nếu chiều đi có từ hai làn xe cơ giới trở lên thì Điều 14 khoản 1 áp dụng quy tắc chuyển làn của Điều 13; nội dung về xe ngược chiều trong câu hỏi cũng không sát với đường đôi. Không ảnh hưởng đáp án."
+ },
+ {
+  "number": 256,
+  "why": "Trước khi mở cửa phải nhìn phía trước, phía sau và bên phía mở cửa. An toàn mới mở, mở hé trước để xe đang tới kịp nhận ra và tránh.",
+  "trap": "Chỉ nhìn phía trước rồi mở bung cửa là sai: xe máy, xe đạp thường tới từ phía sau và dễ đâm vào cánh cửa.",
+  "realDriving": "Mở cửa bằng tay ở xa cửa hơn (ghế lái dùng tay phải): người tự xoay lại và nhìn được phía sau. Nhắc cả người ngồi sau.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 19",
+    "quote": "Trước khi mở cửa xe, người mở cửa phải quan sát phía trước, phía sau và bên phía mở cửa xe, khi thấy an toàn mới được mở cửa xe, ra khỏi xe"
+   }
+  ]
+ },
+ {
+  "number": 257,
+  "why": "Quay đầu là chuyển hướng, nên phải làm đủ cả ba việc: báo rẽ và giảm tốc độ, chỉ quay ở nơi được phép, quan sát mọi phía và nhường đường cho xe khác.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 15",
+    "quote": "Trước khi chuyển hướng, người điều khiển phương tiện tham gia giao thông đường bộ phải quan sát, bảo đảm khoảng cách an toàn với xe phía sau, giảm tốc độ và có tín hiệu báo hướng rẽ"
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 15",
+    "quote": "phải nhường đường cho người đi bộ, xe thô sơ, xe đi ngược chiều và chỉ chuyển hướng khi không gây trở ngại hoặc nguy hiểm cho người, phương tiện khác"
+   }
+  ]
+ },
+ {
+  "number": 505,
+  "why": "Biển P.130 (nền xanh, hai gạch chéo đỏ) cấm dừng và đỗ xe. Dưới biển có biển phụ S.505a vẽ xe tải, nên lệnh cấm chỉ áp dụng cho xe tải. Xe con và mô tô không bị biển này cấm.",
+  "trap": "Nếu bỏ qua biển phụ sẽ tưởng cả ba xe đều vi phạm. Biển phụ hình xe tải thu hẹp lệnh cấm về riêng xe tải.",
+  "realDriving": "Thấy biển cấm dừng, đỗ thì nhìn ngay xuống dưới xem có biển phụ về loại xe, giờ cấm hay mũi tên không.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.30",
+    "quote": "Biển có hiệu lực cấm các loại xe cơ giới dừng và đỗ ở phía đường có đặt biển"
+   },
+   {
+    "docId": "qcvn41",
+    "article": "F.5",
+    "quote": "Biển số S.505a được đặt bên dưới các biển báo cấm và biển hiệu lệnh hay biển chỉ dẫn để chỉ loại xe chịu hiệu lực của biển báo cấm"
+   }
+  ]
+ },
+ {
+  "number": 508,
+  "why": "Biển P.131a (một gạch chéo) cấm đỗ xe. Biển phụ S.503e có mũi tên dọc chỉ hai hướng, nên lệnh cấm có tác dụng cả phía trước lẫn phía sau biển. Xe tải đỗ trước biển, mô tô đỗ sau biển: cả hai đều vi phạm.",
+  "trap": "Dễ chọn chỉ mô tô, vì bình thường biển cấm có hiệu lực từ vị trí đặt biển trở đi. Ở đây biển phụ kéo lệnh cấm về cả phía trước biển, nơi xe tải đỗ.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.31",
+    "quote": "Biển số P.131a có hiệu lực cấm các loại xe cơ giới đỗ ở phía đường có đặt biển"
+   },
+   {
+    "docId": "qcvn41",
+    "article": "F.3",
+    "quote": "Biển số S.503e để chỉ đồng thời hai hướng tác dụng (trước và sau) nơi đặt biển báo nhắc lại lệnh cấm dừng và cấm đỗ xe"
+   }
+  ],
+  "issue": "Ảnh nhỏ, chỉ thấy vạch đen thẳng đứng trên biển phụ, không rõ mũi tên ở hai đầu; suy ra S.503e vì khớp đáp án. Nên đối chiếu ảnh gốc nét hơn."
+ },
+ {
+  "number": 509,
+  "why": "Mô tô và đầu xe con nằm trên vạch kẻ đường cho người đi bộ, nơi không được đỗ. Xe tải quay đầu ngược chiều hai xe kia, tức là đỗ ở bên trái theo chiều đi của nó, trong khi chỉ được đỗ sát lề bên phải. Cả ba xe đều vi phạm.",
+  "trap": "Xe tải không đè vạch đi bộ nên dễ tưởng là đúng. Hãy nhìn hướng đầu xe: nó đỗ ngược chiều.",
+  "realDriving": "Trước khi đỗ, kiểm tra hai điều: xe cùng chiều với làn sát lề và không có phần nào của xe chạm vạch đi bộ.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 18",
+    "quote": "g) Trên phần đường dành cho người đi bộ qua đường"
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 18",
+    "quote": "chỉ được dừng xe, đỗ xe sát theo lề đường, vỉa hè phía bên phải theo chiều đi của mình"
+   }
+  ]
+ },
+ {
+  "number": 513,
+  "why": "Biển P.126 vẽ xe tải màu đỏ bên cạnh xe con màu đen: chỉ cấm ô tô tải vượt. Xe con và xe khách không thuộc loại bị cấm, được vượt cả ô tô tải. Vạch tim đường vàng đứt nét cũng cho phép cắt qua.",
+  "trap": "Xe khách to như xe tải nên dễ tưởng bị cấm. Biển này nói về ô tô tải, không nói về xe lớn nói chung.",
+  "realDriving": "Dù biển không cấm bạn, chỉ vượt khi thấy rõ làn ngược chiều trống đủ xa.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.26",
+    "quote": "Biển không có giá trị cấm các loại xe cơ giới khác vượt nhau và vượt ô tô tải"
+   },
+   {
+    "docId": "qcvn41",
+    "article": "Vạch 1.1",
+    "quote": "Xe được phép cắt qua để sử dụng làn ngược chiều từ cả hai phía"
+   }
+  ]
+ },
+ {
+  "number": 527,
+  "why": "Giữa đường là vạch vàng liền nét (vạch 1.2): không được lấn làn, không được đè lên vạch. Xe con quay đầu cắt qua vạch này nên vi phạm. Mô tô vượt xe khách nhưng vẫn ở trong nửa đường của mình.",
+  "trap": "Mô tô vượt xe khách trông có vẻ nguy hiểm, nhưng mũi tên của nó đi bên trái xe khách và không cắt qua vạch vàng.",
+  "realDriving": "Gặp vạch vàng liền thì đi tiếp đến chỗ vạch đứt hoặc nơi được phép quay đầu, đừng cắt qua dù đường đang vắng.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "Vạch 1.2",
+    "quote": "dùng để phân chia hai chiều xe chạy ngược chiều; xe không được lấn làn, không được đè lên vạch"
+   }
+  ]
+ },
+ {
+  "number": 530,
+  "why": "Bình thường phải vượt bên trái. Ngoại lệ: xe phía trước có tín hiệu rẽ trái hoặc đang rẽ trái thì được vượt bên phải. Mũi tên cho thấy xe tải đang rẽ trái, xe con đi thẳng qua bên phải nên đúng.",
+  "trap": "Dễ chọn không đúng vì nhớ quy tắc vượt bên trái. Xe trước rẽ trái chính là trường hợp ngoại lệ.",
+  "realDriving": "Đi chậm khi qua bên phải xe đang rẽ trái: thân xe có thể che người đi bộ hoặc xe từ phía đối diện.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 14",
+    "quote": "trường hợp khi xe phía trước có tín hiệu rẽ trái hoặc đang rẽ trái hoặc khi xe chuyên dùng đang làm việc trên đường mà không thể vượt bên trái thì được vượt về bên phải"
+   }
+  ],
+  "issue": "Hình đặt tại nơi đường giao nhau, trong khi Điều 14 khoản 6 điểm đ cấm vượt xe ở nơi đường giao nhau. Đáp án áp dụng ngoại lệ vượt phải ở khoản 2; cần người duyệt lưu ý mâu thuẫn này."
+ },
+ {
+  "number": 531,
+  "why": "Vạch tim đường là vạch đôi 1.4: một nét liền, một nét đứt. Nét đứt nằm về phía xe con nên xe con được cắt qua để vượt. Nét liền nằm về phía xe tải xanh nên xe này không được cắt qua.",
+  "trap": "Đừng kết luận chung cho cả hai chiều. Với vạch đôi này, mỗi xe chỉ xét nét nằm sát làn của mình.",
+  "realDriving": "Nét sát bạn là nét liền thì ở lại làn. Là nét đứt thì vẫn phải nhìn xe ngược chiều trước khi vượt.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "Vạch 1.4",
+    "quote": "Xe trên làn đường tiếp giáp với vạch đứt nét được phép cắt qua và sử dụng làn ngược chiều khi cần thiết; xe trên làn đường tiếp giáp với vạch liền nét không được lấn làn hoặc đè lên vạch"
+   }
+  ]
+ },
+ {
+  "number": 542,
+  "why": "Mũi tên cho thấy xe con quay đầu ngay trên vạch kẻ đường cho người đi bộ ở phía bên kia ngã tư. Không được quay đầu ở phần đường này, dù đèn đang xanh.",
+  "trap": "Đèn xanh chỉ cho phép đi, không cho phép quay đầu ở chỗ bị cấm.",
+  "realDriving": "Ở ngã tư, quay đầu trong khoảng trống giữa giao lộ, tránh lấy vạch đi bộ làm chỗ xoay xe.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 15",
+    "quote": "Không được quay đầu xe ở phần đường dành cho người đi bộ qua đường"
+   }
+  ]
+ },
+ {
+  "number": 543,
+  "why": "Từ dải phân cách ra lề, biển trên giá quy định: hai làn đầu cho ô tô, hai làn sau cho xe máy. Mô tô C chạy ở làn ô tô thứ hai, xe con E chạy ở làn xe máy, nên hai xe này sai làn.",
+  "trap": "Xe tải B và xe khách A đều là ô tô, đi hai làn bên trái là đúng. Mô tô D ở làn ngoài cùng cũng đúng làn xe máy.",
+  "realDriving": "Nhìn biển treo trên đúng làn của mình từ xa và chuyển làn sớm, khi vạch còn đứt nét.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "D.14",
+    "quote": "Các loại xe khác không được đi vào làn đường có đặt biển này"
+   }
+  ]
+ },
+ {
+  "number": 546,
+  "why": "Xe con A giữ nguyên làn. Xe con B đang chuyển sang làn của A, nên B phải báo hiệu, quan sát và chỉ chuyển khi đủ khoảng cách an toàn, tức là B phải nhường.",
+  "trap": "Hai xe nhìn từ phía trước nên dễ nhầm. Chỉ cần xem mũi tên: xe nào cắt qua vạch phân làn thì xe đó phải nhường.",
+  "realDriving": "Trước khi chuyển làn: bật xi nhan, nhìn gương, liếc qua vai. Có xe ở cạnh thì chờ xe đó đi qua.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 13",
+    "quote": "khi chuyển làn đường phải có tín hiệu báo trước; phải quan sát bảo đảm khoảng cách an toàn với xe phía trước, phía sau và hai bên mới được chuyển làn"
+   }
+  ]
+ },
+ {
+  "number": 548,
+  "why": "Từ dải phân cách ra lề, biển quy định: làn 1 ô tô, làn 2 ô tô và xe máy, làn 3 xe máy, làn 4 ô tô. Xe con E chạy ở làn 3 của xe máy, mô tô D chạy ở làn 4 của ô tô, nên cả hai sai làn.",
+  "trap": "Mô tô C dễ bị cho là sai vì đi giữa đường. Làn 2 có biển vẽ cả ô tô và xe máy, nên C và xe con B đều đúng.",
+  "realDriving": "Đừng mặc định làn sát lề là của xe máy. Hãy đọc biển treo trên từng làn.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "D.14",
+    "quote": "Các loại xe khác không được đi vào làn đường có đặt biển này"
+   }
+  ],
+  "issue": "Biển ngoài cùng bên phải có thêm một ký hiệu nhỏ phía trên hình ô tô (giống mũi tên đi thẳng), ảnh quá nhỏ để đọc chắc chắn. Lời giải hiểu là làn ô tô, khớp đáp án."
+ },
+ {
+  "number": 550,
+  "why": "Biển P.123a chỉ cấm rẽ trái, không cấm quay đầu. Hướng A đi qua vạch đi bộ rồi mới vòng lại trong khoảng trống của ngã tư, nên được phép.",
+  "trap": "Dễ chọn cấm quay đầu vì hình mũi tên rẽ trái bị gạch. Muốn cấm quay đầu phải có biển vẽ mũi tên hình chữ U. Hướng B vòng ngay sát vạch đi bộ, khi chưa vào ngã tư.",
+  "realDriving": "Quay đầu ở ngã tư: nhường người đi bộ và xe ngược chiều, qua hẳn vạch đi bộ rồi mới đánh hết lái.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.23",
+    "quote": "Biển không có giá trị cấm quay đầu xe"
+   }
+  ],
+  "issue": "Hình không cho thấy rõ hướng B phạm quy tắc nào: nó nằm sát trước vạch đi bộ và cắt vạch vàng đứt nét. Đáp án chỉ công nhận hướng A; cách giải thích phổ biến là B quay đầu ở khu vực vạch đi bộ."
+ },
+ {
+  "number": 552,
+  "why": "Muốn vượt phải báo cho xe trước biết bằng đèn hoặc còi, chờ đủ điều kiện an toàn rồi mới tăng tốc vượt. Hai cách còn lại đều bỏ qua bước báo hiệu và quan sát.",
+  "trap": "Đánh lái sang trái rồi tăng tốc ngay là thiếu báo hiệu. Trong hình, bên trái còn có vạch đôi vàng phân chia hai chiều, lấn sang là vào làn xe ngược chiều.",
+  "realDriving": "Giữ khoảng cách với xe tải để nhìn được phía trước. Bám sát đuôi thì thùng xe che hết tầm nhìn.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 14",
+    "quote": "Xe xin vượt phải có báo hiệu nhấp nháy bằng đèn chiếu sáng phía trước hoặc còi"
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 14",
+    "quote": "Xe xin vượt chỉ được vượt khi không có chướng ngại vật phía trước, không có xe chạy ngược chiều trong đoạn đường định vượt, xe chạy trước không có tín hiệu vượt xe khác, đã có tín hiệu rẽ phải và tránh về bên phải"
+   }
+  ],
+  "issue": "Chiều đường trong hình có hai làn cùng chiều, nên theo Điều 14 khoản 1 việc vượt áp dụng quy tắc chuyển làn của Điều 13. Không làm thay đổi đáp án."
+ },
+ {
+  "number": 554,
+  "why": "Làn sát lề có chữ XE BUÝT và vạch trắng liền là làn dành riêng: xe buýt G đi đúng. A, C, E đi trọn trong làn của mình. Xe tải D lấn vào làn xe buýt, xe con B đè lên vạch đôi vàng nên hai xe này vi phạm.",
+  "trap": "Xe con A chạy sát vạch vàng nhưng không đè lên vạch. Xe con B thì nằm hẳn trên vạch đôi liền, nên nhóm nào có B hoặc D đều sai.",
+  "realDriving": "Thấy chữ XE BUÝT trên mặt đường với vạch liền thì đừng lấn vào, kể cả khi làn đó trống.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "Vạch 2.3",
+    "quote": "Vạch giới hạn làn đường dành riêng cho một loại xe cơ giới nhất định (vạch liền nét), các loại xe khác không được đi vào làn xe này trừ những trường hợp khẩn cấp"
+   },
+   {
+    "docId": "qcvn41",
+    "article": "Vạch 1.3",
+    "quote": "Dùng để phân chia hai chiều xe chạy ngược chiều, xe không được lấn làn, không được đè lên vạch"
+   }
+  ]
+ },
+ {
+  "number": 555,
+  "why": "Xe tải đang ở ngay trước ngã tư: phía trước là vạch đi bộ và đường cắt ngang. Nơi đường giao nhau là chỗ không được vượt xe.",
+  "trap": "Làn bên trái trông trống nên dễ nghĩ vượt được. Nhưng xe tải che khuất xe và người từ bên phải đi ra.",
+  "realDriving": "Gần ngã tư mà đi sau xe tải thì giảm ga, giữ khoảng cách, qua hẳn ngã tư rồi mới tính chuyện vượt.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 14",
+    "quote": "Không được vượt xe trong trường hợp sau đây: a) Khi không bảo đảm các điều kiện quy định tại khoản 3 Điều này; b) Trên cầu hẹp có một làn đường; c) Đường cong có tầm nhìn bị hạn chế; d) Trên đường hai chiều tại khu vực đỉnh dốc có tầm nhìn bị hạn chế; đ) Nơi đường giao nhau"
+   }
+  ]
+ },
+ {
+  "number": 556,
+  "why": "Mô tô đang ở vạch đi bộ, ngay trước ngã tư. Biển tam giác ngược W.208 cũng báo giao nhau với đường ưu tiên. Nơi đường giao nhau không được vượt xe.",
+  "trap": "Mô tô nhỏ và đi sát lề nên dễ nghĩ vượt được. Quy tắc cấm vượt ở nơi giao nhau áp dụng cho mọi loại xe bị vượt.",
+  "realDriving": "Thấy tam giác ngược thì rà phanh, đi sau mô tô và sẵn sàng dừng để nhường xe trên đường ưu tiên.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 14",
+    "quote": "Không được vượt xe trong trường hợp sau đây: a) Khi không bảo đảm các điều kiện quy định tại khoản 3 Điều này; b) Trên cầu hẹp có một làn đường; c) Đường cong có tầm nhìn bị hạn chế; d) Trên đường hai chiều tại khu vực đỉnh dốc có tầm nhìn bị hạn chế; đ) Nơi đường giao nhau"
+   }
+  ]
+ },
+ {
+  "number": 557,
+  "why": "Biển P.131a (một gạch chéo) chỉ cấm đỗ, không cấm dừng, nên dừng ở B và C phía bên phải đều được. Vị trí A ở bên trái đường, trái với quy tắc dừng sát lề bên phải theo chiều đi.",
+  "trap": "Dễ loại C vì xe ở sau biển cấm. Câu hỏi nói dừng, không nói đỗ. Biển cấm cả dừng phải có hai gạch chéo.",
+  "realDriving": "Một gạch: có thể dừng nhanh cho người lên xuống. Hai gạch: đừng dừng.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.31",
+    "quote": "Biển số P.131a có hiệu lực cấm các loại xe cơ giới đỗ ở phía đường có đặt biển"
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 18",
+    "quote": "chỉ được dừng xe, đỗ xe sát theo lề đường, vỉa hè phía bên phải theo chiều đi của mình"
+   }
+  ]
+ },
+ {
+  "number": 558,
+  "why": "Biển P.130 (hai gạch chéo) cấm cả dừng và đỗ. Biển phụ có mũi tên dọc chỉ hai hướng, nên cấm cả đoạn trước biển (A) lẫn sau biển (B).",
+  "trap": "Dễ chọn A vì A nằm trước biển, mà thường biển chỉ cấm từ chỗ đặt trở đi. Biển phụ ở đây làm lệnh cấm có tác dụng cả hai phía.",
+  "realDriving": "Thấy xe khác đang đậu dưới biển cấm cũng đừng làm theo. Đi tiếp và tìm chỗ khác.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "B.30",
+    "quote": "Biển có hiệu lực cấm các loại xe cơ giới dừng và đỗ ở phía đường có đặt biển"
+   },
+   {
+    "docId": "qcvn41",
+    "article": "F.3",
+    "quote": "Biển số S.503e để chỉ đồng thời hai hướng tác dụng (trước và sau) nơi đặt biển báo nhắc lại lệnh cấm dừng và cấm đỗ xe"
+   }
+  ],
+  "issue": "Biển phụ trong ảnh rất mờ, chỉ thấy vạch thẳng đứng trên nền trắng; suy ra S.503e vì khớp đáp án. Nên đối chiếu ảnh gốc nét hơn."
+ },
+ {
+  "number": 564,
+  "why": "Xe hỏng chắn phần đường bên phải, muốn qua phải lấn sang trái. Vì vậy phải quan sát trước và sau, đủ an toàn mới báo hiệu bằng đèn hoặc còi rồi vượt qua.",
+  "trap": "Đánh lái sang trái ngay là phản xạ dễ mắc: có thể đâm vào xe ngược chiều hoặc xe đang vượt từ phía sau. Hình cũng không có biển hay vạch nào cấm vượt.",
+  "realDriving": "Giảm tốc độ từ xa, chừa khoảng cách rộng với xe hỏng vì người đứng cạnh có thể bất ngờ bước ra.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 14",
+    "quote": "Xe xin vượt phải có báo hiệu nhấp nháy bằng đèn chiếu sáng phía trước hoặc còi"
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 14",
+    "quote": "Xe xin vượt chỉ được vượt khi không có chướng ngại vật phía trước, không có xe chạy ngược chiều trong đoạn đường định vượt, xe chạy trước không có tín hiệu vượt xe khác, đã có tín hiệu rẽ phải và tránh về bên phải"
+   }
+  ]
+ },
+ {
+  "number": 566,
+  "why": "Xe con B đè lên vạch đôi vàng liền phân chia hai chiều đường. Xe tải D lấn qua vạch trắng liền vào làn có chữ XE BUÝT. Các xe còn lại đi đúng làn.",
+  "trap": "Xe buýt G ở làn sát lề là đúng vì đó là làn dành riêng cho nó. Xe con A và C đi sát vạch vàng nhưng không đè lên vạch.",
+  "realDriving": "Giữ xe ở giữa làn. Đi cạnh xe lớn, đừng né sang trái đến mức đè vạch vàng.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "Vạch 1.3",
+    "quote": "Dùng để phân chia hai chiều xe chạy ngược chiều, xe không được lấn làn, không được đè lên vạch"
+   },
+   {
+    "docId": "qcvn41",
+    "article": "Vạch 2.3",
+    "quote": "Vạch giới hạn làn đường dành riêng cho một loại xe cơ giới nhất định (vạch liền nét), các loại xe khác không được đi vào làn xe này trừ những trường hợp khẩn cấp"
+   }
+  ]
+ },
+ {
+  "number": 577,
+  "why": "Đoàn xe đạp chiếm làn của bạn, muốn vượt phải lấn sang trái, nhưng bên trái đang có ô tô ở làn ngược chiều. Chỉ được vượt khi đoạn đường định vượt không có xe ngược chiều, nên phải đi chậm phía sau.",
+  "trap": "Tăng tốc lấn sang trái là đi thẳng vào làn xe ngược chiều, lại phải chạy lâu ở đó vì đoàn xe đạp kéo dài.",
+  "realDriving": "Đi chậm, giữ khoảng cách rộng, không bấm còi thúc: người đi xe đạp giật mình rất dễ loạng choạng.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 14",
+    "quote": "Xe xin vượt chỉ được vượt khi không có chướng ngại vật phía trước, không có xe chạy ngược chiều trong đoạn đường định vượt, xe chạy trước không có tín hiệu vượt xe khác, đã có tín hiệu rẽ phải và tránh về bên phải"
+   }
+  ],
+  "issue": "Bốn văn bản nguồn không có quy định riêng cấm vượt đoàn người đi xe đạp có tổ chức. Lời giải dựa vào điều kiện vượt xe và ô tô bên trái trong hình, hiểu là xe ngược chiều."
+ },
+ {
+  "number": 578,
+  "why": "Xe lùi vào chỗ đỗ là chướng ngại trên làn của bạn. Phía sau trống thì có thể chuyển sang làn trái như xe con phía trước. Có xe sau xin vượt thì chưa được chuyển, phải giảm tốc độ, ở lại làn và dừng khi cần. Vì vậy cả hai cách xử lý này đều đúng.",
+  "trap": "Tăng tốc trên làn của mình là lao về phía xe đang lùi.",
+  "realDriving": "Thấy xe sáng đèn lùi thì nhả ga ngay, nhìn gương trái rồi mới quyết định chuyển làn hay dừng chờ.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 13",
+    "quote": "khi chuyển làn đường phải có tín hiệu báo trước; phải quan sát bảo đảm khoảng cách an toàn với xe phía trước, phía sau và hai bên mới được chuyển làn"
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 12",
+    "quote": "phải quan sát, giảm tốc độ hoặc dừng lại để bảo đảm an toàn trong các trường hợp sau đây: a) Tại nơi có vạch kẻ đường hoặc báo hiệu khác dành cho người đi bộ hoặc tại nơi mà người đi bộ, xe lăn của người khuyết tật đang qua đường; b) Có báo hiệu cảnh báo nguy hiểm hoặc có chướng ngại vật trên đường"
+   }
+  ]
+ },
+ {
+  "number": 579,
+  "why": "Xe tải nhỏ màu trắng đang lùi ra, chắn ngang phần đường phía trước, và người lái xe đó khó nhìn thấy bạn. Gặp chướng ngại trên đường phải giảm tốc độ, dừng lại khi cần.",
+  "trap": "Bấm còi rồi đi tiếp là đánh cược rằng người đang lùi nghe và dừng kịp. Lấn sang nửa đường bên trái thì có thể gặp xe ngược chiều.",
+  "realDriving": "Dừng cách một quãng đủ cho xe đó lùi ra và chỉnh lái, đừng áp sát.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 12",
+    "quote": "phải quan sát, giảm tốc độ hoặc dừng lại để bảo đảm an toàn trong các trường hợp sau đây: a) Tại nơi có vạch kẻ đường hoặc báo hiệu khác dành cho người đi bộ hoặc tại nơi mà người đi bộ, xe lăn của người khuyết tật đang qua đường; b) Có báo hiệu cảnh báo nguy hiểm hoặc có chướng ngại vật trên đường"
+   }
+  ]
+ },
+ {
+  "number": 580,
+  "why": "Xe xanh đang vượt, chạy ngược chiều trên làn của bạn nên có nguy cơ đâm trực diện. Phải giảm tốc độ và nép sát bên phải để xe xanh có chỗ và thời gian trở về làn.",
+  "trap": "Xe xanh sai nhưng giữ nguyên tốc độ thì vẫn có thể đâm nhau. Nép sang trái là đi vào làn của xe vàng và đúng hướng xe xanh sẽ trở về.",
+  "realDriving": "Phanh ngay, nép phải, sẵn sàng dừng hẳn. Tránh va chạm quan trọng hơn chuyện ai đúng.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 17",
+    "quote": "hai xe đi ngược chiều tránh nhau, người điều khiển phương tiện tham gia giao thông đường bộ phải giảm tốc độ và cho xe đi về bên phải theo chiều xe chạy của mình"
+   }
+  ]
+ },
+ {
+  "number": 581,
+  "why": "Đèn xi nhan trái của xe tải đang sáng và xe bắt đầu chếch sang làn bên trái. Khi xe cùng chiều phía trước xin đường, phải giảm tốc độ chờ xe đó chuyển làn xong.",
+  "trap": "Vượt lên lúc này là đi vào đúng khoảng trống xe tải sắp chiếm. Bấm còi không chắc giúp tài xế thấy bạn trong điểm mù.",
+  "realDriving": "Thấy xe tải bật xi nhan thì nhả ga, giãn khoảng cách đến khi nhìn thấy gương của xe đó.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 12",
+    "quote": "phải quan sát, giảm tốc độ hoặc dừng lại để bảo đảm an toàn trong các trường hợp sau đây"
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 12",
+    "quote": "khi có tín hiệu xin đường, tín hiệu khẩn cấp của xe đi cùng chiều phía trước"
+   }
+  ]
+ },
+ {
+  "number": 592,
+  "why": "Đèn đỏ ở đường ngang đang sáng và tàu đang tới, nên phải dừng trước vạch dừng xe. Xe con dừng trước vạch là đúng. Mô tô đã vượt qua vạch, chỉ còn cách đường ray 3 m theo hình.",
+  "trap": "Mô tô cũng đứng yên và chưa lên đường ray nên dễ tưởng là đúng. Mốc để xét là vạch dừng, không phải mép đường ray.",
+  "realDriving": "Dừng hẳn sau vạch, giữ phanh hoặc về P và kéo phanh tay để xe số tự động không tự bò về phía đường ray.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 24",
+    "quote": "Khi có hiệu lệnh của nhân viên gác chắn, đèn đỏ sáng nhấp nháy, chuông kêu, chắn đường bộ đang dịch chuyển hoặc đã đóng, người tham gia giao thông đường bộ phải dừng lại về bên phải đường của mình, trước vạch dừng xe"
+   }
+  ]
+ },
+ {
+  "number": 594,
+  "why": "Hướng 1 giữ xe ở nửa đường bên phải cho đến khi vào nơi giao nhau rồi mới rẽ trái. Hướng 2 cắt qua vạch giữa đường từ sớm, chạy vào nửa đường của xe ngược chiều.",
+  "trap": "Hướng 2 ngắn hơn nên dễ bị chọn theo thói quen cắt góc. Vạch vàng đứt nét không biến phần đường bên trái thành lối đi tắt để rẽ.",
+  "realDriving": "Rẽ trái: đi chậm tới gần giữa giao lộ, nhìn hết đường bên trái rồi mới đánh lái, đừng ôm sát góc trái.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 10",
+    "quote": "Người tham gia giao thông đường bộ phải đi bên phải theo chiều đi của mình, đi đúng làn đường, phần đường quy định"
+   }
+  ]
+ },
+ {
+  "number": 595,
+  "why": "Gặp xe ngược chiều phải dùng đèn chiếu gần để không làm lóa mắt người ta. Xe ngược chiều đang tới gần và đèn pha làm bạn khó nhìn, nên cũng không được vượt: giảm tốc độ, đi sau xe phía trước.",
+  "trap": "Giữ đèn chiếu gần nhưng tăng tốc để vượt vẫn sai: phần đèn đúng, còn vượt khi có xe ngược chiều là sai.",
+  "realDriving": "Bị chói thì đừng nhìn thẳng vào đèn, nhìn theo mép đường bên phải và nhả ga. Đừng bật pha để trả đũa.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 20",
+    "quote": "phải tắt đèn chiếu xa, bật đèn chiếu gần trong các trường hợp sau đây: a) Khi gặp người đi bộ qua đường; b) Khi đi trên các đoạn đường qua khu đông dân cư có hệ thống chiếu sáng đang hoạt động; c) Khi gặp xe đi ngược chiều"
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 14",
+    "quote": "Xe xin vượt chỉ được vượt khi không có chướng ngại vật phía trước, không có xe chạy ngược chiều trong đoạn đường định vượt, xe chạy trước không có tín hiệu vượt xe khác, đã có tín hiệu rẽ phải và tránh về bên phải"
+   }
+  ]
+ },
+ {
+  "number": 596,
+  "why": "Rào chắn đang dịch chuyển cùng đèn đỏ là lệnh dừng, không cần chờ rào đóng hẳn. Phải dừng trước rào chắn, trước vạch dừng xe.",
+  "trap": "Không thấy tàu không có nghĩa là được qua: rào đang chạy tức là tàu sắp tới, và xe có thể bị kẹt giữa hai rào.",
+  "realDriving": "Thấy đèn đỏ hoặc nghe chuông ở đường ngang là phanh ngay, đừng cố qua nốt.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 24",
+    "quote": "Khi có hiệu lệnh của nhân viên gác chắn, đèn đỏ sáng nhấp nháy, chuông kêu, chắn đường bộ đang dịch chuyển hoặc đã đóng, người tham gia giao thông đường bộ phải dừng lại về bên phải đường của mình, trước vạch dừng xe"
+   }
+  ]
+ },
+ {
+  "number": 597,
+  "why": "Phía trước xe đỏ có làn tăng tốc bên phải, nhưng mũi tên cho thấy xe cắt chéo thẳng vào làn cao tốc, chen giữa xe xanh và xe tải nhỏ. Phải chạy trên làn tăng tốc trước, nhường xe đang chạy rồi mới nhập làn.",
+  "trap": "Xe đỏ có bật tín hiệu nên dễ tưởng đúng. Bật tín hiệu chỉ là xin vào, không thay cho việc nhường đường và dùng làn tăng tốc.",
+  "realDriving": "Đi dọc làn tăng tốc để lấy tốc độ, chọn khoảng trống phía sau một xe rồi nhập vào thoai thoải.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 25",
+    "quote": "nếu có làn đường tăng tốc thì phải cho xe chạy trên làn đường đó trước khi nhập vào làn đường của đường cao tốc"
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 25",
+    "quote": "phải nhường đường cho xe đang chạy trên đường, quan sát xe phía sau bảo đảm khoảng cách an toàn mới cho xe nhập vào làn đường sát bên phải"
+   }
+  ]
+ },
+ {
+  "number": 598,
+  "why": "Xe xanh ngay trước xe đỏ đang vượt xe tải. Khi xe chạy trước có tín hiệu vượt xe khác thì xe sau chưa được vượt, phải chờ xe xanh vượt xong và về làn.",
+  "trap": "Vạch giữa đường đứt nét chỉ cho phép cắt qua khi đủ điều kiện, không cho phép hai xe nối nhau hoặc vượt chồng lên nhau.",
+  "realDriving": "Đừng bám đuôi xe đang vượt: xe đó che tầm nhìn, và nếu nó phải lùi về làn thì bạn không còn chỗ.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 14",
+    "quote": "Xe xin vượt chỉ được vượt khi không có chướng ngại vật phía trước, không có xe chạy ngược chiều trong đoạn đường định vượt, xe chạy trước không có tín hiệu vượt xe khác, đã có tín hiệu rẽ phải và tránh về bên phải"
+   }
+  ]
+ },
+ {
+  "number": 599,
+  "why": "Vạch tim đường là vạch đôi 1.4, nét đứt nằm về phía xe vàng nên xe này được cắt qua để vượt. Xe vàng vượt bên trái xe đỏ, làn ngược chiều đang trống, rồi trở về làn cũ.",
+  "trap": "Thấy có nét liền trong vạch đôi nên dễ cho là cấm. Nét liền nằm ở phía chiều ngược lại, chỉ cấm xe của chiều đó lấn sang.",
+  "realDriving": "Vượt xong, thấy trọn xe vừa vượt trong gương giữa rồi mới bật xi nhan phải và về làn.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "qcvn41",
+    "article": "Vạch 1.4",
+    "quote": "Xe trên làn đường tiếp giáp với vạch đứt nét được phép cắt qua và sử dụng làn ngược chiều khi cần thiết; xe trên làn đường tiếp giáp với vạch liền nét không được lấn làn hoặc đè lên vạch"
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 14",
+    "quote": "Khi vượt các xe phải vượt bên trái"
+   }
+  ]
+ },
+ {
+  "number": 600,
+  "why": "Xe container đang rẽ phải ngay tại ngã tư, nơi không được vượt. Khi rẽ, rơ moóc quét vào phía trong góc cua và thân xe che tầm nhìn, nên xe phía sau phải giảm tốc độ chờ rẽ xong.",
+  "trap": "Khoảng trống bên phải là bẫy nguy hiểm nhất: đầu xe vòng rộng ra ngoài, sau đó bánh rơ moóc ép sát vào góc bên phải.",
+  "realDriving": "Dừng cách xa phía sau, không đứng cạnh thân xe container. Nếu không thấy gương của xe thì tài xế cũng không thấy bạn.",
+  "basis": "law",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 14",
+    "quote": "Không được vượt xe trong trường hợp sau đây: a) Khi không bảo đảm các điều kiện quy định tại khoản 3 Điều này; b) Trên cầu hẹp có một làn đường; c) Đường cong có tầm nhìn bị hạn chế; d) Trên đường hai chiều tại khu vực đỉnh dốc có tầm nhìn bị hạn chế; đ) Nơi đường giao nhau"
+   }
+  ]
+ }
+]

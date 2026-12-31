@@ -1,0 +1,162 @@
+[
+ {
+  "number": 454,
+  "verdict": "ok",
+  "reason": "Biển ghi CSGT; E.39 nêu nguyên văn việc giảm tốc độ và không vượt."
+ },
+ {
+  "number": 455,
+  "verdict": "ok",
+  "reason": "Biển vòng xuyến ba mũi tên; D.3 điểm b nêu nguyên văn việc bắt buộc."
+ },
+ {
+  "number": 456,
+  "verdict": "ok",
+  "reason": "Biển 2 ghi ĐỊA PHẬN HÀ NAM Km 215+700; E.19 đúng."
+ },
+ {
+  "number": 457,
+  "verdict": "ok",
+  "reason": "Biển 1 và 3 là sơ đồ I.447, Biển 2 tròn là R.308; E.50 đúng."
+ },
+ {
+  "number": 458,
+  "verdict": "ok",
+  "reason": "Biển 1 là I.447; Biển 2 rẽ trái, Biển 3 rẽ phải đúng như hình."
+ },
+ {
+  "number": 459,
+  "verdict": "ok",
+  "reason": "Biển 1 và 2 là R.308, Biển 3 là W.237; D.8 và C.37 khớp."
+ },
+ {
+  "number": 460,
+  "verdict": "ok",
+  "reason": "Nhánh thẳng ca rô, đường chính cong trái, ghi 300 m; E.51 đúng."
+ },
+ {
+  "number": 461,
+  "verdict": "ok",
+  "reason": "Bốn loại xe trên biển đúng hình; D.14 điểm b cho phép chuyển làn gần nơi giao nhau."
+ },
+ {
+  "number": 462,
+  "verdict": "ok",
+  "reason": "Hình ô tô nhìn từ phía trước là R.403a, dành cho các loại ô tô theo D.11."
+ },
+ {
+  "number": 463,
+  "verdict": "ok",
+  "reason": "Hình xe con nhìn ngang là R.403d; D.11 điểm d và l loại trừ xe khác."
+ },
+ {
+  "number": 464,
+  "verdict": "ok",
+  "reason": "Biển 2 ghi KẾT THÚC và không có khoảng cách nên là IE.453b; Điều 47 đúng."
+ },
+ {
+  "number": 465,
+  "verdict": "ok",
+  "reason": "Biển ghi NHẬP LÀN và 250 m; Điều 47 mục 47.18 đúng với IE.467b."
+ },
+ {
+  "number": 466,
+  "verdict": "ok",
+  "reason": "Cả hai biển đều ghi NHẬP LÀN; mục 47.18 nêu cả IE.467a và IE.467b."
+ },
+ {
+  "number": 467,
+  "verdict": "ok",
+  "reason": "Tên, ký hiệu CT.01, số 100 và 60 đúng hình; mục 47.3 nêu đủ nội dung."
+ },
+ {
+  "number": 468,
+  "verdict": "ok",
+  "reason": "Bốn biểu tượng đúng thứ tự; mục 47.7 nêu ba dịch vụ chính và trạm sửa chữa."
+ },
+ {
+  "number": 469,
+  "verdict": "ok",
+  "reason": "Biển ghi TRẠM KTTT và 750 m, không có mũi tên; mục 47.14 đúng với IE.463a."
+ },
+ {
+  "number": 470,
+  "verdict": "ok",
+  "reason": "Biển 1 có vạch dốc xuống bên trái; mục 47.19 đúng với IE.468a."
+ },
+ {
+  "number": 471,
+  "verdict": "ok",
+  "reason": "Biển 3 có vạch dốc xuống bên phải; mục 47.19 đúng với IE.468c."
+ },
+ {
+  "number": 472,
+  "verdict": "ok",
+  "reason": "Biển 2 có vạch dốc về cả hai phía; mục 47.19 đúng với IE.468b."
+ },
+ {
+  "number": 473,
+  "verdict": "ok",
+  "reason": "Biển 1 chỉ sang phải, Biển 3 chỉ sang trái, đều là IE.469; mục 47.20 đúng."
+ },
+ {
+  "number": 474,
+  "verdict": "ok",
+  "reason": "Biển 2 là IE.468b, Biển 1 là IE.469 chỉ sang phải; mục 47.19 đúng."
+ },
+ {
+  "number": 475,
+  "verdict": "ok",
+  "reason": "Một mũi nhọn đen chỉ sang phải; mục 47.20 khớp nguyên văn đáp án."
+ },
+ {
+  "number": 476,
+  "verdict": "ok",
+  "reason": "Vạch 3 có hướng thẳng và phải, Vạch 2 thẳng và trái, Vạch 1 chỉ phải; vạch 9.3 đúng."
+ },
+ {
+  "number": 477,
+  "verdict": "ok",
+  "reason": "Vạch 1, 2 màu trắng, Vạch 3 vàng đôi; vạch 2.1 và 2.2 đúng."
+ },
+ {
+  "number": 478,
+  "verdict": "ok",
+  "reason": "Chỉ Vạch 2 vừa vàng vừa liền nét; vạch 1.2 đúng."
+ },
+ {
+  "number": 479,
+  "verdict": "ok",
+  "reason": "Vạch 1 và 3 màu vàng, Vạch 2 màu trắng; vạch 1.1 và 1.2 đúng."
+ },
+ {
+  "number": 480,
+  "verdict": "ok",
+  "reason": "Cả ba vạch màu vàng: đứt, liền, đôi liền; vạch 1.1 đến 1.3 đúng."
+ },
+ {
+  "number": 481,
+  "verdict": "ok",
+  "reason": "Hai vạch trắng đứt và liền; vạch 2.1 và 2.2 đúng."
+ },
+ {
+  "number": 482,
+  "verdict": "ok",
+  "reason": "Vạch 1 vàng đứt, Vạch 2 trắng liền, Vạch 3 trắng đứt; vạch 1.1 và 2.1 cho cắt qua."
+ },
+ {
+  "number": 483,
+  "verdict": "ok",
+  "reason": "Hình có các cặp mũi nhọn, cụm cách nhau 50 m; vạch 7.8 đúng."
+ },
+ {
+  "number": 484,
+  "verdict": "ok",
+  "reason": "Hình thoi nằm trước vạch đi bộ qua đường; vạch 7.6 đúng."
+ },
+ {
+  "number": 485,
+  "verdict": "ok",
+  "reason": "Vạch vàng gãy khúc chữ M; vạch 9.2 đúng, kể cả việc xe khác không được dừng, đỗ."
+ }
+]
