@@ -41,12 +41,56 @@ export type ConfusionGroup = {
   members: { questionId: string; label: string }[];
 };
 
+export type ExamConfig = {
+  id: string;
+  validFrom: string;
+  validTo?: string;
+  total: number;
+  minutes: number;
+  pass: number;
+  /** Correct answers wanted in practice before the app says "ready". */
+  ready: number;
+  criticalFail: boolean;
+  /** Questions per chapter, plus "critical" where one serious-safety question is drawn separately. */
+  distribution: Record<string, number>;
+  distributionOfficial: boolean;
+};
+
+/** Written once when an exam ends. */
+export type ExamResult = {
+  id: string;
+  configId: string;
+  packId: string;
+  startedAt: string;
+  finishedAt: string;
+  questionIds: string[];
+  answers: (number | null)[];
+  correct: number;
+  criticalMissed: boolean;
+  passed: boolean;
+  timedOut: boolean;
+  deviceId: string;
+};
+
+/** Written for this app, not an official question. */
+export type LawCard = {
+  id: string;
+  category: 'criminal' | 'fines' | 'points' | 'prevention';
+  question: string;
+  answer: string;
+  citations: { docId: string; article: string; quote: string }[];
+  status: 'verified' | 'needs_review';
+  caveat?: string;
+};
+
 export type Pack = {
   id: string;
   title: string;
   topicOrder: Topic[];
   documents: Record<string, { title: string; version: string }>;
   groups: ConfusionGroup[];
+  exams: ExamConfig[];
+  cards: LawCard[];
   questions: Question[];
 };
 

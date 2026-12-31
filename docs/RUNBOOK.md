@@ -22,6 +22,8 @@ Tiến độ chỉ nằm trong máy. Xóa app hoặc xóa dữ liệu trang web 
 
 - **Cài đặt và sao lưu → Sao lưu**: iPhone mở menu chia sẻ, chọn **Lưu vào Tệp**. Trên máy tính thì file được tải về.
 - **Chọn file sao lưu**: gộp vào dữ liệu đang có, không ghi đè, nhập lại nhiều lần không bị trùng.
+- Từ Giai đoạn 4, file sao lưu có thêm kết quả thi thử (`version` 2). App mới vẫn đọc được file cũ; app cũ từ chối file mới. Mở app khi có mạng trên cả hai máy để cập nhật trước khi gộp.
+- Đề đang làm dở không nằm trong file sao lưu.
 - Không đưa file sao lưu lên repo này (repo công khai).
 
 ## Sửa giải thích, cập nhật văn bản luật
@@ -34,6 +36,10 @@ Sửa một câu giải thích:
 4. Chạy `pytest`, commit và push.
 
 Câu còn thiếu căn cứ được ghi trong `data/work/phase3/doubts.json`; lời ở đó hiện cho người học.
+
+Sửa thẻ "Luật và hậu quả": sửa `data/work/phase4/cards.json`, chạy `phase4.py check` rồi `build_pack.py`. Thẻ vừa sửa hiện "Chưa xác minh" cho đến khi có người khác đọc lại và chạy `phase4.py seal`.
+
+Khi cấu trúc đề thi thay đổi: sửa `data/config/exams.json` (số câu, thời gian, điểm đạt, phân bổ, ngày hiệu lực), chạy `build_pack.py`, `pytest`, `npm test`. Không xóa cấu hình cũ khi người học có thể đang làm dở đề theo cấu hình đó.
 
 Khi văn bản luật thay đổi:
 

@@ -71,6 +71,22 @@ def is_cut(citation: dict) -> bool:
     return bool(rest) and quote[-1] not in ".;:" and rest[0] not in ".;:"
 
 
+def citation_problems(c: dict) -> list[str]:
+    found = []
+    where = f"{c.get('docId')} {c.get('article')}"
+    if set(c) != {"docId", "article", "quote"}:
+        found.append(f"citation {where}: needs exactly docId, article, quote")
+    elif c["docId"] not in json.loads(INDEX.read_text()):
+        found.append(f"citation {where}: unknown document")
+    elif (body := sections(c["docId"]).get(c["article"])) is None:
+        found.append(f"citation {where}: no such article")
+    elif not QUOTE[0] <= len(c["quote"]) <= QUOTE[1]:
+        found.append(f"citation {where}: quote length {len(c['quote'])} outside {QUOTE}")
+    elif not whole_quotes(c["quote"], body):
+        found.append(f"citation {where}: quote is not in the article word for word, or a negation before it was cut off")
+    return found
+
+
 def problems(item: dict, known: dict[int, dict]) -> list[str]:
     """Everything wrong with one drafted explanation, in words an author can act on."""
     found = []
@@ -96,18 +112,7 @@ def problems(item: dict, known: dict[int, dict]) -> list[str]:
         found.append("citations are required for basis law, and only there")
     if basis == "unverified" and not item.get("issue"):
         found.append("unverified needs an issue saying what is missing")
-    for c in citations:
-        where = f"{c.get('docId')} {c.get('article')}"
-        if set(c) != {"docId", "article", "quote"}:
-            found.append(f"citation {where}: needs exactly docId, article, quote")
-        elif c["docId"] not in json.loads(INDEX.read_text()):
-            found.append(f"citation {where}: unknown document")
-        elif (body := sections(c["docId"]).get(c["article"])) is None:
-            found.append(f"citation {where}: no such article")
-        elif not QUOTE[0] <= len(c["quote"]) <= QUOTE[1]:
-            found.append(f"citation {where}: quote length {len(c['quote'])} outside {QUOTE}")
-        elif not whole_quotes(c["quote"], body):
-            found.append(f"citation {where}: quote is not in the article word for word, or a negation before it was cut off")
+    found += [text for c in citations for text in citation_problems(c)]
     return found
 
 

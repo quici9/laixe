@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { db } from '../core/db';
 import type { Confidence, Pack, Question } from '../core/types';
 import { ExplanationView } from './ExplanationView';
-import { packUrl } from './platform';
+import { Figure } from './Figure';
 
 type Props = {
   question: Question;
@@ -17,13 +17,10 @@ type Props = {
 };
 
 export function QuestionView({ question, pack, options, repeated, result, saveFailed, settling, onChoose, onNext }: Props) {
-  const zoom = useRef<HTMLDialogElement>(null);
   const report = useRef<HTMLDialogElement>(null);
   const heading = useRef<HTMLHeadingElement>(null);
   const verdict = useRef<HTMLParagraphElement>(null);
   const correct = useRef<HTMLLIElement>(null);
-  const [large, setLarge] = useState(false);
-  const image = question.images[0] && packUrl(`images/${question.images[0]}`);
   const tags = [
     repeated && 'Hỏi lại',
     question.critical && 'Dễ gây tai nạn',
@@ -49,11 +46,7 @@ export function QuestionView({ question, pack, options, repeated, result, saveFa
       <main className="question">
         <p className="hint">{[`Câu ${question.number}`, ...tags].join(' · ')}</p>
         <h1 ref={heading} tabIndex={-1}>{question.text}</h1>
-        {image && (
-          <button className="figure" onClick={() => zoom.current?.showModal()} aria-label="Phóng to hình">
-            <img src={image} alt={`Hình của câu ${question.number}`} />
-          </button>
-        )}
+        <Figure question={question} />
         <ol className="options">
           {options.map((o, i) => {
             const right = result && o.key === question.correct;
@@ -86,12 +79,8 @@ export function QuestionView({ question, pack, options, repeated, result, saveFa
                 <p className="hint">{question.lawNote.provision}</p>
               </aside>
             )}
-            {missed && image && (
-              // The figure above has scrolled away, and the explanation talks about it.
-              <button className="figure again" onClick={() => zoom.current?.showModal()} aria-label="Xem lại hình">
-                <img src={image} alt="" />
-              </button>
-            )}
+            {/* The figure above has scrolled away, and the explanation talks about it. */}
+            {missed && <Figure question={question} again />}
             <ExplanationView question={question} pack={pack} />
           </div>
         )}
@@ -116,14 +105,6 @@ export function QuestionView({ question, pack, options, repeated, result, saveFa
         )}
       </footer>
 
-      {image && (
-        <dialog className="zoom" ref={zoom} onClose={() => setLarge(false)} aria-label="Hình phóng to">
-          <div className={large ? 'large' : undefined}>
-            <img src={image} alt={`Hình của câu ${question.number}`} onClick={() => setLarge(!large)} />
-          </div>
-          <button className="secondary" onClick={() => zoom.current?.close()}>Đóng</button>
-        </dialog>
-      )}
       <ReportDialog dialog={report} questionId={question.id} />
     </>
   );

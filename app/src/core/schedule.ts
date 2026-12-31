@@ -23,12 +23,12 @@ export function compareReviews(a: Review, b: Review): number {
 const toLocalClock = (d: Date) => new Date(d.getTime() - d.getTimezoneOffset() * 60_000);
 
 /**
- * Rebuild every card from the review log. The result does not depend on input order.
+ * The answers that count, oldest first, whatever the input order.
  * Within one day, repeating a question is practice and does not postpone it:
  * only the first answer counts, or a later wrong one after a right one.
  */
-export function replay(reviews: Review[]): Map<string, Card> {
-  const cards = new Map<string, Card>();
+function counted(reviews: Review[]): { review: Review; at: Date }[] {
+  const out: { review: Review; at: Date }[] = [];
   const seen = new Set<string>();
   const last = new Map<string, { day: string; correct: boolean }>();
   for (const r of [...reviews].sort(compareReviews)) {
@@ -39,10 +39,24 @@ export function replay(reviews: Review[]): Map<string, Card> {
     const previous = last.get(r.questionId);
     if (previous?.day === day && (r.correct || !previous.correct)) continue;
     last.set(r.questionId, { day, correct: r.correct });
-    const card: Card = cards.get(r.questionId) ?? createEmptyCard(at);
-    cards.set(r.questionId, scheduler.next(card, at, toGrade(r)).card);
+    out.push({ review: r, at });
+  }
+  return out;
+}
+
+/** Rebuild every card from the review log. */
+export function replay(reviews: Review[]): Map<string, Card> {
+  const cards = new Map<string, Card>();
+  for (const { review, at } of counted(reviews)) {
+    const card: Card = cards.get(review.questionId) ?? createEmptyCard(at);
+    cards.set(review.questionId, scheduler.next(card, at, toGrade(review)).card);
   }
   return cards;
+}
+
+/** The latest answer that counts, per question. A miss repaired minutes later is still a miss. */
+export function lastCounted(reviews: Review[]): Map<string, Review> {
+  return new Map(counted(reviews).map(({ review }) => [review.questionId, review]));
 }
 
 /** A card is due for the whole local day on which its due time falls. */

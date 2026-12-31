@@ -1,4 +1,5 @@
 import type { Pack, Question } from '../core/types';
+import { Citations } from './Citations';
 
 export function ExplanationView({ question, pack }: { question: Question; pack: Pack }) {
   const e = question.explanation;
@@ -17,13 +18,7 @@ export function ExplanationView({ question, pack }: { question: Question; pack: 
       {group && <><h2>Dễ nhầm: {group.title}{group.status !== 'verified' && ' (chưa xác minh)'}</h2><p>{group.difference}</p></>}
       {e.realDriving && <><h2>Khi lái thật <small>lời khuyên, không phải luật</small></h2><p>{e.realDriving}</p></>}
       {e.basis === 'technical' && <p className="hint">Kiến thức kỹ thuật, không dẫn điều luật.</p>}
-      {e.citations.map((c) => (
-        <details key={`${c.docId}:${c.article}:${c.quote}`}>
-          <summary>Căn cứ: {c.article.replace(/^([A-K]\.\d)/, 'Mục $1')}, {pack.documents[c.docId]?.title}</summary>
-          <blockquote>{c.quote}</blockquote>
-          <p className="hint">{pack.documents[c.docId]?.version}</p>
-        </details>
-      ))}
+      <Citations items={e.citations} pack={pack} />
     </section>
   );
 }

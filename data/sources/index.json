@@ -111,5 +111,61 @@
         "sha256": "21bf8bcda2bc5dffcd0db2a1112f54cdd663d3c7cabb988a68d0ce45873cc79a"
       }
     ]
+  },
+  "blhs": {
+    "title": "Bộ luật Hình sự 36/2026/QH16",
+    "version": "Hiệu lực từ 01/3/2027",
+    "checkedAt": "2026-12-31",
+    "footnoteBelow": 9,
+    "startAt": "Điều 1. Nhiệm vụ",
+    "files": [
+      {
+        "name": "hs-bl36.pdf",
+        "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/12/22/472086-1797911249_v1_1797911454_signed.pdf",
+        "sha256": "e876070eea00371120108574e07361884e089296deae017b908a0b5c0b361055"
+      }
+    ]
+  },
+  "nd81": {
+    "title": "Nghị định 81/2026/NĐ-CP về xử phạt giao thông đường sắt",
+    "version": "Hiệu lực từ 15/5/2026",
+    "checkedAt": "2026-12-31",
+    "footnoteBelow": 9,
+    "startAt": "Điều 1. Phạm vi",
+    "files": [
+      {
+        "name": "hc-cb81.pdf",
+        "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/4/8/469163-1775443026_v1_1775610372_signed.pdf",
+        "sha256": "9cc33db112af1cbc2ac6292d79333e5223e9a40b4b720ce16c06c394b2a7ecd0"
+      }
+    ]
+  },
+  "nd67": {
+    "title": "Nghị định 67/2023/NĐ-CP về bảo hiểm bắt buộc",
+    "version": "Hiệu lực từ 06/9/2023. Nghị định 220/2026/NĐ-CP đổi cụm từ \"người thứ ba\" thành \"bên thứ ba\"",
+    "checkedAt": "2026-12-31",
+    "footnoteBelow": 9,
+    "startAt": "Điều 1. Phạm vi",
+    "files": [
+      {
+        "name": "hc-cb67-1.pdf",
+        "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2023/9/40096/46430-1-20231017-101867-2023-nd-cp.pdf",
+        "sha256": "19a1de3a974866c90498f3478597798a08892ed6f73d4c461c3f1ef5f41253c8"
+      }
+    ]
+  },
+  "nd279": {
+    "title": "Nghị định 279/2025/NĐ-CP về Quỹ giảm thiểu thiệt hại tai nạn giao thông đường bộ",
+    "version": "Hiệu lực từ 15/12/2025",
+    "checkedAt": "2026-12-31",
+    "footnoteBelow": 9,
+    "startAt": "Điều 1. Phạm vi",
+    "files": [
+      {
+        "name": "hc-cb279.pdf",
+        "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/10/46453/59467-1-20251535-1536279-2025-nd-cp.pdf",
+        "sha256": "7aeaef6550cf4a71bcab8daac052ef9554bb7d63340e9c89d0ab20e6b494b452"
+      }
+    ]
   }
 }

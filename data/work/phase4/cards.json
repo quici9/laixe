@@ -1,0 +1,890 @@
+[
+ {
+  "id": "vi-pham-lam-chet-nguoi",
+  "category": "criminal",
+  "question": "Vi phạm quy tắc giao thông làm chết một người thì có thể bị xử lý hình sự thế nào?",
+  "answer": "Mức cơ bản là một trong ba: phạt tiền 60 đến 200 triệu đồng, cải tạo không giam giữ đến 3 năm, hoặc phạt tù 1 đến 5 năm. Cải tạo không giam giữ là hình phạt mà người phạm tội không phải cách ly khỏi xã hội.",
+  "citations": [
+   {
+    "docId": "blhs",
+    "article": "Điều 247",
+    "quote": "Người nào tham gia giao thông đường bộ mà vi phạm quy định về an toàn giao thông đường bộ gây thiệt hại cho người khác thuộc một trong các trường hợp sau đây, thì bị phạt tiền từ 60.000.000 đồng đến 200.000.000 đồng, phạt cải tạo không giam giữ đến 03 năm hoặc phạt tù từ 01 năm đến 05 năm: a) Làm chết người"
+   },
+   {
+    "docId": "blhs",
+    "article": "Điều 39",
+    "quote": "Cải tạo không giam giữ được áp dụng từ 06 tháng đến 03 năm đối với người phạm tội ít nghiêm trọng hoặc phạm tội nghiêm trọng do Bộ luật này quy định mà đang có nơi làm việc ổn định hoặc có nơi cư trú rõ ràng nếu xét thấy không cần thiết phải cách ly người phạm tội khỏi xã hội"
+   }
+  ],
+  "caveat": "Áp dụng từ 01/3/2027, khi Bộ luật Hình sự mới có hiệu lực. Vượt mức nồng độ cồn quy định, hoặc bỏ chạy để trốn tránh trách nhiệm: mức phạt cao hơn (luật cấm lái xe khi có nồng độ cồn, dù ít). Còn có thể bị cấm làm công việc nhất định 1 đến 5 năm."
+ },
+ {
+  "id": "nguong-xu-ly-hinh-su",
+  "category": "criminal",
+  "question": "Tai nạn không có người chết, khi nào người vi phạm vẫn có thể bị xử lý hình sự?",
+  "answer": "Khi vi phạm quy tắc giao thông và gây cho người khác một trong các thiệt hại: một người bị tổn thương cơ thể từ 61%; từ hai người bị thương với tổng tỷ lệ từ 61%; hoặc tài sản thiệt hại từ 200 triệu đồng. Tỷ lệ tổn thương cơ thể là mức mất sức khỏe do thương tích, tính theo phần trăm.",
+  "citations": [
+   {
+    "docId": "blhs",
+    "article": "Điều 247",
+    "quote": "Người nào tham gia giao thông đường bộ mà vi phạm quy định về an toàn giao thông đường bộ gây thiệt hại cho người khác thuộc một trong các trường hợp sau đây"
+   },
+   {
+    "docId": "blhs",
+    "article": "Điều 247",
+    "quote": "b) Gây thương tích hoặc gây tổn hại cho sức khỏe của 01 người mà tỷ lệ tổn thương cơ thể 61% trở lên; c) Gây thương tích hoặc gây tổn hại cho sức khỏe của 02 người trở lên mà tổng tỷ lệ tổn thương cơ thể của những người này từ 61% đến dưới 122%; d) Gây thiệt hại về tài sản từ 200.000.000 đồng đến dưới 3.000.000.000 đồng"
+   },
+   {
+    "docId": "blhs",
+    "article": "Điều 247",
+    "quote": "e) Gây thương tích hoặc gây tổn hại cho sức khỏe của 02 người trở lên mà tổng tỷ lệ tổn thương cơ thể của những người này 122% trở lên; g) Gây thiệt hại về tài sản 3.000.000.000 đồng trở lên"
+   }
+  ],
+  "caveat": "Áp dụng từ 01/3/2027, khi Bộ luật Hình sự mới có hiệu lực. Thiệt hại dưới các mức này vẫn có thể bị phạt hành chính."
+ },
+ {
+  "id": "ruou-bia-ma-tuy-gay-tai-nan",
+  "category": "criminal",
+  "question": "Lái xe sau khi uống rượu bia hoặc dùng ma túy, gây chết người, thì mức tù là bao nhiêu?",
+  "answer": "Phạt tù từ 3 đến 10 năm nếu nồng độ cồn vượt mức quy định hoặc có sử dụng ma túy, chất kích thích mạnh khác. Điều này không có nghĩa là được uống ít rồi lái: luật cấm lái xe khi trong máu hoặc hơi thở có nồng độ cồn, dù ở mức nào.",
+  "citations": [
+   {
+    "docId": "blhs",
+    "article": "Điều 247",
+    "quote": "Phạm tội thuộc một trong các trường hợp sau đây, thì bị phạt tù từ 03 năm đến 10 năm"
+   },
+   {
+    "docId": "blhs",
+    "article": "Điều 247",
+    "quote": "b) Trong tình trạng mà trong máu hoặc hơi thở có nồng độ cồn vượt quá mức quy định, có sử dụng chất ma túy hoặc chất kích thích mạnh khác"
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 9",
+    "quote": "Điều khiển phương tiện tham gia giao thông đường bộ mà trong máu hoặc hơi thở có nồng độ cồn"
+   }
+  ],
+  "caveat": "Áp dụng từ 01/3/2027, khi Bộ luật Hình sự mới có hiệu lực. Nếu làm chết từ 3 người thì mức tù là 7 đến 15 năm."
+ },
+ {
+  "id": "khong-bang-gay-tai-nan",
+  "category": "criminal",
+  "question": "Không có giấy phép lái xe mà lái xe vi phạm, gây chết người, thì bị xử lý thế nào?",
+  "answer": "Phạt tù từ 3 đến 10 năm. Mức này cũng áp dụng khi người không có giấy phép lái xe vi phạm và làm người khác bị thương nặng đến mức luật định, ví dụ một người bị tổn thương cơ thể từ 61%.",
+  "citations": [
+   {
+    "docId": "blhs",
+    "article": "Điều 247",
+    "quote": "Phạm tội thuộc một trong các trường hợp sau đây, thì bị phạt tù từ 03 năm đến 10 năm: a) Không có giấy phép lái xe hoặc chứng nhận đủ điều kiện điều khiển phương tiện giao thông theo quy định và gây thiệt hại thuộc một trong các trường hợp quy định tại các điểm a, b hoặc c khoản 1 Điều này"
+   },
+   {
+    "docId": "blhs",
+    "article": "Điều 247",
+    "quote": "a) Làm chết người; b) Gây thương tích hoặc gây tổn hại cho sức khỏe của 01 người mà tỷ lệ tổn thương cơ thể 61% trở lên"
+   }
+  ],
+  "caveat": "Áp dụng từ 01/3/2027, khi Bộ luật Hình sự mới có hiệu lực."
+ },
+ {
+  "id": "gay-tai-nan-bo-chay",
+  "category": "criminal",
+  "question": "Gây tai nạn chết người rồi bỏ chạy hoặc cố ý không cứu người bị nạn thì mức tù thay đổi ra sao?",
+  "answer": "Mức cơ bản là phạt tiền, cải tạo không giam giữ hoặc tù 1 đến 5 năm. Nếu bỏ chạy để trốn tránh trách nhiệm, hoặc cố ý không cứu giúp người bị nạn, thì chỉ còn phạt tù, từ 3 đến 10 năm. Chỉ cần một trong hai hành vi đó.",
+  "citations": [
+   {
+    "docId": "blhs",
+    "article": "Điều 247",
+    "quote": "Người nào tham gia giao thông đường bộ mà vi phạm quy định về an toàn giao thông đường bộ gây thiệt hại cho người khác thuộc một trong các trường hợp sau đây, thì bị phạt tiền từ 60.000.000 đồng đến 200.000.000 đồng, phạt cải tạo không giam giữ đến 03 năm hoặc phạt tù từ 01 năm đến 05 năm: a) Làm chết người"
+   },
+   {
+    "docId": "blhs",
+    "article": "Điều 247",
+    "quote": "Phạm tội thuộc một trong các trường hợp sau đây, thì bị phạt tù từ 03 năm đến 10 năm"
+   },
+   {
+    "docId": "blhs",
+    "article": "Điều 247",
+    "quote": "c) Bỏ chạy để trốn tránh trách nhiệm hoặc cố ý không cứu giúp người bị nạn"
+   }
+  ],
+  "caveat": "Áp dụng từ 01/3/2027, khi Bộ luật Hình sự mới có hiệu lực. Rời hiện trường để đưa người bị nạn đi cấp cứu là được phép, nhưng phải đến trình báo ngay."
+ },
+ {
+  "id": "lam-chet-nhieu-nguoi",
+  "category": "criminal",
+  "question": "Vi phạm quy tắc giao thông làm chết 2 người, hoặc từ 3 người, thì mức tù là bao nhiêu?",
+  "answer": "Làm chết 2 người: phạt tù 3 đến 10 năm. Làm chết từ 3 người trở lên: phạt tù 7 đến 15 năm.",
+  "citations": [
+   {
+    "docId": "blhs",
+    "article": "Điều 247",
+    "quote": "Phạm tội thuộc một trong các trường hợp sau đây, thì bị phạt tù từ 03 năm đến 10 năm"
+   },
+   {
+    "docId": "blhs",
+    "article": "Điều 247",
+    "quote": "đ) Làm chết 02 người"
+   },
+   {
+    "docId": "blhs",
+    "article": "Điều 247",
+    "quote": "Phạm tội trong trường hợp làm chết 03 người trở lên, thì bị phạt tù từ 07 năm đến 15 năm"
+   }
+  ],
+  "caveat": "Áp dụng từ 01/3/2027, khi Bộ luật Hình sự mới có hiệu lực. Người phạm tội còn có thể bị cấm hành nghề hoặc làm công việc nhất định từ 1 đến 5 năm."
+ },
+ {
+  "id": "giao-xe-cho-nguoi-say",
+  "category": "criminal",
+  "question": "Giao xe cho người đã uống rượu bia hoặc không có bằng lái, rồi người đó gây chết người: người giao xe có bị xử lý hình sự không?",
+  "answer": "Có, nếu biết rõ người đó không có giấy phép lái xe, có nồng độ cồn vượt mức quy định hoặc dùng ma túy mà vẫn giao xe. Người giao xe có thể bị phạt tiền 20 đến 100 triệu đồng hoặc cải tạo không giam giữ đến 3 năm. Nếu có từ 3 người chết, mức phạt là tù 2 đến 7 năm.",
+  "citations": [
+   {
+    "docId": "blhs",
+    "article": "Điều 251",
+    "quote": "Người nào giao cho người mà biết rõ người đó không có giấy phép lái xe hoặc chứng nhận đủ điều kiện điều khiển phương tiện giao thông theo quy định hoặc đang trong tình trạng mà trong máu hoặc hơi thở có nồng độ cồn vượt quá mức quy định, có sử dụng chất ma túy, chất kích thích mạnh khác hoặc không đủ các điều kiện khác theo quy định của pháp luật điều khiển phương tiện tham gia giao thông đường bộ"
+   },
+   {
+    "docId": "blhs",
+    "article": "Điều 251",
+    "quote": "gây thiệt hại cho người khác thuộc một trong các trường hợp sau đây, thì bị phạt tiền từ 20.000.000 đồng đến 100.000.000 đồng hoặc phạt cải tạo không giam giữ đến 03 năm: a) Làm chết người"
+   },
+   {
+    "docId": "blhs",
+    "article": "Điều 251",
+    "quote": "Phạm tội trong trường hợp làm chết 03 người trở lên, thì bị phạt tù từ 02 năm đến 07 năm"
+   }
+  ],
+  "caveat": "Phần hình sự áp dụng từ 01/3/2027. Làm chết 2 người: phạt tiền 100 đến 400 triệu đồng hoặc tù 6 tháng đến 3 năm. Dù chưa gây tai nạn, cá nhân là chủ ô tô giao xe cho người không có giấy phép lái xe vẫn bị phạt 28 đến 30 triệu đồng."
+ },
+ {
+  "id": "khong-cuu-nguoi-nguy-hiem",
+  "category": "criminal",
+  "question": "Thấy người đang nguy hiểm đến tính mạng, có điều kiện cứu mà bỏ mặc, thì có bị xử lý hình sự không?",
+  "answer": "Có, nếu người đó chết. Người bỏ mặc có thể bị phạt cảnh cáo, cải tạo không giam giữ đến 2 năm, hoặc tù 3 tháng đến 2 năm. Nếu chính mình đã vô ý gây ra tình trạng nguy hiểm đó, mức phạt là tù 1 đến 5 năm.",
+  "citations": [
+   {
+    "docId": "blhs",
+    "article": "Điều 114",
+    "quote": "Người nào thấy người khác đang ở trong tình trạng nguy hiểm đến tính mạng, tuy có điều kiện mà không cứu giúp dẫn đến hậu quả người đó chết, thì bị phạt cảnh cáo, phạt cải tạo không giam giữ đến 02 năm hoặc phạt tù từ 03 tháng đến 02 năm"
+   },
+   {
+    "docId": "blhs",
+    "article": "Điều 114",
+    "quote": "Phạm tội thuộc một trong các trường hợp sau đây, thì bị phạt tù từ 01 năm đến 05 năm: a) Người không cứu giúp là người đã vô ý gây ra tình trạng nguy hiểm"
+   }
+  ],
+  "caveat": "Áp dụng từ 01/3/2027. Từ 2 người chết: tù 3 đến 7 năm. Tội vi phạm quy định giao thông có mức riêng: gây tai nạn đến mức xử lý hình sự mà cố ý không cứu người bị nạn thì bị phạt tù 3 đến 10 năm."
+ },
+ {
+  "id": "dua-xe-trai-phep",
+  "category": "criminal",
+  "question": "Đua ô tô trái phép bị xử lý thế nào?",
+  "answer": "Bị tịch thu xe và tước giấy phép lái xe 22 đến 24 tháng. Nếu gây thiệt hại cho người khác đến mức luật định, hoặc đã bị xử phạt hay kết án (chưa xóa án tích) về đua xe mà còn đua, thì bị xử lý hình sự: phạt tiền 20 đến 100 triệu đồng, cải tạo không giam giữ đến 2 năm, hoặc tù 6 tháng đến 3 năm.",
+  "citations": [
+   {
+    "docId": "blhs",
+    "article": "Điều 253",
+    "quote": "Người nào đua trái phép xe ô tô, xe máy hoặc các loại xe khác có gắn động cơ gây thiệt hại cho người khác thuộc một trong các trường hợp sau đây hoặc đã bị xử phạt vi phạm hành chính về hành vi quy định tại Điều này hoặc Điều 252 của Bộ luật này hoặc đã bị kết án về một trong các tội này, chưa được xóa án tích mà còn vi phạm"
+   },
+   {
+    "docId": "blhs",
+    "article": "Điều 253",
+    "quote": "thì bị phạt tiền từ 20.000.000 đồng đến 100.000.000 đồng, phạt cải tạo không giam giữ đến 02 năm hoặc phạt tù từ 06 tháng đến 03 năm: a) Gây thương tích hoặc gây tổn hại cho sức khỏe của 01 người mà tỷ lệ tổn thương cơ thể từ 31% đến dưới 61%; b) Gây thiệt hại về tài sản từ 100.000.000 đồng đến dưới 200.000.000 đồng"
+   },
+   {
+    "docId": "nd168",
+    "article": "Điều 35",
+    "quote": "b) Đua xe ô tô, mô tô trái phép trên đường giao thông. 4. Ngoài việc bị tịch thu phương tiện, người điều khiển phương tiện thực hiện hành vi quy định tại điểm b khoản 3 Điều này bị áp dụng hình thức xử phạt bổ sung tước quyền sử dụng giấy phép lái xe từ 22 tháng đến 24 tháng"
+   }
+  ],
+  "caveat": "Phần hình sự áp dụng từ 01/3/2027. Phạm tội mà làm chết một người, hoặc đua tại nơi tập trung đông dân cư: phạt tiền 100 đến 300 triệu đồng hoặc tù 3 đến 10 năm. Làm chết từ 2 người thì mức tù còn cao hơn."
+ },
+ {
+  "id": "can-tro-giao-thong",
+  "category": "criminal",
+  "question": "Để vật cản trái phép trên đường làm người khác gặp nạn và chết thì bị xử lý thế nào?",
+  "answer": "Người để vật cản có thể bị phạt tiền 60 đến 200 triệu đồng, cải tạo không giam giữ đến 3 năm, hoặc tù 6 tháng đến 3 năm. Nếu xảy ra trên đèo, dốc, đường cao tốc hoặc đoạn đường nguy hiểm: phạt tiền 200 đến 600 triệu đồng hoặc tù 2 đến 7 năm.",
+  "citations": [
+   {
+    "docId": "blhs",
+    "article": "Điều 248",
+    "quote": "đặt, để, đổ trái phép vật liệu, phế thải, rác thải, vật sắc nhọn, chất gây trơn hoặc chướng ngại vật khác gây cản trở giao thông đường bộ"
+   },
+   {
+    "docId": "blhs",
+    "article": "Điều 248",
+    "quote": "gây thiệt hại cho người khác thuộc một trong các trường hợp sau đây, thì bị phạt tiền từ 60.000.000 đồng đến 200.000.000 đồng, phạt cải tạo không giam giữ đến 03 năm hoặc phạt tù từ 06 tháng đến 03 năm: a) Làm chết người"
+   },
+   {
+    "docId": "blhs",
+    "article": "Điều 248",
+    "quote": "Phạm tội thuộc một trong các trường hợp sau đây, thì bị phạt tiền từ 200.000.000 đồng đến 600.000.000 đồng hoặc phạt tù từ 02 năm đến 07 năm: a) Tại đèo, dốc, đường cao tốc hoặc đoạn đường nguy hiểm"
+   }
+  ],
+  "caveat": "Áp dụng từ 01/3/2027, khi Bộ luật Hình sự mới có hiệu lực. Làm chết từ 3 người trở lên: tù 5 đến 10 năm."
+ },
+ {
+  "id": "con-muc-thap",
+  "category": "fines",
+  "question": "Chỉ uống một ít rượu bia, nồng độ cồn ở mức thấp nhất, lái ô tô có bị phạt không?",
+  "answer": "Có. Chỉ cần có nồng độ cồn là bị phạt. Mức thấp nhất, chưa vượt quá 50 mg/100 ml máu hoặc 0,25 mg/lít khí thở: phạt 6 đến 8 triệu đồng và trừ 4 điểm giấy phép lái xe.",
+  "citations": [
+   {
+    "docId": "nd168",
+    "article": "Điều 6",
+    "quote": "6. Phạt tiền từ 6.000.000 đồng đến 8.000.000 đồng đối với người điều khiển xe thực hiện một trong các hành vi vi phạm sau đây"
+   },
+   {
+    "docId": "nd168",
+    "article": "Điều 6",
+    "quote": "c) Điều khiển xe trên đường mà trong máu hoặc hơi thở có nồng độ cồn nhưng chưa vượt quá 50 miligam/100 mililít máu hoặc chưa vượt quá 0,25 miligam/1 lít khí thở"
+   },
+   {
+    "docId": "nd168",
+    "article": "Điều 6",
+    "quote": "b) Thực hiện hành vi quy định tại điểm h khoản 5; khoản 6; điểm b khoản 7; điểm b, điểm c, điểm d khoản 9 Điều này bị trừ điểm giấy phép lái xe 04 điểm"
+   }
+  ],
+  "caveat": "Xe có thể bị tạm giữ ngay, trước khi có quyết định xử phạt."
+ },
+ {
+  "id": "con-muc-giua",
+  "category": "fines",
+  "question": "Nồng độ cồn trên 0,25 đến 0,4 mg/lít khí thở, lái ô tô bị phạt bao nhiêu?",
+  "answer": "Phạt 18 đến 20 triệu đồng và trừ 10 điểm giấy phép lái xe. Nếu đo trong máu, mức này là trên 50 đến 80 mg/100 ml máu.",
+  "citations": [
+   {
+    "docId": "nd168",
+    "article": "Điều 6",
+    "quote": "9. Phạt tiền từ 18.000.000 đồng đến 20.000.000 đồng đối với người điều khiển xe thực hiện một trong các hành vi vi phạm sau đây: a) Điều khiển xe trên đường mà trong máu hoặc hơi thở có nồng độ cồn vượt quá 50 miligam đến 80 miligam/100 mililít máu hoặc vượt quá 0,25 miligam đến 0,4 miligam/1 lít khí thở"
+   },
+   {
+    "docId": "nd168",
+    "article": "Điều 6",
+    "quote": "d) Thực hiện hành vi quy định tại điểm a khoản 9, khoản 10, điểm đ khoản 11 Điều này bị trừ điểm giấy phép lái xe 10 điểm"
+   },
+   {
+    "docId": "nd168",
+    "article": "Điều 48",
+    "quote": "Để ngăn chặn ngay hành vi vi phạm hành chính, người có thẩm quyền được phép tạm giữ phương tiện trước khi ra quyết định xử phạt"
+   }
+  ],
+  "caveat": "Xe có thể bị tạm giữ ngay, trước khi có quyết định xử phạt."
+ },
+ {
+  "id": "con-muc-cao",
+  "category": "fines",
+  "question": "Nồng độ cồn vượt quá 0,4 mg/lít khí thở, lái ô tô bị phạt thế nào?",
+  "answer": "Phạt 30 đến 40 triệu đồng và bị tước giấy phép lái xe 22 đến 24 tháng, tức là không được dùng giấy phép để lái xe trong thời gian đó. Nếu đo trong máu, mức này là trên 80 mg/100 ml máu.",
+  "citations": [
+   {
+    "docId": "nd168",
+    "article": "Điều 6",
+    "quote": "11. Phạt tiền từ 30.000.000 đồng đến 40.000.000 đồng đối với người điều khiển xe thực hiện một trong các hành vi vi phạm sau đây: a) Điều khiển xe trên đường mà trong máu hoặc hơi thở có nồng độ cồn vượt quá 80 miligam/100 mililít máu hoặc vượt quá 0,4 miligam/1 lít khí thở"
+   },
+   {
+    "docId": "nd168",
+    "article": "Điều 6",
+    "quote": "c) Thực hiện hành vi quy định tại điểm a, điểm b, điểm c, điểm d khoản 11; khoản 13; khoản 14 Điều này bị tước quyền sử dụng giấy phép lái xe từ 22 tháng đến 24 tháng"
+   },
+   {
+    "docId": "nd168",
+    "article": "Điều 48",
+    "quote": "Để ngăn chặn ngay hành vi vi phạm hành chính, người có thẩm quyền được phép tạm giữ phương tiện trước khi ra quyết định xử phạt"
+   }
+  ],
+  "caveat": "Xe có thể bị tạm giữ ngay, trước khi có quyết định xử phạt."
+ },
+ {
+  "id": "tu-choi-do-con-ma-tuy",
+  "category": "fines",
+  "question": "Từ chối kiểm tra nồng độ cồn hoặc ma túy có tránh được mức phạt nặng không?",
+  "answer": "Không. Từ chối kiểm tra bị phạt 30 đến 40 triệu đồng và tước giấy phép lái xe 22 đến 24 tháng. Lái ô tô khi trong cơ thể có ma túy cũng bị phạt đúng mức này.",
+  "citations": [
+   {
+    "docId": "nd168",
+    "article": "Điều 6",
+    "quote": "11. Phạt tiền từ 30.000.000 đồng đến 40.000.000 đồng đối với người điều khiển xe thực hiện một trong các hành vi vi phạm sau đây"
+   },
+   {
+    "docId": "nd168",
+    "article": "Điều 6",
+    "quote": "b) Không chấp hành yêu cầu kiểm tra về nồng độ cồn của người thi hành công vụ; c) Điều khiển xe trên đường mà trong cơ thể có chất ma túy hoặc chất kích thích khác mà pháp luật cấm sử dụng; d) Không chấp hành yêu cầu kiểm tra về chất ma túy hoặc chất kích thích khác mà pháp luật cấm sử dụng của người thi hành công vụ"
+   },
+   {
+    "docId": "nd168",
+    "article": "Điều 6",
+    "quote": "c) Thực hiện hành vi quy định tại điểm a, điểm b, điểm c, điểm d khoản 11; khoản 13; khoản 14 Điều này bị tước quyền sử dụng giấy phép lái xe từ 22 tháng đến 24 tháng"
+   }
+  ],
+  "caveat": "Xe có thể bị tạm giữ ngay, trước khi có quyết định xử phạt."
+ },
+ {
+  "id": "vuot-den-do",
+  "category": "fines",
+  "question": "Lái ô tô vượt đèn đỏ bị phạt bao nhiêu?",
+  "answer": "Phạt 18 đến 20 triệu đồng và trừ 4 điểm giấy phép lái xe. Đây là mức phạt cho lỗi không chấp hành hiệu lệnh của đèn tín hiệu giao thông.",
+  "citations": [
+   {
+    "docId": "nd168",
+    "article": "Điều 6",
+    "quote": "9. Phạt tiền từ 18.000.000 đồng đến 20.000.000 đồng đối với người điều khiển xe thực hiện một trong các hành vi vi phạm sau đây"
+   },
+   {
+    "docId": "nd168",
+    "article": "Điều 6",
+    "quote": "b) Không chấp hành hiệu lệnh của đèn tín hiệu giao thông"
+   },
+   {
+    "docId": "nd168",
+    "article": "Điều 6",
+    "quote": "b) Thực hiện hành vi quy định tại điểm h khoản 5; khoản 6; điểm b khoản 7; điểm b, điểm c, điểm d khoản 9 Điều này bị trừ điểm giấy phép lái xe 04 điểm"
+   }
+  ],
+  "caveat": "Đèn vàng không nhấp nháy cũng phải dừng trước vạch, trừ khi xe đang ở trên hoặc đã qua vạch dừng. Hiệu lệnh của người điều khiển giao thông được ưu tiên hơn đèn. Nếu vượt đèn đỏ mà gây tai nạn: phạt 20 đến 22 triệu đồng và trừ 10 điểm."
+ },
+ {
+  "id": "nguoc-chieu-lui-cao-toc",
+  "category": "fines",
+  "question": "Lỡ qua lối ra trên cao tốc mà lùi xe, quay đầu hoặc đi ngược chiều thì bị phạt bao nhiêu?",
+  "answer": "Phạt 30 đến 40 triệu đồng và trừ 10 điểm giấy phép lái xe. Cả ba hành vi lùi xe, quay đầu và đi ngược chiều trên đường cao tốc đều bị phạt cùng mức.",
+  "citations": [
+   {
+    "docId": "nd168",
+    "article": "Điều 6",
+    "quote": "11. Phạt tiền từ 30.000.000 đồng đến 40.000.000 đồng đối với người điều khiển xe thực hiện một trong các hành vi vi phạm sau đây"
+   },
+   {
+    "docId": "nd168",
+    "article": "Điều 6",
+    "quote": "đ) Điều khiển xe đi ngược chiều trên đường cao tốc, lùi xe trên đường cao tốc, quay đầu xe trên đường cao tốc, trừ các xe ưu tiên đang đi làm nhiệm vụ khẩn cấp theo quy định"
+   },
+   {
+    "docId": "nd168",
+    "article": "Điều 6",
+    "quote": "d) Thực hiện hành vi quy định tại điểm a khoản 9, khoản 10, điểm đ khoản 11 Điều này bị trừ điểm giấy phép lái xe 10 điểm"
+   }
+  ],
+  "caveat": "Ngoài cao tốc, đi ngược chiều trên đường một chiều hoặc đường có biển \"Cấm đi ngược chiều\" bị phạt 18 đến 20 triệu đồng và trừ 4 điểm."
+ },
+ {
+  "id": "qua-toc-do-den-20",
+  "category": "fines",
+  "question": "Lái ô tô quá tốc độ từ 10 đến 20 km/h bị phạt thế nào?",
+  "answer": "Phạt 4 đến 6 triệu đồng và trừ 2 điểm giấy phép lái xe.",
+  "citations": [
+   {
+    "docId": "nd168",
+    "article": "Điều 6",
+    "quote": "5. Phạt tiền từ 4.000.000 đồng đến 6.000.000 đồng đối với người điều khiển xe thực hiện một trong các hành vi vi phạm sau đây"
+   },
+   {
+    "docId": "nd168",
+    "article": "Điều 6",
+    "quote": "đ) Điều khiển xe chạy quá tốc độ quy định từ 10 km/h đến 20 km/h"
+   },
+   {
+    "docId": "nd168",
+    "article": "Điều 6",
+    "quote": "điểm a, điểm b, điểm c, điểm d, điểm đ, điểm e, điểm g, điểm i, điểm k, điểm n, điểm o khoản 5 Điều này bị trừ điểm giấy phép lái xe 02 điểm"
+   }
+  ],
+  "caveat": "Quá từ 5 đến dưới 10 km/h: phạt 800 nghìn đến 1 triệu đồng, không bị trừ điểm. Nếu vì lỗi này mà gây tai nạn: phạt 20 đến 22 triệu đồng và trừ 10 điểm."
+ },
+ {
+  "id": "qua-toc-do-tren-20",
+  "category": "fines",
+  "question": "Lái ô tô quá tốc độ trên 20 km/h bị phạt thế nào?",
+  "answer": "Quá trên 20 đến 35 km/h: phạt 6 đến 8 triệu đồng và trừ 4 điểm giấy phép lái xe. Quá trên 35 km/h: phạt 12 đến 14 triệu đồng và trừ 6 điểm.",
+  "citations": [
+   {
+    "docId": "nd168",
+    "article": "Điều 6",
+    "quote": "6. Phạt tiền từ 6.000.000 đồng đến 8.000.000 đồng đối với người điều khiển xe thực hiện một trong các hành vi vi phạm sau đây: a) Điều khiển xe chạy quá tốc độ quy định trên 20 km/h đến 35 km/h"
+   },
+   {
+    "docId": "nd168",
+    "article": "Điều 6",
+    "quote": "7. Phạt tiền từ 12.000.000 đồng đến 14.000.000 đồng đối với người điều khiển xe thực hiện một trong các hành vi vi phạm sau đây: a) Điều khiển xe chạy quá tốc độ quy định trên 35 km/h"
+   },
+   {
+    "docId": "nd168",
+    "article": "Điều 6",
+    "quote": "khoản 6; điểm b khoản 7; điểm b, điểm c, điểm d khoản 9 Điều này bị trừ điểm giấy phép lái xe 04 điểm; c) Thực hiện hành vi quy định tại điểm p khoản 5; điểm a, điểm c khoản 7; khoản 8 Điều này bị trừ điểm giấy phép lái xe 06 điểm"
+   }
+  ],
+  "caveat": "Nếu vì lỗi này mà gây tai nạn: phạt 20 đến 22 triệu đồng và trừ 10 điểm."
+ },
+ {
+  "id": "dung-dien-thoai",
+  "category": "fines",
+  "question": "Người lái cầm điện thoại sử dụng khi ô tô đang chạy bị phạt thế nào?",
+  "answer": "Phạt 4 đến 6 triệu đồng và trừ 4 điểm giấy phép lái xe. Quy định này áp dụng cho cả các thiết bị điện tử khác cầm trên tay.",
+  "citations": [
+   {
+    "docId": "nd168",
+    "article": "Điều 6",
+    "quote": "5. Phạt tiền từ 4.000.000 đồng đến 6.000.000 đồng đối với người điều khiển xe thực hiện một trong các hành vi vi phạm sau đây"
+   },
+   {
+    "docId": "nd168",
+    "article": "Điều 6",
+    "quote": "h) Dùng tay cầm và sử dụng điện thoại hoặc các thiết bị điện tử khác khi điều khiển phương tiện tham gia giao thông đang di chuyển trên đường bộ"
+   },
+   {
+    "docId": "nd168",
+    "article": "Điều 6",
+    "quote": "b) Thực hiện hành vi quy định tại điểm h khoản 5; khoản 6; điểm b khoản 7; điểm b, điểm c, điểm d khoản 9 Điều này bị trừ điểm giấy phép lái xe 04 điểm"
+   }
+  ],
+  "caveat": "Nếu vì lỗi này mà gây tai nạn: phạt 20 đến 22 triệu đồng và trừ 10 điểm."
+ },
+ {
+  "id": "day-dai-an-toan",
+  "category": "fines",
+  "question": "Người lái hoặc hành khách trên ô tô không thắt dây an toàn thì bị phạt bao nhiêu?",
+  "answer": "Người lái không thắt dây: phạt 800 nghìn đến 1 triệu đồng. Hành khách không thắt dây ở chỗ có trang bị dây, khi xe đang chạy: hành khách bị phạt 350 đến 400 nghìn đồng, và người lái cũng bị phạt 800 nghìn đến 1 triệu đồng.",
+  "citations": [
+   {
+    "docId": "nd168",
+    "article": "Điều 6",
+    "quote": "3. Phạt tiền từ 800.000 đồng đến 1.000.000 đồng đối với người điều khiển xe thực hiện một trong các hành vi vi phạm sau đây"
+   },
+   {
+    "docId": "nd168",
+    "article": "Điều 6",
+    "quote": "k) Không thắt dây đai an toàn khi điều khiển xe chạy trên đường; l) Chở người trên xe ô tô không thắt dây đai an toàn (tại vị trí có trang bị dây đai an toàn) khi xe đang chạy"
+   },
+   {
+    "docId": "nd168",
+    "article": "Điều 12",
+    "quote": "4. Phạt tiền từ 350.000 đồng đến 400.000 đồng đối với người được chở trên xe ô tô không thắt dây đai an toàn (tại vị trí có trang bị dây đai an toàn) khi xe đang chạy"
+   }
+  ]
+ },
+ {
+  "id": "tre-em-ghe-truoc",
+  "category": "fines",
+  "question": "Chở trẻ dưới 10 tuổi và thấp hơn 1,35 m ngồi hàng ghế trước, hoặc không dùng ghế trẻ em, thì bị phạt thế nào?",
+  "answer": "Cho trẻ ngồi cùng hàng ghế với người lái: phạt 800 nghìn đến 1 triệu đồng, trừ xe chỉ có một hàng ghế. Không dùng thiết bị an toàn phù hợp cho trẻ: phạt cảnh cáo, trừ xe kinh doanh vận tải hành khách.",
+  "citations": [
+   {
+    "docId": "nd168",
+    "article": "Điều 6",
+    "quote": "3. Phạt tiền từ 800.000 đồng đến 1.000.000 đồng đối với người điều khiển xe thực hiện một trong các hành vi vi phạm sau đây"
+   },
+   {
+    "docId": "nd238",
+    "article": "Điều 2",
+    "quote": "m) Chở trẻ em dưới 10 tuổi và chiều cao dưới 1,35 mét trên xe ô tô ngồi cùng hàng ghế với người lái xe (trừ xe ô tô chỉ có một hàng ghế)"
+   },
+   {
+    "docId": "nd238",
+    "article": "Điều 2",
+    "quote": "1a. Phạt cảnh cáo đối với người điều khiển xe ô tô thực hiện hành vi chở trẻ em dưới 10 tuổi và chiều cao dưới 1,35 mét trên xe mà không sử dụng thiết bị an toàn phù hợp cho trẻ em theo quy định (trừ xe ô tô kinh doanh vận tải hành khách)"
+   }
+  ],
+  "caveat": "Phạt cảnh cáo không có nghĩa là được bỏ qua: luật bắt buộc dùng thiết bị an toàn phù hợp để giảm nguy cơ chấn thương cho trẻ."
+ },
+ {
+  "id": "vuot-rao-chan-tau",
+  "category": "fines",
+  "question": "Lái ô tô qua đường ngang khi đèn đỏ đã sáng hoặc rào chắn đang hạ thì bị phạt thế nào?",
+  "answer": "Phạt 18 đến 20 triệu đồng và tước giấy phép lái xe 1 đến 3 tháng. Đường ngang là nơi đường bộ cắt đường sắt. Rào chắn mới đang dịch chuyển cũng đã phải dừng.",
+  "citations": [
+   {
+    "docId": "nd81",
+    "article": "Điều 13",
+    "quote": "9. Phạt tiền từ 18.000.000 đồng đến 20.000.000 đồng đối với người điều khiển xe ô tô, các loại xe tương tự xe ô tô vượt rào chắn đường ngang, cầu chung khi chắn đang dịch chuyển; vượt đường ngang, cầu chung khi đèn đỏ đã bật sáng"
+   },
+   {
+    "docId": "nd81",
+    "article": "Điều 13",
+    "quote": "11. Ngoài việc bị phạt tiền, người điều khiển phương tiện thực hiện hành vi vi phạm quy định tại khoản 6, khoản 8, khoản 9, khoản 10 Điều này còn bị áp dụng hình thức xử phạt bổ sung tước quyền sử dụng Giấy phép lái xe (khi điều khiển phương tiện giao thông cơ giới đường bộ) từ 01 tháng đến 03 tháng"
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 24",
+    "quote": "Khi có hiệu lệnh của nhân viên gác chắn, đèn đỏ sáng nhấp nháy, chuông kêu, chắn đường bộ đang dịch chuyển hoặc đã đóng, người tham gia giao thông đường bộ phải dừng lại về bên phải đường của mình, trước vạch dừng xe"
+   }
+  ],
+  "caveat": "Đường ngang không có người gác, rào chắn, chuông, đèn: vẫn phải dừng trước vạch, quan sát hai phía, không có tàu tới mới được qua."
+ },
+ {
+  "id": "khong-co-bang-lai",
+  "category": "fines",
+  "question": "Lái ô tô khi không có giấy phép lái xe bị phạt bao nhiêu?",
+  "answer": "Phạt 18 đến 20 triệu đồng. Dùng giấy phép lái xe đã bị trừ hết điểm cũng bị phạt mức này.",
+  "citations": [
+   {
+    "docId": "nd168",
+    "article": "Điều 18",
+    "quote": "9. Phạt tiền từ 18.000.000 đồng đến 20.000.000 đồng đối với người điều khiển xe ô tô và các loại xe tương tự xe ô tô, xe chở người bốn bánh có gắn động cơ, xe chở hàng bốn bánh có gắn động cơ vi phạm một trong các hành vi sau đây"
+   },
+   {
+    "docId": "nd168",
+    "article": "Điều 18",
+    "quote": "b) Không có giấy phép lái xe hoặc sử dụng giấy phép lái xe đã bị trừ hết điểm hoặc sử dụng giấy phép lái xe không do cơ quan có thẩm quyền cấp, giấy phép lái xe bị tẩy xóa, giấy phép lái xe không còn hiệu lực"
+   },
+   {
+    "docId": "nd168",
+    "article": "Điều 48",
+    "quote": "Để ngăn chặn ngay hành vi vi phạm hành chính, người có thẩm quyền được phép tạm giữ phương tiện trước khi ra quyết định xử phạt"
+   }
+  ],
+  "caveat": "Có giấy phép nhưng hết hạn từ 1 năm trở lên cũng bị phạt mức này; hết hạn dưới 1 năm thì phạt 8 đến 10 triệu đồng. Xe có thể bị tạm giữ ngay, trước khi có quyết định xử phạt."
+ },
+ {
+  "id": "het-han-dang-kiem",
+  "category": "fines",
+  "question": "Chủ xe tự lái ô tô đã hết hạn đăng kiểm từ 1 tháng trở lên thì bị phạt bao nhiêu?",
+  "answer": "Phạt 10 đến 12 triệu đồng và trừ 2 điểm giấy phép lái xe. Xe thuộc diện phải đăng kiểm mà không có đăng kiểm cũng bị phạt mức này. Đăng kiểm là kiểm định an toàn kỹ thuật và bảo vệ môi trường của xe.",
+  "citations": [
+   {
+    "docId": "nd168",
+    "article": "Điều 32",
+    "quote": "11. Phạt tiền từ 10.000.000 đồng đến 12.000.000 đồng đối với cá nhân, từ 20.000.000 đồng đến 24.000.000 đồng đối với tổ chức là chủ xe ô tô"
+   },
+   {
+    "docId": "nd168",
+    "article": "Điều 32",
+    "quote": "a) Đưa xe cơ giới, xe máy chuyên dùng không có giấy chứng nhận hoặc tem kiểm định an toàn kỹ thuật và bảo vệ môi trường (đối với loại xe có quy định phải kiểm định) hoặc có nhưng đã hết hiệu lực (hạn sử dụng) từ 01 tháng trở lên (kể cả rơ moóc và sơ mi rơ moóc) tham gia giao thông"
+   },
+   {
+    "docId": "nd168",
+    "article": "Điều 32",
+    "quote": "điểm a, điểm b, điểm đ khoản 11; điểm a khoản 12; điểm c khoản 13; điểm đ, điểm h khoản 14 Điều này trong trường hợp chủ phương tiện là người trực tiếp điều khiển phương tiện còn bị trừ điểm giấy phép lái xe 02 điểm"
+   }
+  ],
+  "caveat": "Hết hạn dưới 1 tháng, chủ xe tự lái: phạt 4 đến 6 triệu đồng. Người lái không phải chủ xe: 3 đến 4 triệu đồng (dưới 1 tháng) hoặc 4 đến 6 triệu đồng (từ 1 tháng). Các trường hợp này đều bị trừ 2 điểm. Xe có thể bị tạm giữ."
+ },
+ {
+  "id": "12-diem-bang-lai",
+  "category": "points",
+  "question": "Giấy phép lái xe có bao nhiêu điểm và bị trừ như thế nào?",
+  "answer": "Có 12 điểm. Mỗi lần vi phạm, số điểm bị trừ tùy tính chất và mức độ của hành vi. Điểm trừ được cập nhật ngay sau khi quyết định xử phạt có hiệu lực, và người bị trừ được thông báo.",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 58",
+    "quote": "Điểm của giấy phép lái xe được dùng để quản lý việc chấp hành pháp luật về trật tự, an toàn giao thông đường bộ của người lái xe trên hệ thống cơ sở dữ liệu về trật tự, an toàn giao thông đường bộ, bao gồm 12 điểm"
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 58",
+    "quote": "Số điểm trừ mỗi lần vi phạm tùy thuộc tính chất, mức độ của hành vi vi phạm pháp luật về trật tự, an toàn giao thông đường bộ. Dữ liệu về điểm trừ giấy phép lái xe của người vi phạm sẽ được cập nhật vào hệ thống cơ sở dữ liệu ngay sau khi quyết định xử phạt có hiệu lực thi hành và thông báo cho người bị trừ điểm giấy phép lái xe biết"
+   }
+  ],
+  "caveat": "Không phải lỗi nào cũng bị trừ điểm. Chỉ những hành vi được nghị định nêu rõ mới bị trừ."
+ },
+ {
+  "id": "phuc-hoi-diem",
+  "category": "points",
+  "question": "Bị trừ một phần điểm giấy phép lái xe, khi nào được phục hồi đủ 12 điểm?",
+  "answer": "Khi đã qua 12 tháng từ ngày bị trừ điểm gần nhất mà không bị trừ thêm. Điều kiện là giấy phép chưa bị trừ hết điểm.",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 58",
+    "quote": "Giấy phép lái xe chưa bị trừ hết điểm và không bị trừ điểm trong thời hạn 12 tháng từ ngày bị trừ điểm gần nhất thì được phục hồi đủ 12 điểm"
+   }
+  ],
+  "caveat": "Nếu bị trừ thêm điểm trong thời gian này, 12 tháng được tính lại từ lần trừ mới nhất."
+ },
+ {
+  "id": "het-diem-bang-lai",
+  "category": "points",
+  "question": "Giấy phép lái xe bị trừ hết điểm thì phải làm gì để được lái lại?",
+  "answer": "Không được lái xe theo giấy phép đó. Sau ít nhất 6 tháng kể từ ngày bị trừ hết điểm, được dự kiểm tra kiến thức pháp luật về giao thông do Cảnh sát giao thông tổ chức. Đạt thì được phục hồi đủ 12 điểm.",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 58",
+    "quote": "Trường hợp giấy phép lái xe bị trừ hết điểm thì người có giấy phép lái xe không được điều khiển phương tiện tham gia giao thông đường bộ theo giấy phép lái xe đó"
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 58",
+    "quote": "Sau thời hạn ít nhất là 06 tháng kể từ ngày bị trừ hết điểm, người có giấy phép lái xe được tham gia kiểm tra nội dung kiến thức pháp luật về trật tự, an toàn giao thông đường bộ theo quy định tại khoản 7 Điều 61 của Luật này do lực lượng Cảnh sát giao thông tổ chức, có kết quả đạt yêu cầu thì được phục hồi đủ 12 điểm"
+   }
+  ],
+  "caveat": "Vẫn lái ô tô khi giấy phép đã hết điểm thì bị phạt như không có giấy phép lái xe: 18 đến 20 triệu đồng."
+ },
+ {
+  "id": "nhieu-loi-mot-lan",
+  "category": "points",
+  "question": "Bị xử phạt nhiều lỗi trong cùng một lần thì điểm có bị trừ cộng dồn không?",
+  "answer": "Không cộng dồn. Nếu có từ hai lỗi bị trừ điểm, chỉ trừ theo lỗi bị trừ nhiều điểm nhất. Nếu số điểm còn lại ít hơn số điểm bị trừ thì trừ hết số điểm còn lại.",
+  "citations": [
+   {
+    "docId": "nd168",
+    "article": "Điều 50",
+    "quote": "b) Trường hợp cá nhân thực hiện nhiều hành vi vi phạm hành chính hoặc vi phạm hành chính nhiều lần mà bị xử phạt trong cùng một lần, nếu có từ 02 hành vi vi phạm trở lên theo quy định bị trừ điểm giấy phép lái xe thì chỉ áp dụng trừ điểm đối với hành vi vi phạm bị trừ nhiều điểm nhất"
+   },
+   {
+    "docId": "nd168",
+    "article": "Điều 50",
+    "quote": "c) Trường hợp số điểm còn lại của giấy phép lái xe ít hơn số điểm bị trừ thì áp dụng trừ hết số điểm còn lại của giấy phép lái xe đó"
+   }
+  ],
+  "caveat": "Quy tắc này chỉ nói về điểm. Tiền phạt vẫn tính cho từng lỗi. Nếu trong đó có lỗi bị tước giấy phép lái xe thì chỉ áp dụng tước, không trừ điểm."
+ },
+ {
+  "id": "loi-tru-10-diem",
+  "category": "points",
+  "question": "Chạy quá tốc độ hoặc không giữ khoảng cách mà gây tai nạn thì bị trừ mấy điểm?",
+  "answer": "Trừ 10 điểm giấy phép lái xe, kèm phạt tiền 20 đến 22 triệu đồng.",
+  "citations": [
+   {
+    "docId": "nd168",
+    "article": "Điều 6",
+    "quote": "10. Phạt tiền từ 20.000.000 đồng đến 22.000.000 đồng đối với người điều khiển xe thực hiện một trong các hành vi vi phạm sau đây: a) Điều khiển xe không quan sát, giảm tốc độ hoặc dừng lại để bảo đảm an toàn theo quy định mà gây tai nạn giao thông; điều khiển xe chạy quá tốc độ quy định gây tai nạn giao thông"
+   },
+   {
+    "docId": "nd168",
+    "article": "Điều 6",
+    "quote": "không đi đúng phần đường, làn đường, không giữ khoảng cách an toàn giữa hai xe theo quy định gây tai nạn giao thông"
+   },
+   {
+    "docId": "nd168",
+    "article": "Điều 6",
+    "quote": "d) Thực hiện hành vi quy định tại điểm a khoản 9, khoản 10, điểm đ khoản 11 Điều này bị trừ điểm giấy phép lái xe 10 điểm"
+   }
+  ],
+  "caveat": "Mở cửa xe không bảo đảm an toàn mà gây tai nạn cũng bị mức này. Đi ngược chiều, lùi xe hoặc quay đầu xe trên đường cao tốc cũng bị trừ 10 điểm, dù chưa gây tai nạn."
+ },
+ {
+  "id": "bo-hien-truong-tru-diem",
+  "category": "points",
+  "question": "Gây tai nạn mà không dừng lại, không giúp người bị nạn thì bị phạt và trừ mấy điểm?",
+  "answer": "Phạt 16 đến 18 triệu đồng và trừ 6 điểm giấy phép lái xe. Mức này áp dụng cho cả việc không giữ nguyên hiện trường, không ở lại hoặc không đến trình báo ngay với công an hay Ủy ban nhân dân nơi gần nhất.",
+  "citations": [
+   {
+    "docId": "nd168",
+    "article": "Điều 6",
+    "quote": "8. Phạt tiền từ 16.000.000 đồng đến 18.000.000 đồng đối với người điều khiển xe thực hiện hành vi vi phạm gây tai nạn giao thông không dừng ngay phương tiện, không giữ nguyên hiện trường, không trợ giúp người bị nạn, không ở lại hiện trường hoặc không đến trình báo ngay với cơ quan công an, Ủy ban nhân dân nơi gần nhất"
+   },
+   {
+    "docId": "nd168",
+    "article": "Điều 6",
+    "quote": "c) Thực hiện hành vi quy định tại điểm p khoản 5; điểm a, điểm c khoản 7; khoản 8 Điều này bị trừ điểm giấy phép lái xe 06 điểm"
+   }
+  ],
+  "caveat": "Được rời đi để cấp cứu hoặc khi bị đe dọa tính mạng, sức khỏe, nhưng phải trình báo ngay. Nếu hậu quả đến mức xử lý hình sự, bỏ chạy để trốn tránh trách nhiệm làm hình phạt nặng hơn."
+ },
+ {
+  "id": "tuoc-bang-lai",
+  "category": "points",
+  "question": "Bị tước giấy phép lái xe khác gì với bị trừ điểm?",
+  "answer": "Bị tước là không được dùng giấy phép để lái xe trong một thời hạn. Ví dụ, nồng độ cồn vượt quá 0,4 mg/lít khí thở thì bị tước 22 đến 24 tháng. Nếu vẫn lái xe trong thời hạn đó thì bị xử phạt như không có giấy phép.",
+  "citations": [
+   {
+    "docId": "nd168",
+    "article": "Điều 6",
+    "quote": "11. Phạt tiền từ 30.000.000 đồng đến 40.000.000 đồng đối với người điều khiển xe thực hiện một trong các hành vi vi phạm sau đây: a) Điều khiển xe trên đường mà trong máu hoặc hơi thở có nồng độ cồn vượt quá 80 miligam/100 mililít máu hoặc vượt quá 0,4 miligam/1 lít khí thở"
+   },
+   {
+    "docId": "nd168",
+    "article": "Điều 6",
+    "quote": "c) Thực hiện hành vi quy định tại điểm a, điểm b, điểm c, điểm d khoản 11; khoản 13; khoản 14 Điều này bị tước quyền sử dụng giấy phép lái xe từ 22 tháng đến 24 tháng"
+   },
+   {
+    "docId": "nd168",
+    "article": "Điều 5",
+    "quote": "Trong thời gian bị tước quyền sử dụng giấy phép, chứng chỉ hành nghề, nếu cá nhân, tổ chức vẫn tiến hành các hoạt động ghi trong giấy phép, chứng chỉ hành nghề thì bị xử phạt như hành vi không có giấy phép, chứng chỉ hành nghề"
+   }
+  ],
+  "caveat": "Bị trừ điểm mà giấy phép vẫn còn điểm và còn hiệu lực thì vẫn được lái xe."
+ },
+ {
+  "id": "viec-can-lam-sau-tai-nan",
+  "category": "prevention",
+  "question": "Vừa gây tai nạn, người lái xe phải làm những việc gì?",
+  "answer": "Dừng xe ngay, cảnh báo nguy hiểm, giữ nguyên hiện trường, giúp người bị nạn và báo công an, cơ sở y tế hoặc Ủy ban nhân dân nơi gần nhất. Ở lại đến khi công an đến, trừ khi phải đi cấp cứu, đưa người bị nạn đi cấp cứu hoặc bị đe dọa tính mạng, sức khỏe; khi đó phải đến trình báo ngay.",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 80",
+    "quote": "a) Dừng ngay phương tiện, cảnh báo nguy hiểm, giữ nguyên hiện trường, trợ giúp người bị nạn và báo tin cho cơ quan Công an, cơ sở khám bệnh, chữa bệnh hoặc Ủy ban nhân dân nơi gần nhất"
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 80",
+    "quote": "b) Ở lại hiện trường vụ tai nạn giao thông đường bộ cho đến khi người của cơ quan Công an đến, trừ trường hợp phải đi cấp cứu, đưa người bị nạn đi cấp cứu hoặc xét thấy bị đe dọa đến tính mạng, sức khỏe nhưng phải đến trình báo ngay cơ quan Công an, Ủy ban nhân dân nơi gần nhất"
+   }
+  ],
+  "caveat": "Còn phải cung cấp thông tin danh tính của mình và thông tin về vụ tai nạn cho cơ quan có thẩm quyền."
+ },
+ {
+  "id": "gap-tai-nan-tren-duong",
+  "category": "prevention",
+  "question": "Không gây tai nạn, chỉ có mặt hoặc lái xe đi qua nơi có tai nạn, bạn có trách nhiệm gì?",
+  "answer": "Người có mặt phải giúp đỡ, cứu chữa kịp thời người bị nạn và báo ngay cho công an, cơ sở y tế hoặc Ủy ban nhân dân nơi gần nhất. Người lái xe khác đi qua có trách nhiệm chở người bị thương đi cấp cứu.",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 80",
+    "quote": "Người có mặt tại nơi xảy ra vụ tai nạn giao thông đường bộ có trách nhiệm sau đây: a) Giúp đỡ, cứu chữa kịp thời người bị nạn; b) Báo tin ngay cho cơ quan Công an, cơ sở khám bệnh, chữa bệnh hoặc Ủy ban nhân dân nơi gần nhất"
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 80",
+    "quote": "Người điều khiển phương tiện tham gia giao thông đường bộ khác khi đi qua nơi xảy ra vụ tai nạn giao thông đường bộ có trách nhiệm chở người bị thương đi cấp cứu"
+   }
+  ],
+  "caveat": "Xe ưu tiên và xe chở người được hưởng ưu đãi, miễn trừ ngoại giao không bắt buộc chở người bị thương."
+ },
+ {
+  "id": "khoang-cach-theo-toc-do",
+  "category": "prevention",
+  "question": "Đường khô, thẳng, tầm nhìn tốt: phải cách xe trước tối thiểu bao nhiêu mét ở mỗi mức tốc độ?",
+  "answer": "Ở 60 km/h: 35 m. Trên 60 đến 80 km/h: 55 m. Trên 80 đến 100 km/h: 70 m. Trên 100 đến 120 km/h: 100 m. Dưới 60 km/h, người lái phải chủ động giữ khoảng cách phù hợp với mật độ xe và tình hình thực tế.",
+  "citations": [
+   {
+    "docId": "tocdo",
+    "article": "Điều 11",
+    "quote": "a) Trong điều kiện mặt đường khô ráo, không có sương mù, mặt đường không trơn trượt, địa hình bằng phẳng, đường thẳng, tầm nhìn bảo đảm, khoảng cách an toàn ứng với mỗi tốc độ được quy định như sau: Bảng 3 Tốc độ lưu hành (V km/h) Khoảng cách an toàn (m) V = 60 35 60 < V ≤ 80 55 80 < V ≤ 100 70 100 < V ≤ 120 100"
+   },
+   {
+    "docId": "tocdo",
+    "article": "Điều 11",
+    "quote": "Khi điều khiển xe chạy với tốc độ dưới 60 km/h, người lái xe, người điều khiển xe máy chuyên dùng phải chủ động giữ khoảng cách an toàn phù hợp với xe chạy liền trước xe của mình; khoảng cách này tùy thuộc vào mật độ phương tiện, tình hình giao thông thực tế để đảm bảo an toàn giao thông"
+   }
+  ],
+  "caveat": "Nơi có biển \"Cự ly tối thiểu giữa hai xe\" thì phải giữ khoảng cách không nhỏ hơn số ghi trên biển."
+ },
+ {
+  "id": "mua-suong-mu",
+  "category": "prevention",
+  "question": "Trời mưa hoặc có sương mù, người lái xe phải thay đổi những gì?",
+  "answer": "Giữ khoảng cách lớn hơn mức quy định khi đường khô. Quan sát, giảm tốc độ hoặc dừng lại để bảo đảm an toàn. Bật đèn chiếu sáng phía trước khi mưa, sương mù làm hạn chế tầm nhìn, kể cả ban ngày.",
+  "citations": [
+   {
+    "docId": "tocdo",
+    "article": "Điều 11",
+    "quote": "b) Trong điều kiện trời mưa, có sương mù, mặt đường trơn trượt, đường có địa hình quanh co, đèo dốc, tầm nhìn hạn chế, người lái xe phải điều chỉnh khoảng cách an toàn lớn hơn trị số ghi trên biển báo hoặc trị số được quy định tại điểm a khoản này"
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 12",
+    "quote": "m) Điều kiện trời mưa, gió, sương, khói, bụi, mặt đường trơn trượt, lầy lội, có nhiều đất đá, vật liệu rơi vãi ảnh hưởng đến an toàn giao thông đường bộ"
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 20",
+    "quote": "Người lái xe, người điều khiển xe máy chuyên dùng tham gia giao thông đường bộ phải bật đèn chiếu sáng phía trước trong thời gian từ 18 giờ ngày hôm trước đến 06 giờ ngày hôm sau hoặc khi có sương mù, khói, bụi, trời mưa, thời tiết xấu làm hạn chế tầm nhìn"
+   }
+  ]
+ },
+ {
+  "id": "noi-phai-giam-toc-do",
+  "category": "prevention",
+  "question": "Gặp những nơi nào thì phải quan sát, giảm tốc độ hoặc dừng lại để bảo đảm an toàn?",
+  "answer": "Ví dụ: nơi có vạch cho người đi bộ hoặc có người đang qua đường; nơi đường giao nhau, kể cả với đường sắt; đường hẹp, đường vòng, đèo, dốc; khu vực trường học, bệnh viện, chợ, đông dân cư, nơi đang thi công và hiện trường tai nạn.",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 12",
+    "quote": "Người điều khiển phương tiện tham gia giao thông đường bộ phải quan sát, giảm tốc độ hoặc dừng lại để bảo đảm an toàn trong các trường hợp sau đây: a) Tại nơi có vạch kẻ đường hoặc báo hiệu khác dành cho người đi bộ hoặc tại nơi mà người đi bộ, xe lăn của người khuyết tật đang qua đường"
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 12",
+    "quote": "d) Nơi đường bộ giao nhau cùng mức với đường bộ, đường bộ giao nhau cùng mức với đường sắt; đường hẹp, đường vòng, đường quanh co, đường đèo, dốc"
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 12",
+    "quote": "e) Khu vực có trường học, bệnh viện, bến xe, công trình công cộng tập trung đông người, khu vực đông dân cư, chợ, khu vực đang thi công trên đường bộ, hiện trường vụ tai nạn giao thông đường bộ"
+   }
+  ],
+  "caveat": "Đây chưa phải toàn bộ danh sách. Luật còn nêu các trường hợp khác, như khi chuyển hướng hoặc tầm nhìn bị hạn chế."
+ },
+ {
+  "id": "hong-xe-tren-cao-toc",
+  "category": "prevention",
+  "question": "Xe hỏng trên cao tốc, buộc phải dừng thì làm thế nào cho đúng?",
+  "answer": "Đưa xe vào làn dừng khẩn cấp và bật đèn khẩn cấp. Nếu không vào được làn này: bật đèn khẩn cấp, đặt biển hoặc đèn cảnh báo phía sau xe tối thiểu 150 m, và nhanh chóng báo Cảnh sát giao thông hoặc cơ quan quản lý đường cao tốc.",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 25",
+    "quote": "trường hợp gặp sự cố kỹ thuật hoặc bất khả kháng khác buộc phải dừng xe, đỗ xe thì được dừng xe, đỗ xe ở làn dừng khẩn cấp cùng chiều xe chạy và phải có báo hiệu bằng đèn khẩn cấp"
+   },
+   {
+    "docId": "ttatgt",
+    "article": "Điều 25",
+    "quote": "trường hợp xe không thể di chuyển được vào làn dừng khẩn cấp, phải có báo hiệu bằng đèn khẩn cấp và đặt biển hoặc đèn cảnh báo về phía sau xe khoảng cách tối thiểu 150 mét, nhanh chóng báo cho cơ quan Cảnh sát giao thông thực hiện nhiệm vụ bảo đảm trật tự, an toàn giao thông trên tuyến hoặc cơ quan quản lý đường cao tốc"
+   }
+  ],
+  "caveat": "Dừng, đỗ xe trên cao tốc không đúng nơi quy định, hoặc phải dừng khẩn cấp mà không bật đèn khẩn cấp: phạt 12 đến 14 triệu đồng và trừ 6 điểm giấy phép lái xe."
+ },
+ {
+  "id": "bao-hiem-bat-buoc",
+  "category": "prevention",
+  "question": "Bảo hiểm bắt buộc của ô tô chi trả cho ai và tối đa bao nhiêu?",
+  "answer": "Trả cho thiệt hại mà xe gây ra với người thứ ba, tức người khác bị xe gây thiệt hại, và với sức khỏe, tính mạng của hành khách trên xe. Tối đa 150 triệu đồng cho một người trong một vụ. Thiệt hại tài sản do ô tô gây ra: tối đa 100 triệu đồng một vụ.",
+  "citations": [
+   {
+    "docId": "nd67",
+    "article": "Điều 7",
+    "quote": "a) Thiệt hại ngoài hợp đồng về sức khỏe, tính mạng và tài sản đối với người thứ ba do xe cơ giới tham gia giao thông, hoạt động gây ra. b) Thiệt hại về sức khỏe, tính mạng của hành khách trên chiếc xe đó"
+   },
+   {
+    "docId": "nd67",
+    "article": "Điều 6",
+    "quote": "Giới hạn trách nhiệm bảo hiểm đối với thiệt hại về sức khỏe, tính mạng do xe cơ giới gây ra là 150 triệu đồng cho một người trong một vụ tai nạn"
+   },
+   {
+    "docId": "nd67",
+    "article": "Điều 6",
+    "quote": "b) Do xe ô tô; máy kéo; rơ moóc hoặc sơ mi rơ moóc được kéo bởi xe ô tô, máy kéo theo quy định của Luật Giao thông đường bộ gây ra là 100 triệu đồng trong một vụ tai nạn"
+   }
+  ],
+  "caveat": "Người lái xe không được tính là người thứ ba, nên bảo hiểm này không trả cho thương tích của chính người lái. Nghị định 220/2026 đã đổi cách gọi \"người thứ ba\" thành \"bên thứ ba\"; lời trích ở đây theo bản gốc."
+ },
+ {
+  "id": "bao-hiem-khong-tra",
+  "category": "prevention",
+  "question": "Khi nào bảo hiểm bắt buộc của ô tô không bồi thường?",
+  "answer": "Ví dụ: người lái gây tai nạn cố ý bỏ chạy, không thực hiện trách nhiệm dân sự; người lái không có giấy phép lái xe; thiệt hại về tài sản do người lái có nồng độ cồn vượt mức bình thường hoặc dùng ma túy. Trách nhiệm dân sự ở đây là việc bồi thường cho người bị thiệt hại.",
+  "citations": [
+   {
+    "docId": "nd67",
+    "article": "Điều 7",
+    "quote": "Các trường hợp loại trừ trách nhiệm bảo hiểm Doanh nghiệp bảo hiểm không có trách nhiệm bồi thường bảo hiểm trong các trường hợp sau: a) Hành động cố ý gây thiệt hại của chủ xe cơ giới, người lái xe hoặc người bị thiệt hại. b) Người lái xe gây tai nạn cố ý bỏ chạy không thực hiện trách nhiệm dân sự của chủ xe cơ giới."
+   },
+   {
+    "docId": "nd67",
+    "article": "Điều 7",
+    "quote": "người lái xe không có Giấy phép lái xe hoặc sử dụng Giấy phép lái xe không hợp lệ theo quy định của pháp luật về đào tạo, sát hạch, cấp giấy phép lái xe cơ giới đường bộ"
+   },
+   {
+    "docId": "nd67",
+    "article": "Điều 7",
+    "quote": "đ) Thiệt hại đối với tài sản do lái xe điều khiển xe cơ giới mà trong máu hoặc hơi thở có nồng độ cồn vượt quá mức trị số bình thường theo hướng dẫn của Bộ Y tế; sử dụng ma túy và chất kích thích bị cấm theo quy định của pháp luật"
+   }
+  ],
+  "caveat": "Bỏ chạy nhưng đã thực hiện trách nhiệm dân sự của chủ xe thì không bị loại trừ. Người đang bị tước giấy phép lái xe được coi là không có giấy phép. Nồng độ cồn ở đây chỉ để xét bồi thường: lái xe khi có nồng độ cồn, dù ít, vẫn bị cấm."
+ },
+ {
+  "id": "ho-tro-nguoi-giup-nan-nhan",
+  "category": "prevention",
+  "question": "Giúp đưa người bị tai nạn giao thông đi cấp cứu có thể được hỗ trợ không?",
+  "answer": "Có thể. Quỹ giảm thiểu thiệt hại tai nạn giao thông đường bộ có khoản hỗ trợ cho người trực tiếp giúp đỡ, cứu chữa, đưa người bị nạn đi cấp cứu: không quá 5 triệu đồng cho một cá nhân và 10 triệu đồng cho một tổ chức trong mỗi vụ.",
+  "citations": [
+   {
+    "docId": "ttatgt",
+    "article": "Điều 85",
+    "quote": "Quỹ giảm thiểu thiệt hại tai nạn giao thông đường bộ được chi cho các hoạt động sau đây: a) Hỗ trợ nạn nhân, gia đình nạn nhân do tai nạn giao thông đường bộ gây ra; tổ chức, cá nhân giúp đỡ, cứu chữa, đưa người bị tai nạn giao thông đường bộ đi cấp cứu"
+   },
+   {
+    "docId": "nd279",
+    "article": "Điều 12",
+    "quote": "Căn cứ vào tính chất nghiêm trọng của vụ tai nạn giao thông, mức hỗ trợ cho tổ chức, cá nhân trực tiếp tham gia giúp đỡ, cứu chữa, đưa người bị tai nạn giao thông đường bộ đi cấp cứu: chi hỗ trợ không quá 10 triệu đồng cho tổ chức/01 vụ việc và không quá 05 triệu đồng cho cá nhân/01 vụ việc"
+   }
+  ],
+  "caveat": "Đây là mức tối đa. Mức hỗ trợ cụ thể tùy tính chất nghiêm trọng của vụ tai nạn."
+ }
+]

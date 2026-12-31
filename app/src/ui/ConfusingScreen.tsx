@@ -5,7 +5,7 @@ import { packUrl } from './platform';
 export function ConfusingScreen({ pack, byId, onBack }: { pack: Pack; byId: Map<string, Question>; onBack: () => void }) {
   return (
     <main className="page confusing">
-      <button className="quiet back" onClick={onBack}>‹ Trang chính</button>
+      <button className="quiet back" onClick={onBack}>‹ Luyện</button>
       <h1>Các câu dễ nhầm</h1>
       {pack.groups.map((g) => (
         <details key={g.id}>

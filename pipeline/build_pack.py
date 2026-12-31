@@ -18,6 +18,7 @@ PACK_ID = "csgt-2025"
 PACK = ROOT / "data/packs" / PACK_ID
 EXPLANATIONS = ROOT / "data/work/phase3/explanations.json"
 GROUPS = ROOT / "data/work/phase3/groups.json"
+EXAMS = ROOT / "data/config/exams.json"
 TOPICS = ["signs", "priority", "safety", "maneuvers", "technique", "general"]  # study order
 
 # Options that point at each other, or at numbered signs, must keep their printed order.
@@ -62,7 +63,8 @@ def build() -> dict:
         items.append(item)
     documents = {k: {"title": d["title"], "version": d["version"]} for k, d in json.loads(INDEX.read_text()).items()}
     pack = {"id": PACK_ID, "title": "Bộ 600 câu của Cục CSGT (2025)", "topicOrder": TOPICS, "documents": documents}
-    return pack | {"groups": add_study_notes(items), "questions": items}
+    pack |= {"groups": add_study_notes(items), "exams": json.loads(EXAMS.read_text()), "cards": cards()}
+    return pack | {"questions": items}
 
 
 def add_study_notes(items: list[dict]) -> list[dict]:
@@ -85,6 +87,12 @@ def add_study_notes(items: list[dict]) -> list[dict]:
              "members": [{"questionId": f"{PACK_ID}:{m['number']}", "label": m["label"]} for m in g["members"]]}
         for g in groups
     ]
+
+
+def cards() -> list[dict]:
+    from phase4 import CARDS, shipped
+
+    return shipped(json.loads(CARDS.read_text())) if CARDS.exists() else []
 
 
 def main() -> None:

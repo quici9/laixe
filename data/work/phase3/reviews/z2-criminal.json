@@ -1,0 +1,31 @@
+[
+ {
+  "number": 22,
+  "verdict": "fix",
+  "replacement": {
+   "number": 22,
+   "why": "Đua xe trái phép bị nghiêm cấm và có hai mức xử lý. Hành chính: người đua ô tô, mô tô bị tịch thu xe và tước giấy phép lái xe 22 đến 24 tháng. Hình sự (Bộ luật mới, từ 01/3/2027): khi gây thiệt hại đến mức luật định, hoặc đã bị xử phạt hay kết án về đua xe mà còn vi phạm, thì có thể bị phạt tiền, cải tạo không giam giữ hoặc phạt tù.",
+   "trap": "\"Chỉ bị nhắc nhở\" sai: riêng xử lý hành chính đã có tịch thu xe và tước giấy phép lái xe.",
+   "realDriving": "Gặp nhóm xe đang đua: không đua theo, giảm tốc độ, giữ làn và tạo khoảng cách với họ.",
+   "basis": "law",
+   "citations": [
+    {
+     "docId": "nd168",
+     "article": "Điều 35",
+     "quote": "b) Đua xe ô tô, mô tô trái phép trên đường giao thông. 4. Ngoài việc bị tịch thu phương tiện, người điều khiển phương tiện thực hiện hành vi quy định tại điểm b khoản 3 Điều này bị áp dụng hình thức xử phạt bổ sung tước quyền sử dụng giấy phép lái xe từ 22 tháng đến 24 tháng"
+    },
+    {
+     "docId": "blhs",
+     "article": "Điều 253",
+     "quote": "Người nào đua trái phép xe ô tô, xe máy hoặc các loại xe khác có gắn động cơ gây thiệt hại cho người khác thuộc một trong các trường hợp sau đây hoặc đã bị xử phạt vi phạm hành chính về hành vi quy định tại Điều này hoặc Điều 252 của Bộ luật này hoặc đã bị kết án về một trong các tội này, chưa được xóa án tích mà còn vi phạm"
+    },
+    {
+     "docId": "blhs",
+     "article": "Điều 253",
+     "quote": "thì bị phạt tiền từ 20.000.000 đồng đến 100.000.000 đồng, phạt cải tạo không giam giữ đến 02 năm hoặc phạt tù từ 06 tháng đến 03 năm: a) Gây thương tích hoặc gây tổn hại cho sức khỏe của 01 người mà tỷ lệ tổn thương cơ thể từ 31% đến dưới 61%; b) Gây thiệt hại về tài sản từ 100.000.000 đồng đến dưới 200.000.000 đồng"
+    }
+   ]
+  },
+  "reason": "Điều 35 Nghị định 168/2024 (không bị Nghị định 238/2026 sửa) là căn cứ xử lý hành chính; Điều 253 Bộ luật Hình sự 36/2026/QH16, hiệu lực từ 01/3/2027, là căn cứ xử lý hình sự và nêu rõ khi nào chuyển sang hình sự. Đủ căn cứ cho đáp án chính thức."
+ }
+]

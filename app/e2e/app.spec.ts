@@ -15,6 +15,8 @@ async function open(page: Page) {
   await page.getByRole('button', { name: 'Đã hiểu' }).click();
 }
 
+const tab = (page: Page, name: string) => page.getByRole('navigation').getByRole('button', { name }).click();
+
 async function currentQuestion(page: Page): Promise<Q> {
   const label = await page.locator('.question > .hint').textContent();
   const number = Number(/Câu (\d+)/.exec(label!)![1]);
@@ -270,9 +272,182 @@ test('Enter on a citation opens it instead of moving on', async ({ page }) => {
 
 test('look-alikes are listed side by side', async ({ page }) => {
   await open(page);
-  await page.getByRole('button', { name: 'Xem các câu dễ nhầm' }).click();
+  await tab(page, 'Luyện');
+  await page.getByRole('button', { name: 'Các câu dễ nhầm' }).click();
   const group = pack.groups[0];
   await page.getByText(group.title, { exact: true }).click();
   await expect(page.getByText(group.difference)).toBeVisible();
   await expect(page.locator('details[open] li')).toHaveCount(group.members.length);
+});
+
+async function startExam(page: Page) {
+  await tab(page, 'Thi thử');
+  await page.getByRole('button', { name: 'Bắt đầu thi thử' }).click();
+  await expect(page.getByRole('timer')).toHaveText(/^(33:00|32:5\d)$/);
+  await tapsCount(page);
+}
+
+/** The exam ignores taps for a moment after each change, as a double tap would land there. */
+const tapsCount = (page: Page) => page.waitForTimeout(450);
+
+const stored = (page: Page, store: string) => page.evaluate((name) => new Promise<any[]>((resolve) => {
+  const request = indexedDB.open('laixe');
+  request.onsuccess = () => {
+    const all = request.result.transaction(name).objectStore(name).getAll();
+    all.onsuccess = () => { request.result.close(); resolve(all.result); };
+  };
+}), store);
+
+test('mock exam: change an answer, resume after closing, hand in, see the mistakes', async ({ page }) => {
+  await open(page);
+  await startExam(page);
+  await page.locator('.options button').nth(1).click();
+  await page.locator('.options button').first().click();
+  await expect(page.locator('.options [aria-pressed="true"]')).toHaveCount(1);
+  await expect(page.getByText('Đáp án đúng')).toHaveCount(0);
+  await page.getByRole('button', { name: 'Câu tiếp' }).click();
+  await expect(page.getByRole('button', { name: 'Câu 2/50' })).toBeVisible();
+  const saved = async () => (await stored(page, 'meta')).find((m) => m.key === 'exam').value.index;
+  await expect.poll(saved).toBe(1);
+
+  await page.reload();
+  await expect(page.getByRole('button', { name: 'Câu 2/50' })).toBeVisible();
+  await expect(page.getByText('Đã trả lời 1')).toBeVisible();
+  await tapsCount(page);
+  await page.getByRole('button', { name: 'Câu trước' }).click();
+  await expect(page.locator('.options button').first()).toHaveAttribute('aria-pressed', 'true');
+
+  await tapsCount(page);
+  await page.getByRole('button', { name: 'Câu 1/50' }).click();
+  await expect(page.getByRole('heading', { name: 'Còn 49 câu chưa trả lời' })).toBeVisible();
+  await tapsCount(page);
+  await page.getByRole('button', { name: 'Nộp bài' }).click();
+  await expect(page.getByRole('heading', { name: /Chưa đạt: [01]\/50/ })).toBeVisible();
+  const [exam] = await stored(page, 'exams');
+  expect(exam.questionIds).toHaveLength(50);
+  expect(await count(page)).toBe(2);
+
+  await page.locator('.result > section details > summary').last().click();
+  await expect(page.locator('.result .answer.right')).toBeVisible();
+  await expect(page.getByRole('region', { name: 'Giải thích' })).toBeVisible();
+  await page.getByRole('button', { name: '‹ Thi thử' }).click();
+  await expect(page.getByRole('button', { name: /Chưa đạt [01]\/50/ })).toBeVisible();
+});
+
+test('mock exam: time runs on in the background and the exam hands itself in', async ({ page }) => {
+  await page.clock.install({ time: new Date('2027-03-02T19:00:00') });
+  await open(page);
+  await startExam(page);
+  await page.locator('.options button').first().click();
+  // The wall clock moves without the timers running, as when iOS suspends the app.
+  await page.clock.setSystemTime(new Date('2027-03-02T19:20:00'));
+  await page.clock.runFor(1000);
+  await expect(page.getByRole('timer')).toHaveText(/^1[23]:\d\d$/);
+  await page.clock.setSystemTime(new Date('2027-03-02T21:00:00'));
+  await page.clock.runFor(1000);
+  await expect(page.getByText('Hết giờ, bài được tự nộp.')).toBeVisible();
+  const [exam] = await stored(page, 'exams');
+  expect(Date.parse(exam.finishedAt) - Date.parse(exam.startedAt)).toBe(33 * 60_000);
+});
+
+test('mock exam: an exam that ran out while the app was closed is handed in on opening', async ({ page }) => {
+  await open(page);
+  await startExam(page);
+  await page.evaluate(() => new Promise<void>((resolve) => {
+    const request = indexedDB.open('laixe');
+    request.onsuccess = () => {
+      const store = request.result.transaction('meta', 'readwrite').objectStore('meta');
+      store.get('exam').onsuccess = (e) => {
+        const row = (e.target as IDBRequest).result;
+        row.value.startedAt = new Date(Date.now() - 3600_000).toISOString();
+        store.put(row).onsuccess = () => { request.result.close(); resolve(); };
+      };
+    };
+  }));
+  await page.reload();
+  await expect(page.getByText('Hết giờ, bài được tự nộp.')).toBeVisible();
+  await page.reload();
+  await expect(page.getByRole('heading', { name: '12 phút hôm nay' })).toBeVisible();
+  expect(await stored(page, 'exams')).toHaveLength(1);
+});
+
+test('mock exam: dropping it stores nothing', async ({ page }) => {
+  await open(page);
+  await startExam(page);
+  await page.getByRole('button', { name: 'Câu 1/50' }).click();
+  await tapsCount(page);
+  await page.getByRole('button', { name: 'Bỏ đề này' }).click();
+  await tapsCount(page);
+  await page.getByRole('button', { name: 'Bỏ đề', exact: true }).click();
+  await expect(page.getByRole('heading', { name: 'Thi thử' })).toBeVisible();
+  expect([await count(page), (await stored(page, 'exams')).length]).toEqual([0, 0]);
+});
+
+test('progress shows the three conditions, and nothing is ready at the start', async ({ page }) => {
+  await open(page);
+  await tab(page, 'Tiến độ');
+  await expect(page.getByRole('heading', { name: 'Chưa sẵn sàng đi thi' })).toBeVisible();
+  await expect(page.locator('.checks .done')).toHaveCount(0);
+  await expect(page.locator('.topics li')).toHaveCount(6);
+});
+
+test('mock exam: a double tap neither skips a question nor drops the exam on a small phone', async ({ page }) => {
+  await page.setViewportSize({ width: 375, height: 667 });
+  await open(page);
+  await startExam(page);
+  const twice = async (name: string) => {
+    const box = (await page.getByRole('button', { name, exact: true }).boundingBox())!;
+    const [x, y] = [box.x + box.width / 2, box.y + box.height / 2];
+    await page.mouse.click(x, y);
+    await page.waitForTimeout(180);
+    await page.mouse.click(x, y);
+  };
+  await twice('Câu tiếp');
+  await expect(page.getByRole('button', { name: 'Câu 2/50' })).toBeVisible();
+  await tapsCount(page);
+  await page.getByRole('button', { name: 'Câu 2/50' }).click();
+  await tapsCount(page);
+  await page.getByRole('button', { name: /^Câu 50,/ }).click();
+  await tapsCount(page);
+  await twice('Nộp bài');
+  await tapsCount(page);
+  await expect(page.getByRole('heading', { name: 'Còn 50 câu chưa trả lời' })).toBeVisible();
+  await twice('Bỏ đề này');
+  await tapsCount(page);
+  await expect(page.getByRole('button', { name: 'Giữ lại' }).or(page.getByRole('button', { name: 'Bỏ đề này' })).first()).toBeVisible();
+  expect((await stored(page, 'meta')).find((m) => m.key === 'exam').value.answers.every((a: unknown) => a === null)).toBe(true);
+});
+
+test('mock exam: a failed hand-in says so and can be repeated', async ({ page }) => {
+  await open(page);
+  await startExam(page);
+  await page.evaluate(() => {
+    const add = IDBObjectStore.prototype.add;
+    (window as any).repair = () => { IDBObjectStore.prototype.add = add; };
+    IDBObjectStore.prototype.add = function (...args) {
+      if (this.name === 'exams') throw new DOMException('full', 'QuotaExceededError');
+      return add.apply(this, args);
+    };
+  });
+  await page.getByRole('button', { name: 'Câu 1/50' }).click();
+  await tapsCount(page);
+  await page.getByRole('button', { name: 'Nộp bài' }).click();
+  await expect(page.getByRole('alert')).toContainText('Chưa nộp được bài.');
+  await page.evaluate(() => (window as any).repair());
+  await page.getByRole('button', { name: 'Thử lại' }).click();
+  await expect(page.getByRole('heading', { name: 'Chưa đạt: 0/50' })).toBeVisible();
+});
+
+test('law cards: the answer stays hidden until tapped, with the quoted law, marked as unofficial', async ({ page }) => {
+  await open(page);
+  await tab(page, 'Luyện');
+  await page.getByRole('button', { name: /Luật và hậu quả/ }).click();
+  await expect(page.getByText('Không phải câu hỏi chính thức')).toBeVisible();
+  const card = page.locator('details').filter({ has: page.getByText('Lái ô tô vượt đèn đỏ bị phạt bao nhiêu?') }).first();
+  const answer = card.getByText(/trừ 4 điểm giấy phép lái xe/).first();
+  await expect(answer).toBeHidden();
+  await card.locator('summary').first().click();
+  await expect(answer).toBeVisible();
+  await expect(card.getByText(/Nghị định 168\/2024/).first()).toBeVisible();
+  await expect(page.getByText('Chưa xác minh')).toHaveCount(0);
 });

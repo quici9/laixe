@@ -4,10 +4,12 @@ import { Rating } from 'ts-fsrs';
 import { beforeEach, describe, expect, it } from 'vitest';
 import { makeBackup, newRecords, parseBackup } from './backup';
 import { LaixeDb } from './db';
+import { answerExam, currentConfigs, drawExam, finishExam, moveTo, remaining, startExam } from './exam';
 import { makePlan, reviewSeconds, studyOrder } from './plan';
-import { isDue, replay, toGrade } from './schedule';
+import { measure } from './progress';
+import { isDue, lastCounted, replay, toGrade } from './schedule';
 import { advance, isOver, record, shuffled, startSession } from './session';
-import type { Pack, Review } from './types';
+import type { ExamResult, Pack, Review } from './types';
 
 const pack: Pack = JSON.parse(readFileSync(new URL('../../../data/packs/csgt-2025/pack.json', import.meta.url), 'utf8'));
 let n = 0;
@@ -216,14 +218,14 @@ describe('backup', () => {
   it('never overwrites an existing record', async () => {
     const original = review();
     await phone.reviews.add(original);
-    await phone.importBackup(JSON.stringify(makeBackup([{ ...original, correct: false }], [], day(0))));
+    await phone.importBackup(JSON.stringify(makeBackup([{ ...original, correct: false }], [], [], day(0))));
     expect(await phone.reviews.get(original.id)).toEqual(original);
   });
   it.each(['', 'null', '[]', '{"app":"other","reviews":[]}', '{"app":"laixe","version":1}'])('rejects %j', (text) => {
     expect(() => parseBackup(text)).toThrow();
   });
   it('rejects newer versions', () => {
-    expect(() => parseBackup('{"app":"laixe","version":2,"reviews":[]}')).toThrow(/mới hơn/);
+    expect(() => parseBackup('{"app":"laixe","version":3,"reviews":[]}')).toThrow(/mới hơn/);
   });
   it('skips damaged records and drops unknown fields', () => {
     const good = review();
@@ -272,4 +274,162 @@ it('a 90-day learner covers most of the bank without sessions overrunning', () =
   }
   expect(peak).toBeLessThanOrEqual(12 * 60);
   expect(seen).toBeGreaterThan(500);
+});
+
+describe('mock exam', () => {
+  const byId = new Map(pack.questions.map((q) => [q.id, q]));
+  const [now2027, until2027] = [pack.exams.find((c) => c.id === 'b-2027')!, pack.exams.find((c) => c.id === 'b-2025')!];
+  let seed = 1;
+  const random = () => (seed = (seed * 48271) % 2147483647) / 2147483647;
+  const start = (config = now2027, at = day(0)) => startExam(config, pack.id, pack.questions, at, `exam-${seed}`, random);
+  const minutes = (m: number) => new Date(day(0).getTime() + m * 60_000);
+  /** Answer the first `right` questions correctly and the rest wrongly. */
+  const sit = (right: number, config = now2027) => {
+    let run = start(config);
+    run.questionIds.forEach((id, i) => {
+      const q = byId.get(id)!;
+      run = moveTo(answerExam(run, i < right ? q.correct : q.options.find((o) => o.key !== q.correct)!.key), i + 1, 1000);
+    });
+    return run;
+  };
+
+  it('follows the configuration and never repeats a question', () => {
+    for (const config of pack.exams) {
+      for (let i = 0; i < 300; i++) {
+        const { questionIds, criticalId } = drawExam(config, pack.questions, random);
+        expect(new Set(questionIds).size).toBe(config.total);
+        const drawn = questionIds.map((id) => byId.get(id)!).filter((q) => q.id !== criticalId);
+        for (const [part, count] of Object.entries(config.distribution)) {
+          if (part !== 'critical') expect(drawn.filter((q) => q.chapter === Number(part))).toHaveLength(count);
+        }
+        if (config.criticalFail) {
+          expect(byId.get(criticalId!)!.critical).toBe(true);
+          expect(drawn.some((q) => q.critical)).toBe(false);
+        } else expect(criticalId).toBeNull();
+      }
+    }
+  });
+  it('can draw every question of the 2027 exam', () => {
+    const drawn = new Set<string>();
+    for (let i = 0; i < 1500; i++) drawExam(now2027, pack.questions, random).questionIds.forEach((id) => drawn.add(id));
+    expect(drawn.size).toBe(600);
+  });
+  it('fails 44 of 50 and passes 45 of 50', () => {
+    const grade = (right: number) => finishExam(sit(right), now2027, byId, minutes(20), 'd1').result;
+    expect([grade(44).correct, grade(44).passed]).toEqual([44, false]);
+    expect([grade(45).correct, grade(45).passed]).toEqual([45, true]);
+  });
+  it('until February 2027, a wrong serious-safety question fails an otherwise good exam', () => {
+    let run = sit(30, until2027);
+    const at = run.questionIds.indexOf(run.criticalId!);
+    const q = byId.get(run.criticalId!)!;
+    expect(finishExam(run, until2027, byId, minutes(9), 'd1').result.passed).toBe(true);
+    run = answerExam({ ...run, index: at }, q.options.find((o) => o.key !== q.correct)!.key);
+    expect(finishExam(run, until2027, byId, minutes(9), 'd1').result).toMatchObject({ correct: 29, criticalMissed: true, passed: false });
+  });
+  it('keeps time by the clock, and a late exam ends at its deadline', () => {
+    const run = start();
+    expect(remaining(run, minutes(10))).toBe(23 * 60_000);
+    expect(remaining(run, minutes(-60))).toBe(33 * 60_000);
+    expect(remaining(run, minutes(33))).toBe(0);
+    const { result, reviews } = finishExam(run, now2027, byId, minutes(600), 'd1');
+    expect(result).toMatchObject({ timedOut: true, finishedAt: minutes(33).toISOString(), correct: 0, passed: false });
+    // Only the first question was ever on screen.
+    expect(reviews.map((r) => [r.questionId, r.chosen, r.correct])).toEqual([[run.questionIds[0], null, false]]);
+  });
+  it('chooses the rules by date', () => {
+    expect(currentConfigs(pack.exams, '2026-12-31').map((c) => c.id)).toEqual(['b-2027', 'b-2025']);
+    expect(currentConfigs(pack.exams, '2027-02-28')).toHaveLength(2);
+    expect(currentConfigs(pack.exams, '2027-03-01').map((c) => c.id)).toEqual(['b-2027']);
+    for (const c of pack.exams) expect(Object.values(c.distribution).reduce((a, b) => a + b)).toBe(c.total);
+  });
+
+  describe('storage', () => {
+    let store: LaixeDb;
+    beforeEach(() => { store = new LaixeDb(`exam-${n++}`); });
+    it('stores an exam once, even when two tabs hand it in', async () => {
+      const run = sit(45);
+      expect(await store.beginRun(run)).toEqual(run);
+      expect((await store.beginRun(start())).id).toBe(run.id);
+      const first = finishExam(run, now2027, byId, minutes(20), 'd1');
+      const second = finishExam(run, now2027, byId, minutes(21), 'd1');
+      await store.saveExam(first.result, first.reviews);
+      expect(await store.saveExam(second.result, second.reviews)).toEqual(first.result);
+      expect([await store.exams.count(), await store.reviews.count()]).toEqual([1, 50]);
+      expect(await store.saveRun(run)).toBeNull();
+      expect(await store.get('exam')).toBeNull();
+    });
+    it('an old copy of the exam never replaces a newer one, and a dropped exam stays dropped', async () => {
+      const old = await store.beginRun(start());
+      const newer = moveTo(answerExam(old, 1), 1, 1000);
+      expect(await store.saveRun(newer)).toEqual(newer);
+      expect(await store.saveRun(moveTo(old, 1, 1000))).toEqual(newer);
+      await store.dropRun(old.id);
+      const late = finishExam(newer, now2027, byId, minutes(40), 'd1');
+      expect(await store.saveExam(late.result, late.reviews)).toBeNull();
+      expect([await store.exams.count(), await store.reviews.count()]).toEqual([0, 0]);
+    });
+    it('refuses dates that would keep the app from opening', () => {
+      const file = (at: string) => JSON.stringify({ ...makeBackup([review({ at })], [], [], day(0)) });
+      expect(parseBackup(file('+275760-09-13T00:00:00.000Z')).invalid).toBe(1);
+      expect(parseBackup(file('2027-01-04T12:00:00.000Z')).invalid).toBe(0);
+    });
+    it('travels in the backup, and damaged exams are left out', async () => {
+      const { result, reviews } = finishExam(await store.beginRun(sit(45)), now2027, byId, minutes(20), 'd1');
+      await store.saveExam(result, reviews);
+      const backup = await store.exportBackup(day(1));
+      const bad = [{ ...result, id: 'x', correct: 51 }, { ...result, id: 'y', answers: [1] }, { ...result, id: 'z', questionIds: result.questionIds.map(() => 'same') }];
+      const text = JSON.stringify({ ...backup, exams: [...backup.exams!, ...bad] });
+      const other = new LaixeDb(`exam-${n++}`);
+      expect(await other.importBackup(text)).toEqual({ added: 50, known: 0, invalid: 3 });
+      await other.importBackup(text);
+      expect(await other.exams.toArray()).toEqual([result]);
+      const { exams: _, ...old } = backup;
+      expect(parseBackup(JSON.stringify(old)).exams).toEqual([]);
+    });
+  });
+
+  describe('readiness', () => {
+    const all = pack.questions.map((q) => review({ questionId: q.id, at: day(-1).toISOString() }));
+    const exam = (d: number, correct: number, over: Partial<ExamResult> = {}): ExamResult => ({
+      ...finishExam(sit(correct), now2027, byId, minutes(20), 'd1').result, id: `e${n++}`, finishedAt: day(d).toISOString(), ...over,
+    });
+    const look = (reviews: Review[], exams: ExamResult[]) =>
+      measure({ pack, cards: replay(reviews), reviews, exams, config: now2027 });
+    const good = [exam(1, 47), exam(2, 48), exam(3, 50)];
+
+    it('needs every question, three good exams in a row, and no wrong serious-safety question', () => {
+      expect(look(all, good).ready).toBe(true);
+      expect(look(all.slice(1), good).ready).toBe(false);
+      expect(look(all, good.slice(1))).toMatchObject({ ready: false, goodExams: 2 });
+      expect(look(all, [...good, exam(4, 46)])).toMatchObject({ ready: false, goodExams: 0 });
+      expect(look(all, [exam(0, 30), ...good]).ready).toBe(true);
+      expect(look(all, good.map((e) => ({ ...e, configId: 'b-2025' }))).goodExams).toBe(0);
+      const critical = pack.questions.find((q) => q.critical)!;
+      const miss = review({ questionId: critical.id, at: day(4).toISOString(), ...wrong });
+      expect(look([...all, miss], good)).toMatchObject({ ready: false, criticalWrong: [critical.id] });
+    });
+    it('a miss repaired minutes later still counts, until a right answer on another day', () => {
+      const miss = review({ at: day(0).toISOString(), ...wrong });
+      const repeat = review({ at: new Date(day(0).getTime() + 300_000).toISOString() });
+      expect(lastCounted([miss, repeat]).get(miss.questionId)!.correct).toBe(false);
+      expect(lastCounted([miss, repeat, review({ at: day(1).toISOString() })]).get(miss.questionId)!.correct).toBe(true);
+    });
+    it('serious-safety questions not studied yet are not reported as fine', () => {
+      const signs = all.filter((r) => pack.questions.find((q) => q.id === r.questionId)!.topics[0] === 'signs');
+      expect(look(signs, [])).toMatchObject({ criticalWrong: [], criticalLeft: 60 });
+    });
+    it('a guess is not a firm memory, however long the interval', () => {
+      const at = [0, 3, 13].map((d) => day(d).toISOString());
+      const firm = (confidence: 'sure' | 'guess') =>
+        look(at.map((a, i) => review({ at: a, confidence: i === 2 ? confidence : 'sure' })), []).firm;
+      expect([firm('sure'), firm('guess')]).toEqual([1, 0]);
+    });
+    it('names the weakest topic only when there is enough to go on', () => {
+      const signs = pack.questions.filter((q) => q.topics[0] === 'signs').slice(0, 12);
+      const some = signs.map((q, i) => review({ questionId: q.id, at: day(0).toISOString(), ...(i < 4 ? wrong : {}) }));
+      expect(look(some, []).weakest).toBe('signs');
+      expect(look(some.slice(0, 5), []).weakest).toBeNull();
+    });
+  });
 });

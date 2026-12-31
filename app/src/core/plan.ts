@@ -19,7 +19,7 @@ export type Plan = {
 
 /** Typical seconds per review, from recent answers, kept within sane bounds. */
 export function reviewSeconds(reviews: Review[]): number {
-  const recent = reviews.slice(-60).map((r) => r.ms / 1000).sort((a, b) => a - b);
+  const recent = reviews.filter((r) => r.mode === 'daily').slice(-60).map((r) => r.ms / 1000).sort((a, b) => a - b);
   if (recent.length < 20) return DEFAULT_REVIEW_SECONDS;
   const median = recent[Math.floor(recent.length / 2)]!;
   return Math.min(60, Math.max(10, median + 5));
